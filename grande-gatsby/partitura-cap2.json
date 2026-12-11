@@ -1,0 +1,652 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 2,
+ "titolo": "Capitolo 2",
+ "caratteri": 24681,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2203,
+   "titolo": "La Valle delle Ceneri"
+  },
+  {
+   "c0": 2203,
+   "c1": 3377,
+   "titolo": "Tom insiste"
+  },
+  {
+   "c0": 3377,
+   "c1": 4315,
+   "titolo": "Wilson, nella rimessa"
+  },
+  {
+   "c0": 4315,
+   "c1": 6022,
+   "titolo": "Myrtle"
+  },
+  {
+   "c0": 6022,
+   "c1": 8521,
+   "titolo": "Verso New York"
+  },
+  {
+   "c0": 8521,
+   "c1": 9416,
+   "titolo": "La Quinta Avenue"
+  },
+  {
+   "c0": 9416,
+   "c1": 10529,
+   "titolo": "L'appartamento in cima alla casa"
+  },
+  {
+   "c0": 10529,
+   "c1": 12685,
+   "titolo": "Il whisky"
+  },
+  {
+   "c0": 12685,
+   "c1": 15617,
+   "titolo": "Myrtle altezzosa"
+  },
+  {
+   "c0": 15617,
+   "c1": 17369,
+   "titolo": "Le voci su Gatsby"
+  },
+  {
+   "c0": 17369,
+   "c1": 18987,
+   "titolo": "La bugia"
+  },
+  {
+   "c0": 18987,
+   "c1": 20145,
+   "titolo": "Myrtle amara"
+  },
+  {
+   "c0": 20145,
+   "c1": 20966,
+   "titolo": "Dentro e fuori"
+  },
+  {
+   "c0": 20966,
+   "c1": 22345,
+   "titolo": "Il primo incontro, sul treno"
+  },
+  {
+   "c0": 22345,
+   "c1": 23250,
+   "titolo": "Le ore che passano"
+  },
+  {
+   "c0": 23250,
+   "c1": 24020,
+   "titolo": "Il colpo e il lamento"
+  },
+  {
+   "c0": 24020,
+   "c1": 24681,
+   "titolo": "Le quattro del mattino"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap02-la-valle-delle-ceneri--fs553733-fs620099",
+   "file": "rumori/amb-cap02-la-valle-delle-ceneri--fs553733-fs620099.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     49,
+     -21
+    ],
+    [
+     2203,
+     -21
+    ],
+    [
+     2251,
+     -99
+    ],
+    [
+     2380,
+     -99
+    ],
+    [
+     2428,
+     -21
+    ],
+    [
+     3241,
+     -21
+    ],
+    [
+     3289,
+     -99
+    ],
+    [
+     5569,
+     -99
+    ],
+    [
+     5617,
+     -21
+    ],
+    [
+     6022,
+     -21
+    ],
+    [
+     6070,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-il-treno--fs438769",
+   "file": "rumori/amb-cap02-il-treno--fs438769.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2203,
+     -99
+    ],
+    [
+     2251,
+     -19
+    ],
+    [
+     2380,
+     -19
+    ],
+    [
+     2428,
+     -99
+    ],
+    [
+     6022,
+     -99
+    ],
+    [
+     6070,
+     -19
+    ],
+    [
+     6663,
+     -19
+    ],
+    [
+     6711,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-la-rimessa--fs202904-fs553733",
+   "file": "rumori/amb-cap02-la-rimessa--fs202904-fs553733.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3241,
+     -99
+    ],
+    [
+     3289,
+     -20
+    ],
+    [
+     5569,
+     -20
+    ],
+    [
+     5617,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-il-vialone-della-stazione--fs451614",
+   "file": "rumori/amb-cap02-il-vialone-della-stazione--fs451614.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6663,
+     -99
+    ],
+    [
+     6711,
+     -19
+    ],
+    [
+     6805,
+     -19
+    ],
+    [
+     6853,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-il-tassi--fs675209-fs715663",
+   "file": "rumori/amb-cap02-il-tassi--fs675209-fs715663.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6805,
+     -99
+    ],
+    [
+     6853,
+     -19
+    ],
+    [
+     9182,
+     -19
+    ],
+    [
+     9230,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-la-strada--fs715663",
+   "file": "rumori/amb-cap02-la-strada--fs715663.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9182,
+     -99
+    ],
+    [
+     9230,
+     -21
+    ],
+    [
+     9416,
+     -21
+    ],
+    [
+     9464,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-l-appartamento--fs761024-fs715663",
+   "file": "rumori/amb-cap02-l-appartamento--fs761024-fs715663.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9416,
+     -99
+    ],
+    [
+     9464,
+     -20
+    ],
+    [
+     24334,
+     -20
+    ],
+    [
+     24382,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-la-camera-di-mckee--fs754436",
+   "file": "rumori/amb-cap02-la-camera-di-mckee--fs754436.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24334,
+     -99
+    ],
+    [
+     24382,
+     -20
+    ],
+    [
+     24556,
+     -20
+    ],
+    [
+     24604,
+     -99
+    ],
+    [
+     24681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap02-la-pennsylvania-station--fs451614",
+   "file": "rumori/amb-cap02-la-pennsylvania-station--fs451614.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24556,
+     -99
+    ],
+    [
+     24604,
+     -19
+    ],
+    [
+     24681,
+     -19
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-la-valle-delle-ceneri",
+   "file": "anelli/c2-M1-la-valle-delle-ceneri.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 2203,
+   "anello": "c2-M2-tom-insiste",
+   "file": "anelli/c2-M2-tom-insiste.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 3377,
+   "anello": "c2-M3-wilson",
+   "file": "anelli/c2-M3-wilson.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 4315,
+   "anello": "c2-M4-myrtle",
+   "file": "anelli/c2-M4-myrtle.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 6022,
+   "anello": "c2-M5-verso-new-york",
+   "file": "anelli/c2-M5-verso-new-york.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 8521,
+   "anello": "c2-M6-la-quinta-avenue",
+   "file": "anelli/c2-M6-la-quinta-avenue.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 9416,
+   "anello": "c2-M7-l-appartamento",
+   "file": "anelli/c2-M7-l-appartamento.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 10529,
+   "anello": "c2-M8-il-whisky",
+   "file": "anelli/c2-M8-il-whisky.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 12685,
+   "anello": "c2-M9-myrtle-altezzosa",
+   "file": "anelli/c2-M9-myrtle-altezzosa.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 15617,
+   "anello": "c2-M10-le-voci-su-gatsby",
+   "file": "anelli/c2-M10-le-voci-su-gatsby.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 17369,
+   "anello": "c2-M11-la-bugia",
+   "file": "anelli/c2-M11-la-bugia.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 18987,
+   "anello": "c2-M12-myrtle-amara",
+   "file": "anelli/c2-M12-myrtle-amara.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 20145,
+   "anello": "c2-M13-dentro-e-fuori",
+   "file": "anelli/c2-M13-dentro-e-fuori.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 20966,
+   "anello": "c2-M14-il-primo-incontro",
+   "file": "anelli/c2-M14-il-primo-incontro.mp4",
+   "battuta_s": 3.8095,
+   "db": -9
+  },
+  {
+   "car": 22345,
+   "anello": "c2-M15-le-ore",
+   "file": "anelli/c2-M15-le-ore.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 23250,
+   "anello": "c2-M16-il-lamento",
+   "file": "anelli/c2-M16-il-lamento.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 24020,
+   "anello": "c2-M17-le-quattro-del-mattino",
+   "file": "anelli/c2-M17-le-quattro-del-mattino.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 516,
+   "car_fine": 661,
+   "id": "D1",
+   "file": "rumori/ev-cap02-i-carri-grigi--fs637569.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 10.0,
+   "durata_min_s": 8.1
+  },
+  {
+   "car": 2254,
+   "car_fine": 2379,
+   "id": "D2",
+   "file": "rumori/ev-cap02-la-fermata--fs871187.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 6.0,
+   "durata_min_s": 6.0
+  },
+  {
+   "car": 4315,
+   "car_fine": 4352,
+   "id": "D3",
+   "file": "rumori/ev-cap02-i-tacchi-sulle-scale--fs406682.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.3,
+   "durata_min_s": 2.1
+  },
+  {
+   "car": 6933,
+   "car_fine": 6959,
+   "id": "D4",
+   "file": "rumori/ev-cap02-il-vetro-divisorio--fs249932.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.9
+  },
+  {
+   "car": 11765,
+   "car_fine": 11859,
+   "id": "D5",
+   "file": "rumori/ev-cap02-i-braccialetti--fs491749.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 7.3,
+   "durata_min_s": 5.2
+  },
+  {
+   "car": 12812,
+   "car_fine": 12877,
+   "id": "D6",
+   "file": "rumori/ev-cap02-il-chiffon--fs817151.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.6
+  },
+  {
+   "car": 22756,
+   "car_fine": 22796,
+   "id": "D7",
+   "file": "rumori/ev-cap02-il-cagnolino--fs416943.mp4",
+   "db": -19,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.3,
+   "durata_min_s": 2.2
+  },
+  {
+   "car": 23296,
+   "car_fine": 23334,
+   "id": "D8",
+   "file": "rumori/ev-cap02-lo-schiaffo--fs539163.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.6
+  },
+  {
+   "car": 24068,
+   "car_fine": 24112,
+   "id": "D9",
+   "file": "rumori/ev-cap02-l-ascensore-cigolante--fs198787.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.9,
+   "durata_min_s": 2.4
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 1,
+ "titolo": "Capitolo 1",
+ "caratteri": 34816,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1987,
+   "titolo": "Il consiglio del padre"
+  },
+  {
+   "c0": 1987,
+   "c1": 2933,
+   "titolo": "Gatsby: la speranza"
+  },
+  {
+   "c0": 2933,
+   "c1": 4366,
+   "titolo": "I Carraway, la guerra, l'Est"
+  },
+  {
+   "c0": 4366,
+   "c1": 5384,
+   "titolo": "Solo, in campagna"
+  },
+  {
+   "c0": 5384,
+   "c1": 6436,
+   "titolo": "L'estate che ricomincia"
+  },
+  {
+   "c0": 6436,
+   "c1": 8382,
+   "titolo": "Le due uova e il palazzo"
+  },
+  {
+   "c0": 8382,
+   "c1": 10025,
+   "titolo": "East Egg: la ricchezza, Tom e Daisy"
+  },
+  {
+   "c0": 10025,
+   "c1": 10588,
+   "titolo": "Una calda sera piena di vento"
+  },
+  {
+   "c0": 10588,
+   "c1": 12578,
+   "titolo": "Tom sulla veranda"
+  },
+  {
+   "c0": 12578,
+   "c1": 13539,
+   "titolo": "La stanza del vento"
+  },
+  {
+   "c0": 13539,
+   "c1": 16363,
+   "titolo": "Daisy"
+  },
+  {
+   "c0": 16363,
+   "c1": 18271,
+   "titolo": "La conversazione"
+  },
+  {
+   "c0": 18271,
+   "c1": 20647,
+   "titolo": "La cena sulla veranda rosa"
+  },
+  {
+   "c0": 20647,
+   "c1": 22232,
+   "titolo": "«La civiltà sta andando a pezzi»"
+  },
+  {
+   "c0": 22232,
+   "c1": 24687,
+   "titolo": "Il segreto e il crepuscolo"
+  },
+  {
+   "c0": 24687,
+   "c1": 26339,
+   "titolo": "La quinta ospite"
+  },
+  {
+   "c0": 26339,
+   "c1": 28898,
+   "titolo": "La veranda buia: Daisy si confida"
+  },
+  {
+   "c0": 28898,
+   "c1": 31613,
+   "titolo": "La stanza cremisi"
+  },
+  {
+   "c0": 31613,
+   "c1": 33216,
+   "titolo": "La partenza"
+  },
+  {
+   "c0": 33216,
+   "c1": 33798,
+   "titolo": "La notte d'estate"
+  },
+  {
+   "c0": 33798,
+   "c1": 34816,
+   "titolo": "Gatsby e la luce verde"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap01-la-campagna--fs435206-fs711995",
+   "file": "rumori/amb-cap01-la-campagna--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4769,
+     -99
+    ],
+    [
+     4817,
+     -23
+    ],
+    [
+     7317,
+     -23
+    ],
+    [
+     7365,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-la-casa-sullo-stretto--fs518467-fs568819-fs435206-fs537854",
+   "file": "rumori/amb-cap01-la-casa-sullo-stretto--fs518467-fs568819-fs435206-fs537854.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7317,
+     -99
+    ],
+    [
+     7365,
+     -18
+    ],
+    [
+     10025,
+     -18
+    ],
+    [
+     10073,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-il-prato-di-east-egg--fs435206-fs518467-fs568819",
+   "file": "rumori/amb-cap01-il-prato-di-east-egg--fs435206-fs518467-fs568819.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10025,
+     -99
+    ],
+    [
+     10073,
+     -21
+    ],
+    [
+     12578,
+     -21
+    ],
+    [
+     12626,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-il-salone-nel-vento--fs435206-fs80079",
+   "file": "rumori/amb-cap01-il-salone-nel-vento--fs435206-fs80079.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12578,
+     -99
+    ],
+    [
+     12626,
+     -17
+    ],
+    [
+     13539,
+     -17
+    ],
+    [
+     13587,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-il-salone-quieto--fs761024-fs435206",
+   "file": "rumori/amb-cap01-il-salone-quieto--fs761024-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13539,
+     -99
+    ],
+    [
+     13587,
+     -19
+    ],
+    [
+     18521,
+     -19
+    ],
+    [
+     18569,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-la-veranda-al-tramonto--fs435206-fs465435-fs711995",
+   "file": "rumori/amb-cap01-la-veranda-al-tramonto--fs435206-fs465435-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18521,
+     -99
+    ],
+    [
+     18569,
+     -17
+    ],
+    [
+     26717,
+     -17
+    ],
+    [
+     26765,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-la-veranda-buia--fs522298-fs435206",
+   "file": "rumori/amb-cap01-la-veranda-buia--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     26717,
+     -99
+    ],
+    [
+     26765,
+     -18
+    ],
+    [
+     29366,
+     -18
+    ],
+    [
+     29414,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-la-stanza-cremisi--fs754436-fs522298",
+   "file": "rumori/amb-cap01-la-stanza-cremisi--fs754436-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     29366,
+     -99
+    ],
+    [
+     29414,
+     -19
+    ],
+    [
+     31693,
+     -19
+    ],
+    [
+     31741,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-il-quadrato-di-luce--fs522298-fs435206",
+   "file": "rumori/amb-cap01-il-quadrato-di-luce--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     31693,
+     -99
+    ],
+    [
+     31725,
+     -18
+    ],
+    [
+     31773,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-la-macchina-accesa--fs327925-fs522298",
+   "file": "rumori/amb-cap01-la-macchina-accesa--fs327925-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     31725,
+     -99
+    ],
+    [
+     31773,
+     -18
+    ],
+    [
+     33366,
+     -18
+    ],
+    [
+     33414,
+     -99
+    ],
+    [
+     34816,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-il-cortile-delle-rane--fs608969-fs799266-fs568819",
+   "file": "rumori/amb-cap01-il-cortile-delle-rane--fs608969-fs799266-fs568819.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     33366,
+     -99
+    ],
+    [
+     33414,
+     -17
+    ],
+    [
+     34816,
+     -17
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "M1-il-consiglio",
+   "file": "anelli/M1-il-consiglio.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 1987,
+   "anello": "M2-speranza",
+   "file": "anelli/M2-speranza.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 2933,
+   "anello": "M3-i-carraway",
+   "file": "anelli/M3-i-carraway.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 4366,
+   "anello": "M4-solo-in-campagna",
+   "file": "anelli/M4-solo-in-campagna.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 5384,
+   "anello": "M5-l-estate",
+   "file": "anelli/M5-l-estate.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 6436,
+   "anello": "M6-le-due-uova",
+   "file": "anelli/M6-le-due-uova.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 8382,
+   "anello": "M7-east-egg",
+   "file": "anelli/M7-east-egg.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 10025,
+   "anello": "M8-sera-di-vento",
+   "file": "anelli/M8-sera-di-vento.mp4",
+   "battuta_s": 1.9565,
+   "db": -9
+  },
+  {
+   "car": 10588,
+   "anello": "M9-tom",
+   "file": "anelli/M9-tom.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 12578,
+   "anello": "M10-la-stanza-del-vento",
+   "file": "anelli/M10-la-stanza-del-vento.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 13539,
+   "anello": "M11-daisy",
+   "file": "anelli/M11-daisy.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  },
+  {
+   "car": 16363,
+   "anello": "M11b-conversazione",
+   "file": "anelli/M11b-conversazione.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 18271,
+   "anello": "M12-la-cena",
+   "file": "anelli/M12-la-cena.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 20647,
+   "anello": "M13-la-civilta",
+   "file": "anelli/M13-la-civilta.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 22232,
+   "anello": "M14-il-crepuscolo",
+   "file": "anelli/M14-il-crepuscolo.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 24687,
+   "anello": "M15-la-quinta-ospite",
+   "file": "anelli/M15-la-quinta-ospite.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 26339,
+   "anello": "M16-la-veranda-buia",
+   "file": "anelli/M16-la-veranda-buia.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 28898,
+   "anello": "M17-la-stanza-cremisi",
+   "file": "anelli/M17-la-stanza-cremisi.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 31613,
+   "anello": "M18-la-partenza",
+   "file": "anelli/M18-la-partenza.mp4",
+   "battuta_s": 3.871,
+   "db": -9
+  },
+  {
+   "car": 33216,
+   "anello": "M19-notte-d-estate",
+   "file": "anelli/M19-notte-d-estate.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 33798,
+   "anello": "M20-gatsby",
+   "file": "anelli/M20-gatsby.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 12415,
+   "car_fine": 12482,
+   "id": "D1",
+   "file": "rumori/ev-cap01-il-motoscafo--fs616532.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.7,
+   "durata_min_s": 3.7
+  },
+  {
+   "car": 13464,
+   "car_fine": 13538,
+   "id": "D2",
+   "file": "rumori/ev-cap01-le-tende-e-il-quadro--fs80079-fs377552.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.1
+  },
+  {
+   "car": 13539,
+   "car_fine": 13612,
+   "id": "D3",
+   "file": "rumori/ev-cap01-il-gran-colpo--fs757653.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.1,
+   "durata_min_s": 1.1
+  },
+  {
+   "car": 22105,
+   "car_fine": 22158,
+   "id": "D4",
+   "file": "rumori/ev-cap01-il-telefono--fs456433.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.5,
+   "durata_min_s": 2.9
+  },
+  {
+   "car": 24929,
+   "car_fine": 24994,
+   "id": "D5",
+   "file": "rumori/ev-cap01-vesti-e-stivali--fs530110-fs388307.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.2,
+   "durata_min_s": 3.6
+  },
+  {
+   "car": 25224,
+   "car_fine": 25360,
+   "id": "D6",
+   "file": "rumori/ev-cap01-l-usignolo--fs521035.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.0,
+   "durata_min_s": 5.0
+  },
+  {
+   "car": 25550,
+   "car_fine": 25650,
+   "id": "D7",
+   "file": "rumori/ev-cap01-il-telefono-impaziente--fs456433.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 6.4,
+   "durata_min_s": 5.6
+  },
+  {
+   "car": 31725,
+   "car_fine": 31800,
+   "id": "D8",
+   "file": "rumori/ev-cap01-la-macchina--fs327925.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 6.3,
+   "durata_min_s": 4.2
+  }
+ ]
+}

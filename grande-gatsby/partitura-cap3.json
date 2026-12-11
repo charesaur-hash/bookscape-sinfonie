@@ -1,0 +1,650 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 3,
+ "titolo": "Capitolo 3",
+ "caratteri": 34167,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2116,
+   "titolo": "Nelle notti estive"
+  },
+  {
+   "c0": 2116,
+   "c1": 3796,
+   "titolo": "La festa comincia"
+  },
+  {
+   "c0": 3796,
+   "c1": 4884,
+   "titolo": "L'invito"
+  },
+  {
+   "c0": 4884,
+   "c1": 6057,
+   "titolo": "Tra la gente"
+  },
+  {
+   "c0": 6057,
+   "c1": 8466,
+   "titolo": "Jordan sui gradini"
+  },
+  {
+   "c0": 8466,
+   "c1": 9471,
+   "titolo": "Le dicerie"
+  },
+  {
+   "c0": 9471,
+   "c1": 10638,
+   "titolo": "La tavola di East Egg"
+  },
+  {
+   "c0": 10638,
+   "c1": 12691,
+   "titolo": "La biblioteca gotica"
+  },
+  {
+   "c0": 12691,
+   "c1": 13540,
+   "titolo": "Si balla sulla tela"
+  },
+  {
+   "c0": 13540,
+   "c1": 15260,
+   "titolo": "La luna sullo stretto"
+  },
+  {
+   "c0": 15260,
+   "c1": 16809,
+   "titolo": "Il sorriso"
+  },
+  {
+   "c0": 16809,
+   "c1": 17753,
+   "titolo": "Oxford"
+  },
+  {
+   "c0": 17753,
+   "c1": 19938,
+   "titolo": "La «Storia jazzistica del mondo»"
+  },
+  {
+   "c0": 19938,
+   "c1": 21209,
+   "titolo": "La cantante in lacrime"
+  },
+  {
+   "c0": 21209,
+   "c1": 22521,
+   "titolo": "Le liti"
+  },
+  {
+   "c0": 22521,
+   "c1": 24283,
+   "titolo": "Nell'atrio"
+  },
+  {
+   "c0": 24283,
+   "c1": 27679,
+   "titolo": "Il coupé nel fosso"
+  },
+  {
+   "c0": 27679,
+   "c1": 28061,
+   "titolo": "Gatsby solo"
+  },
+  {
+   "c0": 28061,
+   "c1": 30884,
+   "titolo": "New York al crepuscolo"
+  },
+  {
+   "c0": 30884,
+   "c1": 32678,
+   "titolo": "Jordan Baker"
+  },
+  {
+   "c0": 32678,
+   "c1": 34167,
+   "titolo": "Il modo di guidare"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap03-il-cortile-di-nick--fs522298-fs568819",
+   "file": "rumori/amb-cap03-il-cortile-di-nick--fs522298-fs568819.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     49,
+     -19
+    ],
+    [
+     2116,
+     -19
+    ],
+    [
+     2164,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-il-giardino-della-festa--fs435206-fs522298-fs325195",
+   "file": "rumori/amb-cap03-il-giardino-della-festa--fs435206-fs522298-fs325195.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2116,
+     -99
+    ],
+    [
+     2164,
+     -20
+    ],
+    [
+     10638,
+     -20
+    ],
+    [
+     10686,
+     -99
+    ],
+    [
+     12665,
+     -99
+    ],
+    [
+     12713,
+     -20
+    ],
+    [
+     13540,
+     -20
+    ],
+    [
+     13588,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-la-biblioteca-gotica--fs761024-fs435206-fs522298",
+   "file": "rumori/amb-cap03-la-biblioteca-gotica--fs761024-fs435206-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10638,
+     -99
+    ],
+    [
+     10686,
+     -20
+    ],
+    [
+     12665,
+     -20
+    ],
+    [
+     12713,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-la-luna-sullo-stretto--fs435206-fs518467-fs568819-fs522298-fs325195",
+   "file": "rumori/amb-cap03-la-luna-sullo-stretto--fs435206-fs518467-fs568819-fs522298-fs325195.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13540,
+     -99
+    ],
+    [
+     13588,
+     -19
+    ],
+    [
+     20260,
+     -19
+    ],
+    [
+     20308,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-la-sala-da-musica--fs754436-fs522298",
+   "file": "rumori/amb-cap03-la-sala-da-musica--fs754436-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20260,
+     -99
+    ],
+    [
+     20308,
+     -20
+    ],
+    [
+     22521,
+     -20
+    ],
+    [
+     22569,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-l-atrio--fs761024-fs522298",
+   "file": "rumori/amb-cap03-l-atrio--fs761024-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22521,
+     -99
+    ],
+    [
+     22569,
+     -20
+    ],
+    [
+     24283,
+     -20
+    ],
+    [
+     24331,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-la-strada-dell-incidente--fs327925-fs438033-fs438617-fs438612-fs479993-fs480000-fs522298",
+   "file": "rumori/amb-cap03-la-strada-dell-incidente--fs327925-fs438033-fs438617-fs438612-fs479993-fs480000-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24283,
+     -99
+    ],
+    [
+     24331,
+     -20
+    ],
+    [
+     27566,
+     -20
+    ],
+    [
+     27614,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-il-prato-verso-casa--fs522298-fs435206",
+   "file": "rumori/amb-cap03-il-prato-verso-casa--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     27566,
+     -99
+    ],
+    [
+     27614,
+     -19
+    ],
+    [
+     28415,
+     -19
+    ],
+    [
+     28463,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-new-york--fs715663",
+   "file": "rumori/amb-cap03-new-york--fs715663.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     28415,
+     -99
+    ],
+    [
+     28463,
+     -22
+    ],
+    [
+     32780,
+     -22
+    ],
+    [
+     32828,
+     -99
+    ],
+    [
+     34167,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-l-auto-di-jordan--fs675209-fs435206",
+   "file": "rumori/amb-cap03-l-auto-di-jordan--fs675209-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     32780,
+     -99
+    ],
+    [
+     32828,
+     -19
+    ],
+    [
+     34167,
+     -19
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-nelle-notti-estive",
+   "file": "anelli/c3-M1-nelle-notti-estive.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 2116,
+   "anello": "c3-M2-la-festa-comincia",
+   "file": "anelli/c3-M2-la-festa-comincia.mp4",
+   "battuta_s": 2.2222,
+   "db": -9
+  },
+  {
+   "car": 3796,
+   "anello": "c3-M3-l-invito",
+   "file": "anelli/c3-M3-l-invito.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 4884,
+   "anello": "c3-M4-tra-la-gente",
+   "file": "anelli/c3-M4-tra-la-gente.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 6057,
+   "anello": "c3-M5-jordan",
+   "file": "anelli/c3-M5-jordan.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 8466,
+   "anello": "c3-M6-le-dicerie",
+   "file": "anelli/c3-M6-le-dicerie.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 9471,
+   "anello": "c3-M7-la-tavola-di-east-egg",
+   "file": "anelli/c3-M7-la-tavola-di-east-egg.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 10638,
+   "anello": "c3-M8-la-biblioteca-gotica",
+   "file": "anelli/c3-M8-la-biblioteca-gotica.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 12691,
+   "anello": "c3-M9-si-balla-sulla-tela",
+   "file": "anelli/c3-M9-si-balla-sulla-tela.mp4",
+   "battuta_s": 2.1429,
+   "db": -9
+  },
+  {
+   "car": 13540,
+   "anello": "c3-M10-la-luna-sullo-stretto",
+   "file": "anelli/c3-M10-la-luna-sullo-stretto.mp4",
+   "battuta_s": 3.8095,
+   "db": -9
+  },
+  {
+   "car": 15260,
+   "anello": "c3-M11-il-sorriso",
+   "file": "anelli/c3-M11-il-sorriso.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 16809,
+   "anello": "c3-M12-oxford",
+   "file": "anelli/c3-M12-oxford.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 17753,
+   "anello": "c3-M13-storia-jazzistica-del-mondo",
+   "file": "anelli/c3-M13-storia-jazzistica-del-mondo.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 19938,
+   "anello": "c3-M14-la-cantante-in-lacrime",
+   "file": "anelli/c3-M14-la-cantante-in-lacrime.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 21209,
+   "anello": "c3-M15-le-liti",
+   "file": "anelli/c3-M15-le-liti.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 22521,
+   "anello": "c3-M16-nell-atrio",
+   "file": "anelli/c3-M16-nell-atrio.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 24283,
+   "anello": "c3-M17-il-coupe-nel-fosso",
+   "file": "anelli/c3-M17-il-coupe-nel-fosso.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 27679,
+   "anello": "c3-M18-gatsby-solo",
+   "file": "anelli/c3-M18-gatsby-solo.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 28061,
+   "anello": "c3-M19-new-york-al-crepuscolo",
+   "file": "anelli/c3-M19-new-york-al-crepuscolo.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 30884,
+   "anello": "c3-M20-jordan-baker",
+   "file": "anelli/c3-M20-jordan-baker.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 32678,
+   "anello": "c3-M21-il-modo-di-guidare",
+   "file": "anelli/c3-M21-il-modo-di-guidare.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 10599,
+   "car_fine": 10637,
+   "id": "D1",
+   "file": "rumori/ev-cap03-la-porta-della-biblioteca--fs802081.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.4,
+   "durata_min_s": 2.1
+  },
+  {
+   "car": 17753,
+   "car_fine": 17783,
+   "id": "D2",
+   "file": "rumori/ev-cap03-il-crescendo-di-tamburi--fs111653.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.8,
+   "durata_min_s": 1.7
+  },
+  {
+   "car": 22562,
+   "car_fine": 22595,
+   "id": "D3",
+   "file": "rumori/ev-cap03-la-porta-si-apre--fs802081.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.0,
+   "durata_min_s": 1.8
+  },
+  {
+   "car": 26216,
+   "car_fine": 26259,
+   "id": "D4",
+   "file": "rumori/ev-cap03-la-portiera-del-coupe--fs262325.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.7,
+   "durata_min_s": 2.4
+  },
+  {
+   "car": 27516,
+   "car_fine": 27565,
+   "id": "D5",
+   "file": "rumori/ev-cap03-lo-strepito-delle-sirene--fs438617-fs438612-fs479993.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.3,
+   "durata_min_s": 2.7
+  }
+ ]
+}
