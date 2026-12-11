@@ -1,0 +1,642 @@
+{
+ "libro": "montecristo",
+ "capitolo": 21,
+ "titolo": "L'isola di Tiboulen",
+ "caratteri": 26647,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 866,
+   "titolo": "I · Il mare è il cimitero"
+  },
+  {
+   "c0": 866,
+   "c1": 2017,
+   "titolo": "II · Il gigante di granito"
+  },
+  {
+   "c0": 2017,
+   "c1": 2841,
+   "titolo": "III · Verso Tiboulen"
+  },
+  {
+   "c0": 2841,
+   "c1": 4311,
+   "titolo": "IV · Le parole di Faria"
+  },
+  {
+   "c0": 4311,
+   "c1": 5841,
+   "titolo": "V · Fino alla fine"
+  },
+  {
+   "c0": 5841,
+   "c1": 6274,
+   "titolo": "VI · Il sonno sullo scoglio"
+  },
+  {
+   "c0": 6274,
+   "c1": 7819,
+   "titolo": "VII · La tempesta"
+  },
+  {
+   "c0": 7819,
+   "c1": 9749,
+   "titolo": "VIII · Il naufragio"
+  },
+  {
+   "c0": 9749,
+   "c1": 10171,
+   "titolo": "IX · Era giorno"
+  },
+  {
+   "c0": 10171,
+   "c1": 11841,
+   "titolo": "X · «Oh! mio Dio!»"
+  },
+  {
+   "c0": 11841,
+   "c1": 13904,
+   "titolo": "XI · La tartana genovese"
+  },
+  {
+   "c0": 13904,
+   "c1": 15808,
+   "titolo": "XII · Le bordate"
+  },
+  {
+   "c0": 15808,
+   "c1": 17314,
+   "titolo": "XIII · «Coraggio!»"
+  },
+  {
+   "c0": 17314,
+   "c1": 18312,
+   "titolo": "XIV · Sul ponte"
+  },
+  {
+   "c0": 18312,
+   "c1": 19157,
+   "titolo": "XV · Il marinaio maltese"
+  },
+  {
+   "c0": 19157,
+   "c1": 21396,
+   "titolo": "XVI · Jacopo"
+  },
+  {
+   "c0": 21396,
+   "c1": 23705,
+   "titolo": "XVII · Al timone"
+  },
+  {
+   "c0": 23705,
+   "c1": 25287,
+   "titolo": "XVIII · Il cannone del castello d'If"
+  },
+  {
+   "c0": 25287,
+   "c1": 26647,
+   "titolo": "XIX · Quattordici anni"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m21-sottacqua",
+   "file": "suoni/letto-m21-sottacqua.mp4",
+   "volume": [
+    [
+     0,
+     -21
+    ],
+    [
+     523,
+     -21
+    ],
+    [
+     553,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-mare-notte",
+   "file": "suoni/letto-m21-mare-notte.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     523,
+     -99
+    ],
+    [
+     553,
+     -23
+    ],
+    [
+     5555,
+     -23
+    ],
+    [
+     5816,
+     -27
+    ],
+    [
+     5901,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-scoglio",
+   "file": "suoni/letto-m21-scoglio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5816,
+     -99
+    ],
+    [
+     5841,
+     -25
+    ],
+    [
+     6324,
+     -25
+    ],
+    [
+     6364,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-tempesta",
+   "file": "suoni/letto-m21-tempesta.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6314,
+     -99
+    ],
+    [
+     6354,
+     -21
+    ],
+    [
+     9749,
+     -21
+    ],
+    [
+     9999,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-calma",
+   "file": "suoni/letto-m21-calma.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9749,
+     -99
+    ],
+    [
+     9949,
+     -25
+    ],
+    [
+     13730,
+     -25
+    ],
+    [
+     13790,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-mare-giorno",
+   "file": "suoni/letto-m21-mare-giorno.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13730,
+     -99
+    ],
+    [
+     13760,
+     -23
+    ],
+    [
+     16969,
+     -23
+    ],
+    [
+     17274,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m21-tartana",
+   "file": "suoni/letto-m21-tartana.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17314,
+     -99
+    ],
+    [
+     17344,
+     -24
+    ],
+    [
+     26586,
+     -24
+    ],
+    [
+     26621,
+     -99
+    ],
+    [
+     26646,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m21-abisso-risucchio",
+   "file": "musica/anello-m21-abisso-risucchio.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 866,
+   "anello": "m21-castello",
+   "file": "musica/anello-m21-castello.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 2017,
+   "anello": "m21-nuoto",
+   "file": "musica/anello-m21-nuoto.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 2841,
+   "anello": "m21-faria",
+   "file": "musica/anello-m21-faria.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 4311,
+   "anello": "m21-abisso-affanno",
+   "file": "musica/anello-m21-abisso-affanno.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 5841,
+   "anello": "m21-riposo",
+   "file": "musica/anello-m21-riposo.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 6274,
+   "anello": "m21-uragano",
+   "file": "musica/anello-m21-uragano.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 7819,
+   "anello": "m21-naufragio",
+   "file": "musica/anello-m21-naufragio.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 9749,
+   "anello": "m21-alba",
+   "file": "musica/anello-m21-alba.mp4",
+   "battuta_s": 3.4615,
+   "db": -8.5
+  },
+  {
+   "car": 10171,
+   "anello": "m21-preghiera",
+   "file": "musica/anello-m21-preghiera.mp4",
+   "battuta_s": 3.4615,
+   "db": -8.5
+  },
+  {
+   "car": 11841,
+   "anello": "m21-tartana",
+   "file": "musica/anello-m21-tartana.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 13904,
+   "anello": "m21-bordate",
+   "file": "musica/anello-m21-bordate.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 15808,
+   "anello": "m21-coraggio",
+   "file": "musica/anello-m21-coraggio.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 17314,
+   "anello": "m21-ponte",
+   "file": "musica/anello-m21-ponte.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 18312,
+   "anello": "m21-menzogna",
+   "file": "musica/anello-m21-menzogna.mp4",
+   "battuta_s": 3.1034,
+   "db": -8.5
+  },
+  {
+   "car": 19157,
+   "anello": "m21-jacopo",
+   "file": "musica/anello-m21-jacopo.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 21396,
+   "anello": "m21-timone",
+   "file": "musica/anello-m21-timone.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 23705,
+   "anello": "m21-cannone",
+   "file": "musica/anello-m21-cannone.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 25287,
+   "anello": "m21-anni",
+   "file": "musica/anello-m21-anni.mp4",
+   "battuta_s": 3.4615,
+   "db": -7.5
+  },
+  {
+   "car": 25949,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 467,
+   "id": "m21-risale",
+   "file": "suoni/ev-m21-risale.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 742,
+   "id": "m21-immersione",
+   "file": "suoni/ev-m21-immersione.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 1762,
+   "id": "m21-immersione",
+   "file": "suoni/ev-m21-immersione.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 5555,
+   "id": "m21-tocca",
+   "file": "suoni/ev-m21-tocca.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5816,
+   "id": "m21-terra",
+   "file": "musica/frase-m21-terra.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6324,
+   "id": "m21-tuono",
+   "file": "suoni/ev-m21-tuono.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 7839,
+   "id": "m21-baleno",
+   "file": "suoni/ev-m21-baleno.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 8463,
+   "id": "m21-lampo",
+   "file": "suoni/ev-m21-lampo.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 8904,
+   "id": "m21-vela",
+   "file": "suoni/ev-m21-vela.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 9104,
+   "id": "m21-schianto",
+   "file": "suoni/ev-m21-schianto.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 9232,
+   "id": "m21-ultimo-lampo",
+   "file": "suoni/ev-m21-ultimo-lampo.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 9374,
+   "id": "m21-notte",
+   "file": "musica/frase-m21-notte.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10159,
+   "id": "m21-gabbiani",
+   "file": "suoni/ev-m21-gabbiani.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 13730,
+   "id": "m21-in-mare",
+   "file": "suoni/ev-m21-in-mare.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 15979,
+   "id": "m21-scialuppa",
+   "file": "suoni/ev-m21-scialuppa.mp4",
+   "db": 1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16969,
+   "id": "m21-affonda",
+   "file": "suoni/ev-m21-affonda.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 21579,
+   "id": "m21-manovra",
+   "file": "suoni/ev-m21-manovra.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 24118,
+   "id": "m21-cannone",
+   "file": "suoni/ev-m21-cannone.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 26029,
+   "id": "m21-giuramento",
+   "file": "musica/frase-m21-giuramento.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

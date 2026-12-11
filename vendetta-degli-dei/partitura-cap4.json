@@ -1,0 +1,313 @@
+{
+ "libro": "vendetta-degli-dei",
+ "capitolo": 4,
+ "titolo": "Aulide",
+ "caratteri": 8202,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1081,
+   "titolo": "I · Aulide in vista"
+  },
+  {
+   "c0": 1081,
+   "c1": 2576,
+   "titolo": "II · La tunica color zafferano"
+  },
+  {
+   "c0": 2576,
+   "c1": 3996,
+   "titolo": "III · Agamennone sul molo"
+  },
+  {
+   "c0": 3996,
+   "c1": 7119,
+   "titolo": "IV · Lo scontro"
+  },
+  {
+   "c0": 7119,
+   "c1": 8202,
+   "titolo": "V · La confessione"
+  }
+ ],
+ "letti": [
+  {
+   "id": "c4-bonaccia",
+   "file": "suoni/letto-c4-bonaccia.mp4",
+   "volume": [
+    [
+     0,
+     -21
+    ],
+    [
+     2576,
+     -23
+    ],
+    [
+     3882,
+     -27
+    ],
+    [
+     8137,
+     -29
+    ],
+    [
+     8173,
+     -99
+    ],
+    [
+     8201,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c4-remi",
+   "file": "suoni/letto-c4-remi.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     808,
+     -99
+    ],
+    [
+     838,
+     -24
+    ],
+    [
+     1081,
+     -27
+    ],
+    [
+     2576,
+     -25
+    ],
+    [
+     3771,
+     -27
+    ],
+    [
+     3811,
+     -99
+    ],
+    [
+     8201,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c4-molo",
+   "file": "suoni/letto-c4-molo.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2637,
+     -99
+    ],
+    [
+     2677,
+     -32
+    ],
+    [
+     3882,
+     -25
+    ],
+    [
+     5733,
+     -23
+    ],
+    [
+     7051,
+     -29
+    ],
+    [
+     8137,
+     -31
+    ],
+    [
+     8173,
+     -99
+    ],
+    [
+     8201,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-bonaccia",
+   "file": "musica/anello-c4-bonaccia.mp4",
+   "battuta_s": 4.4444,
+   "db": -8
+  },
+  {
+   "car": 1081,
+   "anello": "c4-zafferano",
+   "file": "musica/anello-c4-zafferano.mp4",
+   "battuta_s": 4.1379,
+   "db": -7.5
+  },
+  {
+   "car": 2576,
+   "anello": "c4-molo",
+   "file": "musica/anello-c4-molo.mp4",
+   "battuta_s": 4.2857,
+   "db": -8
+  },
+  {
+   "car": 3996,
+   "anello": "c4-gelo",
+   "file": "musica/anello-c4-gelo.mp4",
+   "battuta_s": 4.2857,
+   "db": -8
+  },
+  {
+   "car": 5704,
+   "anello": "c4-collera",
+   "file": "musica/anello-c4-collera.mp4",
+   "battuta_s": 4.0,
+   "db": -7
+  },
+  {
+   "car": 7119,
+   "anello": "c4-colpa",
+   "file": "musica/anello-c4-colpa.mp4",
+   "battuta_s": 4.8,
+   "db": -8
+  },
+  {
+   "car": 7752,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 119,
+   "id": "c4-salgono-ponte",
+   "file": "suoni/ev-c4-salgono-ponte.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 962,
+   "id": "c2-artemide-flash",
+   "file": "musica/frase-c2-artemide-flash.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 1081,
+   "id": "c4-seta",
+   "file": "suoni/ev-c4-seta.mp4",
+   "db": -4,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 2442,
+   "id": "c4-abbraccio",
+   "file": "suoni/ev-c4-abbraccio.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 3415,
+   "id": "c2-ombra-re",
+   "file": "musica/frase-c2-ombra-re.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 3771,
+   "id": "c4-attracco",
+   "file": "suoni/ev-c4-attracco.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 3882,
+   "id": "c4-passerella",
+   "file": "suoni/ev-c4-passerella.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 4780,
+   "id": "c4-tacchi",
+   "file": "suoni/ev-c4-tacchi.mp4",
+   "db": -6,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 5733,
+   "id": "c4-irrequieti",
+   "file": "suoni/ev-c4-irrequieti.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 7031,
+   "id": "c4-scagnozzi",
+   "file": "suoni/ev-c4-scagnozzi.mp4",
+   "db": -6,
+   "pan": -0.2,
+   "priorita": 2
+  },
+  {
+   "car": 7762,
+   "id": "c4-presagio",
+   "file": "musica/frase-c4-presagio.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8121,
+   "id": "c4-bloccata",
+   "file": "suoni/ev-c4-bloccata.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 2
+  }
+ ]
+}

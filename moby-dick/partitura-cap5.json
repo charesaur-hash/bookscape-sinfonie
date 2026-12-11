@@ -1,0 +1,432 @@
+{
+ "libro": "moby-dick",
+ "capitolo": 5,
+ "titolo": "La locanda del baleniere",
+ "caratteri": 33903,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 3843,
+   "titolo": "I · Il vestibolo"
+  },
+  {
+   "c0": 3843,
+   "c1": 5653,
+   "titolo": "II · Il bar di Giona"
+  },
+  {
+   "c0": 5653,
+   "c1": 8395,
+   "titolo": "III · Pietro Coffin"
+  },
+  {
+   "c0": 8395,
+   "c1": 11149,
+   "titolo": "IV · L'equipaggio dell'Orca"
+  },
+  {
+   "c0": 11149,
+   "c1": 15687,
+   "titolo": "V · La panca"
+  },
+  {
+   "c0": 15687,
+   "c1": 20514,
+   "titolo": "VI · Il venditore di teste"
+  },
+  {
+   "c0": 20514,
+   "c1": 23785,
+   "titolo": "VII · La camera"
+  },
+  {
+   "c0": 23785,
+   "c1": 32315,
+   "titolo": "VIII · Quiqueg"
+  },
+  {
+   "c0": 32315,
+   "c1": 33903,
+   "titolo": "IX · «Voi entrate»"
+  }
+ ],
+ "letti": [
+  {
+   "id": "w3-locanda",
+   "file": "suoni/letto-w3-locanda.mp4",
+   "volume": [
+    [
+     0,
+     -24
+    ],
+    [
+     3843,
+     -26
+    ],
+    [
+     3883,
+     -99
+    ],
+    [
+     11149,
+     -99
+    ],
+    [
+     11189,
+     -24
+    ],
+    [
+     20514,
+     -26
+    ],
+    [
+     20554,
+     -99
+    ],
+    [
+     33902,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w3-bar",
+   "file": "suoni/letto-w3-bar.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3843,
+     -99
+    ],
+    [
+     3883,
+     -23
+    ],
+    [
+     6986,
+     -27
+    ],
+    [
+     8395,
+     -24
+    ],
+    [
+     8660,
+     -99
+    ],
+    [
+     33902,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w3-orca",
+   "file": "suoni/letto-w3-orca.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8660,
+     -99
+    ],
+    [
+     8680,
+     -19
+    ],
+    [
+     9777,
+     -23
+    ],
+    [
+     11114,
+     -24
+    ],
+    [
+     11174,
+     -99
+    ],
+    [
+     33902,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w3-camera",
+   "file": "suoni/letto-w3-camera.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20554,
+     -99
+    ],
+    [
+     20614,
+     -26
+    ],
+    [
+     33812,
+     -28
+    ],
+    [
+     33852,
+     -99
+    ],
+    [
+     33902,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "w3-vestibolo",
+   "file": "musica/anello-w3-vestibolo.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 3843,
+   "anello": "w3-bar",
+   "file": "musica/anello-w3-bar.mp4",
+   "battuta_s": 3.1034,
+   "db": -9
+  },
+  {
+   "car": 5653,
+   "anello": "w3-padrone",
+   "file": "musica/anello-w3-padrone.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 8395,
+   "anello": "w3-orca",
+   "file": "musica/anello-w3-orca.mp4",
+   "battuta_s": 2.8125,
+   "db": -8.5
+  },
+  {
+   "car": 9777,
+   "anello": "w3-bulkington",
+   "file": "musica/anello-w3-bulkington.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 11149,
+   "anello": "w3-panca",
+   "file": "musica/anello-w3-panca.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 15687,
+   "anello": "w3-teste",
+   "file": "musica/anello-w3-teste.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 20514,
+   "anello": "w3-camera",
+   "file": "musica/anello-w3-camera.mp4",
+   "battuta_s": 4.6154,
+   "db": -9.5
+  },
+  {
+   "car": 23785,
+   "anello": "w3-quiqueg",
+   "file": "musica/anello-w3-quiqueg.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 31014,
+   "anello": "w3-terrore",
+   "file": "musica/anello-w3-terrore.mp4",
+   "battuta_s": 3.6364,
+   "db": -8
+  },
+  {
+   "car": 32315,
+   "anello": "w3-pace",
+   "file": "musica/anello-w3-pace.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 33364,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 6776,
+   "id": "w3-intaglio",
+   "file": "suoni/ev-w3-intaglio.mp4",
+   "db": -2,
+   "pan": -0.4,
+   "priorita": 2
+  },
+  {
+   "car": 7046,
+   "id": "w3-cena",
+   "file": "suoni/ev-w3-cena.mp4",
+   "db": -1,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 8395,
+   "id": "w3-vocio",
+   "file": "suoni/ev-w3-vocio.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 8660,
+   "id": "w3-stivali",
+   "file": "suoni/ev-w3-stivali.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 11114,
+   "id": "w3-escono",
+   "file": "suoni/ev-w3-escono.mp4",
+   "db": -8,
+   "pan": 0.2,
+   "priorita": 1
+  },
+  {
+   "car": 13125,
+   "id": "w3-pialla",
+   "file": "suoni/ev-w3-pialla.mp4",
+   "db": 2,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16817,
+   "id": "w3-stuzzicadenti",
+   "file": "suoni/ev-w3-stuzzicadenti.mp4",
+   "db": -3,
+   "pan": 0.3,
+   "priorita": 2
+  },
+  {
+   "car": 20514,
+   "id": "w3-scale",
+   "file": "suoni/ev-w3-scale.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 20745,
+   "id": "w3-candela",
+   "file": "suoni/ev-w3-candela.mp4",
+   "db": -5,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 20990,
+   "id": "w3-coltre",
+   "file": "suoni/ev-w3-coltre.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 23785,
+   "id": "w3-entra",
+   "file": "suoni/ev-w3-entra.mp4",
+   "db": -9,
+   "pan": -0.3,
+   "priorita": 1
+  },
+  {
+   "car": 24202,
+   "id": "w3-sacco",
+   "file": "suoni/ev-w3-sacco.mp4",
+   "db": -4,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 29806,
+   "id": "w3-fuoco",
+   "file": "suoni/ev-w3-fuoco.mp4",
+   "db": -9,
+   "pan": 0.15,
+   "priorita": 1
+  },
+  {
+   "car": 31447,
+   "id": "w3-letto",
+   "file": "suoni/ev-w3-letto.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 32234,
+   "id": "w3-padrone-lume",
+   "file": "suoni/ev-w3-padrone-lume.mp4",
+   "db": -5,
+   "pan": 0.4,
+   "priorita": 1
+  },
+  {
+   "car": 33444,
+   "id": "w3-sonno",
+   "file": "musica/frase-w3-sonno.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 33802,
+   "id": "w3-letto",
+   "file": "suoni/ev-w3-letto.mp4",
+   "db": -24,
+   "pan": 0,
+   "priorita": 2
+  }
+ ]
+}

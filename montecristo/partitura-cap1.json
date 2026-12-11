@@ -1,0 +1,506 @@
+{
+ "libro": "montecristo",
+ "capitolo": 1,
+ "titolo": "Marsiglia – L'arrivo",
+ "caratteri": 17793,
+ "versione": 10,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2361,
+   "titolo": "I · Marsiglia attende il Faraone"
+  },
+  {
+   "c0": 2361,
+   "c1": 3078,
+   "titolo": "II · La disgrazia"
+  },
+  {
+   "c0": 3078,
+   "c1": 5169,
+   "titolo": "III · La manovra"
+  },
+  {
+   "c0": 5169,
+   "c1": 8366,
+   "titolo": "IV · Danglars"
+  },
+  {
+   "c0": 8366,
+   "c1": 10576,
+   "titolo": "V · L'Isola d'Elba"
+  },
+  {
+   "c0": 10576,
+   "c1": 11682,
+   "titolo": "VI · Il piego e la lettera"
+  },
+  {
+   "c0": 11682,
+   "c1": 16713,
+   "titolo": "VII · Il padre, Mercedès, il comando"
+  },
+  {
+   "c0": 16713,
+   "c1": 17793,
+   "titolo": "VIII · Verso la Cannebière"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m1-porto",
+   "file": "suoni/letto-m1-porto.mp4",
+   "volume": [
+    [
+     0,
+     -21
+    ],
+    [
+     2361,
+     -24
+    ],
+    [
+     16713,
+     -22
+    ],
+    [
+     17728,
+     -24
+    ],
+    [
+     17758,
+     -99
+    ],
+    [
+     17792,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m1-curiosi",
+   "file": "suoni/letto-m1-curiosi.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     386,
+     -99
+    ],
+    [
+     416,
+     -22
+    ],
+    [
+     1658,
+     -22
+    ],
+    [
+     1889,
+     -28
+    ],
+    [
+     2361,
+     -32
+    ],
+    [
+     2421,
+     -99
+    ],
+    [
+     17792,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m1-ponte",
+   "file": "suoni/letto-m1-ponte.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1912,
+     -99
+    ],
+    [
+     1952,
+     -22
+    ],
+    [
+     16713,
+     -24
+    ],
+    [
+     16855,
+     -99
+    ],
+    [
+     17792,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m1-cannebiere",
+   "file": "suoni/letto-m1-cannebiere.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16795,
+     -99
+    ],
+    [
+     16855,
+     -26
+    ],
+    [
+     17160,
+     -20
+    ],
+    [
+     17526,
+     -24
+    ],
+    [
+     17728,
+     -27
+    ],
+    [
+     17758,
+     -99
+    ],
+    [
+     17792,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m1c-vedetta",
+   "file": "musica/anello-m1c-vedetta.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 909,
+   "anello": "m1c-presagio",
+   "file": "musica/anello-m1c-presagio.mp4",
+   "battuta_s": 3.913,
+   "db": -8.5
+  },
+  {
+   "car": 1658,
+   "anello": "m1c-barchetta",
+   "file": "musica/anello-m1c-barchetta.mp4",
+   "battuta_s": 3.2143,
+   "db": -8
+  },
+  {
+   "car": 2361,
+   "anello": "m1c-disgrazia",
+   "file": "musica/anello-m1c-disgrazia.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 3078,
+   "anello": "m1c-manovra",
+   "file": "musica/anello-m1c-manovra.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 5169,
+   "anello": "m1c-danglars",
+   "file": "musica/anello-m1c-danglars.mp4",
+   "battuta_s": 2.5,
+   "db": -8.5
+  },
+  {
+   "car": 8366,
+   "anello": "m1c-elba",
+   "file": "musica/anello-m1c-elba.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 10576,
+   "anello": "m1c-lettera",
+   "file": "musica/anello-m1c-lettera.mp4",
+   "battuta_s": 2.7273,
+   "db": -8.5
+  },
+  {
+   "car": 11682,
+   "anello": "m1c-padre",
+   "file": "musica/anello-m1c-padre.mp4",
+   "battuta_s": 2.7273,
+   "db": -8.5
+  },
+  {
+   "car": 14694,
+   "anello": "m1c-capitano",
+   "file": "musica/anello-m1c-capitano.mp4",
+   "battuta_s": 3.6364,
+   "db": -8
+  },
+  {
+   "car": 16713,
+   "anello": "m1c-cannebiere",
+   "file": "musica/anello-m1c-cannebiere.mp4",
+   "battuta_s": 2.7273,
+   "db": -8.5
+  },
+  {
+   "car": 17408,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 120,
+   "id": "m1-gabbiano",
+   "file": "suoni/ev-m1-gabbiano.mp4",
+   "db": -10,
+   "pan": -0.4,
+   "priorita": 3,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 1286,
+   "id": "m1-gabbiano",
+   "file": "suoni/ev-m1-gabbiano.mp4",
+   "db": -12,
+   "pan": 0.4,
+   "priorita": 3,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 1849,
+   "id": "m1-remi",
+   "file": "suoni/ev-m1-remi.mp4",
+   "db": 0,
+   "pan": 0.5,
+   "priorita": 1,
+   "pan_a": -0.2,
+   "spazio_db": -3
+  },
+  {
+   "car": 1909,
+   "id": "m1c-t-morrel",
+   "file": "musica/frase-m1c-t-morrel.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 1912,
+   "id": "m1-accosta",
+   "file": "suoni/ev-m1-accosta.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 2367,
+   "id": "m1c-t-dantes",
+   "file": "musica/frase-m1c-t-dantes.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 2935,
+   "id": "m1-morto",
+   "file": "musica/frase-m1-morto.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 3227,
+   "id": "m1-equipaggio",
+   "file": "suoni/ev-m1-equipaggio.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 4946,
+   "id": "m1-vele",
+   "file": "suoni/ev-m1-vele.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5169,
+   "id": "m1c-t-danglars",
+   "file": "musica/frase-m1c-t-danglars.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 5409,
+   "id": "m1-gomena",
+   "file": "suoni/ev-m1-gomena.mp4",
+   "db": -6,
+   "pan": 0.3,
+   "priorita": 1
+  },
+  {
+   "car": 5514,
+   "id": "m1-scalini",
+   "file": "suoni/ev-m1-scalini.mp4",
+   "db": -6,
+   "pan": 0.2,
+   "priorita": 1
+  },
+  {
+   "car": 5724,
+   "id": "m1-porta",
+   "file": "suoni/ev-m1-porta.mp4",
+   "db": -2,
+   "pan": -0.3,
+   "priorita": 2
+  },
+  {
+   "car": 6848,
+   "id": "m1-odio",
+   "file": "musica/frase-m1-odio.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 7716,
+   "id": "m1-ancora",
+   "file": "suoni/ev-m1-ancora.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 7916,
+   "id": "m1-bandiera",
+   "file": "suoni/ev-m1-bandiera.mp4",
+   "db": -7,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 8325,
+   "id": "m1-nube",
+   "file": "musica/frase-m1-nube.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8510,
+   "id": "m1-passo-indietro",
+   "file": "suoni/ev-m1-passo-indietro.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 9979,
+   "id": "m1-pacca",
+   "file": "suoni/ev-m1-pacca.mp4",
+   "db": -2,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 10479,
+   "id": "m1-dogana",
+   "file": "suoni/ev-m1-dogana.mp4",
+   "db": -3,
+   "pan": -0.6,
+   "priorita": 1,
+   "pan_a": -0.2
+  },
+  {
+   "car": 10636,
+   "id": "m1-passi-danglars",
+   "file": "suoni/ev-m1-passi-danglars.mp4",
+   "db": -7,
+   "pan": 0.4,
+   "priorita": 2,
+   "pan_a": 0.0
+  },
+  {
+   "car": 14594,
+   "id": "m1-pacca",
+   "file": "suoni/ev-m1-pacca.mp4",
+   "db": -5,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 16713,
+   "id": "m1-salto-lancia",
+   "file": "suoni/ev-m1-salto-lancia.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16795,
+   "id": "m1-remi-lancia",
+   "file": "suoni/ev-m1-remi-lancia.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "pan_a": 0.4
+  },
+  {
+   "car": 17418,
+   "id": "m1-sguardi",
+   "file": "musica/frase-m1-sguardi.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

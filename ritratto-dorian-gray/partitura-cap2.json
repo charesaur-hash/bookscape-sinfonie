@@ -1,0 +1,340 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 2,
+ "titolo": "Capitolo II",
+ "caratteri": 30576,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 4737,
+   "titolo": "I · Al pianoforte"
+  },
+  {
+   "c0": 4737,
+   "c1": 10069,
+   "titolo": "II · L'influenza"
+  },
+  {
+   "c0": 10069,
+   "c1": 11377,
+   "titolo": "III · «Il mio capolavoro»"
+  },
+  {
+   "c0": 11377,
+   "c1": 17081,
+   "titolo": "IV · Il giardino, la giovinezza"
+  },
+  {
+   "c0": 17081,
+   "c1": 18876,
+   "titolo": "V · L'ape e il tordo"
+  },
+  {
+   "c0": 18876,
+   "c1": 21165,
+   "titolo": "VI · Il ritratto finito"
+  },
+  {
+   "c0": 21165,
+   "c1": 25952,
+   "titolo": "VII · «Darei l'anima mia»"
+  },
+  {
+   "c0": 25952,
+   "c1": 30576,
+   "titolo": "VIII · Il tè, il teatro"
+  }
+ ],
+ "letti": [
+  {
+   "id": "d2-studio",
+   "file": "suoni/letto-d2-studio.mp4",
+   "volume": [
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -20
+    ],
+    [
+     11329,
+     -20
+    ],
+    [
+     11378,
+     -99
+    ],
+    [
+     30575,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d2-giardino",
+   "file": "suoni/letto-d2-giardino.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11377,
+     -99
+    ],
+    [
+     11425,
+     -18.1
+    ],
+    [
+     18828,
+     -18.1
+    ],
+    [
+     18877,
+     -99
+    ],
+    [
+     30575,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d2-studio-b",
+   "file": "suoni/letto-d2-studio-b.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18876,
+     -99
+    ],
+    [
+     18924,
+     -20
+    ],
+    [
+     30527,
+     -20
+    ],
+    [
+     30575,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "D-dorian-p",
+   "file": "musica/anello-D-dorian-p.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 1836,
+   "anello": "D-dorian",
+   "file": "musica/anello-D-dorian.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 4737,
+   "anello": "F-influenza",
+   "file": "musica/anello-F-influenza.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 7923,
+   "anello": "F-influenza-b",
+   "file": "musica/anello-F-influenza-b.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 10069,
+   "anello": "A-studio",
+   "file": "musica/anello-A-studio.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 11377,
+   "anello": "F-influenza-a2",
+   "file": "musica/anello-F-influenza-a2.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 13773,
+   "anello": "F-influenza-c",
+   "file": "musica/anello-F-influenza-c.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 17081,
+   "anello": "D-dorian-a2",
+   "file": "musica/anello-D-dorian-a2.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 18876,
+   "anello": "A-studio-a2",
+   "file": "musica/anello-A-studio-a2.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 20145,
+   "anello": "D-dorian-c",
+   "file": "musica/anello-D-dorian-c.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 21165,
+   "anello": "G-patto",
+   "file": "musica/anello-G-patto.mp4",
+   "battuta_s": 5.4545,
+   "db": -9
+  },
+  {
+   "car": 22798,
+   "anello": "E-ombra",
+   "file": "musica/anello-E-ombra.mp4",
+   "battuta_s": 5.2174,
+   "db": -9
+  },
+  {
+   "car": 24940,
+   "anello": "G-patto-b",
+   "file": "musica/anello-G-patto-b.mp4",
+   "battuta_s": 5.4545,
+   "db": -9
+  },
+  {
+   "car": 25952,
+   "anello": "B-enrico",
+   "file": "musica/anello-B-enrico.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 27160,
+   "anello": "B-enrico-b",
+   "file": "musica/anello-B-enrico-b.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 29356,
+   "anello": "C-basilio",
+   "file": "musica/anello-C-basilio.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 30128,
+   "anello": "d2-coda",
+   "file": "musica/anello-d2-coda.mp4",
+   "battuta_s": 5.2174,
+   "db": -11
+  },
+  {
+   "car": 30575,
+   "anello": null,
+   "file": null,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 81,
+   "id": "d2-pagine",
+   "file": "suoni/ev-d2-pagine.mp4",
+   "db": -6,
+   "pan": -0.2,
+   "priorita": 2
+  },
+  {
+   "car": 13232,
+   "id": "d2-ghiaccio",
+   "file": "suoni/ev-d2-ghiaccio.mp4",
+   "db": -6,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 17201,
+   "id": "d2-ape",
+   "file": "suoni/ev-d2-ape.mp4",
+   "db": -5,
+   "pan": 0.3,
+   "priorita": 2
+  },
+  {
+   "car": 18190,
+   "id": "d2-tordo",
+   "file": "suoni/ev-d2-tordo.mp4",
+   "db": -6,
+   "pan": -0.4,
+   "priorita": 2
+  },
+  {
+   "car": 18951,
+   "id": "d2-pennello",
+   "file": "suoni/ev-d2-pennello.mp4",
+   "db": -4,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 27270,
+   "id": "d2-te",
+   "file": "suoni/ev-d2-te.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 30365,
+   "id": "d2-carrozza",
+   "file": "suoni/ev-d2-carrozza.mp4",
+   "db": -8,
+   "pan": 0.4,
+   "priorita": 2
+  },
+  {
+   "car": 30456,
+   "id": "d2-porta",
+   "file": "suoni/ev-d2-porta.mp4",
+   "db": -6,
+   "pan": -0.3,
+   "priorita": 2
+  }
+ ]
+}

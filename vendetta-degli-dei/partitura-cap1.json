@@ -1,0 +1,551 @@
+{
+ "libro": "vendetta-degli-dei",
+ "capitolo": 1,
+ "caratteri": 8679,
+ "versione": 5,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2802,
+   "titolo": "I · La salita"
+  },
+  {
+   "c0": 2802,
+   "c1": 4109,
+   "titolo": "II · Il giardino dell'indovino"
+  },
+  {
+   "c0": 4109,
+   "c1": 6210,
+   "titolo": "III · Il re e il cacciatore"
+  },
+  {
+   "c0": 6210,
+   "c1": 7175,
+   "titolo": "IV · Il gelo"
+  },
+  {
+   "c0": 7175,
+   "c1": 8131,
+   "titolo": "V · Il presagio"
+  },
+  {
+   "c0": 8131,
+   "c1": 8679,
+   "titolo": "VI · La sentenza"
+  }
+ ],
+ "letti": [
+  {
+   "id": "cicale",
+   "file": "suoni/letto-cicale.mp4",
+   "volume": [
+    [
+     0,
+     -12
+    ],
+    [
+     4109,
+     -12
+    ],
+    [
+     4169,
+     -14
+    ],
+    [
+     6400,
+     -14
+    ],
+    [
+     6408,
+     -99
+    ],
+    [
+     8678,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "fico",
+   "file": "suoni/letto-fico.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3104,
+     -99
+    ],
+    [
+     3372,
+     -16
+    ],
+    [
+     4109,
+     -18
+    ],
+    [
+     4169,
+     -99
+    ],
+    [
+     7295,
+     -99
+    ],
+    [
+     7355,
+     -24
+    ],
+    [
+     8058,
+     -24
+    ],
+    [
+     8131,
+     -99
+    ],
+    [
+     8678,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "giardino",
+   "file": "suoni/letto-giardino.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3342,
+     -99
+    ],
+    [
+     3402,
+     -16
+    ],
+    [
+     4109,
+     -18
+    ],
+    [
+     6400,
+     -20
+    ],
+    [
+     6408,
+     -99
+    ],
+    [
+     7235,
+     -99
+    ],
+    [
+     7295,
+     -20
+    ],
+    [
+     8131,
+     -24
+    ],
+    [
+     8507,
+     -24
+    ],
+    [
+     8517,
+     -99
+    ],
+    [
+     8678,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "salita",
+   "file": "musica/anello-salita.mp4",
+   "battuta_s": 5.3571,
+   "db": -8
+  },
+  {
+   "car": 950,
+   "anello": "salita-quinta",
+   "file": "musica/anello-salita-quinta.mp4",
+   "battuta_s": 5.3571,
+   "db": -8
+  },
+  {
+   "car": 2802,
+   "anello": "giardino",
+   "file": "musica/anello-giardino.mp4",
+   "battuta_s": 3.871,
+   "db": -11
+  },
+  {
+   "car": 4109,
+   "anello": "corte",
+   "file": "musica/anello-corte.mp4",
+   "battuta_s": 3.6364,
+   "db": -11
+  },
+  {
+   "car": 5456,
+   "anello": "caccia",
+   "file": "musica/anello-caccia.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 5763,
+   "anello": "caccia-2",
+   "file": "musica/anello-caccia-2.mp4",
+   "battuta_s": 3.0,
+   "db": -5
+  },
+  {
+   "car": 5983,
+   "anello": "caccia-3",
+   "file": "musica/anello-caccia-3.mp4",
+   "battuta_s": 3.0,
+   "db": -2
+  },
+  {
+   "car": 6140,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 6210,
+   "anello": "armonico",
+   "file": "musica/anello-armonico.mp4",
+   "battuta_s": 4.4444,
+   "db": -12
+  },
+  {
+   "car": 6306,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 6517,
+   "anello": "gelo-attesa",
+   "file": "musica/anello-gelo-attesa.mp4",
+   "battuta_s": 4.8,
+   "db": -16
+  },
+  {
+   "car": 6566,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 6772,
+   "anello": "patteggiamento",
+   "file": "musica/anello-patteggiamento.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 7102,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 7210,
+   "anello": "presagio-largo",
+   "file": "musica/anello-presagio-largo.mp4",
+   "battuta_s": 5.2174,
+   "db": -7
+  },
+  {
+   "car": 7635,
+   "anello": "passato",
+   "file": "musica/anello-passato.mp4",
+   "battuta_s": 4.8,
+   "db": -8
+  },
+  {
+   "car": 7964,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 8131,
+   "anello": "sentenza",
+   "file": "musica/anello-sentenza.mp4",
+   "battuta_s": 1.1538,
+   "db": -11
+  },
+  {
+   "car": 8357,
+   "anello": "nota-sola",
+   "file": "musica/anello-nota-sola.mp4",
+   "battuta_s": 1.1538,
+   "db": -15
+  },
+  {
+   "car": 8441,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 55,
+   "id": "arranca",
+   "file": "suoni/ev-arranca.mp4",
+   "db": -5,
+   "pan": 0.0,
+   "priorita": 2,
+   "spazio_db": -2
+  },
+  {
+   "car": 235,
+   "id": "terra-sgretola",
+   "file": "suoni/ev-terra-sgretola.mp4",
+   "db": -3,
+   "pan": 0.1,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 323,
+   "id": "scivola",
+   "file": "suoni/ev-scivola.mp4",
+   "db": -7,
+   "pan": -0.1,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 388,
+   "id": "carponi",
+   "file": "suoni/ev-carponi.mp4",
+   "db": -5,
+   "pan": 0.0,
+   "priorita": 2,
+   "spazio_db": -2
+  },
+  {
+   "car": 1441,
+   "id": "incespica",
+   "file": "suoni/ev-incespica.mp4",
+   "db": -4,
+   "pan": 0.1,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 2385,
+   "id": "scivola",
+   "file": "suoni/ev-scivola.mp4",
+   "db": -7,
+   "pan": 0.1,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 3259,
+   "id": "si-affretta",
+   "file": "suoni/ev-si-affretta.mp4",
+   "db": -3,
+   "pan": -0.1,
+   "priorita": 2,
+   "pan_a": 0.2,
+   "spazio_db": -4
+  },
+  {
+   "car": 3372,
+   "id": "passi-giardino",
+   "file": "suoni/ev-passi-giardino.mp4",
+   "db": 0,
+   "pan": 0.0,
+   "priorita": 2,
+   "pan_a": 0.15,
+   "spazio_db": -3
+  },
+  {
+   "car": 3374,
+   "id": "voce-sacro",
+   "file": "musica/frase-voce-sacro.mp4",
+   "db": -22,
+   "pan": 0.0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 3484,
+   "id": "stormo-lontano",
+   "file": "suoni/ev-stormo-lontano.mp4",
+   "db": -11,
+   "pan": -0.2,
+   "priorita": 3,
+   "spazio_db": -2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 4139,
+   "id": "un-passo",
+   "file": "suoni/ev-un-passo.mp4",
+   "db": -3,
+   "pan": 0.0,
+   "priorita": 2,
+   "spazio_db": -2
+  },
+  {
+   "car": 4470,
+   "id": "fagotto",
+   "file": "musica/frase-fagotto.mp4",
+   "db": -12,
+   "pan": 0.0,
+   "priorita": 3,
+   "musica": true
+  },
+  {
+   "car": 5456,
+   "id": "fagotto",
+   "file": "musica/frase-fagotto.mp4",
+   "db": -12,
+   "pan": 0.0,
+   "priorita": 3,
+   "musica": true
+  },
+  {
+   "car": 6140,
+   "id": "richiamo-interrotto",
+   "file": "musica/frase-richiamo-interrotto.mp4",
+   "db": -5,
+   "pan": 0.0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6454,
+   "id": "ghiaccio",
+   "file": "musica/frase-ghiaccio.mp4",
+   "db": -10,
+   "pan": 0.0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6545,
+   "id": "cuore",
+   "file": "suoni/ev-cuore.mp4",
+   "db": -22,
+   "pan": 0.0,
+   "priorita": 2
+  },
+  {
+   "car": 6838,
+   "id": "cuore",
+   "file": "suoni/ev-cuore.mp4",
+   "db": -19,
+   "pan": 0.0,
+   "priorita": 2
+  },
+  {
+   "car": 7175,
+   "id": "brezza",
+   "file": "suoni/ev-brezza.mp4",
+   "db": -14,
+   "pan": 0.0,
+   "priorita": 1,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 7285,
+   "id": "stormo-si-alza",
+   "file": "suoni/ev-stormo-si-alza.mp4",
+   "db": -13,
+   "pan": 0.0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 7964,
+   "id": "uccello-solo",
+   "file": "musica/frase-uccello-solo.mp4",
+   "db": -12,
+   "pan": 0.0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8058,
+   "id": "rapaci-in-picchiata",
+   "file": "suoni/ev-rapaci-in-picchiata.mp4",
+   "db": -15,
+   "pan": 0.0,
+   "priorita": 2,
+   "spazio_db": -2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 8066,
+   "id": "grandi-uccelli",
+   "file": "musica/frase-grandi-uccelli.mp4",
+   "db": -17,
+   "pan": 0.0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 8222,
+   "id": "falsa-consolazione",
+   "file": "musica/frase-falsa-consolazione.mp4",
+   "db": -11,
+   "pan": 0.0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 8537,
+   "id": "artemide",
+   "file": "musica/frase-artemide.mp4",
+   "db": -20,
+   "pan": 0.0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 8668,
+   "id": "ifigenia",
+   "file": "musica/frase-ifigenia.mp4",
+   "db": -14,
+   "pan": 0.0,
+   "priorita": 1,
+   "musica": true
+  }
+ ],
+ "nota_testo": "Posizioni riallineate dall'integratore sul testo dell'EPUB completo (capitolo 1: 8679 caratteri)."
+}

@@ -1,0 +1,369 @@
+{
+ "libro": "racconto-ancella",
+ "capitolo": 5,
+ "titolo": "La spesa · 5",
+ "caratteri": 14768,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1165,
+   "titolo": "I · La strada-museo"
+  },
+  {
+   "c0": 1165,
+   "c1": 1549,
+   "titolo": "II · La casa sognata"
+  },
+  {
+   "c0": 1549,
+   "c1": 3703,
+   "titolo": "III · La strada larga"
+  },
+  {
+   "c0": 3703,
+   "c1": 4901,
+   "titolo": "IV · Gigli di Campo"
+  },
+  {
+   "c0": 4901,
+   "c1": 6446,
+   "titolo": "V · Latte e Miele"
+  },
+  {
+   "c0": 6446,
+   "c1": 8818,
+   "titolo": "VI · L'Ancella incinta"
+  },
+  {
+   "c0": 8818,
+   "c1": 9792,
+   "titolo": "VII · Janine"
+  },
+  {
+   "c0": 9792,
+   "c1": 10848,
+   "titolo": "VIII · Il pollo e i sacchetti"
+  },
+  {
+   "c0": 10848,
+   "c1": 12588,
+   "titolo": "IX · I turisti"
+  },
+  {
+   "c0": 12588,
+   "c1": 13623,
+   "titolo": "X · La fotografia"
+  },
+  {
+   "c0": 13623,
+   "c1": 14209,
+   "titolo": "XI · I sandali"
+  },
+  {
+   "c0": 14209,
+   "c1": 14768,
+   "titolo": "XII · «Siete felici?»"
+  }
+ ],
+ "letti": [
+  {
+   "id": "a5-quartiere",
+   "file": "suoni/letto-a5-quartiere.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -19
+    ],
+    [
+     1581,
+     -19
+    ],
+    [
+     1629,
+     -99
+    ],
+    [
+     14767,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a5-strada",
+   "file": "suoni/letto-a5-strada.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1549,
+     -99
+    ],
+    [
+     1597,
+     -20
+    ],
+    [
+     4933,
+     -20
+    ],
+    [
+     4981,
+     -99
+    ],
+    [
+     10749,
+     -99
+    ],
+    [
+     10797,
+     -22
+    ],
+    [
+     14694,
+     -22
+    ],
+    [
+     14742,
+     -99
+    ],
+    [
+     14767,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a5-negozio",
+   "file": "suoni/letto-a5-negozio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4901,
+     -99
+    ],
+    [
+     4949,
+     -19
+    ],
+    [
+     10741,
+     -19
+    ],
+    [
+     10789,
+     -99
+    ],
+    [
+     14767,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a5-turisti",
+   "file": "suoni/letto-a5-turisti.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10848,
+     -99
+    ],
+    [
+     10896,
+     -19
+    ],
+    [
+     14694,
+     -19
+    ],
+    [
+     14742,
+     -99
+    ],
+    [
+     14767,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "a5-museo",
+   "file": "musica/anello-a5-museo.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 1165,
+   "anello": "a5-casa",
+   "file": "musica/anello-a5-casa.mp4",
+   "battuta_s": 2.6471,
+   "db": -9
+  },
+  {
+   "car": 1549,
+   "anello": "a5-strada",
+   "file": "musica/anello-a5-strada.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 3703,
+   "anello": "a5-gigli",
+   "file": "musica/anello-a5-gigli.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 4901,
+   "anello": "a5-coda",
+   "file": "musica/anello-a5-coda.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 6446,
+   "anello": "a5-janine",
+   "file": "musica/anello-a5-janine.mp4",
+   "battuta_s": 3.871,
+   "db": -9
+  },
+  {
+   "car": 8818,
+   "anello": "a5-riconosce",
+   "file": "musica/anello-a5-riconosce.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 9792,
+   "anello": "a5-sacchetti",
+   "file": "musica/anello-a5-sacchetti.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 10848,
+   "anello": "a5-turisti",
+   "file": "musica/anello-a5-turisti.mp4",
+   "battuta_s": 3.2432,
+   "db": -9
+  },
+  {
+   "car": 12588,
+   "anello": "a5-foto",
+   "file": "musica/anello-a5-foto.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 13623,
+   "anello": "a5-sandali",
+   "file": "musica/anello-a5-sandali.mp4",
+   "battuta_s": 2.8125,
+   "db": -9
+  },
+  {
+   "car": 14129,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 157,
+   "id": "a5-tosaerba",
+   "file": "suoni/ev-a5-tosaerba.mp4",
+   "db": 1,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 1105,
+   "id": "a5-t-luke",
+   "file": "musica/frase-a5-t-luke.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 3515,
+   "id": "a5-t-lydia",
+   "file": "musica/frase-a5-t-lydia.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6480,
+   "id": "a5-porta-negozio",
+   "file": "suoni/ev-a5-porta-negozio.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 9812,
+   "id": "a5-carta",
+   "file": "suoni/ev-a5-carta.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 12546,
+   "id": "a5-scatto",
+   "file": "suoni/ev-a5-scatto.mp4",
+   "db": 2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 14209,
+   "id": "a5-felici",
+   "file": "musica/frase-a5-felici.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

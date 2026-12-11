@@ -1,0 +1,418 @@
+{
+ "libro": "montecristo",
+ "capitolo": 2,
+ "titolo": "Il padre ed il figlio",
+ "caratteri": 13816,
+ "versione": 10,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1092,
+   "titolo": "I · La scala oscura"
+  },
+  {
+   "c0": 1092,
+   "c1": 2548,
+   "titolo": "II · Il padre"
+  },
+  {
+   "c0": 2548,
+   "c1": 4152,
+   "titolo": "III · Non c'è più vino"
+  },
+  {
+   "c0": 4152,
+   "c1": 5095,
+   "titolo": "IV · La borsa sulla tavola"
+  },
+  {
+   "c0": 5095,
+   "c1": 9160,
+   "titolo": "V · Caderousse"
+  },
+  {
+   "c0": 9160,
+   "c1": 10813,
+   "titolo": "VI · Mercedès"
+  },
+  {
+   "c0": 10813,
+   "c1": 13441,
+   "titolo": "VII · All'angolo della strada Senac"
+  },
+  {
+   "c0": 13441,
+   "c1": 13816,
+   "titolo": "VIII · La Réserve"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m2-strada",
+   "file": "suoni/letto-m2-strada.mp4",
+   "volume": [
+    [
+     0,
+     -21
+    ],
+    [
+     329,
+     -24
+    ],
+    [
+     389,
+     -99
+    ],
+    [
+     10813,
+     -99
+    ],
+    [
+     10853,
+     -99
+    ],
+    [
+     13815,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m2-camera",
+   "file": "suoni/letto-m2-camera.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     729,
+     -99
+    ],
+    [
+     789,
+     -26
+    ],
+    [
+     5095,
+     -29
+    ],
+    [
+     5470,
+     -27
+    ],
+    [
+     10804,
+     -27
+    ],
+    [
+     10913,
+     -99
+    ],
+    [
+     13815,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m2-angolo",
+   "file": "suoni/letto-m2-angolo.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10893,
+     -99
+    ],
+    [
+     10953,
+     -23
+    ],
+    [
+     13421,
+     -25
+    ],
+    [
+     13501,
+     -99
+    ],
+    [
+     13815,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m2-reserve",
+   "file": "suoni/letto-m2-reserve.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13421,
+     -99
+    ],
+    [
+     13501,
+     -21
+    ],
+    [
+     13751,
+     -23
+    ],
+    [
+     13781,
+     -99
+    ],
+    [
+     13815,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m2c-ritorno",
+   "file": "musica/anello-m2c-ritorno.mp4",
+   "battuta_s": 3.6364,
+   "db": -8.5
+  },
+  {
+   "car": 1092,
+   "anello": "m2c-padre",
+   "file": "musica/anello-m2c-padre.mp4",
+   "battuta_s": 2.7273,
+   "db": -8.5
+  },
+  {
+   "car": 2548,
+   "anello": "m2c-miseria",
+   "file": "musica/anello-m2c-miseria.mp4",
+   "battuta_s": 3.1034,
+   "db": -8.5
+  },
+  {
+   "car": 4152,
+   "anello": "m2c-borsa",
+   "file": "musica/anello-m2c-borsa.mp4",
+   "battuta_s": 3.75,
+   "db": -8.5
+  },
+  {
+   "car": 5095,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 5470,
+   "anello": "m2c-caderousse",
+   "file": "musica/anello-m2c-caderousse.mp4",
+   "battuta_s": 2.8125,
+   "db": -8.5
+  },
+  {
+   "car": 7293,
+   "anello": "m2c-cupidigia",
+   "file": "musica/anello-m2c-cupidigia.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 9160,
+   "anello": "m2c-mercedes",
+   "file": "musica/anello-m2c-mercedes.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 10813,
+   "anello": "m2c-congiura",
+   "file": "musica/anello-m2c-congiura.mp4",
+   "battuta_s": 2.5,
+   "db": -8.5
+  },
+  {
+   "car": 13431,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 233,
+   "id": "m2-passi-strada",
+   "file": "suoni/ev-m2-passi-strada.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 329,
+   "id": "m2-scala",
+   "file": "suoni/ev-m2-scala.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 849,
+   "id": "m2-abbraccio",
+   "file": "suoni/ev-m2-abbraccio.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 889,
+   "id": "m2c-t-padre",
+   "file": "musica/frase-m2c-t-padre.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 2548,
+   "id": "m2-cade",
+   "file": "suoni/ev-m2-cade.mp4",
+   "db": -10,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 2839,
+   "id": "m2-armadi",
+   "file": "suoni/ev-m2-armadi.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 2862,
+   "id": "m2-vuoto",
+   "file": "musica/frase-m2-vuoto.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 3969,
+   "id": "m2-ginocchio",
+   "file": "suoni/ev-m2-ginocchio.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 4319,
+   "id": "m2-monete",
+   "file": "suoni/ev-m2-monete.mp4",
+   "db": -6,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 5125,
+   "id": "m2-qualcuno-sale",
+   "file": "suoni/ev-m2-qualcuno-sale.mp4",
+   "db": -6,
+   "pan": -0.2,
+   "priorita": 1
+  },
+  {
+   "car": 5450,
+   "id": "m2-porta",
+   "file": "suoni/ev-m2-porta.mp4",
+   "db": -8,
+   "pan": -0.3,
+   "priorita": 1
+  },
+  {
+   "car": 5500,
+   "id": "m2c-t-caderousse",
+   "file": "musica/frase-m2c-t-caderousse.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 9160,
+   "id": "m2c-t-mercedes",
+   "file": "musica/frase-m2c-t-mercedes.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10804,
+   "id": "m2-dantes-scende",
+   "file": "suoni/ev-m2-dantes-scende.mp4",
+   "db": -4,
+   "pan": -0.3,
+   "priorita": 1
+  },
+  {
+   "car": 10893,
+   "id": "m2-caderousse-scende",
+   "file": "suoni/ev-m2-caderousse-scende.mp4",
+   "db": -7,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 11967,
+   "id": "m2-meno",
+   "file": "musica/frase-m2-meno.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 13441,
+   "id": "m2-reserve",
+   "file": "musica/frase-m2-reserve.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 13541,
+   "id": "m2-bicchieri",
+   "file": "suoni/ev-m2-bicchieri.mp4",
+   "db": -1,
+   "pan": 0.2,
+   "priorita": 1
+  }
+ ]
+}

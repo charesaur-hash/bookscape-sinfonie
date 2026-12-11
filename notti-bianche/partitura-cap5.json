@@ -1,0 +1,282 @@
+{
+ "libro": "notti-bianche",
+ "capitolo": 5,
+ "titolo": "Terza notte",
+ "caratteri": 12804,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 676,
+   "titolo": "I · Una giornata piovosa"
+  },
+  {
+   "c0": 676,
+   "c1": 2223,
+   "titolo": "II · Ieri"
+  },
+  {
+   "c0": 2223,
+   "c1": 4774,
+   "titolo": "III · Luminosa di gioia"
+  },
+  {
+   "c0": 4774,
+   "c1": 6067,
+   "titolo": "IV · Il motivo dimenticato"
+  },
+  {
+   "c0": 6067,
+   "c1": 6822,
+   "titolo": "V · Allegra e civetta"
+  },
+  {
+   "c0": 6822,
+   "c1": 8701,
+   "titolo": "VI · Le undici"
+  },
+  {
+   "c0": 8701,
+   "c1": 12194,
+   "titolo": "VII · «Perchè egli non è voi?»"
+  },
+  {
+   "c0": 12194,
+   "c1": 12804,
+   "titolo": "VIII · Solo, nella pioggia"
+  }
+ ],
+ "letti": [
+  {
+   "id": "nb5-vetri",
+   "file": "suoni/letto-nb5-vetri.mp4",
+   "volume": [
+    [
+     0,
+     -24
+    ],
+    [
+     676,
+     -24
+    ],
+    [
+     736,
+     -99
+    ],
+    [
+     12154,
+     -99
+    ],
+    [
+     12214,
+     -24
+    ],
+    [
+     12317,
+     -24
+    ],
+    [
+     12357,
+     -99
+    ],
+    [
+     12501,
+     -99
+    ],
+    [
+     12561,
+     -24
+    ],
+    [
+     12743,
+     -24
+    ],
+    [
+     12778,
+     -99
+    ],
+    [
+     12803,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "nb2-lungofiume",
+   "file": "suoni/letto-nb2-lungofiume.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     676,
+     -99
+    ],
+    [
+     736,
+     -26
+    ],
+    [
+     12154,
+     -26
+    ],
+    [
+     12214,
+     -99
+    ],
+    [
+     12803,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "nb5-fuori",
+   "file": "suoni/letto-nb5-fuori.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12317,
+     -99
+    ],
+    [
+     12357,
+     -23
+    ],
+    [
+     12501,
+     -23
+    ],
+    [
+     12561,
+     -99
+    ],
+    [
+     12803,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "nb5-pioggia",
+   "file": "musica/anello-nb5-pioggia.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 676,
+   "anello": "nb5-ieri",
+   "file": "musica/anello-nb5-ieri.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 2223,
+   "anello": "nb5-luminosa",
+   "file": "musica/anello-nb5-luminosa.mp4",
+   "battuta_s": 2.4324,
+   "db": -9
+  },
+  {
+   "car": 4774,
+   "anello": "nb5-motivo",
+   "file": "musica/anello-nb5-motivo.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 6067,
+   "anello": "nb5-civetta",
+   "file": "musica/anello-nb5-civetta.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 6822,
+   "anello": "nb5-undici",
+   "file": "musica/anello-nb5-undici.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 8701,
+   "anello": "nb5-fratelli",
+   "file": "musica/anello-nb5-fratelli.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 12194,
+   "anello": "nb5-solo",
+   "file": "musica/anello-nb5-solo.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 12265,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 3953,
+   "id": "nb5-passante",
+   "file": "suoni/ev-nb5-passante.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 6744,
+   "id": "nb5-undici",
+   "file": "suoni/ev-nb5-undici.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 12317,
+   "id": "nb5-esce",
+   "file": "suoni/ev-nb5-esce.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 12345,
+   "id": "nb5-domani",
+   "file": "musica/frase-nb5-domani.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

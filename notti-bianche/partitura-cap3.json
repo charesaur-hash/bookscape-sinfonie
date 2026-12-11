@@ -1,0 +1,312 @@
+{
+ "libro": "notti-bianche",
+ "capitolo": 3,
+ "titolo": "Seconda notte",
+ "caratteri": 29763,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1874,
+   "titolo": "I · «Siamo ancora vivi»"
+  },
+  {
+   "c0": 1874,
+   "c1": 3716,
+   "titolo": "II · La nonna e lo spillo"
+  },
+  {
+   "c0": 3716,
+   "c1": 4042,
+   "titolo": "III · Nasten'ka"
+  },
+  {
+   "c0": 4042,
+   "c1": 8242,
+   "titolo": "IV · I cantucci di Pietroburgo"
+  },
+  {
+   "c0": 8242,
+   "c1": 10337,
+   "titolo": "V · Lo spirito di Salomone"
+  },
+  {
+   "c0": 10337,
+   "c1": 14543,
+   "titolo": "VI · L'ora del tramonto"
+  },
+  {
+   "c0": 14543,
+   "c1": 15566,
+   "titolo": "VII · Annotta"
+  },
+  {
+   "c0": 15566,
+   "c1": 18714,
+   "titolo": "VIII · Le fantasie"
+  },
+  {
+   "c0": 18714,
+   "c1": 21494,
+   "titolo": "IX · L'amore sognato"
+  },
+  {
+   "c0": 21494,
+   "c1": 22318,
+   "titolo": "X · Il diavoletto"
+  },
+  {
+   "c0": 22318,
+   "c1": 24057,
+   "titolo": "XI · «Tutta la vita?»"
+  },
+  {
+   "c0": 24057,
+   "c1": 27998,
+   "titolo": "XII · Lo zero tondo"
+  },
+  {
+   "c0": 27998,
+   "c1": 29763,
+   "titolo": "XIII · «Saremo in due»"
+  }
+ ],
+ "letti": [
+  {
+   "id": "nb2-lungofiume",
+   "file": "suoni/letto-nb2-lungofiume.mp4",
+   "volume": [
+    [
+     0,
+     -25
+    ],
+    [
+     10337,
+     -25
+    ],
+    [
+     10397,
+     -30
+    ],
+    [
+     14543,
+     -30
+    ],
+    [
+     14583,
+     -25
+    ],
+    [
+     29702,
+     -25
+    ],
+    [
+     29737,
+     -99
+    ],
+    [
+     29762,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "nb2-citta",
+   "file": "suoni/letto-nb2-citta.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10337,
+     -99
+    ],
+    [
+     10397,
+     -31
+    ],
+    [
+     14503,
+     -31
+    ],
+    [
+     14543,
+     -99
+    ],
+    [
+     29762,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "nb3-ritrovo",
+   "file": "musica/anello-nb3-ritrovo.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 1874,
+   "anello": "nb3-nonna",
+   "file": "musica/anello-nb3-nonna.mp4",
+   "battuta_s": 2.4324,
+   "db": -9
+  },
+  {
+   "car": 3716,
+   "anello": "nb3-nome",
+   "file": "musica/anello-nb3-nome.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 4042,
+   "anello": "nb3-cantucci",
+   "file": "musica/anello-nb3-cantucci.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 8242,
+   "anello": "nb3-salomone",
+   "file": "musica/anello-nb3-salomone.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 10337,
+   "anello": "nb3-ora",
+   "file": "musica/anello-nb3-ora.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 14543,
+   "anello": "nb3-annotta",
+   "file": "musica/anello-nb3-annotta.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 15566,
+   "anello": "nb3-fantasie",
+   "file": "musica/anello-nb3-fantasie.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 18714,
+   "anello": "nb3-amore",
+   "file": "musica/anello-nb3-amore.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 21494,
+   "anello": "nb3-diavoletto",
+   "file": "musica/anello-nb3-diavoletto.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 22318,
+   "anello": "nb3-tutta-vita",
+   "file": "musica/anello-nb3-tutta-vita.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 24057,
+   "anello": "nb3-zero",
+   "file": "musica/anello-nb3-zero.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 27998,
+   "anello": "nb3-insieme",
+   "file": "musica/anello-nb3-insieme.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 29224,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2734,
+   "id": "nb3-risata",
+   "file": "suoni/ev-nb3-risata.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 3929,
+   "id": "nb3-panchina",
+   "file": "suoni/ev-nb3-panchina.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 14942,
+   "id": "nb3-caffettiera",
+   "file": "suoni/ev-nb3-caffettiera.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 15197,
+   "id": "nb3-libro",
+   "file": "suoni/ev-nb3-libro.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 21736,
+   "id": "nb3-bussa",
+   "file": "suoni/ev-nb3-bussa.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 29304,
+   "id": "nb3-la-mano",
+   "file": "musica/frase-nb3-la-mano.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

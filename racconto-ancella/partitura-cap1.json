@@ -1,0 +1,161 @@
+{
+ "libro": "racconto-ancella",
+ "capitolo": 1,
+ "titolo": "Notte · 1",
+ "caratteri": 3358,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 997,
+   "titolo": "I · La palestra"
+  },
+  {
+   "c0": 997,
+   "c1": 2170,
+   "titolo": "II · L'attesa"
+  },
+  {
+   "c0": 2170,
+   "c1": 2928,
+   "titolo": "III · Gli Angeli"
+  },
+  {
+   "c0": 2928,
+   "c1": 3358,
+   "titolo": "IV · I nomi"
+  }
+ ],
+ "letti": [
+  {
+   "id": "a1-sala",
+   "file": "suoni/letto-a1-sala.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -19
+    ],
+    [
+     3289,
+     -19
+    ],
+    [
+     3337,
+     -99
+    ],
+    [
+     3357,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a1-zie",
+   "file": "suoni/letto-a1-zie.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1963,
+     -99
+    ],
+    [
+     2011,
+     -17
+    ],
+    [
+     3284,
+     -17
+    ],
+    [
+     3332,
+     -99
+    ],
+    [
+     3357,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "a1-palestra",
+   "file": "musica/anello-a1-palestra.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 997,
+   "anello": "a1-brande",
+   "file": "musica/anello-a1-brande.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 2170,
+   "anello": "a1-angeli",
+   "file": "musica/anello-a1-angeli.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 2715,
+   "anello": "a1-sussurri",
+   "file": "musica/anello-a1-sussurri.mp4",
+   "battuta_s": 3.871,
+   "db": -9
+  },
+  {
+   "car": 2848,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1963,
+   "id": "a1-passi-zie",
+   "file": "suoni/ev-a1-passi-zie.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 2928,
+   "id": "a1-nomi",
+   "file": "musica/frase-a1-nomi.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

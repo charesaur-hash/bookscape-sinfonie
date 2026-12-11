@@ -1,0 +1,197 @@
+{
+ "libro": "notti-bianche",
+ "capitolo": 6,
+ "titolo": "Quarta notte",
+ "caratteri": 17109,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 721,
+   "titolo": "I · «Com'è tutto finito!»"
+  },
+  {
+   "c0": 721,
+   "c1": 3765,
+   "titolo": "II · Il pianto"
+  },
+  {
+   "c0": 3765,
+   "c1": 8601,
+   "titolo": "III · «Vi amo, Nastenka»"
+  },
+  {
+   "c0": 8601,
+   "c1": 10541,
+   "titolo": "IV · «Se io riuscissi ad amarvi»"
+  },
+  {
+   "c0": 10541,
+   "c1": 12782,
+   "titolo": "V · «Prendereste la mia mano?»"
+  },
+  {
+   "c0": 12782,
+   "c1": 15763,
+   "titolo": "VI · Come bambini"
+  },
+  {
+   "c0": 15763,
+   "c1": 15974,
+   "titolo": "VII · La luna e la nuvola"
+  },
+  {
+   "c0": 15974,
+   "c1": 17109,
+   "titolo": "VIII · «È lui»"
+  }
+ ],
+ "letti": [
+  {
+   "id": "nb2-lungofiume",
+   "file": "suoni/letto-nb2-lungofiume.mp4",
+   "volume": [
+    [
+     0,
+     -25
+    ],
+    [
+     17048,
+     -25
+    ],
+    [
+     17083,
+     -99
+    ],
+    [
+     17108,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "nb6-parapetto",
+   "file": "musica/anello-nb6-parapetto.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 721,
+   "anello": "nb6-pianto",
+   "file": "musica/anello-nb6-pianto.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 3765,
+   "anello": "nb6-vi-amo",
+   "file": "musica/anello-nb6-vi-amo.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 8601,
+   "anello": "nb6-se-io",
+   "file": "musica/anello-nb6-se-io.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 10541,
+   "anello": "nb6-mano",
+   "file": "musica/anello-nb6-mano.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 12782,
+   "anello": "nb6-bambini",
+   "file": "musica/anello-nb6-bambini.mp4",
+   "battuta_s": 2.4324,
+   "db": -9
+  },
+  {
+   "car": 15763,
+   "anello": "nb6-luna",
+   "file": "musica/anello-nb6-luna.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 15974,
+   "anello": "nb6-lui",
+   "file": "musica/anello-nb6-lui.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 16570,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 3059,
+   "id": "nb3-panchina",
+   "file": "suoni/ev-nb3-panchina.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16184,
+   "id": "nb6-giovanotto",
+   "file": "suoni/ev-nb6-giovanotto.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16650,
+   "id": "nb6-scomparvero",
+   "file": "musica/frase-nb6-scomparvero.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 16661,
+   "id": "nb6-corre",
+   "file": "suoni/ev-nb6-corre.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2
+  },
+  {
+   "car": 16986,
+   "id": "nb6-se-ne-vanno",
+   "file": "suoni/ev-nb6-se-ne-vanno.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1
+  }
+ ]
+}

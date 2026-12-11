@@ -1,0 +1,485 @@
+{
+ "libro": "vendetta-degli-dei",
+ "capitolo": 5,
+ "titolo": "Il tempio di Artemide",
+ "caratteri": 14272,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 4005,
+   "titolo": "I · Il mercato del porto"
+  },
+  {
+   "c0": 4005,
+   "c1": 6976,
+   "titolo": "II · Achille e Patroclo"
+  },
+  {
+   "c0": 6976,
+   "c1": 8229,
+   "titolo": "III · Il malinteso"
+  },
+  {
+   "c0": 8229,
+   "c1": 8733,
+   "titolo": "IV · Il mondo si inclina"
+  },
+  {
+   "c0": 8733,
+   "c1": 10810,
+   "titolo": "V · La corsa al tempio"
+  },
+  {
+   "c0": 10810,
+   "c1": 12046,
+   "titolo": "VI · Agamennone sulla soglia"
+  },
+  {
+   "c0": 12046,
+   "c1": 13372,
+   "titolo": "VII · L'altare"
+  },
+  {
+   "c0": 13372,
+   "c1": 14272,
+   "titolo": "VIII · Il coltello"
+  }
+ ],
+ "letti": [
+  {
+   "id": "c5-mercato",
+   "file": "suoni/letto-c5-mercato.mp4",
+   "volume": [
+    [
+     0,
+     -20
+    ],
+    [
+     4005,
+     -22
+    ],
+    [
+     4453,
+     -24
+    ],
+    [
+     6976,
+     -25
+    ],
+    [
+     8317,
+     -25
+    ],
+    [
+     8325,
+     -99
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c5-folla",
+   "file": "suoni/letto-c5-folla.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8957,
+     -99
+    ],
+    [
+     8977,
+     -13
+    ],
+    [
+     9275,
+     -15
+    ],
+    [
+     9335,
+     -99
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c5-corsa",
+   "file": "suoni/letto-c5-corsa.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9275,
+     -99
+    ],
+    [
+     9295,
+     -19
+    ],
+    [
+     10508,
+     -20
+    ],
+    [
+     10810,
+     -24
+    ],
+    [
+     10850,
+     -99
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c5-collina",
+   "file": "suoni/letto-c5-collina.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9275,
+     -99
+    ],
+    [
+     9335,
+     -27
+    ],
+    [
+     10810,
+     -29
+    ],
+    [
+     12026,
+     -99
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c5-vento",
+   "file": "suoni/letto-c5-vento.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14189,
+     -99
+    ],
+    [
+     14210,
+     -15
+    ],
+    [
+     14270,
+     -15
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c5-tempio",
+   "file": "suoni/letto-c5-tempio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12026,
+     -99
+    ],
+    [
+     12066,
+     -24
+    ],
+    [
+     14207,
+     -26
+    ],
+    [
+     14243,
+     -99
+    ],
+    [
+     14271,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c5-mercato",
+   "file": "musica/anello-c5-mercato.mp4",
+   "battuta_s": 3.3333,
+   "db": -8
+  },
+  {
+   "car": 4005,
+   "anello": "c5-eroi",
+   "file": "musica/anello-c5-eroi.mp4",
+   "battuta_s": 4.1379,
+   "db": -8
+  },
+  {
+   "car": 6976,
+   "anello": "c5-malinteso",
+   "file": "musica/anello-c5-malinteso.mp4",
+   "battuta_s": 4.2857,
+   "db": -8
+  },
+  {
+   "car": 8229,
+   "anello": "c5-gelo-dei",
+   "file": "musica/anello-c5-gelo-dei.mp4",
+   "battuta_s": 4.8,
+   "db": -8.5
+  },
+  {
+   "car": 8733,
+   "anello": "c5-corsa",
+   "file": "musica/anello-c5-corsa.mp4",
+   "battuta_s": 2.5,
+   "db": -7.5
+  },
+  {
+   "car": 10810,
+   "anello": "c5-coltello",
+   "file": "musica/anello-c5-coltello.mp4",
+   "battuta_s": 4.4444,
+   "db": -7.5
+  },
+  {
+   "car": 12046,
+   "anello": "c5-altare",
+   "file": "musica/anello-c5-altare.mp4",
+   "battuta_s": 4.8,
+   "db": -8
+  },
+  {
+   "car": 13372,
+   "anello": "c5-vendetta",
+   "file": "musica/anello-c5-vendetta.mp4",
+   "battuta_s": 4.0,
+   "db": -7.5
+  },
+  {
+   "car": 13818,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1241,
+   "id": "c5-coltellino",
+   "file": "suoni/ev-c5-coltellino.mp4",
+   "db": -4,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 1637,
+   "id": "c5-posa-coltello",
+   "file": "suoni/ev-c5-posa-coltello.mp4",
+   "db": -4,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 1693,
+   "id": "c5-brezza",
+   "file": "suoni/ev-c5-brezza.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 3,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 1963,
+   "id": "c5-collana",
+   "file": "suoni/ev-c5-collana.mp4",
+   "db": -2,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 2639,
+   "id": "c5-coltello-elettra",
+   "file": "suoni/ev-c5-coltello-elettra.mp4",
+   "db": -9,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 4050,
+   "id": "c5-sete",
+   "file": "suoni/ev-c5-sete.mp4",
+   "db": -8,
+   "pan": -0.1,
+   "priorita": 2
+  },
+  {
+   "car": 5576,
+   "id": "c5-sandali",
+   "file": "suoni/ev-c5-sandali.mp4",
+   "db": -8,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 6758,
+   "id": "c5-ride",
+   "file": "suoni/ev-c5-ride.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 8938,
+   "id": "c5-corre-via",
+   "file": "suoni/ev-c5-corre-via.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "pan_a": -0.5
+  },
+  {
+   "car": 9088,
+   "id": "c5-spinte",
+   "file": "suoni/ev-c5-spinte.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 10508,
+   "id": "c5-inciampo",
+   "file": "suoni/ev-c5-inciampo.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 11079,
+   "id": "c5-pugni",
+   "file": "suoni/ev-c5-pugni.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 11434,
+   "id": "c5-afferra",
+   "file": "suoni/ev-c5-afferra.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 11987,
+   "id": "c5-si-libera",
+   "file": "suoni/ev-c5-si-libera.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 12164,
+   "id": "c5-sull-altare",
+   "file": "suoni/ev-c5-sull-altare.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 13066,
+   "id": "c5-lama",
+   "file": "suoni/ev-c5-lama.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 13481,
+   "id": "c5-si-scaglia",
+   "file": "suoni/ev-c5-si-scaglia.mp4",
+   "db": -6,
+   "pan": 0.2,
+   "priorita": 1
+  },
+  {
+   "car": 13828,
+   "id": "c5-paghera",
+   "file": "musica/frase-c5-paghera.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 13828,
+   "id": "c5-schiaffo",
+   "file": "suoni/ev-c5-schiaffo.mp4",
+   "db": 0,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 14020,
+   "id": "c5-cade",
+   "file": "suoni/ev-c5-cade.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  }
+ ]
+}

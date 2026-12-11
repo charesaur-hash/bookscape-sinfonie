@@ -1,0 +1,238 @@
+{
+ "libro": "moby-dick",
+ "capitolo": 3,
+ "titolo": "Miraggi",
+ "caratteri": 13498,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1215,
+   "titolo": "I · Chiamatemi Ismaele"
+  },
+  {
+   "c0": 1215,
+   "c1": 3048,
+   "titolo": "II · La città dei Manhattanesi"
+  },
+  {
+   "c0": 3048,
+   "c1": 5944,
+   "titolo": "III · Acqua e meditazione"
+  },
+  {
+   "c0": 5944,
+   "c1": 10106,
+   "titolo": "IV · Semplice marinaio"
+  },
+  {
+   "c0": 10106,
+   "c1": 12259,
+   "titolo": "V · I Fati"
+  },
+  {
+   "c0": 12259,
+   "c1": 13498,
+   "titolo": "VI · La grande balena"
+  }
+ ],
+ "letti": [
+  {
+   "id": "w1-bastione",
+   "file": "suoni/letto-w1-bastione.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1195,
+     -99
+    ],
+    [
+     1245,
+     -21
+    ],
+    [
+     3048,
+     -23
+    ],
+    [
+     3108,
+     -99
+    ],
+    [
+     13497,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w1-ruscello",
+   "file": "suoni/letto-w1-ruscello.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3180,
+     -99
+    ],
+    [
+     3240,
+     -27
+    ],
+    [
+     5658,
+     -26
+    ],
+    [
+     5944,
+     -29
+    ],
+    [
+     6004,
+     -99
+    ],
+    [
+     13497,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w1-mare",
+   "file": "suoni/letto-w1-mare.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12259,
+     -99
+    ],
+    [
+     12339,
+     -24
+    ],
+    [
+     13039,
+     -22
+    ],
+    [
+     13407,
+     -24
+    ],
+    [
+     13447,
+     -99
+    ],
+    [
+     13497,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "w1-ismaele",
+   "file": "musica/anello-w1-ismaele.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 1215,
+   "anello": "w1-manhattan",
+   "file": "musica/anello-w1-manhattan.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 3048,
+   "anello": "w1-meditazione",
+   "file": "musica/anello-w1-meditazione.mp4",
+   "battuta_s": 4.1379,
+   "db": -8.5
+  },
+  {
+   "car": 5658,
+   "anello": "w1-narciso",
+   "file": "musica/anello-w1-narciso.mp4",
+   "battuta_s": 5.2174,
+   "db": -9
+  },
+  {
+   "car": 5944,
+   "anello": "w1-marinaio",
+   "file": "musica/anello-w1-marinaio.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 10106,
+   "anello": "w1-fati",
+   "file": "musica/anello-w1-fati.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 12259,
+   "anello": "w1-balena",
+   "file": "musica/anello-w1-balena.mp4",
+   "battuta_s": 4.8,
+   "db": -8
+  },
+  {
+   "car": 12959,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2048,
+   "id": "w1-campana",
+   "file": "suoni/ev-w1-campana.mp4",
+   "db": -4,
+   "pan": 0.4,
+   "priorita": 2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 8574,
+   "id": "w1-scopa",
+   "file": "suoni/ev-w1-scopa.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 13039,
+   "id": "w1-fantasma",
+   "file": "musica/frase-w1-fantasma.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

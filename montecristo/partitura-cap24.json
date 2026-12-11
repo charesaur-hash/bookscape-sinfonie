@@ -1,0 +1,542 @@
+{
+ "libro": "montecristo",
+ "capitolo": 24,
+ "titolo": "L'abbagliamento",
+ "caratteri": 20915,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2362,
+   "titolo": "I · L'isola viva"
+  },
+  {
+   "c0": 2362,
+   "c1": 4790,
+   "titolo": "II · Il filo di Faria"
+  },
+  {
+   "c0": 4790,
+   "c1": 5808,
+   "titolo": "III · La mina"
+  },
+  {
+   "c0": 5808,
+   "c1": 7029,
+   "titolo": "IV · Il Titano"
+  },
+  {
+   "c0": 7029,
+   "c1": 9447,
+   "titolo": "V · Il dubbio"
+  },
+  {
+   "c0": 9447,
+   "c1": 10710,
+   "titolo": "VI · La luce azzurra"
+  },
+  {
+   "c0": 10710,
+   "c1": 12404,
+   "titolo": "VII · La seconda apertura"
+  },
+  {
+   "c0": 12404,
+   "c1": 13198,
+   "titolo": "VIII · Lo sconforto"
+  },
+  {
+   "c0": 13198,
+   "c1": 14764,
+   "titolo": "IX · La seconda grotta"
+  },
+  {
+   "c0": 14764,
+   "c1": 15394,
+   "titolo": "X · L'ora dell'angoscia"
+  },
+  {
+   "c0": 15394,
+   "c1": 18090,
+   "titolo": "XI · Il forziere degli Spada"
+  },
+  {
+   "c0": 18090,
+   "c1": 18942,
+   "titolo": "XII · Il tesoro"
+  },
+  {
+   "c0": 18942,
+   "c1": 20915,
+   "titolo": "XIII · La notte terribile e deliziosa"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m24-cicale",
+   "file": "suoni/letto-m24-cicale.mp4",
+   "volume": [
+    [
+     0,
+     -22
+    ],
+    [
+     4790,
+     -23
+    ],
+    [
+     7029,
+     -23
+    ],
+    [
+     9447,
+     -26
+    ],
+    [
+     9507,
+     -99
+    ],
+    [
+     12704,
+     -99
+    ],
+    [
+     12764,
+     -24
+    ],
+    [
+     13198,
+     -24
+    ],
+    [
+     13258,
+     -99
+    ],
+    [
+     18902,
+     -99
+    ],
+    [
+     18942,
+     -25
+    ],
+    [
+     19570,
+     -25
+    ],
+    [
+     19630,
+     -99
+    ],
+    [
+     20914,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m24-grotta",
+   "file": "suoni/letto-m24-grotta.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9427,
+     -99
+    ],
+    [
+     9507,
+     -26
+    ],
+    [
+     12704,
+     -26
+    ],
+    [
+     12764,
+     -99
+    ],
+    [
+     13238,
+     -99
+    ],
+    [
+     13298,
+     -26
+    ],
+    [
+     18902,
+     -26
+    ],
+    [
+     18942,
+     -99
+    ],
+    [
+     19570,
+     -99
+    ],
+    [
+     19630,
+     -27
+    ],
+    [
+     20341,
+     -27
+    ],
+    [
+     20441,
+     -99
+    ],
+    [
+     20914,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m24-notte",
+   "file": "suoni/letto-m24-notte.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20341,
+     -99
+    ],
+    [
+     20441,
+     -24
+    ],
+    [
+     20854,
+     -24
+    ],
+    [
+     20889,
+     -99
+    ],
+    [
+     20914,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m24-isola",
+   "file": "musica/anello-m24-isola.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 2362,
+   "anello": "m24-indizi",
+   "file": "musica/anello-m24-indizi.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 4790,
+   "anello": "m24-mina",
+   "file": "musica/anello-m24-mina.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 5808,
+   "anello": "m24-titano",
+   "file": "musica/anello-m24-titano.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 7029,
+   "anello": "m24-dubbio",
+   "file": "musica/anello-m24-dubbio.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 9447,
+   "anello": "m24-grotta",
+   "file": "musica/anello-m24-grotta.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 10710,
+   "anello": "m24-scavo",
+   "file": "musica/anello-m24-scavo.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 12404,
+   "anello": "m24-sconforto",
+   "file": "musica/anello-m24-sconforto.mp4",
+   "battuta_s": 3.4615,
+   "db": -8.5
+  },
+  {
+   "car": 13198,
+   "anello": "m24-seconda",
+   "file": "musica/anello-m24-seconda.mp4",
+   "battuta_s": 4.4444,
+   "db": -8.5
+  },
+  {
+   "car": 14764,
+   "anello": "m24-angoscia",
+   "file": "musica/anello-m24-angoscia.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 15394,
+   "anello": "m24-forziere",
+   "file": "musica/anello-m24-forziere.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 18090,
+   "anello": "m24-tesoro",
+   "file": "musica/anello-m24-tesoro.mp4",
+   "battuta_s": 3.1034,
+   "db": -8.5
+  },
+  {
+   "car": 19570,
+   "anello": "m24-ginocchio",
+   "file": "musica/anello-m24-ginocchio.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 20361,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 534,
+   "id": "m24-capre",
+   "file": "suoni/ev-m24-capre.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 1989,
+   "id": "m24-t-isola",
+   "file": "musica/frase-m24-t-isola.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 2760,
+   "id": "m24-t-faria",
+   "file": "musica/frase-m24-t-faria.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 4600,
+   "id": "m24-leva",
+   "file": "suoni/ev-m24-leva.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5429,
+   "id": "m24-miccia",
+   "file": "suoni/ev-m24-miccia.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5457,
+   "id": "m24-esplosione",
+   "file": "suoni/ev-m24-esplosione.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6
+  },
+  {
+   "car": 6290,
+   "id": "m24-roccia-mare",
+   "file": "suoni/ev-m24-roccia-mare.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 6477,
+   "id": "m24-anello",
+   "file": "musica/frase-m24-anello.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6891,
+   "id": "m24-pietra",
+   "file": "suoni/ev-m24-pietra.mp4",
+   "db": -1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 10977,
+   "id": "m24-pareti",
+   "file": "suoni/ev-m24-pareti.mp4",
+   "db": 5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 11912,
+   "id": "m24-intonaco",
+   "file": "suoni/ev-m24-intonaco.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 13766,
+   "id": "m24-pietre",
+   "file": "suoni/ev-m24-pietre.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 15045,
+   "id": "m24-ferro",
+   "file": "suoni/ev-m24-ferro.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 15552,
+   "id": "m24-capra",
+   "file": "suoni/ev-m24-capra.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 15948,
+   "id": "m24-torcia",
+   "file": "suoni/ev-m24-torcia.mp4",
+   "db": 4,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 16227,
+   "id": "m24-scavo",
+   "file": "suoni/ev-m24-scavo.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 17394,
+   "id": "m24-serratura",
+   "file": "suoni/ev-m24-serratura.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 18069,
+   "id": "m24-abbagliato",
+   "file": "musica/frase-m24-abbagliato.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 18397,
+   "id": "m24-gemme",
+   "file": "suoni/ev-m24-gemme.mp4",
+   "db": -2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 18812,
+   "id": "m24-t-dantes",
+   "file": "musica/frase-m24-t-dantes.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 19302,
+   "id": "m24-fuggono",
+   "file": "suoni/ev-m24-fuggono.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3
+  },
+  {
+   "car": 20441,
+   "id": "m24-notte",
+   "file": "musica/frase-m24-notte.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

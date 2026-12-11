@@ -1,0 +1,275 @@
+{
+ "libro": "moby-dick",
+ "capitolo": 4,
+ "titolo": "Il sacco da viaggio",
+ "caratteri": 8560,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1642,
+   "titolo": "I · Il sacco da viaggio"
+  },
+  {
+   "c0": 1642,
+   "c1": 3538,
+   "titolo": "II · La notte gelata"
+  },
+  {
+   "c0": 3538,
+   "c1": 4774,
+   "titolo": "III · La «Trappola»"
+  },
+  {
+   "c0": 4774,
+   "c1": 5752,
+   "titolo": "IV · Pietro Coffin"
+  },
+  {
+   "c0": 5752,
+   "c1": 8560,
+   "titolo": "V · L'Euroclidone"
+  }
+ ],
+ "letti": [
+  {
+   "id": "w2-notte",
+   "file": "suoni/letto-w2-notte.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     220,
+     -99
+    ],
+    [
+     260,
+     -26
+    ],
+    [
+     1642,
+     -22
+    ],
+    [
+     4302,
+     -24
+    ],
+    [
+     4348,
+     -30
+    ],
+    [
+     4708,
+     -30
+    ],
+    [
+     4748,
+     -22
+    ],
+    [
+     5752,
+     -26
+    ],
+    [
+     5812,
+     -99
+    ],
+    [
+     8559,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w2-chiesa",
+   "file": "suoni/letto-w2-chiesa.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4322,
+     -99
+    ],
+    [
+     4348,
+     -22
+    ],
+    [
+     4708,
+     -24
+    ],
+    [
+     4748,
+     -99
+    ],
+    [
+     8559,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "w2-euroclidone",
+   "file": "suoni/letto-w2-euroclidone.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5752,
+     -99
+    ],
+    [
+     5892,
+     -22
+    ],
+    [
+     8101,
+     -24
+    ],
+    [
+     8469,
+     -27
+    ],
+    [
+     8509,
+     -99
+    ],
+    [
+     8559,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "w2-sacco",
+   "file": "musica/anello-w2-sacco.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 1642,
+   "anello": "w2-gelo",
+   "file": "musica/anello-w2-gelo.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 3538,
+   "anello": "w2-trappola",
+   "file": "musica/anello-w2-trappola.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 4774,
+   "anello": "w2-coffin",
+   "file": "musica/anello-w2-coffin.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 5752,
+   "anello": "w2-euroclidone",
+   "file": "musica/anello-w2-euroclidone.mp4",
+   "battuta_s": 4.6154,
+   "db": -8.5
+  },
+  {
+   "car": 8021,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2486,
+   "id": "w2-passi-gelo",
+   "file": "suoni/ev-w2-passi-gelo.mp4",
+   "db": -1,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 3146,
+   "id": "w2-pesce-spada",
+   "file": "suoni/ev-w2-pesce-spada.mp4",
+   "db": -8,
+   "pan": 0.3,
+   "priorita": 1
+  },
+  {
+   "car": 3376,
+   "id": "w2-passi-gelo",
+   "file": "suoni/ev-w2-passi-gelo.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 3978,
+   "id": "w2-ceneraio",
+   "file": "suoni/ev-w2-ceneraio.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 4302,
+   "id": "w2-porta",
+   "file": "suoni/ev-w2-porta.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 4509,
+   "id": "w2-pulpito",
+   "file": "suoni/ev-w2-pulpito.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 4874,
+   "id": "w2-insegna",
+   "file": "suoni/ev-w2-insegna.mp4",
+   "db": -1,
+   "pan": 0.3,
+   "priorita": 1,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 8101,
+   "id": "w2-baleniere",
+   "file": "musica/frase-w2-baleniere.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

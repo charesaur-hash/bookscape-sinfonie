@@ -1,0 +1,1030 @@
+{
+ "libro": "vendetta-degli-dei",
+ "capitolo": 2,
+ "titolo": "Il cortile dei conigli",
+ "caratteri": 16607,
+ "versione": 7,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2586,
+   "titolo": "I · Il cortile, la maschera, Sparta"
+  },
+  {
+   "c0": 2586,
+   "c1": 5214,
+   "titolo": "II · I figli e la lira"
+  },
+  {
+   "c0": 5214,
+   "c1": 7783,
+   "titolo": "III · I conigli nel letto"
+  },
+  {
+   "c0": 7783,
+   "c1": 10902,
+   "titolo": "IV · La buonanotte"
+  },
+  {
+   "c0": 10902,
+   "c1": 13634,
+   "titolo": "V · La terrazza notturna"
+  },
+  {
+   "c0": 13634,
+   "c1": 16607,
+   "titolo": "VI · Il messaggero"
+  }
+ ],
+ "letti": [
+  {
+   "id": "cicale",
+   "file": "suoni/letto-cicale.mp4",
+   "volume": [
+    [
+     0,
+     -19
+    ],
+    [
+     1553,
+     -19
+    ],
+    [
+     1593,
+     -25
+    ],
+    [
+     1990,
+     -25
+    ],
+    [
+     2030,
+     -29
+    ],
+    [
+     2586,
+     -19
+    ],
+    [
+     4762,
+     -22
+    ],
+    [
+     5314,
+     -19
+    ],
+    [
+     7723,
+     -19
+    ],
+    [
+     7783,
+     -99
+    ],
+    [
+     16606,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c2-cicale-lontane",
+   "file": "suoni/letto-c2-cicale-lontane.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1990,
+     -99
+    ],
+    [
+     2050,
+     -16
+    ],
+    [
+     2439,
+     -18
+    ],
+    [
+     2562,
+     -99
+    ],
+    [
+     16606,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c2-grilli",
+   "file": "suoni/letto-c2-grilli.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7763,
+     -99
+    ],
+    [
+     7803,
+     -22
+    ],
+    [
+     10902,
+     -22
+    ],
+    [
+     10962,
+     -20
+    ],
+    [
+     13634,
+     -22
+    ],
+    [
+     15875,
+     -26
+    ],
+    [
+     16039,
+     -30
+    ],
+    [
+     16566,
+     -32
+    ],
+    [
+     16586,
+     -99
+    ],
+    [
+     16606,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-cortile",
+   "file": "musica/anello-c2-cortile.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 1206,
+   "anello": "c2-cortile-ombra",
+   "file": "musica/anello-c2-cortile-ombra.mp4",
+   "battuta_s": 4.0,
+   "db": -9.5
+  },
+  {
+   "car": 1533,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 2000,
+   "anello": "c2-sparta",
+   "file": "musica/anello-c2-sparta.mp4",
+   "battuta_s": 1.875,
+   "db": -12.5
+  },
+  {
+   "car": 2439,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 2636,
+   "anello": "c2-figli",
+   "file": "musica/anello-c2-figli.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 3559,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 3663,
+   "anello": "c2-figli",
+   "file": "musica/anello-c2-figli.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 3740,
+   "anello": "c2-rado",
+   "file": "musica/anello-c2-rado.mp4",
+   "battuta_s": 2.0,
+   "db": -10.5
+  },
+  {
+   "car": 4369,
+   "anello": "c2-arpa-sola",
+   "file": "musica/anello-c2-arpa-sola.mp4",
+   "battuta_s": 4.0,
+   "db": -9.5
+  },
+  {
+   "car": 4712,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 5205,
+   "anello": "c2-lira-coda",
+   "file": "musica/anello-c2-lira-coda.mp4",
+   "battuta_s": 3.4286,
+   "db": -9.5
+  },
+  {
+   "car": 5314,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 5324,
+   "anello": "c2-oreste",
+   "file": "musica/anello-c2-oreste.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 5516,
+   "anello": "c2-cuore-tenero",
+   "file": "musica/anello-c2-cuore-tenero.mp4",
+   "battuta_s": 4.4444,
+   "db": -7.5
+  },
+  {
+   "car": 6278,
+   "anello": "c2-oreste",
+   "file": "musica/anello-c2-oreste.mp4",
+   "battuta_s": 3.3333,
+   "db": -9.5
+  },
+  {
+   "car": 6391,
+   "anello": "c2-rado",
+   "file": "musica/anello-c2-rado.mp4",
+   "battuta_s": 2.0,
+   "db": -12.5
+  },
+  {
+   "car": 6881,
+   "anello": "c2-scherzo",
+   "file": "musica/anello-c2-scherzo.mp4",
+   "battuta_s": 0.9091,
+   "db": -4
+  },
+  {
+   "car": 7336,
+   "anello": "c2-scherzo-pieno",
+   "file": "musica/anello-c2-scherzo-pieno.mp4",
+   "battuta_s": 0.9091,
+   "db": -2
+  },
+  {
+   "car": 7694,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 7783,
+   "anello": "c2-notturno",
+   "file": "musica/anello-c2-notturno.mp4",
+   "battuta_s": 4.2857,
+   "db": -10.5
+  },
+  {
+   "car": 8202,
+   "anello": "c2-bordone",
+   "file": "musica/anello-c2-bordone.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 9969,
+   "anello": "c2-bordone",
+   "file": "musica/anello-c2-bordone.mp4",
+   "battuta_s": 4.0,
+   "db": -11.5
+  },
+  {
+   "car": 10302,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 10385,
+   "anello": "c2-t5-tenero",
+   "file": "musica/anello-c2-t5-tenero.mp4",
+   "battuta_s": 4.0,
+   "db": -13.5
+  },
+  {
+   "car": 10791,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 10902,
+   "anello": "c2-terrazza",
+   "file": "musica/anello-c2-terrazza.mp4",
+   "battuta_s": 4.0,
+   "db": -12.0
+  },
+  {
+   "car": 11368,
+   "anello": "c2-terrazza-arpa",
+   "file": "musica/anello-c2-terrazza-arpa.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 12160,
+   "anello": "c2-sospeso",
+   "file": "musica/anello-c2-sospeso.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 12487,
+   "anello": "c2-t5-duro",
+   "file": "musica/anello-c2-t5-duro.mp4",
+   "battuta_s": 4.0,
+   "db": -11.0
+  },
+  {
+   "car": 13342,
+   "anello": null,
+   "file": null,
+   "db": 0
+  },
+  {
+   "car": 13549,
+   "anello": "c2-sospensione",
+   "file": "musica/anello-c2-sospensione.mp4",
+   "battuta_s": 4.0,
+   "db": -11.5
+  },
+  {
+   "car": 13634,
+   "anello": "c2-orrin",
+   "file": "musica/anello-c2-orrin.mp4",
+   "battuta_s": 4.0,
+   "db": -9.5
+  },
+  {
+   "car": 14496,
+   "anello": "c2-sospensione",
+   "file": "musica/anello-c2-sospensione.mp4",
+   "battuta_s": 4.0,
+   "db": -11.5
+  },
+  {
+   "car": 15554,
+   "anello": "c2-bordone",
+   "file": "musica/anello-c2-bordone.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 15747,
+   "anello": "c2-artemide",
+   "file": "musica/anello-c2-artemide.mp4",
+   "battuta_s": 4.0,
+   "db": -15.5
+  },
+  {
+   "car": 15875,
+   "anello": "c2-sospensione",
+   "file": "musica/anello-c2-sospensione.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 16039,
+   "anello": "c2-dissonanza",
+   "file": "musica/anello-c2-dissonanza.mp4",
+   "battuta_s": 4.0,
+   "db": -11.5
+  },
+  {
+   "car": 16280,
+   "anello": "c2-sospensione",
+   "file": "musica/anello-c2-sospensione.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 16455,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 382,
+   "id": "c2-conigli-saltano",
+   "file": "suoni/ev-c2-conigli-saltano.mp4",
+   "db": -6,
+   "pan": -0.2,
+   "priorita": 2,
+   "pan_a": 0.2
+  },
+  {
+   "car": 639,
+   "id": "c2-cani-mangiano",
+   "file": "suoni/ev-c2-cani-mangiano.mp4",
+   "db": -1,
+   "pan": 0.3,
+   "priorita": 2
+  },
+  {
+   "car": 976,
+   "id": "c2-risate-figli",
+   "file": "suoni/ev-c2-risate-figli.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6
+  },
+  {
+   "car": 1125,
+   "id": "c2-risate-giochi",
+   "file": "suoni/ev-c2-risate-giochi.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 1206,
+   "id": "c2-catene",
+   "file": "musica/frase-c2-catene.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 1593,
+   "id": "c2-t5-prima",
+   "file": "musica/frase-c2-t5-prima.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 1730,
+   "id": "c2-ombra-re",
+   "file": "musica/frase-c2-ombra-re.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 2030,
+   "id": "c2-sparta-spade-1",
+   "file": "suoni/ev-c2-sparta-spade-1.mp4",
+   "db": -9,
+   "pan": -0.3,
+   "priorita": 2
+  },
+  {
+   "car": 2319,
+   "id": "c2-sparta-spade-2",
+   "file": "suoni/ev-c2-sparta-spade-2.mp4",
+   "db": -8,
+   "pan": 0.3,
+   "priorita": 3
+  },
+  {
+   "car": 2439,
+   "id": "c2-tantalo",
+   "file": "musica/frase-c2-tantalo.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 2562,
+   "id": "c2-fagotto-grave",
+   "file": "musica/frase-c2-fagotto-grave.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 2586,
+   "id": "c2-bambini-coniglio",
+   "file": "suoni/ev-c2-bambini-coniglio.mp4",
+   "db": -2,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 2865,
+   "id": "c2-elettra",
+   "file": "musica/frase-c2-elettra.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 3,
+   "musica": true
+  },
+  {
+   "car": 3589,
+   "id": "c2-abisso",
+   "file": "musica/frase-c2-abisso.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 3740,
+   "id": "c2-conigli-fuga",
+   "file": "suoni/ev-c2-conigli-fuga.mp4",
+   "db": -6,
+   "pan": 0.1,
+   "priorita": 2,
+   "pan_a": 0.5
+  },
+  {
+   "car": 3760,
+   "id": "c2-passi-elettra",
+   "file": "suoni/ev-c2-passi-elettra.mp4",
+   "db": -3,
+   "pan": 0.5,
+   "priorita": 2,
+   "pan_a": 0.0
+  },
+  {
+   "car": 3807,
+   "id": "c2-elettra-due",
+   "file": "musica/frase-c2-elettra-due.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 3932,
+   "id": "c2-conigli-cespugli",
+   "file": "suoni/ev-c2-conigli-cespugli.mp4",
+   "db": -5,
+   "pan": -0.2,
+   "priorita": 1,
+   "spazio_db": -6,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 4117,
+   "id": "c2-elettra",
+   "file": "musica/frase-c2-elettra.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 4319,
+   "id": "c2-sparta-sorriso",
+   "file": "musica/frase-c2-sparta-sorriso.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 4532,
+   "id": "c2-tonfo-cuscini",
+   "file": "suoni/ev-c2-tonfo-cuscini.mp4",
+   "db": -8,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 4649,
+   "id": "c2-conigli-mangia",
+   "file": "suoni/ev-c2-conigli-mangia.mp4",
+   "db": -13,
+   "pan": -0.1,
+   "priorita": 2
+  },
+  {
+   "car": 4762,
+   "id": "c2-lira",
+   "file": "musica/frase-c2-lira.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 5154,
+   "id": "c2-nota-grave",
+   "file": "musica/frase-c2-nota-grave.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 5214,
+   "id": "c2-conigli",
+   "file": "suoni/ev-c2-conigli.mp4",
+   "db": -6,
+   "pan": 0.2,
+   "priorita": 2,
+   "pan_a": -0.1
+  },
+  {
+   "car": 5274,
+   "id": "c2-chiacchiericcio",
+   "file": "suoni/ev-c2-chiacchiericcio.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 5526,
+   "id": "c2-risata-regina",
+   "file": "suoni/ev-c2-risata-regina.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 6278,
+   "id": "c2-bambini-1",
+   "file": "suoni/ev-c2-bambini-1.mp4",
+   "db": -9,
+   "pan": -0.3,
+   "priorita": 3
+  },
+  {
+   "car": 6391,
+   "id": "c2-ombra-re",
+   "file": "musica/frase-c2-ombra-re.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 6461,
+   "id": "c2-t1-frammento",
+   "file": "musica/frase-c2-t1-frammento.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 6624,
+   "id": "c2-guizzo-elettra",
+   "file": "musica/frase-c2-guizzo-elettra.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 6624,
+   "id": "c2-bambini-2",
+   "file": "suoni/ev-c2-bambini-2.mp4",
+   "db": -4,
+   "pan": 0.3,
+   "priorita": 3
+  },
+  {
+   "car": 6701,
+   "id": "c2-viola-leggera",
+   "file": "musica/frase-c2-viola-leggera.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 6812,
+   "id": "c2-cadenza",
+   "file": "musica/frase-c2-cadenza.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 6812,
+   "id": "c2-bambini-3",
+   "file": "suoni/ev-c2-bambini-3.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 3
+  },
+  {
+   "car": 7336,
+   "id": "c2-corsa-marmo",
+   "file": "suoni/ev-c2-corsa-marmo.mp4",
+   "db": -4,
+   "pan": -0.5,
+   "priorita": 1,
+   "pan_a": 0.6,
+   "spazio_db": -2
+  },
+  {
+   "car": 7346,
+   "id": "c2-zampette-marmo",
+   "file": "suoni/ev-c2-zampette-marmo.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 7376,
+   "id": "c2-urla-gioia",
+   "file": "suoni/ev-c2-urla-gioia.mp4",
+   "db": -1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -8
+  },
+  {
+   "car": 7632,
+   "id": "c2-pesta-piedi",
+   "file": "suoni/ev-c2-pesta-piedi.mp4",
+   "db": 0,
+   "pan": 0.2,
+   "priorita": 1,
+   "spazio_db": -8
+  },
+  {
+   "car": 7734,
+   "id": "c2-passi-cucina",
+   "file": "suoni/ev-c2-passi-cucina.mp4",
+   "db": -3,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 7850,
+   "id": "c2-cani-notte",
+   "file": "suoni/ev-c2-cani-notte.mp4",
+   "db": -13,
+   "pan": 0.4,
+   "priorita": 2,
+   "traccia": "ambiente"
+  },
+  {
+   "car": 8062,
+   "id": "c2-lenzuola",
+   "file": "suoni/ev-c2-lenzuola.mp4",
+   "db": -5,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 8270,
+   "id": "c2-t5-calmo",
+   "file": "musica/frase-c2-t5-calmo.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 9365,
+   "id": "c2-t5-amaro",
+   "file": "musica/frase-c2-t5-amaro.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 9845,
+   "id": "c2-artemide-flash",
+   "file": "musica/frase-c2-artemide-flash.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10122,
+   "id": "c2-t1-grave",
+   "file": "musica/frase-c2-t1-grave.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 10761,
+   "id": "c2-buonanotte",
+   "file": "musica/frase-c2-buonanotte.mp4",
+   "db": -11.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10902,
+   "id": "c2-passi-terrazza",
+   "file": "suoni/ev-c2-passi-terrazza.mp4",
+   "db": -4,
+   "pan": -0.3,
+   "priorita": 2,
+   "pan_a": 0.3
+  },
+  {
+   "car": 11014,
+   "id": "c2-caraffa",
+   "file": "suoni/ev-c2-caraffa.mp4",
+   "db": -4,
+   "pan": 0.2,
+   "priorita": 1,
+   "spazio_db": -6
+  },
+  {
+   "car": 11770,
+   "id": "c2-guizzo-elettra",
+   "file": "musica/frase-c2-guizzo-elettra.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 3,
+   "musica": true
+  },
+  {
+   "car": 12179,
+   "id": "c2-vino-acqua",
+   "file": "suoni/ev-c2-vino-acqua.mp4",
+   "db": -6,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -6
+  },
+  {
+   "car": 13273,
+   "id": "c2-ombra-spegne",
+   "file": "musica/frase-c2-ombra-spegne.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 13442,
+   "id": "c2-sorriso",
+   "file": "musica/frase-c2-sorriso.mp4",
+   "db": -11.5,
+   "pan": 0,
+   "priorita": 2,
+   "musica": true
+  },
+  {
+   "car": 13634,
+   "id": "c2-passi-orrin",
+   "file": "suoni/ev-c2-passi-orrin.mp4",
+   "db": -4,
+   "pan": 0.5,
+   "priorita": 2,
+   "pan_a": 0
+  },
+  {
+   "car": 14585,
+   "id": "c2-coppa-posata",
+   "file": "suoni/ev-c2-coppa-posata.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 14700,
+   "id": "c2-orrin-esce",
+   "file": "suoni/ev-c2-orrin-esce.mp4",
+   "db": -6,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 14758,
+   "id": "c2-passi-messaggero",
+   "file": "suoni/ev-c2-passi-messaggero.mp4",
+   "db": -4,
+   "pan": 0.5,
+   "priorita": 1,
+   "pan_a": -0.1,
+   "spazio_db": -2
+  },
+  {
+   "car": 15100,
+   "id": "c2-acqua-coppa",
+   "file": "suoni/ev-c2-acqua-coppa.mp4",
+   "db": -4,
+   "pan": 0.1,
+   "priorita": 1,
+   "spazio_db": -2
+  },
+  {
+   "car": 15267,
+   "id": "c2-affonda",
+   "file": "musica/frase-c2-affonda.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 15346,
+   "id": "c2-coppa-passata",
+   "file": "suoni/ev-c2-coppa-passata.mp4",
+   "db": -3,
+   "pan": 0.1,
+   "priorita": 2
+  },
+  {
+   "car": 15526,
+   "id": "c2-vino-meta",
+   "file": "suoni/ev-c2-vino-meta.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 15674,
+   "id": "c2-sacro",
+   "file": "musica/frase-c2-sacro.mp4",
+   "db": -17,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 15827,
+   "id": "c2-brivido",
+   "file": "musica/frase-c2-brivido.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 16315,
+   "id": "c2-una-nota",
+   "file": "musica/frase-c2-una-nota.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 16455,
+   "id": "c2-falsa-gioia",
+   "file": "musica/frase-c2-falsa-gioia.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

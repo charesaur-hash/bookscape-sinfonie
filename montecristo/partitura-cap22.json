@@ -1,0 +1,374 @@
+{
+ "libro": "montecristo",
+ "capitolo": 22,
+ "titolo": "I contrabbandieri",
+ "caratteri": 17363,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2904,
+   "titolo": "I · A bordo dei contrabbandieri"
+  },
+  {
+   "c0": 2904,
+   "c1": 5949,
+   "titolo": "II · Lo specchio del barbiere"
+  },
+  {
+   "c0": 5949,
+   "c1": 7535,
+   "titolo": "III · Livorno"
+  },
+  {
+   "c0": 7535,
+   "c1": 9334,
+   "titolo": "IV · L'isola all'alba"
+  },
+  {
+   "c0": 9334,
+   "c1": 10925,
+   "titolo": "V · Lo sbarco in Corsica"
+  },
+  {
+   "c0": 10925,
+   "c1": 11153,
+   "titolo": "VI · La dogana"
+  },
+  {
+   "c0": 11153,
+   "c1": 11970,
+   "titolo": "VII · «Dolore, tu non sei un male»"
+  },
+  {
+   "c0": 11970,
+   "c1": 13053,
+   "titolo": "VIII · Jacopo"
+  },
+  {
+   "c0": 13053,
+   "c1": 14814,
+   "titolo": "IX · Il cielo come un libro"
+  },
+  {
+   "c0": 14814,
+   "c1": 17363,
+   "titolo": "X · L'osteria di via dell'Olio"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m21-tartana",
+   "file": "suoni/letto-m21-tartana.mp4",
+   "volume": [
+    [
+     0,
+     -24
+    ],
+    [
+     2904,
+     -24
+    ],
+    [
+     2944,
+     -99
+    ],
+    [
+     7535,
+     -99
+    ],
+    [
+     7575,
+     -24
+    ],
+    [
+     9454,
+     -24
+    ],
+    [
+     9534,
+     -99
+    ],
+    [
+     10845,
+     -99
+    ],
+    [
+     10925,
+     -26
+    ],
+    [
+     10985,
+     -99
+    ],
+    [
+     13053,
+     -99
+    ],
+    [
+     13093,
+     -25
+    ],
+    [
+     14814,
+     -25
+    ],
+    [
+     14874,
+     -99
+    ],
+    [
+     17362,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m22-porto",
+   "file": "suoni/letto-m22-porto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5909,
+     -99
+    ],
+    [
+     5949,
+     -23
+    ],
+    [
+     7535,
+     -23
+    ],
+    [
+     7575,
+     -99
+    ],
+    [
+     17362,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m22-costa",
+   "file": "suoni/letto-m22-costa.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9454,
+     -99
+    ],
+    [
+     9534,
+     -24
+    ],
+    [
+     10845,
+     -24
+    ],
+    [
+     10925,
+     -99
+    ],
+    [
+     17362,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m22-osteria",
+   "file": "suoni/letto-m22-osteria.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15114,
+     -99
+    ],
+    [
+     15194,
+     -22
+    ],
+    [
+     17302,
+     -23
+    ],
+    [
+     17337,
+     -99
+    ],
+    [
+     17362,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m22-bordo",
+   "file": "musica/anello-m22-bordo.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 2904,
+   "anello": "m22-specchio",
+   "file": "musica/anello-m22-specchio.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 5949,
+   "anello": "m22-livorno",
+   "file": "musica/anello-m22-livorno.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 7535,
+   "anello": "m22-isola",
+   "file": "musica/anello-m22-isola.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 9334,
+   "anello": "m22-sbarco",
+   "file": "musica/anello-m22-sbarco.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 10925,
+   "anello": "m22-scaramuccia",
+   "file": "musica/anello-m22-scaramuccia.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 11153,
+   "anello": "m22-pietra",
+   "file": "musica/anello-m22-pietra.mp4",
+   "battuta_s": 3.4615,
+   "db": -8.5
+  },
+  {
+   "car": 11970,
+   "anello": "m22-cura",
+   "file": "musica/anello-m22-cura.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 13053,
+   "anello": "m22-stelle",
+   "file": "musica/anello-m22-stelle.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 14814,
+   "anello": "m22-osteria",
+   "file": "musica/anello-m22-osteria.mp4",
+   "battuta_s": 3.3333,
+   "db": -8.5
+  },
+  {
+   "car": 16448,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 3355,
+   "id": "m22-forbici",
+   "file": "suoni/ev-m22-forbici.mp4",
+   "db": 1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 8023,
+   "id": "m22-t-isola",
+   "file": "musica/frase-m22-t-isola.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10054,
+   "id": "m22-scialuppe",
+   "file": "suoni/ev-m22-scialuppe.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 10965,
+   "id": "m22-spari",
+   "file": "suoni/ev-m22-spari.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -5
+  },
+  {
+   "car": 12575,
+   "id": "m22-t-jacopo",
+   "file": "musica/frase-m22-t-jacopo.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 13314,
+   "id": "m22-t-faria",
+   "file": "musica/frase-m22-t-faria.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 16528,
+   "id": "m22-chiusura",
+   "file": "musica/frase-m22-chiusura.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

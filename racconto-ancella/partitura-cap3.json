@@ -1,0 +1,259 @@
+{
+ "libro": "racconto-ancella",
+ "capitolo": 3,
+ "titolo": "La spesa · 3",
+ "caratteri": 11088,
+ "versione": 3,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 938,
+   "titolo": "I · Il giardino"
+  },
+  {
+   "c0": 938,
+   "c1": 1307,
+   "titolo": "II · Il mio giardino"
+  },
+  {
+   "c0": 1307,
+   "c1": 2481,
+   "titolo": "III · La Moglie"
+  },
+  {
+   "c0": 2481,
+   "c1": 5195,
+   "titolo": "IV · La soglia"
+  },
+  {
+   "c0": 5195,
+   "c1": 9941,
+   "titolo": "V · Il salotto"
+  },
+  {
+   "c0": 9941,
+   "c1": 11088,
+   "titolo": "VI · Serena Joy"
+  }
+ ],
+ "letti": [
+  {
+   "id": "a3-giardino",
+   "file": "suoni/letto-a3-giardino.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -19
+    ],
+    [
+     2493,
+     -19
+    ],
+    [
+     2541,
+     -99
+    ],
+    [
+     11087,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a5-quartiere",
+   "file": "suoni/letto-a5-quartiere.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2481,
+     -99
+    ],
+    [
+     2529,
+     -21
+    ],
+    [
+     4887,
+     -21
+    ],
+    [
+     4935,
+     -99
+    ],
+    [
+     11087,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "a3-salotto",
+   "file": "suoni/letto-a3-salotto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4895,
+     -99
+    ],
+    [
+     4943,
+     -19
+    ],
+    [
+     11019,
+     -19
+    ],
+    [
+     11067,
+     -99
+    ],
+    [
+     11087,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "a3-giardino",
+   "file": "musica/anello-a3-giardino.mp4",
+   "battuta_s": 2.8125,
+   "db": -9
+  },
+  {
+   "car": 938,
+   "anello": "a3-mio-giardino",
+   "file": "musica/anello-a3-mio-giardino.mp4",
+   "battuta_s": 2.5714,
+   "db": -9
+  },
+  {
+   "car": 1307,
+   "anello": "a3-moglie",
+   "file": "musica/anello-a3-moglie.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 2481,
+   "anello": "a3-soglia",
+   "file": "musica/anello-a3-soglia.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 5195,
+   "anello": "a3-salotto",
+   "file": "musica/anello-a3-salotto.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 9941,
+   "anello": "a3-tv",
+   "file": "musica/anello-a3-tv.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 10522,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 3120,
+   "id": "a3-campanello",
+   "file": "suoni/ev-a3-campanello.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 4000,
+   "id": "a3-se-ne-va",
+   "file": "suoni/ev-a3-se-ne-va.mp4",
+   "db": -1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 4217,
+   "id": "a3-auto",
+   "file": "suoni/ev-a3-auto.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 4895,
+   "id": "a3-porta",
+   "file": "suoni/ev-a3-porta.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5645,
+   "id": "a3-accendino",
+   "file": "suoni/ev-a3-accendino.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 10486,
+   "id": "a3-t-serena",
+   "file": "musica/frase-a3-t-serena.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 10602,
+   "id": "a3-peggio",
+   "file": "musica/frase-a3-peggio.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

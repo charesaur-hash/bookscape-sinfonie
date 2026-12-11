@@ -1,0 +1,326 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 4,
+ "titolo": "Capitolo IV",
+ "caratteri": 31429,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1377,
+   "titolo": "biblioteca"
+  },
+  {
+   "c0": 1377,
+   "c1": 4868,
+   "titolo": "vittoria"
+  },
+  {
+   "c0": 4868,
+   "c1": 7426,
+   "titolo": "attrice"
+  },
+  {
+   "c0": 7426,
+   "c1": 10538,
+   "titolo": "east-end"
+  },
+  {
+   "c0": 10538,
+   "c1": 11728,
+   "titolo": "sala-rossa"
+  },
+  {
+   "c0": 11728,
+   "c1": 12600,
+   "titolo": "orchestra"
+  },
+  {
+   "c0": 12600,
+   "c1": 15028,
+   "titolo": "giulietta"
+  },
+  {
+   "c0": 15028,
+   "c1": 18167,
+   "titolo": "sacra"
+  },
+  {
+   "c0": 18167,
+   "c1": 21814,
+   "titolo": "principe"
+  },
+  {
+   "c0": 21814,
+   "c1": 25213,
+   "titolo": "progetti"
+  },
+  {
+   "c0": 25213,
+   "c1": 31429,
+   "titolo": "vivisezione"
+  }
+ ],
+ "letti": [
+  {
+   "id": "d-biblioteca",
+   "file": "suoni/letto-d-biblioteca.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -14
+    ],
+    [
+     7438,
+     -14
+    ],
+    [
+     7486,
+     -99
+    ],
+    [
+     15028,
+     -99
+    ],
+    [
+     15076,
+     -14
+    ],
+    [
+     31360,
+     -14
+    ],
+    [
+     31408,
+     -99
+    ],
+    [
+     31428,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-east-end",
+   "file": "suoni/letto-d-east-end.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7426,
+     -99
+    ],
+    [
+     7474,
+     -16
+    ],
+    [
+     10550,
+     -16
+    ],
+    [
+     10598,
+     -99
+    ],
+    [
+     31428,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-teatro",
+   "file": "suoni/letto-d-teatro.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10538,
+     -99
+    ],
+    [
+     10586,
+     -16
+    ],
+    [
+     15040,
+     -16
+    ],
+    [
+     15088,
+     -99
+    ],
+    [
+     31428,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d4-biblioteca",
+   "file": "musica/anello-d4-biblioteca.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 1377,
+   "anello": "d4-vittoria",
+   "file": "musica/anello-d4-vittoria.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 4868,
+   "anello": "d4-attrice",
+   "file": "musica/anello-d4-attrice.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 7426,
+   "anello": "d4-east-end",
+   "file": "musica/anello-d4-east-end.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 10538,
+   "anello": "d4-sala-rossa",
+   "file": "musica/anello-d4-sala-rossa.mp4",
+   "battuta_s": 2.8125,
+   "db": -9
+  },
+  {
+   "car": 11728,
+   "anello": "d4-orchestra",
+   "file": "musica/anello-d4-orchestra.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 12600,
+   "anello": "d4-giulietta",
+   "file": "musica/anello-d4-giulietta.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 15028,
+   "anello": "d4-sacra",
+   "file": "musica/anello-d4-sacra.mp4",
+   "battuta_s": 3.75,
+   "db": -9
+  },
+  {
+   "car": 18167,
+   "anello": "d4-principe",
+   "file": "musica/anello-d4-principe.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 21814,
+   "anello": "d4-progetti",
+   "file": "musica/anello-d4-progetti.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 25213,
+   "anello": "d4-vivisezione",
+   "file": "musica/anello-d4-vivisezione.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 30879,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1316,
+   "id": "d-porta",
+   "file": "suoni/ev-d-porta.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 5110,
+   "id": "d-cerino",
+   "file": "suoni/ev-d-cerino.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 13118,
+   "id": "d4-t-sibilla",
+   "file": "musica/frase-d4-t-sibilla.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 30835,
+   "id": "d4-bussa",
+   "file": "suoni/ev-d4-bussa.mp4",
+   "db": -3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 30959,
+   "id": "d4-chiusura",
+   "file": "musica/frase-d4-chiusura.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 31323,
+   "id": "d4-telegramma",
+   "file": "suoni/ev-d4-telegramma.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2
+  }
+ ]
+}

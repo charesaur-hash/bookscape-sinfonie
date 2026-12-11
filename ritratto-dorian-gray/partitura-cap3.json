@@ -1,0 +1,316 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 3,
+ "titolo": "Capitolo III",
+ "caratteri": 25926,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1888,
+   "titolo": "albany"
+  },
+  {
+   "c0": 1888,
+   "c1": 3577,
+   "titolo": "zio"
+  },
+  {
+   "c0": 3577,
+   "c1": 6706,
+   "titolo": "margherita"
+  },
+  {
+   "c0": 6706,
+   "c1": 8603,
+   "titolo": "americane"
+  },
+  {
+   "c0": 8603,
+   "c1": 9535,
+   "titolo": "amore-morte"
+  },
+  {
+   "c0": 9535,
+   "c1": 12290,
+   "titolo": "violino"
+  },
+  {
+   "c0": 12290,
+   "c1": 15261,
+   "titolo": "pranzo"
+  },
+  {
+   "c0": 15261,
+   "c1": 21205,
+   "titolo": "conversazione"
+  },
+  {
+   "c0": 21205,
+   "c1": 22549,
+   "titolo": "follia"
+  },
+  {
+   "c0": 22549,
+   "c1": 23540,
+   "titolo": "duchessa"
+  },
+  {
+   "c0": 23540,
+   "c1": 25926,
+   "titolo": "erskine"
+  }
+ ],
+ "letti": [
+  {
+   "id": "d-mayfair",
+   "file": "suoni/letto-d-mayfair.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -16
+    ],
+    [
+     1900,
+     -16
+    ],
+    [
+     1948,
+     -99
+    ],
+    [
+     8679,
+     -99
+    ],
+    [
+     8727,
+     -16
+    ],
+    [
+     12456,
+     -16
+    ],
+    [
+     12504,
+     -99
+    ],
+    [
+     25925,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-stanza-zio",
+   "file": "suoni/letto-d-stanza-zio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1888,
+     -99
+    ],
+    [
+     1936,
+     -18
+    ],
+    [
+     8691,
+     -18
+    ],
+    [
+     8739,
+     -99
+    ],
+    [
+     25925,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-pranzo",
+   "file": "suoni/letto-d-pranzo.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12444,
+     -99
+    ],
+    [
+     12492,
+     -10
+    ],
+    [
+     25857,
+     -10
+    ],
+    [
+     25905,
+     -99
+    ],
+    [
+     25925,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d3-albany",
+   "file": "musica/anello-d3-albany.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 1888,
+   "anello": "d3-zio",
+   "file": "musica/anello-d3-zio.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 3577,
+   "anello": "d3-margherita",
+   "file": "musica/anello-d3-margherita.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 6706,
+   "anello": "d3-americane",
+   "file": "musica/anello-d3-americane.mp4",
+   "battuta_s": 3.2432,
+   "db": -9
+  },
+  {
+   "car": 8603,
+   "anello": "d3-amore-morte",
+   "file": "musica/anello-d3-amore-morte.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 9535,
+   "anello": "d3-violino",
+   "file": "musica/anello-d3-violino.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 12290,
+   "anello": "d3-pranzo",
+   "file": "musica/anello-d3-pranzo.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 15261,
+   "anello": "d3-conversazione",
+   "file": "musica/anello-d3-conversazione.mp4",
+   "battuta_s": 3.5294,
+   "db": -9
+  },
+  {
+   "car": 21205,
+   "anello": "d3-follia",
+   "file": "musica/anello-d3-follia.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 22549,
+   "anello": "d3-duchessa",
+   "file": "musica/anello-d3-duchessa.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 23540,
+   "anello": "d3-erskine",
+   "file": "musica/anello-d3-erskine.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 25339,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2000,
+   "id": "d3-giornale",
+   "file": "suoni/ev-d3-giornale.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 8778,
+   "id": "d3-t-madre",
+   "file": "musica/frase-d3-t-madre.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 21167,
+   "id": "d3-risata",
+   "file": "suoni/ev-d3-risata.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 22663,
+   "id": "d-carrozza",
+   "file": "suoni/ev-d-carrozza.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 25419,
+   "id": "d3-chiusura",
+   "file": "musica/frase-d3-chiusura.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

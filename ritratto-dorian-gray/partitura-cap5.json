@@ -1,0 +1,374 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 5,
+ "titolo": "Capitolo V",
+ "caratteri": 25000,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1942,
+   "titolo": "felice"
+  },
+  {
+   "c0": 1942,
+   "c1": 4375,
+   "titolo": "saggezza"
+  },
+  {
+   "c0": 4375,
+   "c1": 6907,
+   "titolo": "james"
+  },
+  {
+   "c0": 6907,
+   "c1": 9522,
+   "titolo": "veglia"
+  },
+  {
+   "c0": 9522,
+   "c1": 11139,
+   "titolo": "euston"
+  },
+  {
+   "c0": 11139,
+   "c1": 13385,
+   "titolo": "australia"
+  },
+  {
+   "c0": 13385,
+   "c1": 14692,
+   "titolo": "sospetto"
+  },
+  {
+   "c0": 14692,
+   "c1": 16901,
+   "titolo": "principe"
+  },
+  {
+   "c0": 16901,
+   "c1": 18206,
+   "titolo": "parco"
+  },
+  {
+   "c0": 18206,
+   "c1": 19143,
+   "titolo": "minaccia"
+  },
+  {
+   "c0": 19143,
+   "c1": 20441,
+   "titolo": "achille"
+  },
+  {
+   "c0": 20441,
+   "c1": 21546,
+   "titolo": "addio"
+  },
+  {
+   "c0": 21546,
+   "c1": 25000,
+   "titolo": "verita"
+  }
+ ],
+ "letti": [
+  {
+   "id": "d-vane",
+   "file": "suoni/letto-d-vane.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     48,
+     -19
+    ],
+    [
+     10518,
+     -19
+    ],
+    [
+     10566,
+     -99
+    ],
+    [
+     20793,
+     -99
+    ],
+    [
+     20841,
+     -19
+    ],
+    [
+     24931,
+     -19
+    ],
+    [
+     24979,
+     -99
+    ],
+    [
+     24999,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-euston",
+   "file": "suoni/letto-d-euston.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10506,
+     -99
+    ],
+    [
+     10554,
+     -20
+    ],
+    [
+     17402,
+     -20
+    ],
+    [
+     17450,
+     -99
+    ],
+    [
+     20441,
+     -99
+    ],
+    [
+     20489,
+     -20
+    ],
+    [
+     20805,
+     -20
+    ],
+    [
+     20853,
+     -99
+    ],
+    [
+     24999,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "d-parco",
+   "file": "suoni/letto-d-parco.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17390,
+     -99
+    ],
+    [
+     17438,
+     -19
+    ],
+    [
+     20453,
+     -19
+    ],
+    [
+     20501,
+     -99
+    ],
+    [
+     24999,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d5-felice",
+   "file": "musica/anello-d5-felice.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 1942,
+   "anello": "d5-saggezza",
+   "file": "musica/anello-d5-saggezza.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 4375,
+   "anello": "d5-james",
+   "file": "musica/anello-d5-james.mp4",
+   "battuta_s": 3.75,
+   "db": -9
+  },
+  {
+   "car": 6907,
+   "anello": "d5-veglia",
+   "file": "musica/anello-d5-veglia.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 9522,
+   "anello": "d5-euston",
+   "file": "musica/anello-d5-euston.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 11139,
+   "anello": "d5-australia",
+   "file": "musica/anello-d5-australia.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 13385,
+   "anello": "d5-sospetto",
+   "file": "musica/anello-d5-sospetto.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 14692,
+   "anello": "d5-principe",
+   "file": "musica/anello-d5-principe.mp4",
+   "battuta_s": 3.871,
+   "db": -9
+  },
+  {
+   "car": 16901,
+   "anello": "d5-parco",
+   "file": "musica/anello-d5-parco.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 18206,
+   "anello": "d5-minaccia",
+   "file": "musica/anello-d5-minaccia.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 19143,
+   "anello": "d5-achille",
+   "file": "musica/anello-d5-achille.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 20441,
+   "anello": "d5-addio",
+   "file": "musica/anello-d5-addio.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 21546,
+   "anello": "d5-verita",
+   "file": "musica/anello-d5-verita.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 24392,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 6786,
+   "id": "d5-scale",
+   "file": "suoni/ev-d5-scale.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 9647,
+   "id": "d-porta",
+   "file": "suoni/ev-d-porta.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 18487,
+   "id": "d-carrozza",
+   "file": "suoni/ev-d-carrozza.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 18785,
+   "id": "d5-t-james",
+   "file": "musica/frase-d5-t-james.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 21884,
+   "id": "d5-sei",
+   "file": "suoni/ev-d5-sei.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 24472,
+   "id": "d5-chiusura",
+   "file": "musica/frase-d5-chiusura.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 24565,
+   "id": "d-carrozza",
+   "file": "suoni/ev-d-carrozza.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "libro": "montecristo",
+ "capitolo": 3,
+ "titolo": "I Catalani",
+ "caratteri": 22551,
+ "versione": 10,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2740,
+   "titolo": "I · Il villaggio dei Catalani"
+  },
+  {
+   "c0": 2740,
+   "c1": 8737,
+   "titolo": "II · Fernando e Mercedès"
+  },
+  {
+   "c0": 8737,
+   "c1": 12043,
+   "titolo": "III · Edmondo"
+  },
+  {
+   "c0": 12043,
+   "c1": 17133,
+   "titolo": "IV · Il pergolato della Réserve"
+  },
+  {
+   "c0": 17133,
+   "c1": 19909,
+   "titolo": "V · Sul promontorio"
+  },
+  {
+   "c0": 19909,
+   "c1": 22551,
+   "titolo": "VI · L'incontro"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m3-villaggio",
+   "file": "suoni/letto-m3-villaggio.mp4",
+   "volume": [
+    [
+     0,
+     -20
+    ],
+    [
+     2540,
+     -22
+    ],
+    [
+     2740,
+     -99
+    ],
+    [
+     11872,
+     -99
+    ],
+    [
+     11902,
+     -22
+    ],
+    [
+     12003,
+     -24
+    ],
+    [
+     12043,
+     -99
+    ],
+    [
+     22550,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m3-capanna",
+   "file": "suoni/letto-m3-capanna.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2540,
+     -99
+    ],
+    [
+     2740,
+     -24
+    ],
+    [
+     11872,
+     -24
+    ],
+    [
+     11902,
+     -99
+    ],
+    [
+     22550,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "m3-pergolato",
+   "file": "suoni/letto-m3-pergolato.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12003,
+     -99
+    ],
+    [
+     12043,
+     -21
+    ],
+    [
+     22460,
+     -23
+    ],
+    [
+     22500,
+     -99
+    ],
+    [
+     22550,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m3c-catalani",
+   "file": "musica/anello-m3c-catalani.mp4",
+   "battuta_s": 2.5,
+   "db": -8.5
+  },
+  {
+   "car": 2740,
+   "anello": "m3c-fernando",
+   "file": "musica/anello-m3c-fernando.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 6578,
+   "anello": "m3c-gelosia",
+   "file": "musica/anello-m3c-gelosia.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 7921,
+   "anello": "m3c-fedele",
+   "file": "musica/anello-m3c-fedele.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 8737,
+   "anello": "m3c-arrivo",
+   "file": "musica/anello-m3c-arrivo.mp4",
+   "battuta_s": 3.6364,
+   "db": -8
+  },
+  {
+   "car": 10155,
+   "anello": "m3c-nemico",
+   "file": "musica/anello-m3c-nemico.mp4",
+   "battuta_s": 4.1379,
+   "db": -8.5
+  },
+  {
+   "car": 12043,
+   "anello": "m3c-pergolato",
+   "file": "musica/anello-m3c-pergolato.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 15702,
+   "anello": "m3c-vino",
+   "file": "musica/anello-m3c-vino.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 17133,
+   "anello": "m3c-promontorio",
+   "file": "musica/anello-m3c-promontorio.mp4",
+   "battuta_s": 4.0,
+   "db": -8.5
+  },
+  {
+   "car": 18730,
+   "anello": "m3c-idea",
+   "file": "musica/anello-m3c-idea.mp4",
+   "battuta_s": 2.5,
+   "db": -8.5
+  },
+  {
+   "car": 19909,
+   "anello": "m3c-incontro",
+   "file": "musica/anello-m3c-incontro.mp4",
+   "battuta_s": 3.6364,
+   "db": -8.5
+  },
+  {
+   "car": 22142,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 7141,
+   "id": "m3-rabbia",
+   "file": "musica/frase-m3-rabbia.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8145,
+   "id": "m3-si-alza",
+   "file": "suoni/ev-m3-si-alza.mp4",
+   "db": -3,
+   "pan": 0.2,
+   "priorita": 2
+  },
+  {
+   "car": 8358,
+   "id": "m3c-t-mercedes",
+   "file": "musica/frase-m3c-t-mercedes.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8683,
+   "id": "m3-morro",
+   "file": "musica/frase-m3-morro.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8747,
+   "id": "m3c-t-dantes",
+   "file": "musica/frase-m3c-t-dantes.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 8933,
+   "id": "m3-porta",
+   "file": "suoni/ev-m3-porta.mp4",
+   "db": -5,
+   "pan": -0.3,
+   "priorita": 1
+  },
+  {
+   "car": 9111,
+   "id": "m3-cassa",
+   "file": "suoni/ev-m3-cassa.mp4",
+   "db": -5,
+   "pan": 0.3,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 9156,
+   "id": "m3-abbraccio",
+   "file": "suoni/ev-m3-abbraccio.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1
+  },
+  {
+   "car": 11872,
+   "id": "m3-corre-via",
+   "file": "suoni/ev-m3-corre-via.mp4",
+   "db": -5,
+   "pan": -0.3,
+   "priorita": 1,
+   "pan_a": -0.8
+  },
+  {
+   "car": 12043,
+   "id": "m3c-t-caderousse",
+   "file": "musica/frase-m3c-t-caderousse.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 12586,
+   "id": "m3-pugni-tavola",
+   "file": "suoni/ev-m3-pugni-tavola.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 3
+  },
+  {
+   "car": 13079,
+   "id": "m3-panca",
+   "file": "suoni/ev-m3-panca.mp4",
+   "db": -10,
+   "pan": 0.6,
+   "priorita": 1,
+   "pan_a": 0.2
+  },
+  {
+   "car": 13547,
+   "id": "m3-pugni-tavola",
+   "file": "suoni/ev-m3-pugni-tavola.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 16017,
+   "id": "m3-vino",
+   "file": "suoni/ev-m3-vino.mp4",
+   "db": 0,
+   "pan": 0.2,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 16237,
+   "id": "m3-bicchieri",
+   "file": "suoni/ev-m3-bicchieri.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 18013,
+   "id": "m3-sporge",
+   "file": "suoni/ev-m3-sporge.mp4",
+   "db": -6,
+   "pan": 0,
+   "priorita": 2
+  },
+  {
+   "car": 18311,
+   "id": "m3-fernando-scatta",
+   "file": "suoni/ev-m3-fernando-scatta.mp4",
+   "db": -5,
+   "pan": -0.1,
+   "priorita": 1
+  },
+  {
+   "car": 18730,
+   "id": "m3c-t-danglars",
+   "file": "musica/frase-m3c-t-danglars.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 22152,
+   "id": "m3-cielo",
+   "file": "musica/frase-m3-cielo.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}

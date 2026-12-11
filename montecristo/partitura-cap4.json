@@ -1,0 +1,269 @@
+{
+ "libro": "montecristo",
+ "capitolo": 4,
+ "titolo": "Il complotto",
+ "caratteri": 12983,
+ "versione": 2,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1559,
+   "titolo": "I · Il veleno"
+  },
+  {
+   "c0": 1559,
+   "c1": 6551,
+   "titolo": "II · L'assenza come la morte"
+  },
+  {
+   "c0": 6551,
+   "c1": 11040,
+   "titolo": "III · Carta, penna e calamaio"
+  },
+  {
+   "c0": 11040,
+   "c1": 12032,
+   "titolo": "IV · Il brindisi"
+  },
+  {
+   "c0": 12032,
+   "c1": 12983,
+   "titolo": "V · Il foglio"
+  }
+ ],
+ "letti": [
+  {
+   "id": "m3-pergolato",
+   "file": "suoni/letto-m3-pergolato.mp4",
+   "volume": [
+    [
+     0,
+     -21
+    ],
+    [
+     6551,
+     -23
+    ],
+    [
+     12032,
+     -24
+    ],
+    [
+     12892,
+     -26
+    ],
+    [
+     12932,
+     -99
+    ],
+    [
+     12982,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "m4b-rancore",
+   "file": "musica/anello-m4b-rancore.mp4",
+   "battuta_s": 4.2857,
+   "db": -8.5
+  },
+  {
+   "car": 1559,
+   "anello": "m4b-ubriaco",
+   "file": "musica/anello-m4b-ubriaco.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 3332,
+   "anello": "m4b-trama",
+   "file": "musica/anello-m4b-trama.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 6551,
+   "anello": "m4b-penna",
+   "file": "musica/anello-m4b-penna.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 9904,
+   "anello": "m4b-falsa",
+   "file": "musica/anello-m4b-falsa.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 11040,
+   "anello": "m4b-barcolla",
+   "file": "musica/anello-m4b-barcolla.mp4",
+   "battuta_s": 3.2143,
+   "db": -8.5
+  },
+  {
+   "car": 12032,
+   "anello": "m4b-slancio",
+   "file": "musica/anello-m4b-slancio.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 12574,
+   "anello": null,
+   "file": null,
+   "db": 0
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2047,
+   "id": "m4-bicchiere-battuto",
+   "file": "suoni/ev-m4-bicchiere-battuto.mp4",
+   "db": -2,
+   "pan": 0.2,
+   "priorita": 1
+  },
+  {
+   "car": 3286,
+   "id": "m4-si-alza",
+   "file": "suoni/ev-m4-si-alza.mp4",
+   "db": -5,
+   "pan": -0.1,
+   "priorita": 1
+  },
+  {
+   "car": 5681,
+   "id": "m4-uccidere",
+   "file": "musica/frase-m4-uccidere.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 6671,
+   "id": "m4-cameriere",
+   "file": "suoni/ev-m4-cameriere.mp4",
+   "db": 0,
+   "pan": 0.3,
+   "priorita": 1
+  },
+  {
+   "car": 9006,
+   "id": "m4b-danglars",
+   "file": "musica/frase-m4b-danglars.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 9006,
+   "id": "m4-scrive",
+   "file": "suoni/ev-m4-scrive.mp4",
+   "db": -2,
+   "pan": 0.05,
+   "priorita": 1,
+   "spazio_db": -4
+  },
+  {
+   "car": 9964,
+   "id": "m4-piega",
+   "file": "suoni/ev-m4-piega.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 10655,
+   "id": "m4-getta",
+   "file": "suoni/ev-m4-getta.mp4",
+   "db": -7,
+   "pan": 0.3,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 11080,
+   "id": "m4-vino",
+   "file": "suoni/ev-m4-vino.mp4",
+   "db": -2,
+   "pan": 0.2,
+   "priorita": 1,
+   "spazio_db": -3
+  },
+  {
+   "car": 11160,
+   "id": "m4b-caderousse",
+   "file": "musica/frase-m4b-caderousse.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 11287,
+   "id": "m4-barcolla",
+   "file": "suoni/ev-m4-barcolla.mp4",
+   "db": -5,
+   "pan": 0.2,
+   "priorita": 1
+  },
+  {
+   "car": 12152,
+   "id": "m4-se-ne-vanno",
+   "file": "suoni/ev-m4-se-ne-vanno.mp4",
+   "db": -1,
+   "pan": 0.0,
+   "priorita": 1,
+   "pan_a": 0.7
+  },
+  {
+   "car": 12341,
+   "id": "m4-fernando-foglio",
+   "file": "suoni/ev-m4-fernando-foglio.mp4",
+   "db": -4,
+   "pan": -0.4,
+   "priorita": 1
+  },
+  {
+   "car": 12361,
+   "id": "m4b-fernando",
+   "file": "musica/frase-m4b-fernando.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  },
+  {
+   "car": 12584,
+   "id": "m4-avviato",
+   "file": "musica/frase-m4-avviato.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "musica": true
+  }
+ ]
+}
