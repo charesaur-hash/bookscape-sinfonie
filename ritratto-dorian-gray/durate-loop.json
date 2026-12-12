@@ -1,437 +1,521 @@
 {
- "nota": "AAC-LC 128 kbps, 48 kHz (.mp4). Anelli e letti avvolti: il giro va da 'inizio' a 'inizio'+'campioni' (campioni a 48 kHz).",
+ "nota": "AAC-LC 128 kbps, 48 kHz (.mp4). Anelli e letti avvolti ([ultimi 2048] + giro + [primi 2048]): il giro va da 'inizio' a 'inizio'+'campioni' (campioni a 48 kHz).",
  "file": {
-  "musica/anello-d3-albany.mp4": {
+  "rumori/amb-c1-giardino.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c1-studio.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "anelli/d1-M1-lo-studio.mp4": {
+   "campioni": 3291429,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 68.571438
+  },
+  "anelli/d1-M10-preso-di-te.mp4": {
+   "campioni": 3072000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 64.0
+  },
+  "anelli/d1-M11-i-passeri.mp4": {
+   "campioni": 2728421,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 56.842104
+  },
+  "anelli/d1-M12-e-nello-studio.mp4": {
+   "campioni": 3072000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 64.0
+  },
+  "anelli/d1-M2-l-opera-migliore.mp4": {
+   "campioni": 2925714,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 60.952375
+  },
+  "anelli/d1-M3-il-suo-nome.mp4": {
+   "campioni": 2304000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 48.0
+  },
+  "anelli/d1-M4-nel-giardino.mp4": {
+   "campioni": 2468571,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 51.428562
+  },
+  "anelli/d1-M5-ogni-ritratto.mp4": {
+   "campioni": 3413333,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 71.111104
+  },
+  "anelli/d1-M6-tutta-la-storia.mp4": {
+   "campioni": 2792727,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 58.181812
+  },
+  "anelli/d1-M7-gli-occhi.mp4": {
+   "campioni": 2764800,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 57.6
+  },
+  "anelli/d1-M8-lady-brandon.mp4": {
+   "campioni": 1993846,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 41.538458
+  },
+  "anelli/d1-M9-ogni-giorno.mp4": {
+   "campioni": 3177931,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 66.206896
+  },
+  "rumori/amb-c2-giardino.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c2-studio.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c2-studio-sera.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "anelli/d2-M1-al-pianoforte.mp4": {
+   "campioni": 2792727,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 58.181812
+  },
+  "anelli/d2-M10-la-rivelazione.mp4": {
+   "campioni": 3413333,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 71.111104
+  },
+  "anelli/d2-M11-rugoso-e-vizzo.mp4": {
+   "campioni": 2560000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 53.333333
+  },
+  "anelli/d2-M12-il-desiderio.mp4": {
+   "campioni": 3840000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 80.0
+  },
+  "anelli/d2-M13-la-gelosia.mp4": {
+   "campioni": 2425263,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 50.526313
+  },
+  "anelli/d2-M14-il-coltello.mp4": {
    "campioni": 1645714,
    "inizio": 2048,
    "sr": 48000,
    "secondi": 34.285708
   },
-  "musica/anello-d3-americane.mp4": {
-   "campioni": 1868108,
+  "anelli/d2-M15-il-te.mp4": {
+   "campioni": 2160000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 38.918917
+   "secondi": 45.0
   },
-  "musica/anello-d3-amore-morte.mp4": {
-   "campioni": 1772308,
+  "anelli/d2-M16-il-vero-dorian.mp4": {
+   "campioni": 3544615,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.923083
+   "secondi": 73.846146
   },
-  "musica/anello-d3-conversazione.mp4": {
-   "campioni": 1694118,
+  "anelli/d2-M2-meravigliosamente-bello.mp4": {
+   "campioni": 3177931,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 35.294125
+   "secondi": 66.206896
   },
-  "musica/anello-d3-duchessa.mp4": {
-   "campioni": 1645714,
+  "anelli/d2-M3-l-influenza.mp4": {
+   "campioni": 2792727,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 34.285708
+   "secondi": 58.181812
   },
-  "musica/anello-d3-erskine.mp4": {
+  "anelli/d2-M4-basta.mp4": {
    "campioni": 1920000,
    "inizio": 2048,
    "sr": 48000,
    "secondi": 40.0
   },
-  "musica/anello-d3-follia.mp4": {
-   "campioni": 1818947,
+  "anelli/d2-M5-i-lilla.mp4": {
+   "campioni": 2592000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 37.894729
+   "secondi": 54.0
   },
-  "musica/anello-d3-margherita.mp4": {
-   "campioni": 1920000,
+  "anelli/d2-M6-la-giovinezza.mp4": {
+   "campioni": 3072000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 40.0
+   "secondi": 64.0
   },
-  "musica/anello-d3-pranzo.mp4": {
-   "campioni": 1920000,
+  "anelli/d2-M7-l-ape.mp4": {
+   "campioni": 2764800,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 40.0
+   "secondi": 57.6
   },
-  "musica/anello-d3-violino.mp4": {
-   "campioni": 1920000,
+  "anelli/d2-M8-il-tordo.mp4": {
+   "campioni": 2356364,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 40.0
+   "secondi": 49.090917
   },
-  "musica/anello-d3-zio.mp4": {
-   "campioni": 1745455,
+  "anelli/d2-M9-il-pennello.mp4": {
+   "campioni": 3291429,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.363646
+   "secondi": 68.571438
   },
-  "musica/anello-d4-attrice.mp4": {
-   "campioni": 1745455,
+  "rumori/amb-c3-sala-da-pranzo.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.363646
+   "secondi": 72.0
   },
-  "musica/anello-d4-biblioteca.mp4": {
-   "campioni": 1645714,
+  "rumori/amb-c3-stanza-fermor.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 34.285708
+   "secondi": 72.0
   },
-  "musica/anello-d4-east-end.mp4": {
-   "campioni": 1588966,
+  "rumori/amb-c3-strada.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 33.103458
+   "secondi": 72.0
   },
-  "musica/anello-d4-giulietta.mp4": {
-   "campioni": 1645714,
+  "rumori/amb-c3-strada-pomeriggio.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 34.285708
+   "secondi": 72.0
   },
-  "musica/anello-d4-orchestra.mp4": {
+  "rumori/amb-c3-uscita.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "anelli/d3-M1-verso-via-albany.mp4": {
+   "campioni": 2094545,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 43.636354
+  },
+  "anelli/d3-M10-vengo-con-lei.mp4": {
+   "campioni": 2792727,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 58.181812
+  },
+  "anelli/d3-M2-lord-fermor.mp4": {
+   "campioni": 2560000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 53.333333
+  },
+  "anelli/d3-M3-margherita-devereux.mp4": {
+   "campioni": 3413333,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 71.111104
+  },
+  "anelli/d3-M4-le-americane.mp4": {
    "campioni": 1728000,
    "inizio": 2048,
    "sr": 48000,
    "secondi": 36.0
   },
-  "musica/anello-d4-principe.mp4": {
-   "campioni": 1728000,
+  "anelli/d3-M5-uno-squisito-violino.mp4": {
+   "campioni": 3177931,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 66.206896
   },
-  "musica/anello-d4-progetti.mp4": {
-   "campioni": 1645714,
+  "anelli/d3-M6-il-pranzo.mp4": {
+   "campioni": 2073600,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 34.285708
+   "secondi": 43.2
   },
-  "musica/anello-d4-sacra.mp4": {
-   "campioni": 1800000,
+  "anelli/d3-M7-l-improvvisazione.mp4": {
+   "campioni": 2094545,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 37.5
+   "secondi": 43.636354
   },
-  "musica/anello-d4-sala-rossa.mp4": {
-   "campioni": 1890000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 39.375
-  },
-  "musica/anello-d4-vittoria.mp4": {
-   "campioni": 1818947,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 37.894729
-  },
-  "musica/anello-d4-vivisezione.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "musica/anello-d5-achille.mp4": {
-   "campioni": 1588966,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 33.103458
-  },
-  "musica/anello-d5-addio.mp4": {
-   "campioni": 1706667,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 35.555563
-  },
-  "musica/anello-d5-australia.mp4": {
-   "campioni": 1818947,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 37.894729
-  },
-  "musica/anello-d5-euston.mp4": {
-   "campioni": 1645714,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 34.285708
-  },
-  "musica/anello-d5-felice.mp4": {
-   "campioni": 1832727,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.181812
-  },
-  "musica/anello-d5-james.mp4": {
-   "campioni": 1800000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 37.5
-  },
-  "musica/anello-d5-minaccia.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "musica/anello-d5-parco.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-d5-principe.mp4": {
-   "campioni": 1858065,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.709688
-  },
-  "musica/anello-d5-saggezza.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-d5-sospetto.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "musica/anello-d5-veglia.mp4": {
-   "campioni": 1772308,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.923083
-  },
-  "musica/anello-d5-verita.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "suoni/letto-d-biblioteca.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-east-end.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-euston.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-mayfair.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-parco.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-pranzo.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-stanza-zio.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-teatro.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "suoni/letto-d-vane.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "musica/anello-A-studio-a2.mp4": {
-   "campioni": 1772308,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.923083
-  },
-  "musica/anello-A-studio-b.mp4": {
-   "campioni": 1772308,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.923083
-  },
-  "musica/anello-A-studio-c.mp4": {
-   "campioni": 1772308,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.923083
-  },
-  "musica/anello-A-studio.mp4": {
-   "campioni": 1772308,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.923083
-  },
-  "musica/anello-B-enrico-a2.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "musica/anello-B-enrico-b.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "musica/anello-B-enrico.mp4": {
-   "campioni": 1728000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 36.0
-  },
-  "musica/anello-C-basilio-b.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "musica/anello-C-basilio.mp4": {
-   "campioni": 1843200,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 38.4
-  },
-  "musica/anello-D-dorian-a2.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-D-dorian-b.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-D-dorian-c.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-D-dorian-p.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-D-dorian.mp4": {
-   "campioni": 1920000,
-   "inizio": 2048,
-   "sr": 48000,
-   "secondi": 40.0
-  },
-  "musica/anello-E-ombra.mp4": {
+  "anelli/d3-M8-la-realta.mp4": {
    "campioni": 1502609,
    "inizio": 2048,
    "sr": 48000,
    "secondi": 31.304354
   },
-  "musica/anello-F-influenza-a2.mp4": {
-   "campioni": 1706667,
+  "anelli/d3-M9-il-signor-erskine.mp4": {
+   "campioni": 2304000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 35.555563
+   "secondi": 48.0
   },
-  "musica/anello-F-influenza-b.mp4": {
-   "campioni": 1706667,
+  "rumori/amb-c4-anticamera.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 35.555563
+   "secondi": 72.0
   },
-  "musica/anello-F-influenza-c.mp4": {
-   "campioni": 1706667,
+  "rumori/amb-c4-biblioteca.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 35.555563
+   "secondi": 72.0
   },
-  "musica/anello-F-influenza.mp4": {
-   "campioni": 1706667,
+  "rumori/amb-c4-via-al-tramonto.mp4": {
+   "campioni": 3456000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 35.555563
+   "secondi": 72.0
   },
-  "musica/anello-G-patto-b.mp4": {
-   "campioni": 1570909,
+  "anelli/d4-M1-la-biblioteca.mp4": {
+   "campioni": 3072000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 32.727271
+   "secondi": 64.0
   },
-  "musica/anello-G-patto.mp4": {
-   "campioni": 1570909,
+  "anelli/d4-M10-tutte-le-eroine.mp4": {
+   "campioni": 2560000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 32.727271
+   "secondi": 53.333333
   },
-  "musica/anello-d1-coda.mp4": {
+  "anelli/d4-M11-l-esperimento.mp4": {
+   "campioni": 3413333,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 71.111104
+  },
+  "anelli/d4-M12-il-tramonto.mp4": {
+   "campioni": 2468571,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 51.428562
+  },
+  "anelli/d4-M13-il-telegramma.mp4": {
+   "campioni": 2304000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 48.0
+  },
+  "anelli/d4-M2-lady-enrico.mp4": {
    "campioni": 2003478,
    "inizio": 2048,
    "sr": 48000,
    "secondi": 41.739125
   },
-  "musica/anello-d2-coda.mp4": {
-   "campioni": 2003478,
+  "anelli/d4-M3-capelli-color-paglia.mp4": {
+   "campioni": 2194286,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 41.739125
+   "secondi": 45.714292
   },
-  "suoni/letto-d1-giardino.mp4": {
-   "campioni": 1728000,
+  "anelli/d4-M4-d-una-attrice.mp4": {
+   "campioni": 3072000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 64.0
   },
-  "suoni/letto-d1-studio.mp4": {
-   "campioni": 1728000,
+  "anelli/d4-M5-londra-di-sera.mp4": {
+   "campioni": 3413333,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 71.111104
   },
-  "suoni/letto-d2-giardino.mp4": {
-   "campioni": 1728000,
+  "anelli/d4-M6-il-teatrino.mp4": {
+   "campioni": 1851429,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 38.571438
   },
-  "suoni/letto-d2-studio-b.mp4": {
-   "campioni": 1728000,
+  "anelli/d4-M7-giulietta.mp4": {
+   "campioni": 3840000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 80.0
   },
-  "suoni/letto-d2-studio.mp4": {
-   "campioni": 1728000,
+  "anelli/d4-M8-ne-ho-amate-troppe.mp4": {
+   "campioni": 1920000,
    "inizio": 2048,
    "sr": 48000,
-   "secondi": 36.0
+   "secondi": 40.0
+  },
+  "anelli/d4-M9-cosi-timida.mp4": {
+   "campioni": 2728421,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 56.842104
+  },
+  "rumori/amb-c5-casa.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c5-casa-rombo.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c5-parco.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c5-salotto.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c5-strada.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "rumori/amb-c5-via-euston.mp4": {
+   "campioni": 3456000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 72.0
+  },
+  "anelli/d5-M1-come-sono-felice.mp4": {
+   "campioni": 2468571,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 51.428562
+  },
+  "anelli/d5-M10-al-parco.mp4": {
+   "campioni": 2356364,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 49.090917
+  },
+  "anelli/d5-M11-eccolo.mp4": {
+   "campioni": 2094545,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 43.636354
+  },
+  "anelli/d5-M12-il-giuramento.mp4": {
+   "campioni": 3072000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 64.0
+  },
+  "anelli/d5-M13-l-addio.mp4": {
+   "campioni": 3072000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 64.0
+  },
+  "anelli/d5-M14-la-domanda.mp4": {
+   "campioni": 2658462,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 55.384625
+  },
+  "anelli/d5-M15-ora-devo-andare.mp4": {
+   "campioni": 2468571,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 51.428562
+  },
+  "anelli/d5-M16-la-partenza.mp4": {
+   "campioni": 2792727,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 58.181812
+  },
+  "anelli/d5-M2-la-signora-vane.mp4": {
+   "campioni": 2160000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 45.0
+  },
+  "anelli/d5-M3-il-principe-grazioso.mp4": {
+   "campioni": 2925714,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 60.952375
+  },
+  "anelli/d5-M4-james-vane.mp4": {
+   "campioni": 1920000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 40.0
+  },
+  "anelli/d5-M5-il-figlio-e-la-madre.mp4": {
+   "campioni": 3072000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 64.0
+  },
+  "anelli/d5-M6-la-via-euston.mp4": {
+   "campioni": 2194286,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 45.714292
+  },
+  "anelli/d5-M7-l-oro-dell-australia.mp4": {
+   "campioni": 2304000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 48.0
+  },
+  "anelli/d5-M8-stizzito.mp4": {
+   "campioni": 2560000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 53.333333
+  },
+  "anelli/d5-M9-io-l-amo.mp4": {
+   "campioni": 2592000,
+   "inizio": 2048,
+   "sr": 48000,
+   "secondi": 54.0
   }
  }
 }
