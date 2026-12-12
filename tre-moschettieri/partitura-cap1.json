@@ -2,213 +2,118 @@
  "libro": "tre-moschettieri",
  "capitolo": 1,
  "titolo": "I tre regali del signor D’artagnan padre",
- "caratteri": 33787,
- "versione": "dorian-1",
+ "caratteri": 33786,
+ "versione": 6,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
   "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
   "distanza_minima_s": 1.2,
   "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
   "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
   "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
   "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
   "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2664,
-   "titolo": "I · Méung e il Guascone"
+   "c1": 3514,
+   "titolo": "Méung in subbuglio, il ritratto"
   },
   {
-   "c0": 2664,
-   "c1": 4021,
-   "titolo": "II · Il cavallo giallo"
+   "c0": 3514,
+   "c1": 8555,
+   "titolo": "il codice del padre, l'addio della madre"
   },
   {
-   "c0": 4021,
-   "c1": 7405,
-   "titolo": "III · Il padre"
-  },
-  {
-   "c0": 7405,
-   "c1": 8284,
-   "titolo": "IV · La madre"
-  },
-  {
-   "c0": 8284,
+   "c0": 8555,
    "c1": 9830,
-   "titolo": "V · Il viaggio"
+   "titolo": "il viaggio da Tarbes a Méung"
   },
   {
    "c0": 9830,
-   "c1": 12726,
-   "titolo": "VI · Lo sconosciuto"
-  },
-  {
-   "c0": 12726,
    "c1": 15580,
-   "titolo": "VII · La provocazione"
+   "titolo": "la provocazione: minaccia e aria tesa"
   },
   {
    "c0": 15580,
    "c1": 17356,
-   "titolo": "VIII · La zuffa"
+   "titolo": "la zuffa: bastoni, paletta e molle"
   },
   {
    "c0": 17356,
-   "c1": 20187,
-   "titolo": "IX · L'oste e la lettera"
+   "c1": 21756,
+   "titolo": "l'intrigo all'osteria"
   },
   {
-   "c0": 20187,
-   "c1": 22639,
-   "titolo": "X · Lo sconosciuto trama"
+   "c0": 21756,
+   "c1": 23746,
+   "titolo": "Milady: la sarabanda fredda"
   },
   {
-   "c0": 22639,
-   "c1": 24421,
-   "titolo": "XI · Milady"
+   "c0": 23746,
+   "c1": 25121,
+   "titolo": "il confronto e il galoppo"
   },
   {
-   "c0": 24421,
-   "c1": 26018,
-   "titolo": "XII · Il galoppo"
+   "c0": 25121,
+   "c1": 25763,
+   "titolo": "\"vile!\", \"ma ella, ben bella!\""
   },
   {
-   "c0": 26018,
+   "c0": 25763,
    "c1": 27246,
-   "titolo": "XIII · Il balsamo"
+   "titolo": "l'alba e il balsamo della madre"
   },
   {
    "c0": 27246,
-   "c1": 29088,
-   "titolo": "XIV · La lettera sparita"
+   "c1": 30592,
+   "titolo": "la lettera sparita e la collera"
   },
   {
-   "c0": 29088,
-   "c1": 32385,
-   "titolo": "XV · Il ladro"
+   "c0": 30592,
+   "c1": 31666,
+   "titolo": "\"ella vi è stata presa\""
   },
   {
-   "c0": 32385,
-   "c1": 33787,
-   "titolo": "XVI · Parigi"
+   "c0": 31666,
+   "c1": 32690,
+   "titolo": "Parigi: l'eroe entra a piedi"
+  },
+  {
+   "c0": 32690,
+   "c1": 33786,
+   "titolo": "i galloni del padre e il sonno"
   }
  ],
  "letti": [
   {
-   "id": "t1-folla",
-   "file": "suoni/letto-t1-folla.mp4",
+   "id": "amb-cap01-meung-il-borgo",
+   "file": "rumori/amb-cap01-meung-il-borgo.mp4",
    "volume": [
+    [
+     0,
+     -99
+    ],
     [
      1,
      -99
     ],
     [
-     48,
-     -18.6
-    ],
-    [
-     3973,
-     -18.6
-    ],
-    [
-     4022,
-     -99
-    ],
-    [
-     33786,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "t1-camino",
-   "file": "suoni/letto-t1-camino.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     4021,
-     -99
-    ],
-    [
-     4069,
-     -15.8
-    ],
-    [
-     8236,
-     -15.8
-    ],
-    [
-     8285,
-     -99
-    ],
-    [
-     33786,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "t1-campagna",
-   "file": "suoni/letto-t1-campagna.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     8284,
-     -99
-    ],
-    [
-     8332,
-     -18.6
-    ],
-    [
-     9782,
-     -18.6
-    ],
-    [
-     9831,
-     -99
-    ],
-    [
-     33786,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "t1-meung",
-   "file": "suoni/letto-t1-meung.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     9830,
-     -99
-    ],
-    [
-     9878,
+     49,
      -20
     ],
     [
-     17308,
+     3769,
      -20
     ],
     [
-     17357,
+     3817,
      -99
     ],
     [
@@ -218,27 +123,103 @@
    ]
   },
   {
-   "id": "t1-osteria",
-   "file": "suoni/letto-t1-osteria.mp4",
+   "id": "amb-cap01-casa-in-guascogna-focolare",
+   "file": "rumori/amb-cap01-casa-in-guascogna-focolare.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     17356,
+     3769,
      -99
     ],
     [
-     17404,
+     3817,
+     -22
+    ],
+    [
+     8304,
+     -22
+    ],
+    [
+     8352,
+     -99
+    ],
+    [
+     33786,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-viaggio-a-cavallo-in-campagna",
+   "file": "rumori/amb-cap01-viaggio-a-cavallo-in-campagna.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8304,
+     -99
+    ],
+    [
+     8352,
+     -21
+    ],
+    [
+     9866,
+     -21
+    ],
+    [
+     9914,
+     -99
+    ],
+    [
+     31942,
+     -99
+    ],
+    [
+     31990,
+     -21
+    ],
+    [
+     32018,
+     -21
+    ],
+    [
+     32066,
+     -99
+    ],
+    [
+     33786,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-davanti-all-osteria",
+   "file": "rumori/amb-cap01-davanti-all-osteria.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9866,
+     -99
+    ],
+    [
+     9914,
      -20
     ],
     [
-     22591,
+     17501,
      -20
     ],
     [
-     22640,
+     17549,
      -99
     ],
     [
@@ -248,27 +229,43 @@
    ]
   },
   {
-   "id": "t1-carrozza",
-   "file": "suoni/letto-t1-carrozza.mp4",
+   "id": "amb-cap01-cucina-dell-osteria",
+   "file": "rumori/amb-cap01-cucina-dell-osteria.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     22639,
+     17501,
      -99
     ],
     [
-     22687,
-     -19.0
+     17549,
+     -22
     ],
     [
-     25970,
-     -19.0
+     22429,
+     -22
     ],
     [
-     26019,
+     22477,
+     -99
+    ],
+    [
+     27246,
+     -99
+    ],
+    [
+     27294,
+     -22
+    ],
+    [
+     31942,
+     -22
+    ],
+    [
+     31990,
      -99
     ],
     [
@@ -278,27 +275,27 @@
    ]
   },
   {
-   "id": "t1-cucina",
-   "file": "suoni/letto-t1-cucina.mp4",
+   "id": "amb-cap01-cortile-dell-osteria-cavalli",
+   "file": "rumori/amb-cap01-cortile-dell-osteria-cavalli.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     26018,
+     22429,
      -99
     ],
     [
-     26066,
-     -14.4
+     22477,
+     -20
     ],
     [
-     32337,
-     -14.4
+     26151,
+     -20
     ],
     [
-     32386,
+     26199,
      -99
     ],
     [
@@ -308,28 +305,116 @@
    ]
   },
   {
-   "id": "t1-parigi",
-   "file": "suoni/letto-t1-parigi.mp4",
+   "id": "amb-cap01-alba-in-cucina-passeri-radi",
+   "file": "rumori/amb-cap01-alba-in-cucina-passeri-radi.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     32385,
+     26151,
      -99
     ],
     [
-     32433,
-     -18.9
+     26199,
+     -22
     ],
     [
-     33738,
-     -18.9
+     27246,
+     -22
+    ],
+    [
+     27294,
+     -99
     ],
     [
      33786,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-strade-di-parigi",
+   "file": "rumori/amb-cap01-strade-di-parigi.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     32018,
+     -99
+    ],
+    [
+     32066,
+     -19
+    ],
+    [
+     32590,
+     -19
+    ],
+    [
+     32638,
+     -99
+    ],
+    [
+     32971,
+     -99
+    ],
+    [
+     33019,
+     -19
+    ],
+    [
+     33538,
+     -19
+    ],
+    [
+     33586,
+     -99
+    ],
+    [
+     33786,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap01-camera-ammobiliata-a-parigi",
+   "file": "rumori/amb-cap01-camera-ammobiliata-a-parigi.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     32590,
+     -99
+    ],
+    [
+     32638,
+     -22
+    ],
+    [
+     32971,
+     -22
+    ],
+    [
+     33019,
+     -99
+    ],
+    [
+     33538,
+     -99
+    ],
+    [
+     33586,
+     -24
+    ],
+    [
+     33786,
+     -24
     ]
    ]
   }
@@ -337,246 +422,379 @@
  "musica": [
   {
    "car": 0,
-   "anello": "A-guascone",
-   "file": "musica/anello-A-guascone.mp4",
-   "battuta_s": 2.7273,
+   "anello": "M1-meung",
+   "file": "anelli/M1-meung.mp4",
+   "battuta_s": 2.5,
    "db": -9
   },
   {
-   "car": 2664,
-   "anello": "A-guascone-f",
-   "file": "musica/anello-A-guascone-f.mp4",
-   "battuta_s": 2.7273,
+   "car": 3514,
+   "anello": "M2-padre",
+   "file": "anelli/M2-padre.mp4",
+   "battuta_s": 4.2857,
    "db": -9
   },
   {
-   "car": 4021,
-   "anello": "B-padre",
-   "file": "musica/anello-B-padre.mp4",
-   "battuta_s": 4.4444,
-   "db": -9
-  },
-  {
-   "car": 7405,
-   "anello": "B-padre-b",
-   "file": "musica/anello-B-padre-b.mp4",
-   "battuta_s": 4.4444,
-   "db": -9
-  },
-  {
-   "car": 8284,
-   "anello": "A-guascone-b",
-   "file": "musica/anello-A-guascone-b.mp4",
+   "car": 8555,
+   "anello": "M3-viaggio",
+   "file": "anelli/M3-viaggio.mp4",
    "battuta_s": 2.7273,
    "db": -9
   },
   {
    "car": 9830,
-   "anello": "C-sconosciuto",
-   "file": "musica/anello-C-sconosciuto.mp4",
-   "battuta_s": 4.1379,
-   "db": -9
-  },
-  {
-   "car": 12726,
-   "anello": "C-sconosciuto-b",
-   "file": "musica/anello-C-sconosciuto-b.mp4",
-   "battuta_s": 4.1379,
+   "anello": "M4-provocazione",
+   "file": "anelli/M4-provocazione.mp4",
+   "battuta_s": 3.3333,
    "db": -9
   },
   {
    "car": 15580,
-   "anello": "D-zuffa",
-   "file": "musica/anello-D-zuffa.mp4",
-   "battuta_s": 3.4286,
+   "anello": "M5-zuffa",
+   "file": "anelli/M5-zuffa.mp4",
+   "battuta_s": 1.8182,
    "db": -9
   },
   {
    "car": 17356,
-   "anello": "C-sconosciuto-c",
-   "file": "musica/anello-C-sconosciuto-c.mp4",
-   "battuta_s": 4.1379,
+   "anello": "M6-intrigo",
+   "file": "anelli/M6-intrigo.mp4",
+   "battuta_s": 3.6364,
    "db": -9
   },
   {
-   "car": 20187,
-   "anello": "C-sconosciuto-e",
-   "file": "musica/anello-C-sconosciuto-e.mp4",
-   "battuta_s": 4.1379,
+   "car": 21756,
+   "anello": "M7-milady",
+   "file": "anelli/M7-milady.mp4",
+   "battuta_s": 3.0,
    "db": -9
   },
   {
-   "car": 22639,
-   "anello": "E-milady",
-   "file": "musica/anello-E-milady.mp4",
-   "battuta_s": 3.75,
+   "car": 23746,
+   "anello": "M7b-confronto",
+   "file": "anelli/M7b-confronto.mp4",
+   "battuta_s": 2.8571,
    "db": -9
   },
   {
-   "car": 24421,
-   "anello": "D-zuffa-b",
-   "file": "musica/anello-D-zuffa-b.mp4",
-   "battuta_s": 3.4286,
+   "car": 25121,
+   "anello": "M8-svenimento",
+   "file": "anelli/M8-svenimento.mp4",
+   "battuta_s": 3.6,
    "db": -9
   },
   {
-   "car": 26018,
-   "anello": "A-guascone-c",
-   "file": "musica/anello-A-guascone-c.mp4",
-   "battuta_s": 2.7273,
+   "car": 25763,
+   "anello": "M9a-alba",
+   "file": "anelli/M9a-alba.mp4",
+   "battuta_s": 4.2857,
    "db": -9
   },
   {
    "car": 27246,
-   "anello": "D-zuffa-c",
-   "file": "musica/anello-D-zuffa-c.mp4",
-   "battuta_s": 3.4286,
+   "anello": "M9b-collera",
+   "file": "anelli/M9b-collera.mp4",
+   "battuta_s": 3.1579,
    "db": -9
   },
   {
-   "car": 29088,
-   "anello": "C-sconosciuto-d",
-   "file": "musica/anello-C-sconosciuto-d.mp4",
-   "battuta_s": 4.1379,
+   "car": 30592,
+   "anello": "M9c-sospetto",
+   "file": "anelli/M9c-sospetto.mp4",
+   "battuta_s": 3.6364,
    "db": -9
   },
   {
-   "car": 32385,
-   "anello": "A-guascone-d",
-   "file": "musica/anello-A-guascone-d.mp4",
-   "battuta_s": 2.7273,
+   "car": 31666,
+   "anello": "M10a-parigi",
+   "file": "anelli/M10a-parigi.mp4",
+   "battuta_s": 3.0,
    "db": -9
   },
   {
-   "car": 33786,
-   "anello": null,
-   "file": null,
+   "car": 32690,
+   "anello": "M10b-sonno",
+   "file": "anelli/M10b-sonno.mp4",
+   "battuta_s": 4.6154,
    "db": -9
   }
  ],
  "eventi": [
   {
-   "car": 11887,
-   "id": "t1-risata",
-   "file": "suoni/ev-t1-risata.mp4",
-   "db": -11.3,
-   "pan": 0.3,
-   "priorita": 2
+   "car": 218,
+   "car_fine": 284,
+   "id": "D1",
+   "file": "rumori/ev-cap01-i-borghigiani-corrono--fs480453-fs480674.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.6,
+   "durata_min_s": 3.7
   },
   {
-   "car": 15629,
-   "id": "t1-affondo",
-   "file": "suoni/ev-t1-affondo.mp4",
-   "db": -3.5,
+   "car": 547,
+   "car_fine": 645,
+   "id": "D2",
+   "file": "rumori/ev-cap01-la-folla-si-raduna--fs758223-fs361172.mp4",
+   "db": -15,
    "pan": 0,
-   "priorita": 1
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.4
+  },
+  {
+   "car": 10003,
+   "car_fine": 10028,
+   "id": "D3",
+   "file": "rumori/ev-cap01-la-finestra-socchiusa--fs757653.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.4
+  },
+  {
+   "car": 13837,
+   "car_fine": 13890,
+   "id": "D4",
+   "file": "rumori/ev-cap01-cava-un-piede-di-spada--fs320521.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.6,
+   "durata_min_s": 2.9
+  },
+  {
+   "car": 15047,
+   "car_fine": 15087,
+   "id": "D5",
+   "file": "rumori/ev-cap01-cava-interamente-la-spada--fs542516.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.6,
+   "durata_min_s": 2.2
   },
   {
    "car": 15985,
-   "id": "t1-bastonate",
-   "file": "suoni/ev-t1-bastonate.mp4",
-   "db": -2.3,
-   "pan": 0,
-   "priorita": 1
-  },
-  {
-   "car": 17250,
-   "id": "t1-crolla",
-   "file": "suoni/ev-t1-crolla.mp4",
-   "db": -2.9,
+   "car_fine": 16234,
+   "id": "D6",
+   "file": "rumori/ev-cap01-bastoni-paletta-e-molle-e-le-parate--fs481945-fs545572-fs423288-fs802469-fs853588-fs591534.mp4",
+   "db": -8,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -3
+   "spazio_db": -6,
+   "durata_max_s": 19.7,
+   "durata_min_s": 13.8
   },
   {
-   "car": 17810,
-   "id": "t1-porta",
-   "file": "suoni/ev-t1-porta.mp4",
-   "db": -6.0,
-   "pan": 0.3,
-   "priorita": 1
+   "car": 17081,
+   "car_fine": 17248,
+   "id": "D7",
+   "file": "rumori/ev-cap01-la-spada-troncata--fs434332.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 13.3,
+   "durata_min_s": 9.3
+  },
+  {
+   "car": 17282,
+   "car_fine": 17293,
+   "id": "D8",
+   "file": "rumori/ev-cap01-d-artagnan-crolla--fs504626.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.5,
+   "durata_min_s": 0.6
+  },
+  {
+   "car": 17381,
+   "car_fine": 17430,
+   "id": "D9",
+   "file": "rumori/ev-cap01-da-tutte-le-parti-si-accorre--fs480674-fs361172-fs480453.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.3,
+   "durata_min_s": 2.7
+  },
+  {
+   "car": 17821,
+   "car_fine": 17861,
+   "id": "D10",
+   "file": "rumori/ev-cap01-la-porta-cigola-nell-aprirsi--fs219499-fs478600.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.6,
+   "durata_min_s": 2.2
   },
   {
    "car": 24506,
-   "id": "t1-carrozza",
-   "file": "suoni/ev-t1-carrozza.mp4",
-   "db": -8.3,
-   "pan": 0.3,
-   "priorita": 1
-  },
-  {
-   "car": 24580,
-   "id": "t1-galoppo",
-   "file": "suoni/ev-t1-galoppo.mp4",
-   "db": -13.8,
-   "pan": -0.3,
-   "priorita": 2
+   "car_fine": 24666,
+   "id": "D11",
+   "file": "rumori/ev-cap01-frusta-nitrito-e-carrozza-al-galoppo--fs438637-fs437110-fs437093-fs330674.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 12.8,
+   "durata_min_s": 8.9
   },
   {
    "car": 24926,
-   "id": "t1-monete",
-   "file": "suoni/ev-t1-monete.mp4",
-   "db": -6.0,
-   "pan": 0.1,
+   "car_fine": 24977,
+   "id": "D12",
+   "file": "rumori/ev-cap01-monete-gettate--fs336567.mp4",
+   "db": -14,
+   "pan": 0,
    "priorita": 1,
-   "spazio_db": -6
+   "spazio_db": -6,
+   "durata_max_s": 4.4,
+   "durata_min_s": 2.8
   },
   {
    "car": 25090,
-   "id": "t1-corsa",
-   "file": "suoni/ev-t1-corsa.mp4",
-   "db": 0.0,
+   "car_fine": 25119,
+   "id": "D13",
+   "file": "rumori/ev-cap01-d-artagnan-corre-in-strada--fs591533.mp4",
+   "db": -15,
    "pan": 0,
-   "priorita": 2
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.7,
+   "durata_min_s": 1.6
+  },
+  {
+   "car": 25238,
+   "car_fine": 25345,
+   "id": "D14",
+   "file": "anelli/fx-tintinnio.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 8.7,
+   "durata_min_s": 5.9
   },
   {
    "car": 25349,
-   "id": "t1-cade",
-   "file": "suoni/ev-t1-cade.mp4",
-   "db": -6.0,
+   "car_fine": 25385,
+   "id": "D15",
+   "file": "rumori/ev-cap01-d-artagnan-crolla--fs504626.mp4",
+   "db": -16,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -3
-  },
-  {
-   "car": 26379,
-   "id": "t1-balsamo",
-   "file": "suoni/ev-t1-balsamo.mp4",
-   "db": -2.7,
-   "pan": -0.2,
-   "priorita": 2
+   "spazio_db": -6,
+   "durata_max_s": 3.3,
+   "durata_min_s": 2.0
   },
   {
    "car": 27316,
-   "id": "t1-fruga",
-   "file": "suoni/ev-t1-fruga.mp4",
-   "db": 0.0,
+   "car_fine": 27445,
+   "id": "D16",
+   "file": "rumori/ev-cap01-gira-e-rigira-le-saccocce--fs416286.mp4",
+   "db": -11,
    "pan": 0,
-   "priorita": 1
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 10.4,
+   "durata_min_s": 7.2
+  },
+  {
+   "car": 28312,
+   "car_fine": 28339,
+   "id": "D17",
+   "file": "rumori/ev-cap01-sguaina-la-spada-rotta--fs320521.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.6,
+   "durata_min_s": 1.5
   },
   {
    "car": 29472,
-   "id": "t1-spiedo",
-   "file": "suoni/ev-t1-spiedo.mp4",
-   "db": -6.0,
-   "pan": 0.3,
-   "priorita": 2
+   "car_fine": 29506,
+   "id": "D18",
+   "file": "rumori/ev-cap01-lo-spiedo-gettato--fs146806.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.1,
+   "durata_min_s": 1.9
+  },
+  {
+   "car": 29647,
+   "car_fine": 29698,
+   "id": "D19",
+   "file": "rumori/ev-cap01-si-fruga-l-osteria--fs382655.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.4,
+   "durata_min_s": 2.8
   },
   {
    "car": 31815,
-   "id": "t1-due-scudi",
-   "file": "suoni/ev-t1-due-scudi.mp4",
-   "db": -3.4,
+   "car_fine": 31866,
+   "id": "D20",
+   "file": "rumori/ev-cap01-monete-gettate--fs336567.mp4",
+   "db": -15,
    "pan": 0,
-   "priorita": 2
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.4,
+   "durata_min_s": 2.8
   },
   {
    "car": 32396,
-   "id": "t1-parigi-a-piedi",
-   "file": "suoni/ev-t1-parigi-a-piedi.mp4",
-   "db": -19.1,
+   "car_fine": 32589,
+   "id": "D21",
+   "file": "rumori/ev-cap01-entra-in-parigi-a-piedi--fs591515.mp4",
+   "db": -14,
    "pan": 0,
-   "priorita": 2
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 15.3,
+   "durata_min_s": 10.7
+  },
+  {
+   "car": 32796,
+   "car_fine": 32969,
+   "id": "D22",
+   "file": "rumori/ev-cap01-cuce-i-galloni-al-saio--fs646586.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 13.8,
+   "durata_min_s": 9.6
+  },
+  {
+   "car": 33012,
+   "car_fine": 33051,
+   "id": "D23",
+   "file": "rumori/ev-cap01-la-lama-rimessa-alla-ferraille--fs254370.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.2
   }
  ]
 }
