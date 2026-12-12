@@ -1,0 +1,766 @@
+{
+ "libro": "la-bella-e-la-bestia",
+ "capitolo": 1,
+ "titolo": "La bella e la bestia",
+ "caratteri": 4355,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo racconto la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 261,
+   "titolo": "C'era una volta"
+  },
+  {
+   "c0": 261,
+   "c1": 388,
+   "titolo": "L'incantesimo"
+  },
+  {
+   "c0": 388,
+   "c1": 668,
+   "titolo": "Belle nel villaggio"
+  },
+  {
+   "c0": 668,
+   "c1": 769,
+   "titolo": "In groppa a Philippe"
+  },
+  {
+   "c0": 769,
+   "c1": 1020,
+   "titolo": "La nebbia e i lupi"
+  },
+  {
+   "c0": 1020,
+   "c1": 1236,
+   "titolo": "Il castello della Bestia"
+  },
+  {
+   "c0": 1236,
+   "c1": 1526,
+   "titolo": "Belle al castello"
+  },
+  {
+   "c0": 1526,
+   "c1": 1790,
+   "titolo": "La promessa"
+  },
+  {
+   "c0": 1790,
+   "c1": 2009,
+   "titolo": "Gaston"
+  },
+  {
+   "c0": 2009,
+   "c1": 2123,
+   "titolo": "La compagnia del castello"
+  },
+  {
+   "c0": 2123,
+   "c1": 2388,
+   "titolo": "L'ala proibita"
+  },
+  {
+   "c0": 2388,
+   "c1": 2645,
+   "titolo": "Di nuovo i lupi"
+  },
+  {
+   "c0": 2645,
+   "c1": 2759,
+   "titolo": "La Bestia accorre"
+  },
+  {
+   "c0": 2759,
+   "c1": 3030,
+   "titolo": "La Bestia gentile"
+  },
+  {
+   "c0": 3030,
+   "c1": 3243,
+   "titolo": "Lo specchio magico"
+  },
+  {
+   "c0": 3243,
+   "c1": 3553,
+   "titolo": "Gaston aizza il villaggio"
+  },
+  {
+   "c0": 3553,
+   "c1": 3804,
+   "titolo": "La lotta nel temporale"
+  },
+  {
+   "c0": 3804,
+   "c1": 3904,
+   "titolo": "Quella voce"
+  },
+  {
+   "c0": 3904,
+   "c1": 4080,
+   "titolo": "Vieni vicino"
+  },
+  {
+   "c0": 4080,
+   "c1": 4355,
+   "titolo": "La magia dell'amore"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-bb-una-notte-d-inverno--fs546871",
+   "file": "rumori/amb-bb-una-notte-d-inverno--fs546871.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     120,
+     -99
+    ],
+    [
+     168,
+     -21
+    ],
+    [
+     413,
+     -21
+    ],
+    [
+     461,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-il-ridente-villaggio--fs435206-fs559386-fs815127",
+   "file": "rumori/amb-bb-il-ridente-villaggio--fs435206-fs559386-fs815127.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     413,
+     -99
+    ],
+    [
+     461,
+     -20
+    ],
+    [
+     769,
+     -20
+    ],
+    [
+     817,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-il-bosco-nella-nebbia--fs435206-fs853565",
+   "file": "rumori/amb-bb-il-bosco-nella-nebbia--fs435206-fs853565.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     769,
+     -99
+    ],
+    [
+     817,
+     -20
+    ],
+    [
+     956,
+     -20
+    ],
+    [
+     1004,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-il-tetro-castello--fs754436-fs212443",
+   "file": "rumori/amb-bb-il-tetro-castello--fs754436-fs212443.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     956,
+     -99
+    ],
+    [
+     1004,
+     -20
+    ],
+    [
+     1363,
+     -20
+    ],
+    [
+     1411,
+     -99
+    ],
+    [
+     1629,
+     -99
+    ],
+    [
+     1677,
+     -20
+    ],
+    [
+     1790,
+     -20
+    ],
+    [
+     1838,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-la-cella--fs392668-fs234554",
+   "file": "rumori/amb-bb-la-cella--fs392668-fs234554.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1363,
+     -99
+    ],
+    [
+     1411,
+     -21
+    ],
+    [
+     1629,
+     -21
+    ],
+    [
+     1677,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-la-taverna--fs382616-fs761024",
+   "file": "rumori/amb-bb-la-taverna--fs382616-fs761024.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1790,
+     -99
+    ],
+    [
+     1838,
+     -21
+    ],
+    [
+     2009,
+     -21
+    ],
+    [
+     2057,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-il-castello-col-fuoco--fs346321-fs754436",
+   "file": "rumori/amb-bb-il-castello-col-fuoco--fs346321-fs754436.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2009,
+     -99
+    ],
+    [
+     2057,
+     -21
+    ],
+    [
+     2123,
+     -21
+    ],
+    [
+     2171,
+     -99
+    ],
+    [
+     2759,
+     -99
+    ],
+    [
+     2807,
+     -21
+    ],
+    [
+     3243,
+     -21
+    ],
+    [
+     3291,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-l-ala-proibita--fs212443-fs754436",
+   "file": "rumori/amb-bb-l-ala-proibita--fs212443-fs754436.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2123,
+     -99
+    ],
+    [
+     2171,
+     -21
+    ],
+    [
+     2358,
+     -21
+    ],
+    [
+     2406,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-la-notte-nel-bosco--fs435206-fs546871-fs745208",
+   "file": "rumori/amb-bb-la-notte-nel-bosco--fs435206-fs546871-fs745208.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2358,
+     -99
+    ],
+    [
+     2406,
+     -20
+    ],
+    [
+     2759,
+     -20
+    ],
+    [
+     2807,
+     -99
+    ],
+    [
+     3243,
+     -99
+    ],
+    [
+     3291,
+     -20
+    ],
+    [
+     3553,
+     -20
+    ],
+    [
+     3601,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-il-temporale--fs812615-fs344975",
+   "file": "rumori/amb-bb-il-temporale--fs812615-fs344975.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3553,
+     -99
+    ],
+    [
+     3601,
+     -19
+    ],
+    [
+     3904,
+     -19
+    ],
+    [
+     3952,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-la-pioggia-piu-piano--fs707669-fs853565",
+   "file": "rumori/amb-bb-la-pioggia-piu-piano--fs707669-fs853565.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3904,
+     -99
+    ],
+    [
+     3952,
+     -21
+    ],
+    [
+     4080,
+     -21
+    ],
+    [
+     4128,
+     -99
+    ],
+    [
+     4355,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-bb-dopo-l-incanto--fs334477-fs853565",
+   "file": "rumori/amb-bb-dopo-l-incanto--fs334477-fs853565.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4080,
+     -99
+    ],
+    [
+     4128,
+     -22
+    ],
+    [
+     4355,
+     -22
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "bb-M1-c-era-una-volta",
+   "file": "anelli/bb-M1-c-era-una-volta.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 261,
+   "anello": "bb-M2-l-incantesimo",
+   "file": "anelli/bb-M2-l-incantesimo.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 388,
+   "anello": "bb-M3-belle-nel-villaggio",
+   "file": "anelli/bb-M3-belle-nel-villaggio.mp4",
+   "battuta_s": 1.7308,
+   "db": -9
+  },
+  {
+   "car": 668,
+   "anello": "bb-M4-in-groppa-a-philippe",
+   "file": "anelli/bb-M4-in-groppa-a-philippe.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 769,
+   "anello": "bb-M5-la-nebbia-e-i-lupi",
+   "file": "anelli/bb-M5-la-nebbia-e-i-lupi.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 1020,
+   "anello": "bb-M6-il-castello-della-bestia",
+   "file": "anelli/bb-M6-il-castello-della-bestia.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 1236,
+   "anello": "bb-M7-belle-al-castello",
+   "file": "anelli/bb-M7-belle-al-castello.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 1526,
+   "anello": "bb-M8-la-promessa",
+   "file": "anelli/bb-M8-la-promessa.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 1790,
+   "anello": "bb-M9-gaston",
+   "file": "anelli/bb-M9-gaston.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 2009,
+   "anello": "bb-M10-la-compagnia-del-castello",
+   "file": "anelli/bb-M10-la-compagnia-del-castello.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 2123,
+   "anello": "bb-M11-l-ala-proibita",
+   "file": "anelli/bb-M11-l-ala-proibita.mp4",
+   "battuta_s": 2.1429,
+   "db": -9
+  },
+  {
+   "car": 2388,
+   "anello": "bb-M12-di-nuovo-i-lupi",
+   "file": "anelli/bb-M12-di-nuovo-i-lupi.mp4",
+   "battuta_s": 2.3077,
+   "db": -9
+  },
+  {
+   "car": 2645,
+   "anello": "bb-M13-la-bestia-accorre",
+   "file": "anelli/bb-M13-la-bestia-accorre.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 2759,
+   "anello": "bb-M14-la-bestia-gentile",
+   "file": "anelli/bb-M14-la-bestia-gentile.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 3030,
+   "anello": "bb-M15-lo-specchio-magico",
+   "file": "anelli/bb-M15-lo-specchio-magico.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 3243,
+   "anello": "bb-M16-gaston-aizza-il-villaggio",
+   "file": "anelli/bb-M16-gaston-aizza-il-villaggio.mp4",
+   "battuta_s": 2.2222,
+   "db": -9
+  },
+  {
+   "car": 3553,
+   "anello": "bb-M17-la-lotta-nel-temporale",
+   "file": "anelli/bb-M17-la-lotta-nel-temporale.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 3804,
+   "anello": "bb-M18-quella-voce",
+   "file": "anelli/bb-M18-quella-voce.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 3904,
+   "anello": "bb-M19-vieni-vicino",
+   "file": "anelli/bb-M19-vieni-vicino.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 4080,
+   "anello": "bb-M20-la-magia-dell-amore",
+   "file": "anelli/bb-M20-la-magia-dell-amore.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 668,
+   "car_fine": 768,
+   "id": "D1",
+   "file": "rumori/ev-bb-il-trotto-di-philippe--fs675422.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 8.2,
+   "durata_min_s": 5.6
+  },
+  {
+   "car": 800,
+   "car_fine": 866,
+   "id": "D2",
+   "file": "rumori/ev-bb-i-lupi-nella-nebbia--fs158780.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.6,
+   "durata_min_s": 3.7
+  },
+  {
+   "car": 867,
+   "car_fine": 920,
+   "id": "D3",
+   "file": "rumori/ev-bb-il-cavallo-spaventato--fs437110.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.0,
+   "durata_min_s": 2.0
+  },
+  {
+   "car": 2308,
+   "car_fine": 2387,
+   "id": "D4",
+   "file": "rumori/ev-bb-il-galoppo-nella-notte--fs175356.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.6,
+   "durata_min_s": 4.4
+  },
+  {
+   "car": 2482,
+   "car_fine": 2585,
+   "id": "D5",
+   "file": "rumori/ev-bb-il-nitrito-e-la-caduta--fs59569-fs675895.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.4,
+   "durata_min_s": 3.4
+  },
+  {
+   "car": 2586,
+   "car_fine": 2644,
+   "id": "D6",
+   "file": "rumori/ev-bb-i-lupi-ringhiano--fs122183.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.6,
+   "durata_min_s": 3.2
+  },
+  {
+   "car": 2645,
+   "car_fine": 2722,
+   "id": "D7",
+   "file": "rumori/ev-bb-la-bestia-contro-il-capobranco--fs479825-fs122183.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2
+  },
+  {
+   "car": 3576,
+   "car_fine": 3630,
+   "id": "D8",
+   "file": "rumori/ev-bb-il-tuono--fs244053.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.7,
+   "durata_min_s": 3.0
+  }
+ ]
+}

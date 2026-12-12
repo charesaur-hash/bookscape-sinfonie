@@ -2,12 +2,12 @@
  "libro": "racconto-ancella",
  "capitolo": 1,
  "titolo": "Notte · 1",
- "caratteri": 3358,
- "versione": 3,
+ "caratteri": 3357,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
   "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
   "distanza_minima_s": 1.2,
   "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
@@ -16,34 +16,40 @@
   "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
   "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
   "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 0,6 s) e, se il lettore supera car_fine, si sfuma in 0,6 s ma non prima di 'durata_min_s'."
  },
  "scene": [
   {
    "c0": 0,
    "c1": 997,
-   "titolo": "I · La palestra"
+   "titolo": "La palestra e il ricordo delle feste"
   },
   {
    "c0": 997,
+   "c1": 1698,
+   "titolo": "L'attesa, lo struggimento"
+  },
+  {
+   "c0": 1698,
    "c1": 2170,
-   "titolo": "II · L'attesa"
+   "titolo": "Le brande, le luci abbassate, le Zie"
   },
   {
    "c0": 2170,
    "c1": 2928,
-   "titolo": "III · Gli Angeli"
+   "titolo": "Gli Angeli: paura e desiderio"
   },
   {
    "c0": 2928,
-   "c1": 3358,
-   "titolo": "IV · I nomi"
+   "c1": 3357,
+   "titolo": "I sussurri, le mani, i nomi"
   }
  ],
  "letti": [
   {
-   "id": "a1-sala",
-   "file": "suoni/letto-a1-sala.mp4",
+   "id": "amb-cap01-palestra-di-notte--fs202904-fs472652",
+   "file": "rumori/amb-cap01-palestra-di-notte--fs202904-fs472652.mp4",
    "volume": [
     [
      0,
@@ -51,53 +57,11 @@
     ],
     [
      1,
-     -99
+     -21
     ],
     [
-     48,
-     -19
-    ],
-    [
-     3289,
-     -19
-    ],
-    [
-     3337,
-     -99
-    ],
-    [
-     3357,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "a1-zie",
-   "file": "suoni/letto-a1-zie.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     1963,
-     -99
-    ],
-    [
-     2011,
-     -17
-    ],
-    [
-     3284,
-     -17
-    ],
-    [
-     3332,
-     -99
-    ],
-    [
-     3357,
-     -99
+     3356,
+     -21
     ]
    ]
   }
@@ -105,56 +69,96 @@
  "musica": [
   {
    "car": 0,
-   "anello": "a1-palestra",
-   "file": "musica/anello-a1-palestra.mp4",
-   "battuta_s": 2.7273,
+   "anello": "M1-palestra",
+   "file": "anelli/M1-palestra.mp4",
+   "battuta_s": 2.8571,
    "db": -9
   },
   {
    "car": 997,
-   "anello": "a1-brande",
-   "file": "musica/anello-a1-brande.mp4",
+   "anello": "M2-attesa",
+   "file": "anelli/M2-attesa.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 1698,
+   "anello": "M3-zie",
+   "file": "anelli/M3-zie.mp4",
    "battuta_s": 4.4444,
    "db": -9
   },
   {
    "car": 2170,
-   "anello": "a1-angeli",
-   "file": "musica/anello-a1-angeli.mp4",
-   "battuta_s": 4.1379,
+   "anello": "M4-angeli",
+   "file": "anelli/M4-angeli.mp4",
+   "battuta_s": 4.0,
    "db": -9
   },
   {
-   "car": 2715,
-   "anello": "a1-sussurri",
-   "file": "musica/anello-a1-sussurri.mp4",
-   "battuta_s": 3.871,
+   "car": 2928,
+   "anello": "M5-sussurri",
+   "file": "anelli/M5-sussurri.mp4",
+   "battuta_s": 3.2143,
    "db": -9
-  },
-  {
-   "car": 2848,
-   "anello": null,
-   "file": null,
-   "db": 0
   }
  ],
  "eventi": [
   {
-   "car": 1963,
-   "id": "a1-passi-zie",
-   "file": "suoni/ev-a1-passi-zie.mp4",
-   "db": -2,
+   "car": 741,
+   "car_fine": 862,
+   "id": "F1",
+   "file": "anelli/fx-tamburi-e-lamento.mp4",
+   "db": -13,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -3
+   "durata_max_s": 9.8,
+   "durata_min_s": 6.7,
+   "musica": true
   },
   {
-   "car": 2928,
-   "id": "a1-nomi",
-   "file": "musica/frase-a1-nomi.mp4",
-   "db": -8,
+   "car": 1834,
+   "car_fine": 1920,
+   "id": "D1",
+   "file": "rumori/ev-cap01-abiti-ripiegati--fs187608.mp4",
+   "db": -11,
    "pan": 0,
    "priorita": 1,
+   "durata_max_s": 7.1,
+   "durata_min_s": 4.8
+  },
+  {
+   "car": 1963,
+   "car_fine": 2169,
+   "id": "D2",
+   "file": "rumori/ev-cap01-le-zie-camminano-avanti-e-indietro--fs480640.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "durata_max_s": 16.0,
+   "durata_min_s": 11.4
+  },
+  {
+   "car": 3003,
+   "car_fine": 3127,
+   "id": "D3",
+   "file": "rumori/ev-cap01-le-mani-tra-un-letto-e-l-altro--fs850705.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "durata_max_s": 9.2,
+   "durata_min_s": 6.9
+  },
+  {
+   "car": 3322,
+   "car_fine": 3357,
+   "id": "F2",
+   "file": "anelli/fx-nomi.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "durata_max_s": 9.5,
+   "durata_min_s": 1.9,
    "musica": true
   }
  ]
