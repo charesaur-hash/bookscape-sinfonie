@@ -2,63 +2,58 @@
  "libro": "moby-dick",
  "capitolo": 7,
  "titolo": "Colazione",
- "caratteri": 4341,
- "versione": 2,
+ "caratteri": 4340,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
   "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
   "distanza_minima_s": 1.2,
   "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
   "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
   "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
   "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
   "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 621,
-   "titolo": "I · Una buona risata"
+   "c1": 2509,
+   "titolo": "Il padrone e i balenieri"
   },
   {
-   "c0": 621,
-   "c1": 1739,
-   "titolo": "II · I balenieri"
-  },
-  {
-   "c0": 1739,
-   "c1": 3328,
-   "titolo": "III · Il silenzio a tavola"
-  },
-  {
-   "c0": 3328,
-   "c1": 4341,
-   "titolo": "IV · Quiqueg a capo tavola"
+   "c0": 2509,
+   "c1": 4340,
+   "titolo": "Il silenzio e il rampone"
   }
  ],
  "letti": [
   {
-   "id": "w5-bar",
-   "file": "suoni/letto-w5-bar.mp4",
+   "id": "amb-c7-bar-mattino",
+   "file": "rumori/amb-c7-bar-mattino.mp4",
    "volume": [
     [
      0,
-     -26
+     -99
     ],
     [
-     621,
-     -22
+     1,
+     -99
     ],
     [
-     1739,
-     -24
+     49,
+     -20
     ],
     [
-     1779,
+     1740,
+     -20
+    ],
+    [
+     1788,
      -99
     ],
     [
@@ -68,32 +63,24 @@
    ]
   },
   {
-   "id": "w5-colazione",
-   "file": "suoni/letto-w5-colazione.mp4",
+   "id": "amb-c7-colazione",
+   "file": "rumori/amb-c7-colazione.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     1799,
+     1740,
      -99
     ],
     [
-     1839,
-     -24
-    ],
-    [
-     4250,
-     -26
-    ],
-    [
-     4290,
-     -99
+     1788,
+     -23
     ],
     [
      4340,
-     -99
+     -23
     ]
    ]
   }
@@ -101,64 +88,71 @@
  "musica": [
   {
    "car": 0,
-   "anello": "w5-risata",
-   "file": "musica/anello-w5-risata.mp4",
-   "battuta_s": 4.1379,
+   "anello": "m7-M1-il-padrone-e-i-balenieri",
+   "file": "anelli/m7-M1-il-padrone-e-i-balenieri.mp4",
+   "battuta_s": 4.0,
    "db": -9
   },
   {
-   "car": 621,
-   "anello": "w5-balenieri",
-   "file": "musica/anello-w5-balenieri.mp4",
-   "battuta_s": 4.2857,
-   "db": -8.5
-  },
-  {
-   "car": 1739,
-   "anello": "w5-silenzio",
-   "file": "musica/anello-w5-silenzio.mp4",
-   "battuta_s": 4.6154,
-   "db": -9.5
-  },
-  {
-   "car": 3328,
-   "anello": "w5-quiqueg",
-   "file": "musica/anello-w5-quiqueg.mp4",
-   "battuta_s": 4.4444,
+   "car": 2509,
+   "anello": "m7-M2-il-silenzio-e-il-rampone",
+   "file": "anelli/m7-M2-il-silenzio-e-il-rampone.mp4",
+   "battuta_s": 5.2295,
    "db": -9
-  },
-  {
-   "car": 3802,
-   "anello": null,
-   "file": null,
-   "db": 0
   }
  ],
  "eventi": [
   {
-   "car": 1739,
-   "id": "w5-a-tavola",
-   "file": "suoni/ev-w5-a-tavola.mp4",
-   "db": -12,
-   "pan": 0,
-   "priorita": 1
-  },
-  {
-   "car": 3616,
-   "id": "w5-bistecche",
-   "file": "suoni/ev-w5-bistecche.mp4",
-   "db": 3,
-   "pan": 0,
-   "priorita": 1
-  },
-  {
-   "car": 3882,
-   "id": "w5-pipa",
-   "file": "musica/frase-w5-pipa.mp4",
-   "db": -8,
+   "car": 1756,
+   "car_fine": 1795,
+   "id": "D1",
+   "file": "rumori/ev-c7-porta.mp4",
+   "db": -20,
    "pan": 0,
    "priorita": 1,
-   "musica": true
+   "spazio_db": -1,
+   "natura": "medio",
+   "durata_max_s": 2.6,
+   "durata_min_s": 2.2
+  },
+  {
+   "car": 3733,
+   "car_fine": 3770,
+   "id": "D2",
+   "file": "rumori/ev-c7-forchetta.mp4",
+   "db": -23,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 3.3,
+   "durata_min_s": 2.1
+  },
+  {
+   "car": 4187,
+   "car_fine": 4208,
+   "id": "D3",
+   "file": "rumori/ev-c7-pipa.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 2.1,
+   "durata_min_s": 1.2
+  },
+  {
+   "car": 4310,
+   "car_fine": 4340,
+   "id": "D4",
+   "file": "rumori/ev-c7-uscita.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "medio",
+   "durata_max_s": 2.8,
+   "durata_min_s": 1.7
   }
  ]
 }
