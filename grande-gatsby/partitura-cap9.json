@@ -1,0 +1,594 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 9,
+ "titolo": "Il funerale e la luce verde",
+ "caratteri": 29512,
+ "versione": 4,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2144,
+   "titolo": "L'inchiesta"
+  },
+  {
+   "c0": 2144,
+   "c1": 3931,
+   "titolo": "«Fatemi venire qualcuno»"
+  },
+  {
+   "c0": 3931,
+   "c1": 5846,
+   "titolo": "La lettera e la voce lontana"
+  },
+  {
+   "c0": 5846,
+   "c1": 7267,
+   "titolo": "Il padre"
+  },
+  {
+   "c0": 7267,
+   "c1": 8733,
+   "titolo": "Un grand'uomo"
+  },
+  {
+   "c0": 8733,
+   "c1": 10337,
+   "titolo": "Le scarpe da tennis"
+  },
+  {
+   "c0": 10337,
+   "c1": 11895,
+   "titolo": "La Swastika Holding"
+  },
+  {
+   "c0": 11895,
+   "c1": 14072,
+   "titolo": "«Fino alla fine più nera»"
+  },
+  {
+   "c0": 14072,
+   "c1": 15491,
+   "titolo": "La fotografia"
+  },
+  {
+   "c0": 15491,
+   "c1": 17170,
+   "titolo": "L'orario"
+  },
+  {
+   "c0": 17170,
+   "c1": 18754,
+   "titolo": "Il funerale sotto la pioggia"
+  },
+  {
+   "c0": 18754,
+   "c1": 20841,
+   "titolo": "Il mio Middle West"
+  },
+  {
+   "c0": 20841,
+   "c1": 22308,
+   "titolo": "Una scena di El Greco"
+  },
+  {
+   "c0": 22308,
+   "c1": 23900,
+   "titolo": "Jordan"
+  },
+  {
+   "c0": 23900,
+   "c1": 26565,
+   "titolo": "Tom sulla Quinta Avenue"
+  },
+  {
+   "c0": 26565,
+   "c1": 28072,
+   "titolo": "La festa era finita"
+  },
+  {
+   "c0": 28072,
+   "c1": 29512,
+   "titolo": "La luce verde"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap09-la-casa-di-gatsby--fs754436-fs435206",
+   "file": "rumori/amb-cap09-la-casa-di-gatsby--fs754436-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     49,
+     -22
+    ],
+    [
+     8603,
+     -22
+    ],
+    [
+     8651,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-la-notte--fs754436-fs522298",
+   "file": "rumori/amb-cap09-la-notte--fs754436-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8603,
+     -99
+    ],
+    [
+     8651,
+     -22
+    ],
+    [
+     10337,
+     -22
+    ],
+    [
+     10385,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-new-york--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap09-new-york--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10337,
+     -99
+    ],
+    [
+     10385,
+     -22
+    ],
+    [
+     14130,
+     -22
+    ],
+    [
+     14178,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-la-pioggerella--fs754436-fs707669",
+   "file": "rumori/amb-cap09-la-pioggerella--fs754436-fs707669.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14130,
+     -99
+    ],
+    [
+     14178,
+     -22
+    ],
+    [
+     17204,
+     -22
+    ],
+    [
+     17252,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-la-pioggia-al-cimitero--fs707669-fs553733",
+   "file": "rumori/amb-cap09-la-pioggia-al-cimitero--fs707669-fs553733.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17204,
+     -99
+    ],
+    [
+     17252,
+     -21
+    ],
+    [
+     18754,
+     -21
+    ],
+    [
+     18802,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-una-stanza-quieta--fs754436-fs435206",
+   "file": "rumori/amb-cap09-una-stanza-quieta--fs754436-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18754,
+     -99
+    ],
+    [
+     18802,
+     -23
+    ],
+    [
+     21927,
+     -23
+    ],
+    [
+     21975,
+     -99
+    ],
+    [
+     22308,
+     -99
+    ],
+    [
+     22356,
+     -23
+    ],
+    [
+     23900,
+     -23
+    ],
+    [
+     23948,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-il-vento-d-autunno--fs435206",
+   "file": "rumori/amb-cap09-il-vento-d-autunno--fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21927,
+     -99
+    ],
+    [
+     21975,
+     -22
+    ],
+    [
+     22308,
+     -22
+    ],
+    [
+     22356,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-la-quinta-avenue--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap09-la-quinta-avenue--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     23900,
+     -99
+    ],
+    [
+     23948,
+     -21
+    ],
+    [
+     26565,
+     -21
+    ],
+    [
+     26613,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-il-prato-cresciuto--fs435206",
+   "file": "rumori/amb-cap09-il-prato-cresciuto--fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     26565,
+     -99
+    ],
+    [
+     26613,
+     -23
+    ],
+    [
+     27839,
+     -23
+    ],
+    [
+     27887,
+     -99
+    ],
+    [
+     29512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap09-la-spiaggia-di-notte--fs727834",
+   "file": "rumori/amb-cap09-la-spiaggia-di-notte--fs727834.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     27839,
+     -99
+    ],
+    [
+     27887,
+     -22
+    ],
+    [
+     29512,
+     -22
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "g9-M1-l-inchiesta",
+   "file": "anelli/g9-M1-l-inchiesta.mp4",
+   "battuta_s": 3.8095,
+   "db": -9
+  },
+  {
+   "car": 2144,
+   "anello": "g9-M2-fatemi-venire-qualcuno",
+   "file": "anelli/g9-M2-fatemi-venire-qualcuno.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 3931,
+   "anello": "g9-M3-la-lettera-e-la-voce-lontana",
+   "file": "anelli/g9-M3-la-lettera-e-la-voce-lontana.mp4",
+   "battuta_s": 1.8182,
+   "db": -9
+  },
+  {
+   "car": 5846,
+   "anello": "g9-M4-il-padre",
+   "file": "anelli/g9-M4-il-padre.mp4",
+   "battuta_s": 3.2143,
+   "db": -9
+  },
+  {
+   "car": 7267,
+   "anello": "g9-M5-un-grand-uomo",
+   "file": "anelli/g9-M5-un-grand-uomo.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 8733,
+   "anello": "g9-M6-le-scarpe-da-tennis",
+   "file": "anelli/g9-M6-le-scarpe-da-tennis.mp4",
+   "battuta_s": 2.3077,
+   "db": -9
+  },
+  {
+   "car": 10337,
+   "anello": "g9-M7-la-swastika-holding",
+   "file": "anelli/g9-M7-la-swastika-holding.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 11895,
+   "anello": "g9-M8-fino-alla-fine-piu-nera",
+   "file": "anelli/g9-M8-fino-alla-fine-piu-nera.mp4",
+   "battuta_s": 2.9032,
+   "db": -9
+  },
+  {
+   "car": 14072,
+   "anello": "g9-M9-la-fotografia",
+   "file": "anelli/g9-M9-la-fotografia.mp4",
+   "battuta_s": 2.069,
+   "db": -9
+  },
+  {
+   "car": 15491,
+   "anello": "g9-M10-l-orario",
+   "file": "anelli/g9-M10-l-orario.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 17170,
+   "anello": "g9-M11-il-funerale-sotto-la-pioggia",
+   "file": "anelli/g9-M11-il-funerale-sotto-la-pioggia.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 18754,
+   "anello": "g9-M12-il-mio-middle-west",
+   "file": "anelli/g9-M12-il-mio-middle-west.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 20841,
+   "anello": "g9-M13-una-scena-di-el-greco",
+   "file": "anelli/g9-M13-una-scena-di-el-greco.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 22308,
+   "anello": "g9-M14-jordan",
+   "file": "anelli/g9-M14-jordan.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 23900,
+   "anello": "g9-M15-tom-sulla-quinta-avenue",
+   "file": "anelli/g9-M15-tom-sulla-quinta-avenue.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 26565,
+   "anello": "g9-M16-la-festa-era-finita",
+   "file": "anelli/g9-M16-la-festa-era-finita.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 28072,
+   "anello": "g9-M17-la-luce-verde",
+   "file": "anelli/g9-M17-la-luce-verde.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 5019,
+   "car_fine": 5060,
+   "id": "D1",
+   "file": "rumori/ev-cap09-il-telefono--fs456433.mp4",
+   "db": -28,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 3.7,
+   "durata_min_s": 2.3
+  },
+  {
+   "car": 8603,
+   "car_fine": 8659,
+   "id": "D2",
+   "file": "rumori/ev-cap09-il-telefono--fs456433.mp4",
+   "db": -28,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.1
+  },
+  {
+   "car": 17626,
+   "car_fine": 17652,
+   "id": "D3",
+   "file": "rumori/ev-cap09-una-macchina-si-ferma--fs675209.mp4",
+   "db": -30,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lontano",
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.4
+  },
+  {
+   "car": 27257,
+   "car_fine": 27289,
+   "id": "D4",
+   "file": "rumori/ev-cap09-un-automobile-vera--fs675209.mp4",
+   "db": -28,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lontano",
+   "durata_max_s": 3.0,
+   "durata_min_s": 1.8
+  }
+ ]
+}

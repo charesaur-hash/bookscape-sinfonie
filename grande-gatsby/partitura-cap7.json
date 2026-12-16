@@ -1,0 +1,749 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 7,
+ "titolo": "Il giorno più caldo",
+ "caratteri": 50845,
+ "versione": 4,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2031,
+   "titolo": "Le luci spente"
+  },
+  {
+   "c0": 2031,
+   "c1": 3690,
+   "titolo": "Il giorno più caldo"
+  },
+  {
+   "c0": 3690,
+   "c1": 5247,
+   "titolo": "Gli idoli d'argento"
+  },
+  {
+   "c0": 5247,
+   "c1": 7273,
+   "titolo": "Il bacio e la bambina"
+  },
+  {
+   "c0": 7273,
+   "c1": 9138,
+   "titolo": "La colazione al buio"
+  },
+  {
+   "c0": 9138,
+   "c1": 11718,
+   "titolo": "Una voce piena di monete"
+  },
+  {
+   "c0": 11718,
+   "c1": 14573,
+   "titolo": "La macchina gialla"
+  },
+  {
+   "c0": 14573,
+   "c1": 16309,
+   "titolo": "Wilson malato"
+  },
+  {
+   "c0": 16309,
+   "c1": 18002,
+   "titolo": "Gli occhi di Myrtle"
+  },
+  {
+   "c0": 18002,
+   "c1": 20724,
+   "titolo": "La corsa verso la città"
+  },
+  {
+   "c0": 20724,
+   "c1": 23890,
+   "titolo": "L'appartamento del Plaza"
+  },
+  {
+   "c0": 23890,
+   "c1": 25616,
+   "titolo": "Oxford"
+  },
+  {
+   "c0": 25616,
+   "c1": 26796,
+   "titolo": "L'ultima barriera"
+  },
+  {
+   "c0": 26796,
+   "c1": 29155,
+   "titolo": "«Vostra moglie non vi ama»"
+  },
+  {
+   "c0": 29155,
+   "c1": 31091,
+   "titolo": "«L'ho amato, allora»"
+  },
+  {
+   "c0": 31091,
+   "c1": 32881,
+   "titolo": "Le farmacie"
+  },
+  {
+   "c0": 32881,
+   "c1": 34235,
+   "titolo": "Il sogno morto"
+  },
+  {
+   "c0": 34235,
+   "c1": 35828,
+   "titolo": "Trent'anni"
+  },
+  {
+   "c0": 35828,
+   "c1": 37627,
+   "titolo": "Michaelis"
+  },
+  {
+   "c0": 37627,
+   "c1": 40383,
+   "titolo": "La macchina della morte"
+  },
+  {
+   "c0": 40383,
+   "c1": 42157,
+   "titolo": "Il poliziotto e i nomi"
+  },
+  {
+   "c0": 42157,
+   "c1": 44798,
+   "titolo": "Wilson e Tom"
+  },
+  {
+   "c0": 44798,
+   "c1": 47570,
+   "titolo": "Il ritorno"
+  },
+  {
+   "c0": 47570,
+   "c1": 49252,
+   "titolo": "«Guidava Daisy?»"
+  },
+  {
+   "c0": 49252,
+   "c1": 50845,
+   "titolo": "La veglia"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap07-la-notte-a-west-egg--fs522298-fs435206",
+   "file": "rumori/amb-cap07-la-notte-a-west-egg--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1,
+     -99
+    ],
+    [
+     49,
+     -22
+    ],
+    [
+     2031,
+     -22
+    ],
+    [
+     2079,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-il-treno-nel-mezzogiorno--fs438769",
+   "file": "rumori/amb-cap07-il-treno-nel-mezzogiorno--fs438769.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2031,
+     -99
+    ],
+    [
+     2079,
+     -21
+    ],
+    [
+     3690,
+     -21
+    ],
+    [
+     3738,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-il-salotto-in-ombra--fs754436-fs435206",
+   "file": "rumori/amb-cap07-il-salotto-in-ombra--fs754436-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3690,
+     -99
+    ],
+    [
+     3738,
+     -21
+    ],
+    [
+     8325,
+     -21
+    ],
+    [
+     8373,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-la-sala-da-pranzo--fs754436-fs450783-fs771253",
+   "file": "rumori/amb-cap07-la-sala-da-pranzo--fs754436-fs450783-fs771253.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8325,
+     -99
+    ],
+    [
+     8373,
+     -21
+    ],
+    [
+     10426,
+     -21
+    ],
+    [
+     10474,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-il-prato-che-scotta--fs435206-fs711995",
+   "file": "rumori/amb-cap07-il-prato-che-scotta--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10426,
+     -99
+    ],
+    [
+     10474,
+     -22
+    ],
+    [
+     12922,
+     -22
+    ],
+    [
+     12970,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-in-macchina--fs675209-fs435206",
+   "file": "rumori/amb-cap07-in-macchina--fs675209-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12922,
+     -99
+    ],
+    [
+     12970,
+     -21
+    ],
+    [
+     14573,
+     -21
+    ],
+    [
+     14621,
+     -99
+    ],
+    [
+     18002,
+     -99
+    ],
+    [
+     18050,
+     -20
+    ],
+    [
+     18527,
+     -20
+    ],
+    [
+     18575,
+     -99
+    ],
+    [
+     35828,
+     -99
+    ],
+    [
+     35876,
+     -22
+    ],
+    [
+     38988,
+     -22
+    ],
+    [
+     39036,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-il-garage-di-wilson--fs553733-fs620099",
+   "file": "rumori/amb-cap07-il-garage-di-wilson--fs553733-fs620099.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14573,
+     -99
+    ],
+    [
+     14621,
+     -21
+    ],
+    [
+     18002,
+     -21
+    ],
+    [
+     18050,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-new-york-d-estate--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap07-new-york-d-estate--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18527,
+     -99
+    ],
+    [
+     18575,
+     -21
+    ],
+    [
+     20724,
+     -21
+    ],
+    [
+     20772,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-l-appartamento-del-plaza--fs754436-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap07-l-appartamento-del-plaza--fs754436-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20724,
+     -99
+    ],
+    [
+     20772,
+     -21
+    ],
+    [
+     35828,
+     -21
+    ],
+    [
+     35876,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-la-valle-dopo-l-incidente--fs438429-fs553733-fs522298",
+   "file": "rumori/amb-cap07-la-valle-dopo-l-incidente--fs438429-fs553733-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     38988,
+     -99
+    ],
+    [
+     39036,
+     -21
+    ],
+    [
+     44798,
+     -21
+    ],
+    [
+     44846,
+     -99
+    ],
+    [
+     50845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap07-il-giardino-dei-buchanan--fs435206-fs522298",
+   "file": "rumori/amb-cap07-il-giardino-dei-buchanan--fs435206-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     44798,
+     -99
+    ],
+    [
+     44846,
+     -22
+    ],
+    [
+     50845,
+     -22
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "g7-M1-le-luci-spente",
+   "file": "anelli/g7-M1-le-luci-spente.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 2031,
+   "anello": "g7-M2-il-giorno-piu-caldo",
+   "file": "anelli/g7-M2-il-giorno-piu-caldo.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 3690,
+   "anello": "g7-M3-gli-idoli-d-argento",
+   "file": "anelli/g7-M3-gli-idoli-d-argento.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 5247,
+   "anello": "g7-M4-il-bacio-e-la-bambina",
+   "file": "anelli/g7-M4-il-bacio-e-la-bambina.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 7273,
+   "anello": "g7-M5-la-colazione-al-buio",
+   "file": "anelli/g7-M5-la-colazione-al-buio.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 9138,
+   "anello": "g7-M6-una-voce-piena-di-monete",
+   "file": "anelli/g7-M6-una-voce-piena-di-monete.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 11718,
+   "anello": "g7-M7-la-macchina-gialla",
+   "file": "anelli/g7-M7-la-macchina-gialla.mp4",
+   "battuta_s": 2.069,
+   "db": -9
+  },
+  {
+   "car": 14573,
+   "anello": "g7-M8-wilson-malato",
+   "file": "anelli/g7-M8-wilson-malato.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 16309,
+   "anello": "g7-M9-gli-occhi-di-myrtle",
+   "file": "anelli/g7-M9-gli-occhi-di-myrtle.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 18002,
+   "anello": "g7-M10-la-corsa-verso-la-citta",
+   "file": "anelli/g7-M10-la-corsa-verso-la-citta.mp4",
+   "battuta_s": 1.8182,
+   "db": -9
+  },
+  {
+   "car": 20724,
+   "anello": "g7-M11-l-appartamento-del-plaza",
+   "file": "anelli/g7-M11-l-appartamento-del-plaza.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 23890,
+   "anello": "g7-M12-oxford",
+   "file": "anelli/g7-M12-oxford.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 25616,
+   "anello": "g7-M13-l-ultima-barriera",
+   "file": "anelli/g7-M13-l-ultima-barriera.mp4",
+   "battuta_s": 0.2885,
+   "db": -9
+  },
+  {
+   "car": 26796,
+   "anello": "g7-M14-vostra-moglie-non-vi-ama",
+   "file": "anelli/g7-M14-vostra-moglie-non-vi-ama.mp4",
+   "battuta_s": 3.4286,
+   "db": -9
+  },
+  {
+   "car": 29155,
+   "anello": "g7-M15-l-ho-amato-allora",
+   "file": "anelli/g7-M15-l-ho-amato-allora.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 31091,
+   "anello": "g7-M16-le-farmacie",
+   "file": "anelli/g7-M16-le-farmacie.mp4",
+   "battuta_s": 2.3077,
+   "db": -9
+  },
+  {
+   "car": 32881,
+   "anello": "g7-M17-il-sogno-morto",
+   "file": "anelli/g7-M17-il-sogno-morto.mp4",
+   "battuta_s": 2.3077,
+   "db": -9
+  },
+  {
+   "car": 34235,
+   "anello": "g7-M18-trent-anni",
+   "file": "anelli/g7-M18-trent-anni.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 35828,
+   "anello": "g7-M19-michaelis",
+   "file": "anelli/g7-M19-michaelis.mp4",
+   "battuta_s": 0.303,
+   "db": -9
+  },
+  {
+   "car": 37627,
+   "anello": "g7-M20-la-macchina-della-morte",
+   "file": "anelli/g7-M20-la-macchina-della-morte.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 40383,
+   "anello": "g7-M21-il-poliziotto-e-i-nomi",
+   "file": "anelli/g7-M21-il-poliziotto-e-i-nomi.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 42157,
+   "anello": "g7-M22-wilson-e-tom",
+   "file": "anelli/g7-M22-wilson-e-tom.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 44798,
+   "anello": "g7-M23-il-ritorno",
+   "file": "anelli/g7-M23-il-ritorno.mp4",
+   "battuta_s": 0.2778,
+   "db": -9
+  },
+  {
+   "car": 47570,
+   "anello": "g7-M24-guidava-daisy",
+   "file": "anelli/g7-M24-guidava-daisy.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 49252,
+   "anello": "g7-M25-la-veglia",
+   "file": "anelli/g7-M25-la-veglia.mp4",
+   "battuta_s": 3.913,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 748,
+   "car_fine": 778,
+   "id": "D1",
+   "file": "rumori/ev-cap07-la-porta-sbattuta--fs389811.mp4",
+   "db": -20,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "medio",
+   "durata_max_s": 2.6,
+   "durata_min_s": 1.7
+  },
+  {
+   "car": 1218,
+   "car_fine": 1257,
+   "id": "D2",
+   "file": "rumori/ev-cap07-il-telefono--fs456433.mp4",
+   "db": -28,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.2
+  },
+  {
+   "car": 3293,
+   "car_fine": 3347,
+   "id": "D3",
+   "file": "rumori/ev-cap07-il-trillo-di-un-telefono--fs456433.mp4",
+   "db": -29,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lontano",
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.0
+  },
+  {
+   "car": 7344,
+   "car_fine": 7375,
+   "id": "D4",
+   "file": "rumori/ev-cap07-i-bicchieri--fs269395.mp4",
+   "db": -20,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": 0,
+   "natura": "lieve",
+   "durata_max_s": 2.9,
+   "durata_min_s": 1.7
+  },
+  {
+   "car": 50291,
+   "car_fine": 50347,
+   "id": "D5",
+   "file": "rumori/ev-cap07-il-taxi--fs675209.mp4",
+   "db": -23,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "medio",
+   "durata_max_s": 4.8,
+   "durata_min_s": 3.1
+  }
+ ]
+}
