@@ -3,7 +3,7 @@
  "capitolo": 6,
  "titolo": "Non si può ripetere il passato",
  "caratteri": 24038,
- "versione": 5,
+ "versione": 6,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -96,11 +96,11 @@
     ],
     [
      49,
-     -22
+     -19
     ],
     [
      7610,
-     -22
+     -19
     ],
     [
      7658,
@@ -126,11 +126,11 @@
     ],
     [
      7658,
-     -21
+     -18
     ],
     [
      10472,
-     -21
+     -18
     ],
     [
      10520,
@@ -156,11 +156,11 @@
     ],
     [
      10520,
-     -21
+     -18
     ],
     [
      12317,
-     -21
+     -18
     ],
     [
      12365,
@@ -186,11 +186,11 @@
     ],
     [
      12365,
-     -20
+     -17
     ],
     [
      17432,
-     -20
+     -17
     ],
     [
      17480,
@@ -216,11 +216,11 @@
     ],
     [
      17480,
-     -21
+     -18
     ],
     [
      20174,
-     -21
+     -18
     ],
     [
      20222,
@@ -246,11 +246,11 @@
     ],
     [
      20222,
-     -21
+     -18
     ],
     [
      24038,
-     -21
+     -18
     ]
    ]
   }
@@ -350,7 +350,7 @@
    "db": -11,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 2.5,
    "durata_min_s": 1.4
@@ -360,10 +360,10 @@
    "car_fine": 8181,
    "id": "D2",
    "file": "rumori/ev-cap06-i-campanelli--fs438229.mp4",
-   "db": -32,
+   "db": -26,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 2.6,
    "durata_min_s": 2.6
@@ -373,10 +373,10 @@
    "car_fine": 11323,
    "id": "D3",
    "file": "rumori/ev-cap06-il-trotto-veloce--fs675422.mp4",
-   "db": -20,
+   "db": -15,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 6.3,
    "durata_min_s": 4.2
@@ -386,10 +386,10 @@
    "car_fine": 18205,
    "id": "D4",
    "file": "rumori/ev-cap06-la-ghiaia-del-viale--fs480597.mp4",
-   "db": -22,
+   "db": -16,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 4.5,
    "durata_min_s": 2.9
@@ -399,10 +399,10 @@
    "car_fine": 19418,
    "id": "D5",
    "file": "rumori/ev-cap06-la-berlina--fs675209.mp4",
-   "db": -18,
+   "db": -21,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 3.7,
    "durata_min_s": 2.3
