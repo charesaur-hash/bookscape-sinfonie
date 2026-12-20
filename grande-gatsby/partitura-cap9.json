@@ -3,7 +3,7 @@
  "capitolo": 9,
  "titolo": "Il funerale e la luce verde",
  "caratteri": 29512,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -121,11 +121,11 @@
     ],
     [
      49,
-     -22
+     -19
     ],
     [
      8603,
-     -22
+     -19
     ],
     [
      8651,
@@ -151,11 +151,11 @@
     ],
     [
      8651,
-     -22
+     -19
     ],
     [
      10337,
-     -22
+     -19
     ],
     [
      10385,
@@ -181,11 +181,11 @@
     ],
     [
      10385,
-     -22
+     -19
     ],
     [
      14130,
-     -22
+     -19
     ],
     [
      14178,
@@ -211,11 +211,11 @@
     ],
     [
      14178,
-     -22
+     -19
     ],
     [
      17204,
-     -22
+     -19
     ],
     [
      17252,
@@ -241,11 +241,11 @@
     ],
     [
      17252,
-     -21
+     -18
     ],
     [
      18754,
-     -21
+     -18
     ],
     [
      18802,
@@ -271,11 +271,11 @@
     ],
     [
      18802,
-     -23
+     -20
     ],
     [
      21927,
-     -23
+     -20
     ],
     [
      21975,
@@ -287,11 +287,11 @@
     ],
     [
      22356,
-     -23
+     -20
     ],
     [
      23900,
-     -23
+     -20
     ],
     [
      23948,
@@ -317,11 +317,11 @@
     ],
     [
      21975,
-     -22
+     -19
     ],
     [
      22308,
-     -22
+     -19
     ],
     [
      22356,
@@ -347,11 +347,11 @@
     ],
     [
      23948,
-     -21
+     -18
     ],
     [
      26565,
-     -21
+     -18
     ],
     [
      26613,
@@ -377,11 +377,11 @@
     ],
     [
      26613,
-     -23
+     -20
     ],
     [
      27839,
-     -23
+     -20
     ],
     [
      27887,
@@ -407,11 +407,11 @@
     ],
     [
      27887,
-     -22
+     -19
     ],
     [
      29512,
-     -22
+     -19
     ]
    ]
   }
@@ -543,10 +543,10 @@
    "car_fine": 5060,
    "id": "D1",
    "file": "rumori/ev-cap09-il-telefono--fs456433.mp4",
-   "db": -28,
+   "db": -27,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 3.7,
    "durata_min_s": 2.3
@@ -556,10 +556,10 @@
    "car_fine": 8659,
    "id": "D2",
    "file": "rumori/ev-cap09-il-telefono--fs456433.mp4",
-   "db": -28,
+   "db": -27,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 4.5,
    "durata_min_s": 3.1
@@ -569,10 +569,10 @@
    "car_fine": 17652,
    "id": "D3",
    "file": "rumori/ev-cap09-una-macchina-si-ferma--fs675209.mp4",
-   "db": -30,
+   "db": -25,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 2.5,
    "durata_min_s": 1.4
@@ -582,10 +582,10 @@
    "car_fine": 27289,
    "id": "D4",
    "file": "rumori/ev-cap09-un-automobile-vera--fs675209.mp4",
-   "db": -28,
+   "db": -23,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 3.0,
    "durata_min_s": 1.8

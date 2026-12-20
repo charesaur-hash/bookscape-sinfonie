@@ -3,7 +3,7 @@
  "capitolo": 7,
  "titolo": "Il giorno più caldo",
  "caratteri": 50845,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -161,11 +161,11 @@
     ],
     [
      49,
-     -22
+     -19
     ],
     [
      2031,
-     -22
+     -19
     ],
     [
      2079,
@@ -191,11 +191,11 @@
     ],
     [
      2079,
-     -21
+     -18
     ],
     [
      3690,
-     -21
+     -18
     ],
     [
      3738,
@@ -221,11 +221,11 @@
     ],
     [
      3738,
-     -21
+     -18
     ],
     [
      8325,
-     -21
+     -18
     ],
     [
      8373,
@@ -251,11 +251,11 @@
     ],
     [
      8373,
-     -21
+     -18
     ],
     [
      10426,
-     -21
+     -18
     ],
     [
      10474,
@@ -281,11 +281,11 @@
     ],
     [
      10474,
-     -22
+     -19
     ],
     [
      12922,
-     -22
+     -19
     ],
     [
      12970,
@@ -311,11 +311,11 @@
     ],
     [
      12970,
-     -21
+     -18
     ],
     [
      14573,
-     -21
+     -18
     ],
     [
      14621,
@@ -327,11 +327,11 @@
     ],
     [
      18050,
-     -20
+     -17
     ],
     [
      18527,
-     -20
+     -17
     ],
     [
      18575,
@@ -343,11 +343,11 @@
     ],
     [
      35876,
-     -22
+     -19
     ],
     [
      38988,
-     -22
+     -19
     ],
     [
      39036,
@@ -373,11 +373,11 @@
     ],
     [
      14621,
-     -21
+     -18
     ],
     [
      18002,
-     -21
+     -18
     ],
     [
      18050,
@@ -403,11 +403,11 @@
     ],
     [
      18575,
-     -21
+     -18
     ],
     [
      20724,
-     -21
+     -18
     ],
     [
      20772,
@@ -433,11 +433,11 @@
     ],
     [
      20772,
-     -21
+     -18
     ],
     [
      35828,
-     -21
+     -18
     ],
     [
      35876,
@@ -463,11 +463,11 @@
     ],
     [
      39036,
-     -21
+     -18
     ],
     [
      44798,
-     -21
+     -18
     ],
     [
      44846,
@@ -493,11 +493,11 @@
     ],
     [
      44846,
-     -22
+     -19
     ],
     [
      50845,
-     -22
+     -19
     ]
    ]
   }
@@ -685,10 +685,10 @@
    "car_fine": 778,
    "id": "D1",
    "file": "rumori/ev-cap07-la-porta-sbattuta--fs389811.mp4",
-   "db": -20,
+   "db": -15,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 2.6,
    "durata_min_s": 1.7
@@ -698,10 +698,10 @@
    "car_fine": 1257,
    "id": "D2",
    "file": "rumori/ev-cap07-il-telefono--fs456433.mp4",
-   "db": -28,
+   "db": -27,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 3.5,
    "durata_min_s": 2.2
@@ -711,10 +711,10 @@
    "car_fine": 3347,
    "id": "D3",
    "file": "rumori/ev-cap07-il-trillo-di-un-telefono--fs456433.mp4",
-   "db": -29,
+   "db": -26,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 4.5,
    "durata_min_s": 3.0
@@ -724,10 +724,10 @@
    "car_fine": 7375,
    "id": "D4",
    "file": "rumori/ev-cap07-i-bicchieri--fs269395.mp4",
-   "db": -20,
+   "db": -14,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 2.9,
    "durata_min_s": 1.7
@@ -737,10 +737,10 @@
    "car_fine": 50347,
    "id": "D5",
    "file": "rumori/ev-cap07-il-taxi--fs675209.mp4",
-   "db": -23,
+   "db": -21,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 4.8,
    "durata_min_s": 3.1

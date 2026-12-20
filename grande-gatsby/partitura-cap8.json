@@ -3,7 +3,7 @@
  "capitolo": 8,
  "titolo": "L'olocausto",
  "caratteri": 26196,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -101,11 +101,11 @@
     ],
     [
      49,
-     -22
+     -19
     ],
     [
      386,
-     -22
+     -19
     ],
     [
      434,
@@ -131,11 +131,11 @@
     ],
     [
      434,
-     -21
+     -18
     ],
     [
      8840,
-     -21
+     -18
     ],
     [
      8888,
@@ -161,11 +161,11 @@
     ],
     [
      8888,
-     -22
+     -19
     ],
     [
      11436,
-     -22
+     -19
     ],
     [
      11484,
@@ -191,11 +191,11 @@
     ],
     [
      11484,
-     -23
+     -20
     ],
     [
      13383,
-     -23
+     -20
     ],
     [
      13431,
@@ -207,11 +207,11 @@
     ],
     [
      25236,
-     -22
+     -19
     ],
     [
      26196,
-     -22
+     -19
     ]
    ]
   },
@@ -229,11 +229,11 @@
     ],
     [
      13431,
-     -21
+     -18
     ],
     [
      15615,
-     -21
+     -18
     ],
     [
      15663,
@@ -259,11 +259,11 @@
     ],
     [
      15663,
-     -21
+     -18
     ],
     [
      21309,
-     -21
+     -18
     ],
     [
      21357,
@@ -289,11 +289,11 @@
     ],
     [
      21357,
-     -21
+     -18
     ],
     [
      22659,
-     -21
+     -18
     ],
     [
      22707,
@@ -319,11 +319,11 @@
     ],
     [
      22707,
-     -22
+     -19
     ],
     [
      25188,
-     -22
+     -19
     ],
     [
      25236,
@@ -435,10 +435,10 @@
    "car_fine": 227,
    "id": "D1",
    "file": "rumori/ev-cap08-una-macchina-nel-viale--fs675209.mp4",
-   "db": -29,
+   "db": -24,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 5.0,
    "durata_min_s": 3.2
@@ -448,10 +448,10 @@
    "car_fine": 13576,
    "id": "D2",
    "file": "rumori/ev-cap08-il-telefono--fs456433.mp4",
-   "db": -28,
+   "db": -27,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 4.2,
    "durata_min_s": 2.7

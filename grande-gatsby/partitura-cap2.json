@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "La Valle delle Ceneri",
  "caratteri": 24681,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -96,11 +96,11 @@
     ],
     [
      49,
-     -21
+     -18
     ],
     [
      2203,
-     -21
+     -18
     ],
     [
      2251,
@@ -112,11 +112,11 @@
     ],
     [
      2428,
-     -21
+     -18
     ],
     [
      3241,
-     -21
+     -18
     ],
     [
      3289,
@@ -128,11 +128,11 @@
     ],
     [
      5617,
-     -21
+     -18
     ],
     [
      6022,
-     -21
+     -18
     ],
     [
      6070,
@@ -158,11 +158,11 @@
     ],
     [
      2251,
-     -19
+     -16
     ],
     [
      2380,
-     -19
+     -16
     ],
     [
      2428,
@@ -174,11 +174,11 @@
     ],
     [
      6070,
-     -19
+     -16
     ],
     [
      6663,
-     -19
+     -16
     ],
     [
      6711,
@@ -204,11 +204,11 @@
     ],
     [
      3289,
-     -20
+     -17
     ],
     [
      5569,
-     -20
+     -17
     ],
     [
      5617,
@@ -234,11 +234,11 @@
     ],
     [
      6711,
-     -19
+     -16
     ],
     [
      6805,
-     -19
+     -16
     ],
     [
      6853,
@@ -264,11 +264,11 @@
     ],
     [
      6853,
-     -19
+     -16
     ],
     [
      9182,
-     -19
+     -16
     ],
     [
      9230,
@@ -294,11 +294,11 @@
     ],
     [
      9230,
-     -21
+     -18
     ],
     [
      9416,
-     -21
+     -18
     ],
     [
      9464,
@@ -324,11 +324,11 @@
     ],
     [
      9464,
-     -20
+     -17
     ],
     [
      24334,
-     -20
+     -17
     ],
     [
      24382,
@@ -354,11 +354,11 @@
     ],
     [
      24382,
-     -20
+     -17
     ],
     [
      24556,
-     -20
+     -17
     ],
     [
      24604,
@@ -384,11 +384,11 @@
     ],
     [
      24604,
-     -19
+     -16
     ],
     [
      24681,
-     -19
+     -16
     ]
    ]
   }
@@ -485,10 +485,10 @@
    "car_fine": 661,
    "id": "D1",
    "file": "rumori/ev-cap02-i-carri-grigi--fs637569.mp4",
-   "db": -27,
+   "db": -22,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 10.0,
    "durata_min_s": 8.1
@@ -498,10 +498,10 @@
    "car_fine": 2379,
    "id": "D2",
    "file": "rumori/ev-cap02-la-fermata--fs871187.mp4",
-   "db": -17,
+   "db": -12,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 6.0,
    "durata_min_s": 6.0
@@ -511,10 +511,10 @@
    "car_fine": 4352,
    "id": "D3",
    "file": "rumori/ev-cap02-i-tacchi-sulle-scale--fs406682.mp4",
-   "db": -11,
+   "db": -6,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 3.3,
    "durata_min_s": 2.1
@@ -524,10 +524,10 @@
    "car_fine": 6959,
    "id": "D4",
    "file": "rumori/ev-cap02-il-vetro-divisorio--fs249932.mp4",
-   "db": -16,
+   "db": -10,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 0.9,
    "durata_min_s": 0.9
@@ -537,10 +537,10 @@
    "car_fine": 11859,
    "id": "D5",
    "file": "rumori/ev-cap02-i-braccialetti--fs491749.mp4",
-   "db": -15,
+   "db": -9,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 7.3,
    "durata_min_s": 5.2
@@ -550,10 +550,10 @@
    "car_fine": 12877,
    "id": "D6",
    "file": "rumori/ev-cap02-il-chiffon--fs817151.mp4",
-   "db": -26,
+   "db": -20,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 5.5,
    "durata_min_s": 3.6
@@ -563,10 +563,10 @@
    "car_fine": 22796,
    "id": "D7",
    "file": "rumori/ev-cap02-il-cagnolino--fs416943.mp4",
-   "db": -27,
+   "db": -21,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 3.3,
    "durata_min_s": 2.2
@@ -576,10 +576,10 @@
    "car_fine": 23334,
    "id": "D8",
    "file": "rumori/ev-cap02-lo-schiaffo--fs539163.mp4",
-   "db": -8,
+   "db": -5,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -2,
+   "spazio_db": -3,
    "natura": "forte",
    "durata_max_s": 0.6,
    "durata_min_s": 0.6
@@ -589,10 +589,10 @@
    "car_fine": 24112,
    "id": "D9",
    "file": "rumori/ev-cap02-l-ascensore-cigolante--fs198787.mp4",
-   "db": -16,
+   "db": -11,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 3.9,
    "durata_min_s": 2.4

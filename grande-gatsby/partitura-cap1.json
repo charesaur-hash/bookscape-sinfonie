@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Una calda sera piena di vento",
  "caratteri": 34816,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -116,11 +116,11 @@
     ],
     [
      4817,
-     -23
+     -20
     ],
     [
      7317,
-     -23
+     -20
     ],
     [
      7365,
@@ -146,11 +146,11 @@
     ],
     [
      7365,
-     -18
+     -15
     ],
     [
      10025,
-     -18
+     -15
     ],
     [
      10073,
@@ -176,11 +176,11 @@
     ],
     [
      10073,
-     -21
+     -18
     ],
     [
      12578,
-     -21
+     -18
     ],
     [
      12626,
@@ -206,11 +206,11 @@
     ],
     [
      12626,
-     -17
+     -14
     ],
     [
      13539,
-     -17
+     -14
     ],
     [
      13587,
@@ -236,11 +236,11 @@
     ],
     [
      13587,
-     -19
+     -16
     ],
     [
      18521,
-     -19
+     -16
     ],
     [
      18569,
@@ -266,11 +266,11 @@
     ],
     [
      18569,
-     -17
+     -14
     ],
     [
      26717,
-     -17
+     -14
     ],
     [
      26765,
@@ -296,11 +296,11 @@
     ],
     [
      26765,
-     -18
+     -15
     ],
     [
      29366,
-     -18
+     -15
     ],
     [
      29414,
@@ -326,11 +326,11 @@
     ],
     [
      29414,
-     -19
+     -16
     ],
     [
      31693,
-     -19
+     -16
     ],
     [
      31741,
@@ -356,7 +356,7 @@
     ],
     [
      31725,
-     -18
+     -15
     ],
     [
      31773,
@@ -382,11 +382,11 @@
     ],
     [
      31773,
-     -18
+     -15
     ],
     [
      33366,
-     -18
+     -15
     ],
     [
      33414,
@@ -412,11 +412,11 @@
     ],
     [
      33414,
-     -17
+     -14
     ],
     [
      34816,
-     -17
+     -14
     ]
    ]
   }
@@ -541,10 +541,10 @@
    "car_fine": 12482,
    "id": "D1",
    "file": "rumori/ev-cap01-il-motoscafo--fs616532.mp4",
-   "db": -31,
+   "db": -26,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 5.7,
    "durata_min_s": 3.7
@@ -554,10 +554,10 @@
    "car_fine": 13538,
    "id": "D2",
    "file": "rumori/ev-cap01-le-tende-e-il-quadro--fs80079-fs377552.mp4",
-   "db": -19,
+   "db": -13,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 6.0,
    "durata_min_s": 4.1
@@ -567,10 +567,10 @@
    "car_fine": 13612,
    "id": "D3",
    "file": "rumori/ev-cap01-il-gran-colpo--fs757653.mp4",
-   "db": -12,
+   "db": -9,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -2,
+   "spazio_db": -3,
    "natura": "forte",
    "durata_max_s": 1.1,
    "durata_min_s": 1.1
@@ -580,10 +580,10 @@
    "car_fine": 22158,
    "id": "D4",
    "file": "rumori/ev-cap01-il-telefono--fs456433.mp4",
-   "db": -29,
+   "db": -24,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 4.5,
    "durata_min_s": 2.9
@@ -593,10 +593,10 @@
    "car_fine": 24994,
    "id": "D5",
    "file": "rumori/ev-cap01-vesti-e-stivali--fs530110-fs388307.mp4",
-   "db": -26,
+   "db": -20,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -2,
    "natura": "lieve",
    "durata_max_s": 4.2,
    "durata_min_s": 3.6
@@ -606,10 +606,10 @@
    "car_fine": 25360,
    "id": "D6",
    "file": "rumori/ev-cap01-l-usignolo--fs521035.mp4",
-   "db": -29,
+   "db": -24,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": 0,
+   "spazio_db": -1,
    "natura": "lontano",
    "durata_max_s": 5.0,
    "durata_min_s": 5.0
@@ -619,10 +619,10 @@
    "car_fine": 25650,
    "id": "D7",
    "file": "rumori/ev-cap01-il-telefono-impaziente--fs456433.mp4",
-   "db": -29,
+   "db": -24,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 6.4,
    "durata_min_s": 5.6
@@ -632,10 +632,10 @@
    "car_fine": 31800,
    "id": "D8",
    "file": "rumori/ev-cap01-la-macchina--fs327925.mp4",
-   "db": -23,
+   "db": -18,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -1,
+   "spazio_db": -3,
    "natura": "medio",
    "durata_max_s": 6.3,
    "durata_min_s": 4.2
