@@ -14,3 +14,9 @@ per gli altri libri i crediti sono elencati dentro l'app.
 
 Musica: VSCO 2 Community Edition (Versilian Studios, CC0), riverbero Freesound 423712 (CC0).
 Rumori: Freesound, licenze CC0, CC BY 4.0 e CC BY 3.0 come indicato nei file `crediti/` e nei crediti dell'app.
+
+Libri chiesti dai lettori (cartelle `ric-*`, es. `ric-circe`): solo materiale nostro, cioè partiture, musica, rumori,
+`allineamento.json` (codici di gruppi di parole con la posizione, per riallineare la sinfonia sul testo del lettore: niente testo)
+e tre copertine originali con il loro tema (`copertine.json`). L'esecuzione di queste sinfonie è generata con intelligenza
+artificiale (Stable Audio, Stability AI) dalle nostre partiture; composizione, armonie e melodie sono nostre.
+Celesta: campioni di pjcohen (Freesound), CC BY 4.0. Rumori di Circe: Freesound, CC0.

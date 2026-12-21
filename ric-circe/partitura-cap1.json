@@ -1,0 +1,215 @@
+{
+ "libro": "ric-circe",
+ "capitolo": 1,
+ "titolo": "Capitolo uno",
+ "caratteri": 19823,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2514,
+   "titolo": "I · Le figlie di Oceano"
+  },
+  {
+   "c0": 2514,
+   "c1": 4626,
+   "titolo": "II · Il patto"
+  },
+  {
+   "c0": 4626,
+   "c1": 6804,
+   "titolo": "III · Una femmina"
+  },
+  {
+   "c0": 6804,
+   "c1": 8636,
+   "titolo": "IV · La casa di ossidiana"
+  },
+  {
+   "c0": 8636,
+   "c1": 10964,
+   "titolo": "V · La luce del padre"
+  },
+  {
+   "c0": 10964,
+   "c1": 13138,
+   "titolo": "VI · I gemelli"
+  },
+  {
+   "c0": 13138,
+   "c1": 16569,
+   "titolo": "VII · Le vacche del Sole"
+  },
+  {
+   "c0": 16569,
+   "c1": 18337,
+   "titolo": "VIII · Gli astronomi"
+  },
+  {
+   "c0": 18337,
+   "c1": 19822,
+   "titolo": "IX · Stupida Circe"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-le-figlie-di-oceano",
+   "file": "anelli/c1-M1-le-figlie-di-oceano.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 2514,
+   "anello": "c1-M2-il-patto",
+   "file": "anelli/c1-M2-il-patto.mp4",
+   "battuta_s": 3.2143,
+   "db": -9
+  },
+  {
+   "car": 4626,
+   "anello": "c1-M3-una-femmina",
+   "file": "anelli/c1-M3-una-femmina.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 6804,
+   "anello": "c1-M4-la-casa-di-ossidiana",
+   "file": "anelli/c1-M4-la-casa-di-ossidiana.mp4",
+   "battuta_s": 5.0,
+   "db": -9
+  },
+  {
+   "car": 8636,
+   "anello": "c1-M5-la-luce-del-padre",
+   "file": "anelli/c1-M5-la-luce-del-padre.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 10964,
+   "anello": "c1-M6-i-gemelli",
+   "file": "anelli/c1-M6-i-gemelli.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 13138,
+   "anello": "c1-M7-le-vacche-del-sole",
+   "file": "anelli/c1-M7-le-vacche-del-sole.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 16569,
+   "anello": "c1-M8-gli-astronomi",
+   "file": "anelli/c1-M8-gli-astronomi.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 18337,
+   "anello": "c1-M9-stupida-circe",
+   "file": "anelli/c1-M9-stupida-circe.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 9514,
+   "car_fine": 9578,
+   "id": "D1",
+   "file": "rumori/ev-cap01-la-porta-di-mirra--fs658072.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 3.0,
+   "durata_min_s": 3.0
+  },
+  {
+   "car": 10446,
+   "car_fine": 10543,
+   "id": "D2",
+   "file": "rumori/ev-cap01-le-pedine-sulla-scacchiera--fs629181.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 6.0,
+   "durata_min_s": 5.4
+  },
+  {
+   "car": 10777,
+   "car_fine": 10822,
+   "id": "D3",
+   "file": "rumori/ev-cap01-il-ciocco-prende-fuoco--fs363092.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.5
+  },
+  {
+   "car": 15290,
+   "car_fine": 15369,
+   "id": "D4",
+   "file": "rumori/ev-cap01-una-giovenca-del-sole--fs163727.mp4",
+   "db": -24,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2
+  },
+  {
+   "car": 16702,
+   "car_fine": 16754,
+   "id": "D5",
+   "file": "rumori/ev-cap01-i-cavalli-del-cocchio--fs59569.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 4.5,
+   "durata_min_s": 2.9
+  },
+  {
+   "car": 17613,
+   "car_fine": 17686,
+   "id": "D6",
+   "file": "rumori/ev-cap01-il-galoppo-nel-cielo--fs619067.mp4",
+   "db": -8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.1
+  }
+ ]
+}
