@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Capitolo uno",
  "caratteri": 19823,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -72,63 +72,63 @@
    "car": 0,
    "anello": "c1-M1-le-figlie-di-oceano",
    "file": "anelli/c1-M1-le-figlie-di-oceano.mp4",
-   "battuta_s": 4.2857,
+   "battuta_s": 2.5,
    "db": -9
   },
   {
    "car": 2514,
    "anello": "c1-M2-il-patto",
    "file": "anelli/c1-M2-il-patto.mp4",
-   "battuta_s": 3.2143,
+   "battuta_s": 4.0,
    "db": -9
   },
   {
    "car": 4626,
    "anello": "c1-M3-una-femmina",
    "file": "anelli/c1-M3-una-femmina.mp4",
-   "battuta_s": 4.0,
+   "battuta_s": 3.0,
    "db": -9
   },
   {
    "car": 6804,
    "anello": "c1-M4-la-casa-di-ossidiana",
    "file": "anelli/c1-M4-la-casa-di-ossidiana.mp4",
-   "battuta_s": 5.0,
+   "battuta_s": 5.4545,
    "db": -9
   },
   {
    "car": 8636,
    "anello": "c1-M5-la-luce-del-padre",
    "file": "anelli/c1-M5-la-luce-del-padre.mp4",
-   "battuta_s": 3.0,
+   "battuta_s": 3.8095,
    "db": -9
   },
   {
    "car": 10964,
    "anello": "c1-M6-i-gemelli",
    "file": "anelli/c1-M6-i-gemelli.mp4",
-   "battuta_s": 1.2,
+   "battuta_s": 2.0,
    "db": -9
   },
   {
    "car": 13138,
    "anello": "c1-M7-le-vacche-del-sole",
    "file": "anelli/c1-M7-le-vacche-del-sole.mp4",
-   "battuta_s": 2.7273,
+   "battuta_s": 2.0455,
    "db": -9
   },
   {
    "car": 16569,
    "anello": "c1-M8-gli-astronomi",
    "file": "anelli/c1-M8-gli-astronomi.mp4",
-   "battuta_s": 4.4444,
+   "battuta_s": 3.3333,
    "db": -9
   },
   {
    "car": 18337,
    "anello": "c1-M9-stupida-circe",
    "file": "anelli/c1-M9-stupida-circe.mp4",
-   "battuta_s": 3.0,
+   "battuta_s": 3.1034,
    "db": -9
   }
  ],
@@ -138,7 +138,7 @@
    "car_fine": 9578,
    "id": "D1",
    "file": "rumori/ev-cap01-la-porta-di-mirra--fs658072.mp4",
-   "db": -14,
+   "db": -13,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -3,
@@ -164,7 +164,7 @@
    "car_fine": 10822,
    "id": "D3",
    "file": "rumori/ev-cap01-il-ciocco-prende-fuoco--fs363092.mp4",
-   "db": -16,
+   "db": -15,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -3,
@@ -177,7 +177,7 @@
    "car_fine": 15369,
    "id": "D4",
    "file": "rumori/ev-cap01-una-giovenca-del-sole--fs163727.mp4",
-   "db": -24,
+   "db": -25,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -2,

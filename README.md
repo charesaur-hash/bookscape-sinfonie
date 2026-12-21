@@ -19,4 +19,4 @@ Libri chiesti dai lettori (cartelle `ric-*`, es. `ric-circe`): solo materiale no
 `allineamento.json` (codici di gruppi di parole con la posizione, per riallineare la sinfonia sul testo del lettore: niente testo)
 e tre copertine originali con il loro tema (`copertine.json`). L'esecuzione di queste sinfonie è generata con intelligenza
 artificiale (Stable Audio, Stability AI) dalle nostre partiture; composizione, armonie e melodie sono nostre.
-Celesta: campioni di pjcohen (Freesound), CC BY 4.0. Rumori di Circe: Freesound, CC0.
+Rumori di Circe: Freesound, CC0. I crediti di ogni sinfonia sono anche in `<libro>/crediti-app.json`.
