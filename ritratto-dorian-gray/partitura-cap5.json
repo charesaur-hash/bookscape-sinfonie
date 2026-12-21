@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "Capitolo 5",
  "caratteri": 24999,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -399,7 +399,7 @@
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
-   "durata_max_s": 2.6,
+   "durata_max_s": 2.8,
    "durata_min_s": 1.7
   },
   {
@@ -435,8 +435,8 @@
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
-   "durata_max_s": 2.8,
-   "durata_min_s": 2.1
+   "durata_max_s": 1.7,
+   "durata_min_s": 1.7
   },
   {
    "car": 18311,
