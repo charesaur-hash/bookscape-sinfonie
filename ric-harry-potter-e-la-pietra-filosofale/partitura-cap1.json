@@ -1,0 +1,442 @@
+{
+ "libro": "ric-harry-potter-e-la-pietra-filosofale",
+ "capitolo": 1,
+ "titolo": "Capitolo uno",
+ "caratteri": 30150,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2143,
+   "titolo": "I · Perfettamente normali",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2143,
+   "c1": 4891,
+   "titolo": "II · Il gatto e la mappa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4891,
+   "c1": 6331,
+   "titolo": "III · I bisbigli",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6331,
+   "c1": 7596,
+   "titolo": "IV · La paura",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7596,
+   "c1": 9364,
+   "titolo": "V · Lei-Sa-Chi se n'è andato",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9364,
+   "c1": 13743,
+   "titolo": "VI · Il telegiornale",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13743,
+   "c1": 16438,
+   "titolo": "VII · Ma si sbagliava",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16438,
+   "c1": 20798,
+   "titolo": "VIII · Il nome",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 20798,
+   "c1": 22066,
+   "titolo": "IX · Lily e James",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 22066,
+   "c1": 24793,
+   "titolo": "X · Una lettera",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 24793,
+   "c1": 26185,
+   "titolo": "XI · Dal cielo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 26185,
+   "c1": 28085,
+   "titolo": "XII · La cicatrice",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 28085,
+   "c1": 30149,
+   "titolo": "XIII · Il bambino sul gradino",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap01-la-notte-di-privet-drive--fs463746",
+   "file": "rumori/amb-cap01-la-notte-di-privet-drive--fs463746.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13770,
+     -99
+    ],
+    [
+     13818,
+     -22
+    ],
+    [
+     30149,
+     -22
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-perfettamente-normali",
+   "file": "anelli/c1-M1-perfettamente-normali.mp4",
+   "battuta_s": 3.4783,
+   "db": -9
+  },
+  {
+   "car": 2143,
+   "anello": "c1-M2-un-gatto-che-leggeva-una-mappa",
+   "file": "anelli/c1-M2-un-gatto-che-leggeva-una-mappa.mp4",
+   "battuta_s": 2.8,
+   "db": -9
+  },
+  {
+   "car": 4891,
+   "anello": "c1-M3-i-bisbigli",
+   "file": "anelli/c1-M3-i-bisbigli.mp4",
+   "battuta_s": 0.9524,
+   "db": -9
+  },
+  {
+   "car": 6331,
+   "anello": "c1-M4-la-paura",
+   "file": "anelli/c1-M4-la-paura.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 7596,
+   "anello": "c1-M5-lei-sa-chi-se-n-e-andato",
+   "file": "anelli/c1-M5-lei-sa-chi-se-n-e-andato.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 9364,
+   "anello": "c1-M6-il-telegiornale",
+   "file": "anelli/c1-M6-il-telegiornale.mp4",
+   "battuta_s": 1.4286,
+   "db": -9
+  },
+  {
+   "car": 13743,
+   "anello": "c1-M7-ma-si-sbagliava",
+   "file": "anelli/c1-M7-ma-si-sbagliava.mp4",
+   "battuta_s": 5.0,
+   "db": -9
+  },
+  {
+   "car": 16438,
+   "anello": "c1-M8-il-nome",
+   "file": "anelli/c1-M8-il-nome.mp4",
+   "battuta_s": 1.4286,
+   "db": -9
+  },
+  {
+   "car": 20798,
+   "anello": "c1-M9-lily-e-james",
+   "file": "anelli/c1-M9-lily-e-james.mp4",
+   "battuta_s": 4.6154,
+   "db": -9
+  },
+  {
+   "car": 22066,
+   "anello": "c1-M10-una-lettera",
+   "file": "anelli/c1-M10-una-lettera.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 24793,
+   "anello": "c1-M11-dal-cielo",
+   "file": "anelli/c1-M11-dal-cielo.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 26185,
+   "anello": "c1-M12-la-cicatrice",
+   "file": "anelli/c1-M12-la-cicatrice.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 28085,
+   "anello": "c1-M13-il-bambino-che-e-sopravvissuto",
+   "file": "anelli/c1-M13-il-bambino-che-e-sopravvissuto.mp4",
+   "battuta_s": 4.0909,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2156,
+   "car_fine": 2206,
+   "id": "D1",
+   "file": "rumori/ev-cap01-il-frullo-d-ali--fs532180.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 2.3,
+   "durata_min_s": 2.3
+  },
+  {
+   "car": 2600,
+   "car_fine": 2671,
+   "id": "D2",
+   "file": "rumori/ev-cap01-l-auto-esce-dal-vialetto--fs511677.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 6.0,
+   "durata_min_s": 3.9
+  },
+  {
+   "car": 4156,
+   "car_fine": 4199,
+   "id": "D3",
+   "file": "rumori/ev-cap01-le-dita-sul-volante--fs547013.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.8,
+   "durata_min_s": 2.4
+  },
+  {
+   "car": 6635,
+   "car_fine": 6702,
+   "id": "D4",
+   "file": "rumori/ev-cap01-il-telefono-a-disco--fs344459.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.7
+  },
+  {
+   "car": 6723,
+   "car_fine": 6745,
+   "id": "D5",
+   "file": "rumori/ev-cap01-il-ricevitore--fs616840.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 1.4,
+   "durata_min_s": 1.2
+  },
+  {
+   "car": 11254,
+   "car_fine": 11278,
+   "id": "D6",
+   "file": "rumori/ev-cap01-due-tazze-di-te--fs460242.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 2.3,
+   "durata_min_s": 1.3
+  },
+  {
+   "car": 12608,
+   "car_fine": 12647,
+   "id": "D7",
+   "file": "rumori/ev-cap01-le-scale--fs555297.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.2
+  },
+  {
+   "car": 14136,
+   "car_fine": 14176,
+   "id": "D8",
+   "file": "rumori/ev-cap01-due-gufi--fs745208.mp4",
+   "db": -28,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "lontano",
+   "durata_max_s": 1.9,
+   "durata_min_s": 1.9
+  },
+  {
+   "car": 15624,
+   "car_fine": 15646,
+   "id": "D9",
+   "file": "rumori/ev-cap01-lo-spegnino--fs467206.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.0,
+   "durata_min_s": 1.0
+  },
+  {
+   "car": 15739,
+   "car_fine": 15771,
+   "id": "D10",
+   "file": "rumori/ev-cap01-lo-spegnino-di-nuovo--fs467206.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.0,
+   "durata_min_s": 1.0
+  },
+  {
+   "car": 22204,
+   "car_fine": 22255,
+   "id": "D11",
+   "file": "rumori/ev-cap01-l-orologio-d-oro--fs874974.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.4,
+   "durata_min_s": 2.8
+  },
+  {
+   "car": 24823,
+   "car_fine": 25167,
+   "id": "D12",
+   "file": "rumori/ev-cap01-la-moto-dal-cielo--fs737775.mp4",
+   "db": -20,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 6.2,
+   "durata_min_s": 6.2
+  },
+  {
+   "car": 27729,
+   "car_fine": 27812,
+   "id": "D13",
+   "file": "rumori/ev-cap01-la-lettera--fs632116.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.8,
+   "durata_min_s": 3.8
+  },
+  {
+   "car": 28492,
+   "car_fine": 28562,
+   "id": "D14",
+   "file": "rumori/ev-cap01-la-moto-riparte--fs737775.mp4",
+   "db": -19,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 5.9,
+   "durata_min_s": 3.9
+  },
+  {
+   "car": 28822,
+   "car_fine": 28880,
+   "id": "D15",
+   "file": "rumori/ev-cap01-i-lampioni-si-riaccendono--fs467206.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.0,
+   "durata_min_s": 1.0
+  },
+  {
+   "car": 29191,
+   "car_fine": 29226,
+   "id": "D16",
+   "file": "rumori/ev-cap01-il-fruscio-del-mantello--fs580967.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.1,
+   "durata_min_s": 1.1
+  }
+ ]
+}
