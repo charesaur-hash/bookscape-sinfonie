@@ -3,7 +3,7 @@
  "capitolo": 25,
  "titolo": "Il pozzo nel deserto",
  "caratteri": 3422,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,12 +23,16 @@
   {
    "c0": 0,
    "c1": 1714,
-   "titolo": "Cercare un pozzo"
+   "titolo": "Cercare un pozzo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 1714,
    "c1": 3422,
-   "titolo": "Il deserto nasconde un pozzo"
+   "titolo": "Il deserto nasconde un pozzo",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [],

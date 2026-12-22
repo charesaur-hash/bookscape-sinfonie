@@ -3,7 +3,7 @@
  "capitolo": 7,
  "titolo": "Mattina",
  "caratteri": 4526,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,22 +22,30 @@
   {
    "c0": 0,
    "c1": 280,
-   "titolo": "I · Le mie notti finivano al mattino"
+   "titolo": "I · Le mie notti finivano al mattino",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 280,
    "c1": 2416,
-   "titolo": "II · La lettera"
+   "titolo": "II · La lettera",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 2416,
    "c1": 3769,
-   "titolo": "III · Tutto invecchia"
+   "titolo": "III · Tutto invecchia",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 3769,
    "c1": 4526,
-   "titolo": "IV · «Che tu sia benedetta»"
+   "titolo": "IV · «Che tu sia benedetta»",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   }
  ],
  "letti": [

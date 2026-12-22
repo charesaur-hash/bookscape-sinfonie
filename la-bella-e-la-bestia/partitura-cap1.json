@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "La bella e la bestia",
  "caratteri": 4355,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,102 +23,142 @@
   {
    "c0": 0,
    "c1": 261,
-   "titolo": "C'era una volta"
+   "titolo": "C'era una volta",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 261,
    "c1": 388,
-   "titolo": "L'incantesimo"
+   "titolo": "L'incantesimo",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 388,
    "c1": 668,
-   "titolo": "Belle nel villaggio"
+   "titolo": "Belle nel villaggio",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 668,
    "c1": 769,
-   "titolo": "In groppa a Philippe"
+   "titolo": "In groppa a Philippe",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 769,
    "c1": 1020,
-   "titolo": "La nebbia e i lupi"
+   "titolo": "La nebbia e i lupi",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 1020,
    "c1": 1236,
-   "titolo": "Il castello della Bestia"
+   "titolo": "Il castello della Bestia",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 1236,
    "c1": 1526,
-   "titolo": "Belle al castello"
+   "titolo": "Belle al castello",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 1526,
    "c1": 1790,
-   "titolo": "La promessa"
+   "titolo": "La promessa",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 1790,
    "c1": 2009,
-   "titolo": "Gaston"
+   "titolo": "Gaston",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 2009,
    "c1": 2123,
-   "titolo": "La compagnia del castello"
+   "titolo": "La compagnia del castello",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 2123,
    "c1": 2388,
-   "titolo": "L'ala proibita"
+   "titolo": "L'ala proibita",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 2388,
    "c1": 2645,
-   "titolo": "Di nuovo i lupi"
+   "titolo": "Di nuovo i lupi",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 2645,
    "c1": 2759,
-   "titolo": "La Bestia accorre"
+   "titolo": "La Bestia accorre",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   },
   {
    "c0": 2759,
    "c1": 3030,
-   "titolo": "La Bestia gentile"
+   "titolo": "La Bestia gentile",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 3030,
    "c1": 3243,
-   "titolo": "Lo specchio magico"
+   "titolo": "Lo specchio magico",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 3243,
    "c1": 3553,
-   "titolo": "Gaston aizza il villaggio"
+   "titolo": "Gaston aizza il villaggio",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 3553,
    "c1": 3804,
-   "titolo": "La lotta nel temporale"
+   "titolo": "La lotta nel temporale",
+   "colore": "#4A6491",
+   "umore": "tempesta"
   },
   {
    "c0": 3804,
    "c1": 3904,
-   "titolo": "Quella voce"
+   "titolo": "Quella voce",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 3904,
    "c1": 4080,
-   "titolo": "Vieni vicino"
+   "titolo": "Vieni vicino",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 4080,
    "c1": 4355,
-   "titolo": "La magia dell'amore"
+   "titolo": "La magia dell'amore",
+   "colore": "#C97B84",
+   "umore": "amore"
   }
  ],
  "letti": [

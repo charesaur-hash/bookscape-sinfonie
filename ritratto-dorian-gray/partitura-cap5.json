@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "Capitolo 5",
  "caratteri": 24999,
- "versione": 5,
+ "versione": 6,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,82 +23,114 @@
   {
    "c0": 2,
    "c1": 268,
-   "titolo": "Come sono felice!"
+   "titolo": "Come sono felice!",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 268,
    "c1": 1117,
-   "titolo": "La signora Vane"
+   "titolo": "La signora Vane",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 1117,
    "c1": 4375,
-   "titolo": "Il Principe Grazioso"
+   "titolo": "Il Principe Grazioso",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 4375,
    "c1": 6907,
-   "titolo": "James Vane"
+   "titolo": "James Vane",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 6907,
    "c1": 10506,
-   "titolo": "Il figlio e la madre"
+   "titolo": "Il figlio e la madre",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 10506,
    "c1": 11139,
-   "titolo": "La via Euston"
+   "titolo": "La via Euston",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 11139,
    "c1": 13385,
-   "titolo": "L'oro dell'Australia"
+   "titolo": "L'oro dell'Australia",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 13385,
    "c1": 15211,
-   "titolo": "Stizzito"
+   "titolo": "Stizzito",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 15211,
    "c1": 16901,
-   "titolo": "Io l'amo"
+   "titolo": "Io l'amo",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 16901,
    "c1": 18206,
-   "titolo": "Al Parco"
+   "titolo": "Al Parco",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 18206,
    "c1": 18751,
-   "titolo": "Eccolo"
+   "titolo": "Eccolo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 18751,
    "c1": 20441,
-   "titolo": "Il giuramento"
+   "titolo": "Il giuramento",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   },
   {
    "c0": 20441,
    "c1": 22095,
-   "titolo": "L'addio"
+   "titolo": "L'addio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 22095,
    "c1": 23484,
-   "titolo": "La domanda"
+   "titolo": "La domanda",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 23484,
    "c1": 24245,
-   "titolo": "Ora devo andare"
+   "titolo": "Ora devo andare",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 24245,
    "c1": 24999,
-   "titolo": "La partenza"
+   "titolo": "La partenza",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "La pioggia e l'incontro",
  "caratteri": 24132,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,62 +23,86 @@
   {
    "c0": 0,
    "c1": 2053,
-   "titolo": "La casa accesa"
+   "titolo": "La casa accesa",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 2053,
    "c1": 3660,
-   "titolo": "L'offerta"
+   "titolo": "L'offerta",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 3660,
    "c1": 6006,
-   "titolo": "Pioveva a dirotto · L'attesa"
+   "titolo": "Pioveva a dirotto · L'attesa",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 6006,
    "c1": 7845,
-   "titolo": "Daisy sotto i lillà · Gatsby alla porta"
+   "titolo": "Daisy sotto i lillà · Gatsby alla porta",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 7845,
    "c1": 9827,
-   "titolo": "La pausa"
+   "titolo": "La pausa",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 9827,
    "c1": 13045,
-   "titolo": "«È stato un errore» · Sotto l'albero"
+   "titolo": "«È stato un errore» · Sotto l'albero",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 13045,
    "c1": 14924,
-   "titolo": "Non piove più"
+   "titolo": "Non piove più",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 14924,
    "c1": 17608,
-   "titolo": "La casa vuota"
+   "titolo": "La casa vuota",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 17608,
    "c1": 19516,
-   "titolo": "Le camicie · La luce verde"
+   "titolo": "Le camicie · La luce verde",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 19516,
    "c1": 21012,
-   "titolo": "Le nuvole rosa"
+   "titolo": "Le nuvole rosa",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 21012,
    "c1": 22453,
-   "titolo": "La canzone di Klipspringer"
+   "titolo": "La canzone di Klipspringer",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 22453,
    "c1": 24132,
-   "titolo": "Il profondo mutamento · Un canto immortale"
+   "titolo": "Il profondo mutamento · Un canto immortale",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [

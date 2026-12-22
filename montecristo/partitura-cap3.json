@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "I Catalani",
  "caratteri": 22551,
- "versione": 10,
+ "versione": 11,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,32 +22,44 @@
   {
    "c0": 0,
    "c1": 2740,
-   "titolo": "I · Il villaggio dei Catalani"
+   "titolo": "I · Il villaggio dei Catalani",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 2740,
    "c1": 8737,
-   "titolo": "II · Fernando e Mercedès"
+   "titolo": "II · Fernando e Mercedès",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8737,
    "c1": 12043,
-   "titolo": "III · Edmondo"
+   "titolo": "III · Edmondo",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 12043,
    "c1": 17133,
-   "titolo": "IV · Il pergolato della Réserve"
+   "titolo": "IV · Il pergolato della Réserve",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 17133,
    "c1": 19909,
-   "titolo": "V · Sul promontorio"
+   "titolo": "V · Sul promontorio",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 19909,
    "c1": 22551,
-   "titolo": "VI · L'incontro"
+   "titolo": "VI · L'incontro",
+   "colore": "#A8614F",
+   "umore": "ira"
   }
  ],
  "letti": [

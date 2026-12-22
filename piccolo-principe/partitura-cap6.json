@@ -3,7 +3,7 @@
  "capitolo": 6,
  "titolo": "I baobab",
  "caratteri": 3917,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,12 +23,16 @@
   {
    "c0": 0,
    "c1": 2233,
-   "titolo": "I semi che dormono"
+   "titolo": "I semi che dormono",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 2233,
    "c1": 3917,
-   "titolo": "State attenti ai baobab!"
+   "titolo": "State attenti ai baobab!",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [],

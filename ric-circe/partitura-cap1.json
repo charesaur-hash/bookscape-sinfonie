@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Capitolo uno",
  "caratteri": 19823,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,47 +23,65 @@
   {
    "c0": 0,
    "c1": 2514,
-   "titolo": "I · Le figlie di Oceano"
+   "titolo": "I · Le figlie di Oceano",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 2514,
    "c1": 4626,
-   "titolo": "II · Il patto"
+   "titolo": "II · Il patto",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 4626,
    "c1": 6804,
-   "titolo": "III · Una femmina"
+   "titolo": "III · Una femmina",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 6804,
    "c1": 8636,
-   "titolo": "IV · La casa di ossidiana"
+   "titolo": "IV · La casa di ossidiana",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 8636,
    "c1": 10964,
-   "titolo": "V · La luce del padre"
+   "titolo": "V · La luce del padre",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 10964,
    "c1": 13138,
-   "titolo": "VI · I gemelli"
+   "titolo": "VI · I gemelli",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 13138,
    "c1": 16569,
-   "titolo": "VII · Le vacche del Sole"
+   "titolo": "VII · Le vacche del Sole",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 16569,
    "c1": 18337,
-   "titolo": "VIII · Gli astronomi"
+   "titolo": "VIII · Gli astronomi",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 18337,
    "c1": 19822,
-   "titolo": "IX · Stupida Circe"
+   "titolo": "IX · Stupida Circe",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   }
  ],
  "letti": [],

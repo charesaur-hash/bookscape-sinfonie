@@ -3,7 +3,7 @@
  "capitolo": 8,
  "titolo": "La strada",
  "caratteri": 4358,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,17 +23,23 @@
   {
    "c0": 0,
    "c1": 1861,
-   "titolo": "Le vie e i novellini"
+   "titolo": "Le vie e i novellini",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 1861,
    "c1": 3159,
-   "titolo": "Il paese dell'olio e il mare"
+   "titolo": "Il paese dell'olio e il mare",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 3159,
    "c1": 4358,
-   "titolo": "Nozze, estate e rose"
+   "titolo": "Nozze, estate e rose",
+   "colore": "#C48B3F",
+   "umore": "estate"
   }
  ],
  "letti": [

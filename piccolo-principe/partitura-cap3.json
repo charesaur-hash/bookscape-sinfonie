@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "Disegnami una pecora",
  "caratteri": 3658,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,17 +23,23 @@
   {
    "c0": 0,
    "c1": 695,
-   "titolo": "Il guasto nel deserto"
+   "titolo": "Il guasto nel deserto",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 695,
    "c1": 1824,
-   "titolo": "L'apparizione"
+   "titolo": "L'apparizione",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 1824,
    "c1": 3658,
-   "titolo": "Le pecore e la cassetta"
+   "titolo": "Le pecore e la cassetta",
+   "colore": "#C9A15B",
+   "umore": "serena"
   }
  ],
  "letti": [],

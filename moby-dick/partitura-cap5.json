@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "La locanda del baleniere",
  "caratteri": 33902,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,67 +23,93 @@
   {
    "c0": 0,
    "c1": 2650,
-   "titolo": "Il quadro e il Leviatano"
+   "titolo": "Il quadro e il Leviatano",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 2650,
    "c1": 5653,
-   "titolo": "Le armi e la bocca della balena"
+   "titolo": "Le armi e la bocca della balena",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 5653,
    "c1": 8395,
-   "titolo": "Il padrone, la panca e la cena"
+   "titolo": "Il padrone, la panca e la cena",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 8395,
    "c1": 9777,
-   "titolo": "L'equipaggio dell'Orca"
+   "titolo": "L'equipaggio dell'Orca",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 9777,
    "c1": 11149,
-   "titolo": "Bulkington"
+   "titolo": "Bulkington",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 11149,
    "c1": 12736,
-   "titolo": "La quiete e l'attesa"
+   "titolo": "La quiete e l'attesa",
+   "colore": "#7DA67A",
+   "umore": "calma"
   },
   {
    "c0": 12736,
    "c1": 15713,
-   "titolo": "La pialla"
+   "titolo": "La pialla",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 15713,
    "c1": 19605,
-   "titolo": "Vende teste"
+   "titolo": "Vende teste",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 19605,
    "c1": 23686,
-   "titolo": "È già domenica, la stanza fredda"
+   "titolo": "È già domenica, la stanza fredda",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 23686,
    "c1": 28340,
-   "titolo": "Il passo e Queequeg"
+   "titolo": "Il passo e Queequeg",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 28340,
    "c1": 30949,
-   "titolo": "Il piccolo idolo"
+   "titolo": "Il piccolo idolo",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 30949,
    "c1": 32200,
-   "titolo": "Il tomahawk"
+   "titolo": "Il tomahawk",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 32200,
    "c1": 33902,
-   "titolo": "Un cannibale sobrio, e il sonno"
+   "titolo": "Un cannibale sobrio, e il sonno",
+   "colore": "#7DA67A",
+   "umore": "calma"
   }
  ],
  "letti": [

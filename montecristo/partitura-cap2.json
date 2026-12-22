@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "Il padre ed il figlio",
  "caratteri": 13816,
- "versione": 10,
+ "versione": 11,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,42 +22,58 @@
   {
    "c0": 0,
    "c1": 1092,
-   "titolo": "I · La scala oscura"
+   "titolo": "I · La scala oscura",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 1092,
    "c1": 2548,
-   "titolo": "II · Il padre"
+   "titolo": "II · Il padre",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 2548,
    "c1": 4152,
-   "titolo": "III · Non c'è più vino"
+   "titolo": "III · Non c'è più vino",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 4152,
    "c1": 5095,
-   "titolo": "IV · La borsa sulla tavola"
+   "titolo": "IV · La borsa sulla tavola",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 5095,
    "c1": 9160,
-   "titolo": "V · Caderousse"
+   "titolo": "V · Caderousse",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 9160,
    "c1": 10813,
-   "titolo": "VI · Mercedès"
+   "titolo": "VI · Mercedès",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 10813,
    "c1": 13441,
-   "titolo": "VII · All'angolo della strada Senac"
+   "titolo": "VII · All'angolo della strada Senac",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 13441,
    "c1": 13816,
-   "titolo": "VIII · La Réserve"
+   "titolo": "VIII · La Réserve",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   }
  ],
  "letti": [

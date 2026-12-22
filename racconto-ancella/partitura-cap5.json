@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "La spesa · 5",
  "caratteri": 14768,
- "versione": 3,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,62 +22,86 @@
   {
    "c0": 0,
    "c1": 1165,
-   "titolo": "I · La strada-museo"
+   "titolo": "I · La strada-museo",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 1165,
    "c1": 1549,
-   "titolo": "II · La casa sognata"
+   "titolo": "II · La casa sognata",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 1549,
    "c1": 3703,
-   "titolo": "III · La strada larga"
+   "titolo": "III · La strada larga",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 3703,
    "c1": 4901,
-   "titolo": "IV · Gigli di Campo"
+   "titolo": "IV · Gigli di Campo",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 4901,
    "c1": 6446,
-   "titolo": "V · Latte e Miele"
+   "titolo": "V · Latte e Miele",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 6446,
    "c1": 8818,
-   "titolo": "VI · L'Ancella incinta"
+   "titolo": "VI · L'Ancella incinta",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8818,
    "c1": 9792,
-   "titolo": "VII · Janine"
+   "titolo": "VII · Janine",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 9792,
    "c1": 10848,
-   "titolo": "VIII · Il pollo e i sacchetti"
+   "titolo": "VIII · Il pollo e i sacchetti",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 10848,
    "c1": 12588,
-   "titolo": "IX · I turisti"
+   "titolo": "IX · I turisti",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 12588,
    "c1": 13623,
-   "titolo": "X · La fotografia"
+   "titolo": "X · La fotografia",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 13623,
    "c1": 14209,
-   "titolo": "XI · I sandali"
+   "titolo": "XI · I sandali",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 14209,
    "c1": 14768,
-   "titolo": "XII · «Siete felici?»"
+   "titolo": "XII · «Siete felici?»",
+   "colore": "#4F72A8",
+   "umore": "paura"
   }
  ],
  "letti": [

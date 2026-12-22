@@ -3,7 +3,7 @@
  "capitolo": 28,
  "titolo": "Epilogo",
  "caratteri": 2346,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,12 +23,16 @@
   {
    "c0": 0,
    "c1": 1672,
-   "titolo": "I sonagli e le lacrime"
+   "titolo": "I sonagli e le lacrime",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 1672,
    "c1": 2346,
-   "titolo": "Il paesaggio più bello e più triste del mondo"
+   "titolo": "Il paesaggio più bello e più triste del mondo",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   }
  ],
  "letti": [],

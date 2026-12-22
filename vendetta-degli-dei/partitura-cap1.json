@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Capitolo 1",
  "caratteri": 8678,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,57 +23,79 @@
   {
    "c0": 0,
    "c1": 552,
-   "titolo": "La salita sotto il sole"
+   "titolo": "La salita sotto il sole",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 552,
    "c1": 1441,
-   "titolo": "Le navi immobili ad Aulide"
+   "titolo": "Le navi immobili ad Aulide",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 1441,
    "c1": 2802,
-   "titolo": "Incespicando: la rabbia"
+   "titolo": "Incespicando: la rabbia",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 2802,
    "c1": 3310,
-   "titolo": "La casetta bianca"
+   "titolo": "La casetta bianca",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 3310,
    "c1": 4109,
-   "titolo": "L'indovino nel giardino"
+   "titolo": "L'indovino nel giardino",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 4109,
    "c1": 5122,
-   "titolo": "Calcante sa già"
+   "titolo": "Calcante sa già",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 5122,
    "c1": 6210,
-   "titolo": "Il cacciatore"
+   "titolo": "Il cacciatore",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 6210,
    "c1": 7013,
-   "titolo": "Il cervo sacro ad Artemide"
+   "titolo": "Il cervo sacro ad Artemide",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 7013,
    "c1": 7964,
-   "titolo": "La supplica e l'attesa"
+   "titolo": "La supplica e l'attesa",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 7964,
    "c1": 8537,
-   "titolo": "Il presagio e la sentenza"
+   "titolo": "Il presagio e la sentenza",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 8537,
    "c1": 8678,
-   "titolo": "Ifigenia"
+   "titolo": "Ifigenia",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   }
  ],
  "letti": [

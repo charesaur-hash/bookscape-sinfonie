@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "Seconda notte",
  "caratteri": 29763,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,67 +22,93 @@
   {
    "c0": 0,
    "c1": 1874,
-   "titolo": "I · «Siamo ancora vivi»"
+   "titolo": "I · «Siamo ancora vivi»",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 1874,
    "c1": 3716,
-   "titolo": "II · La nonna e lo spillo"
+   "titolo": "II · La nonna e lo spillo",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 3716,
    "c1": 4042,
-   "titolo": "III · Nasten'ka"
+   "titolo": "III · Nasten'ka",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 4042,
    "c1": 8242,
-   "titolo": "IV · I cantucci di Pietroburgo"
+   "titolo": "IV · I cantucci di Pietroburgo",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 8242,
    "c1": 10337,
-   "titolo": "V · Lo spirito di Salomone"
+   "titolo": "V · Lo spirito di Salomone",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 10337,
    "c1": 14543,
-   "titolo": "VI · L'ora del tramonto"
+   "titolo": "VI · L'ora del tramonto",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 14543,
    "c1": 15566,
-   "titolo": "VII · Annotta"
+   "titolo": "VII · Annotta",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 15566,
    "c1": 18714,
-   "titolo": "VIII · Le fantasie"
+   "titolo": "VIII · Le fantasie",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 18714,
    "c1": 21494,
-   "titolo": "IX · L'amore sognato"
+   "titolo": "IX · L'amore sognato",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 21494,
    "c1": 22318,
-   "titolo": "X · Il diavoletto"
+   "titolo": "X · Il diavoletto",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 22318,
    "c1": 24057,
-   "titolo": "XI · «Tutta la vita?»"
+   "titolo": "XI · «Tutta la vita?»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 24057,
    "c1": 27998,
-   "titolo": "XII · Lo zero tondo"
+   "titolo": "XII · Lo zero tondo",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 27998,
    "c1": 29763,
-   "titolo": "XIII · «Saremo in due»"
+   "titolo": "XIII · «Saremo in due»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   }
  ],
  "letti": [

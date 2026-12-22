@@ -3,7 +3,7 @@
  "capitolo": 23,
  "titolo": "L'isola di Monte-Cristo",
  "caratteri": 17345,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,62 +22,86 @@
   {
    "c0": 0,
    "c1": 1489,
-   "titolo": "I · La notte febbrile"
+   "titolo": "I · La notte febbrile",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 1489,
    "c1": 2300,
-   "titolo": "II · Il comando"
+   "titolo": "II · Il comando",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 2300,
    "c1": 3348,
-   "titolo": "III · Solo al timone"
+   "titolo": "III · Solo al timone",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 3348,
    "c1": 4320,
-   "titolo": "IV · L'isola s'ingrandisce"
+   "titolo": "IV · L'isola s'ingrandisce",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 4320,
    "c1": 5487,
-   "titolo": "V · L'angoscia della speranza"
+   "titolo": "V · L'angoscia della speranza",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 5487,
    "c1": 5717,
-   "titolo": "VI · «Non vi sono grotte»"
+   "titolo": "VI · «Non vi sono grotte»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 5717,
    "c1": 8011,
-   "titolo": "VII · Il carico nella notte"
+   "titolo": "VII · Il carico nella notte",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 8011,
    "c1": 9059,
-   "titolo": "VIII · «Faria non può essersi ingannato»"
+   "titolo": "VIII · «Faria non può essersi ingannato»",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 9059,
    "c1": 11860,
-   "titolo": "IX · I segni sulle rocce"
+   "titolo": "IX · I segni sulle rocce",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 11860,
    "c1": 13258,
-   "titolo": "X · Ferito"
+   "titolo": "X · Ferito",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 13258,
    "c1": 16055,
-   "titolo": "XI · Restare solo"
+   "titolo": "XI · Restare solo",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 16055,
    "c1": 17345,
-   "titolo": "XII · «Apriti o Sesamo!»"
+   "titolo": "XII · «Apriti o Sesamo!»",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [

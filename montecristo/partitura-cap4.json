@@ -3,7 +3,7 @@
  "capitolo": 4,
  "titolo": "Il complotto",
  "caratteri": 12983,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,27 +22,37 @@
   {
    "c0": 0,
    "c1": 1559,
-   "titolo": "I · Il veleno"
+   "titolo": "I · Il veleno",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 1559,
    "c1": 6551,
-   "titolo": "II · L'assenza come la morte"
+   "titolo": "II · L'assenza come la morte",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 6551,
    "c1": 11040,
-   "titolo": "III · Carta, penna e calamaio"
+   "titolo": "III · Carta, penna e calamaio",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 11040,
    "c1": 12032,
-   "titolo": "IV · Il brindisi"
+   "titolo": "IV · Il brindisi",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 12032,
    "c1": 12983,
-   "titolo": "V · Il foglio"
+   "titolo": "V · Il foglio",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 9,
  "titolo": "Il funerale e la luce verde",
  "caratteri": 29512,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,87 +23,121 @@
   {
    "c0": 0,
    "c1": 2144,
-   "titolo": "L'inchiesta"
+   "titolo": "L'inchiesta",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 2144,
    "c1": 3931,
-   "titolo": "«Fatemi venire qualcuno»"
+   "titolo": "«Fatemi venire qualcuno»",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 3931,
    "c1": 5846,
-   "titolo": "La lettera e la voce lontana"
+   "titolo": "La lettera e la voce lontana",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 5846,
    "c1": 7267,
-   "titolo": "Il padre"
+   "titolo": "Il padre",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 7267,
    "c1": 8733,
-   "titolo": "Un grand'uomo"
+   "titolo": "Un grand'uomo",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 8733,
    "c1": 10337,
-   "titolo": "Le scarpe da tennis"
+   "titolo": "Le scarpe da tennis",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 10337,
    "c1": 11895,
-   "titolo": "La Swastika Holding"
+   "titolo": "La Swastika Holding",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 11895,
    "c1": 14072,
-   "titolo": "«Fino alla fine più nera»"
+   "titolo": "«Fino alla fine più nera»",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 14072,
    "c1": 15491,
-   "titolo": "La fotografia"
+   "titolo": "La fotografia",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 15491,
    "c1": 17170,
-   "titolo": "L'orario"
+   "titolo": "L'orario",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 17170,
    "c1": 18754,
-   "titolo": "Il funerale sotto la pioggia"
+   "titolo": "Il funerale sotto la pioggia",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 18754,
    "c1": 20841,
-   "titolo": "Il mio Middle West"
+   "titolo": "Il mio Middle West",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 20841,
    "c1": 22308,
-   "titolo": "Una scena di El Greco"
+   "titolo": "Una scena di El Greco",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 22308,
    "c1": 23900,
-   "titolo": "Jordan"
+   "titolo": "Jordan",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 23900,
    "c1": 26565,
-   "titolo": "Tom sulla Quinta Avenue"
+   "titolo": "Tom sulla Quinta Avenue",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 26565,
    "c1": 28072,
-   "titolo": "La festa era finita"
+   "titolo": "La festa era finita",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 28072,
    "c1": 29512,
-   "titolo": "La luce verde"
+   "titolo": "La luce verde",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Capitolo 1",
  "caratteri": 27415,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,62 +23,86 @@
   {
    "c0": 0,
    "c1": 1957,
-   "titolo": "Lo studio"
+   "titolo": "Lo studio",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 1957,
    "c1": 5836,
-   "titolo": "L'opera migliore"
+   "titolo": "L'opera migliore",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 5836,
    "c1": 7645,
-   "titolo": "Il suo nome"
+   "titolo": "Il suo nome",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 7645,
    "c1": 8415,
-   "titolo": "Nel giardino"
+   "titolo": "Nel giardino",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 8415,
    "c1": 9761,
-   "titolo": "Ogni ritratto"
+   "titolo": "Ogni ritratto",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 9761,
    "c1": 10459,
-   "titolo": "Tutta la storia"
+   "titolo": "Tutta la storia",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 10459,
    "c1": 13074,
-   "titolo": "Gli occhi"
+   "titolo": "Gli occhi",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 13074,
    "c1": 17604,
-   "titolo": "Lady Brandon"
+   "titolo": "Lady Brandon",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 17604,
    "c1": 21847,
-   "titolo": "Ogni giorno"
+   "titolo": "Ogni giorno",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 21847,
    "c1": 24446,
-   "titolo": "È molto preso di te?"
+   "titolo": "È molto preso di te?",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 24446,
    "c1": 26373,
-   "titolo": "I passeri"
+   "titolo": "I passeri",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 26373,
    "c1": 27415,
-   "titolo": "È nello studio"
+   "titolo": "È nello studio",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

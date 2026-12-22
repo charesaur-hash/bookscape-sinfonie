@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "La Valle delle Ceneri",
  "caratteri": 24681,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,62 +23,86 @@
   {
    "c0": 0,
    "c1": 2203,
-   "titolo": "La Valle delle Ceneri"
+   "titolo": "La Valle delle Ceneri",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 2203,
    "c1": 4315,
-   "titolo": "Tom insiste · Wilson, nella rimessa"
+   "titolo": "Tom insiste · Wilson, nella rimessa",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 4315,
    "c1": 6022,
-   "titolo": "Myrtle"
+   "titolo": "Myrtle",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 6022,
    "c1": 8521,
-   "titolo": "Verso New York · Verso New York"
+   "titolo": "Verso New York · Verso New York",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 8521,
    "c1": 10529,
-   "titolo": "La Quinta Avenue · L'appartamento in cima alla casa"
+   "titolo": "La Quinta Avenue · L'appartamento in cima alla casa",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 10529,
    "c1": 12685,
-   "titolo": "Il whisky"
+   "titolo": "Il whisky",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 12685,
    "c1": 15617,
-   "titolo": "Myrtle altezzosa · Myrtle altezzosa"
+   "titolo": "Myrtle altezzosa · Myrtle altezzosa",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 15617,
    "c1": 17369,
-   "titolo": "Le voci su Gatsby"
+   "titolo": "Le voci su Gatsby",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 17369,
    "c1": 18987,
-   "titolo": "La bugia"
+   "titolo": "La bugia",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 18987,
    "c1": 20966,
-   "titolo": "Myrtle amara · Dentro e fuori"
+   "titolo": "Myrtle amara · Dentro e fuori",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 20966,
    "c1": 23250,
-   "titolo": "Il primo incontro, sul treno · Le ore che passano"
+   "titolo": "Il primo incontro, sul treno · Le ore che passano",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 23250,
    "c1": 24681,
-   "titolo": "Il colpo e il lamento · Le quattro del mattino"
+   "titolo": "Il colpo e il lamento · Le quattro del mattino",
+   "colore": "#A8614F",
+   "umore": "ira"
   }
  ],
  "letti": [

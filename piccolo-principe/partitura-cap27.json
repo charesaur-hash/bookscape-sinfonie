@@ -3,7 +3,7 @@
  "capitolo": 27,
  "titolo": "Il morso del serpente",
  "caratteri": 7090,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,22 +23,30 @@
   {
    "c0": 0,
    "c1": 1606,
-   "titolo": "Il muro"
+   "titolo": "Il muro",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 1606,
    "c1": 3374,
-   "titolo": "Farà un anno"
+   "titolo": "Farà un anno",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 3374,
    "c1": 5254,
-   "titolo": "Le stelle che ridono"
+   "titolo": "Le stelle che ridono",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 5254,
    "c1": 7090,
-   "titolo": "Un lampo giallo"
+   "titolo": "Un lampo giallo",
+   "colore": "#66788F",
+   "umore": "morte"
   }
  ],
  "letti": [],

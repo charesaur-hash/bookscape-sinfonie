@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "Il cortile dei conigli",
  "caratteri": 16607,
- "versione": 7,
+ "versione": 8,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,32 +22,44 @@
   {
    "c0": 0,
    "c1": 2586,
-   "titolo": "I · Il cortile, la maschera, Sparta"
+   "titolo": "I · Il cortile, la maschera, Sparta",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 2586,
    "c1": 5214,
-   "titolo": "II · I figli e la lira"
+   "titolo": "II · I figli e la lira",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 5214,
    "c1": 7783,
-   "titolo": "III · I conigli nel letto"
+   "titolo": "III · I conigli nel letto",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 7783,
    "c1": 10902,
-   "titolo": "IV · La buonanotte"
+   "titolo": "IV · La buonanotte",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 10902,
    "c1": 13634,
-   "titolo": "V · La terrazza notturna"
+   "titolo": "V · La terrazza notturna",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 13634,
    "c1": 16607,
-   "titolo": "VI · Il messaggero"
+   "titolo": "VI · Il messaggero",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "Miraggi",
  "caratteri": 13497,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,32 +23,44 @@
   {
    "c0": 0,
    "c1": 1637,
-   "titolo": "Chiamatemi Ismaele"
+   "titolo": "Chiamatemi Ismaele",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 1637,
    "c1": 3048,
-   "titolo": "Le sentinelle e la folla"
+   "titolo": "Le sentinelle e la folla",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 3048,
    "c1": 5944,
-   "titolo": "Il ruscello e Narciso"
+   "titolo": "Il ruscello e Narciso",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 5944,
    "c1": 8507,
-   "titolo": "Marinaio, a prua"
+   "titolo": "Marinaio, a prua",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 8507,
    "c1": 10663,
-   "titolo": "Chi non è schiavo?"
+   "titolo": "Chi non è schiavo?",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 10663,
    "c1": 13497,
-   "titolo": "I Fati, la balena, il fantasma"
+   "titolo": "I Fati, la balena, il fantasma",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   }
  ],
  "letti": [

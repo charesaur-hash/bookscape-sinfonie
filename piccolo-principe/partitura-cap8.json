@@ -3,7 +3,7 @@
  "capitolo": 8,
  "titolo": "Le spine",
  "caratteri": 4040,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,17 +23,23 @@
   {
    "c0": 0,
    "c1": 2279,
-   "titolo": "A cosa servono le spine?"
+   "titolo": "A cosa servono le spine?",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 2279,
    "c1": 3425,
-   "titolo": "Un fiore unico"
+   "titolo": "Un fiore unico",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 3425,
    "c1": 4040,
-   "titolo": "Lo presi in braccio"
+   "titolo": "Lo presi in braccio",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   }
  ],
  "letti": [],

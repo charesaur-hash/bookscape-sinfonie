@@ -3,7 +3,7 @@
  "capitolo": 4,
  "titolo": "La spesa · 4",
  "caratteri": 12602,
- "versione": 3,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,42 +22,58 @@
   {
    "c0": 0,
    "c1": 658,
-   "titolo": "I · Il vialetto"
+   "titolo": "I · Il vialetto",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 658,
    "c1": 2806,
-   "titolo": "II · Nick"
+   "titolo": "II · Nick",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 2806,
    "c1": 3870,
-   "titolo": "III · Fare l'albero"
+   "titolo": "III · Fare l'albero",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 3870,
    "c1": 6107,
-   "titolo": "IV · Diglen"
+   "titolo": "IV · Diglen",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 6107,
    "c1": 8483,
-   "titolo": "V · La barriera"
+   "titolo": "V · La barriera",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 8483,
    "c1": 9710,
-   "titolo": "VI · I Custodi"
+   "titolo": "VI · I Custodi",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 9710,
    "c1": 11495,
-   "titolo": "VII · I furgoni neri"
+   "titolo": "VII · I furgoni neri",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   },
   {
    "c0": 11495,
    "c1": 12602,
-   "titolo": "VIII · Il potere"
+   "titolo": "VIII · Il potere",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

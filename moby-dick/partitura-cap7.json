@@ -3,7 +3,7 @@
  "capitolo": 7,
  "titolo": "Colazione",
  "caratteri": 4340,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,12 +23,16 @@
   {
    "c0": 0,
    "c1": 2509,
-   "titolo": "Il padrone e i balenieri"
+   "titolo": "Il padrone e i balenieri",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 2509,
    "c1": 4340,
-   "titolo": "Il silenzio e il rampone"
+   "titolo": "Il silenzio e il rampone",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

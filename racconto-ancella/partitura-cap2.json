@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "La spesa · 2",
  "caratteri": 11390,
- "versione": 3,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,57 +22,79 @@
   {
    "c0": 0,
    "c1": 2416,
-   "titolo": "I · La stanza"
+   "titolo": "I · La stanza",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 2416,
    "c1": 2705,
-   "titolo": "II · «Io sono viva»"
+   "titolo": "II · «Io sono viva»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 2705,
    "c1": 3513,
-   "titolo": "III · La campana, il rosso"
+   "titolo": "III · La campana, il rosso",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 3513,
    "c1": 4485,
-   "titolo": "IV · Il corridoio e la scala"
+   "titolo": "IV · Il corridoio e la scala",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 4485,
    "c1": 4950,
-   "titolo": "V · Lo specchio"
+   "titolo": "V · Lo specchio",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 4950,
    "c1": 6419,
-   "titolo": "VI · Gli ombrelli, il bastone"
+   "titolo": "VI · Gli ombrelli, il bastone",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 6419,
    "c1": 6969,
-   "titolo": "VII · La cucina"
+   "titolo": "VII · La cucina",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 6969,
    "c1": 8180,
-   "titolo": "VIII · Origliare"
+   "titolo": "VIII · Origliare",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8180,
    "c1": 9507,
-   "titolo": "IX · Il desiderio di parlare"
+   "titolo": "IX · Il desiderio di parlare",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 9507,
    "c1": 10872,
-   "titolo": "X · I pettegolezzi, il pane"
+   "titolo": "X · I pettegolezzi, il pane",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 10872,
    "c1": 11390,
-   "titolo": "XI · I buoni"
+   "titolo": "XI · I buoni",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

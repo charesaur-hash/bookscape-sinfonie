@@ -3,7 +3,7 @@
  "capitolo": 22,
  "titolo": "La volpe",
  "caratteri": 6607,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,17 +23,23 @@
   {
    "c0": 0,
    "c1": 1893,
-   "titolo": "Addomesticare"
+   "titolo": "Addomesticare",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 1893,
    "c1": 4427,
-   "titolo": "Il colore del grano"
+   "titolo": "Il colore del grano",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 4427,
    "c1": 6607,
-   "titolo": "L'essenziale è invisibile agli occhi"
+   "titolo": "L'essenziale è invisibile agli occhi",
+   "colore": "#C97B84",
+   "umore": "amore"
   }
  ],
  "letti": [],

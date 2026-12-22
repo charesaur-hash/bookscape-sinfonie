@@ -3,7 +3,7 @@
  "capitolo": 4,
  "titolo": "Aulide",
  "caratteri": 8202,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,27 +22,37 @@
   {
    "c0": 0,
    "c1": 1081,
-   "titolo": "I · Aulide in vista"
+   "titolo": "I · Aulide in vista",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 1081,
    "c1": 2576,
-   "titolo": "II · La tunica color zafferano"
+   "titolo": "II · La tunica color zafferano",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 2576,
    "c1": 3996,
-   "titolo": "III · Agamennone sul molo"
+   "titolo": "III · Agamennone sul molo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 3996,
    "c1": 7119,
-   "titolo": "IV · Lo scontro"
+   "titolo": "IV · Lo scontro",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 7119,
    "c1": 8202,
-   "titolo": "V · La confessione"
+   "titolo": "V · La confessione",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   }
  ],
  "letti": [

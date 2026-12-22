@@ -3,7 +3,7 @@
  "capitolo": 7,
  "titolo": "Il giorno più caldo",
  "caratteri": 50845,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,127 +23,177 @@
   {
    "c0": 0,
    "c1": 2031,
-   "titolo": "Le luci spente"
+   "titolo": "Le luci spente",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 2031,
    "c1": 3690,
-   "titolo": "Il giorno più caldo"
+   "titolo": "Il giorno più caldo",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 3690,
    "c1": 5247,
-   "titolo": "Gli idoli d'argento"
+   "titolo": "Gli idoli d'argento",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 5247,
    "c1": 7273,
-   "titolo": "Il bacio e la bambina"
+   "titolo": "Il bacio e la bambina",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 7273,
    "c1": 9138,
-   "titolo": "La colazione al buio"
+   "titolo": "La colazione al buio",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 9138,
    "c1": 11718,
-   "titolo": "Una voce piena di monete"
+   "titolo": "Una voce piena di monete",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 11718,
    "c1": 14573,
-   "titolo": "La macchina gialla"
+   "titolo": "La macchina gialla",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 14573,
    "c1": 16309,
-   "titolo": "Wilson malato"
+   "titolo": "Wilson malato",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 16309,
    "c1": 18002,
-   "titolo": "Gli occhi di Myrtle"
+   "titolo": "Gli occhi di Myrtle",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 18002,
    "c1": 20724,
-   "titolo": "La corsa verso la città"
+   "titolo": "La corsa verso la città",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 20724,
    "c1": 23890,
-   "titolo": "L'appartamento del Plaza"
+   "titolo": "L'appartamento del Plaza",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 23890,
    "c1": 25616,
-   "titolo": "Oxford"
+   "titolo": "Oxford",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 25616,
    "c1": 26796,
-   "titolo": "L'ultima barriera"
+   "titolo": "L'ultima barriera",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 26796,
    "c1": 29155,
-   "titolo": "«Vostra moglie non vi ama»"
+   "titolo": "«Vostra moglie non vi ama»",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 29155,
    "c1": 31091,
-   "titolo": "«L'ho amato, allora»"
+   "titolo": "«L'ho amato, allora»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 31091,
    "c1": 32881,
-   "titolo": "Le farmacie"
+   "titolo": "Le farmacie",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 32881,
    "c1": 34235,
-   "titolo": "Il sogno morto"
+   "titolo": "Il sogno morto",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 34235,
    "c1": 35828,
-   "titolo": "Trent'anni"
+   "titolo": "Trent'anni",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 35828,
    "c1": 37627,
-   "titolo": "Michaelis"
+   "titolo": "Michaelis",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 37627,
    "c1": 40383,
-   "titolo": "La macchina della morte"
+   "titolo": "La macchina della morte",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 40383,
    "c1": 42157,
-   "titolo": "Il poliziotto e i nomi"
+   "titolo": "Il poliziotto e i nomi",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 42157,
    "c1": 44798,
-   "titolo": "Wilson e Tom"
+   "titolo": "Wilson e Tom",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 44798,
    "c1": 47570,
-   "titolo": "Il ritorno"
+   "titolo": "Il ritorno",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 47570,
    "c1": 49252,
-   "titolo": "«Guidava Daisy?»"
+   "titolo": "«Guidava Daisy?»",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 49252,
    "c1": 50845,
-   "titolo": "La veglia"
+   "titolo": "La veglia",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   }
  ],
  "letti": [

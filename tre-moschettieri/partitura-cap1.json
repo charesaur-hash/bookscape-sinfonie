@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "I tre regali del signor D’artagnan padre",
  "caratteri": 33786,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,72 +23,100 @@
   {
    "c0": 0,
    "c1": 3514,
-   "titolo": "Méung in subbuglio, il ritratto"
+   "titolo": "Méung in subbuglio, il ritratto",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 3514,
    "c1": 8555,
-   "titolo": "il codice del padre, l'addio della madre"
+   "titolo": "il codice del padre, l'addio della madre",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 8555,
    "c1": 9830,
-   "titolo": "il viaggio da Tarbes a Méung"
+   "titolo": "il viaggio da Tarbes a Méung",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 9830,
    "c1": 15580,
-   "titolo": "la provocazione: minaccia e aria tesa"
+   "titolo": "la provocazione: minaccia e aria tesa",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 15580,
    "c1": 17356,
-   "titolo": "la zuffa: bastoni, paletta e molle"
+   "titolo": "la zuffa: bastoni, paletta e molle",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 17356,
    "c1": 21756,
-   "titolo": "l'intrigo all'osteria"
+   "titolo": "l'intrigo all'osteria",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 21756,
    "c1": 23746,
-   "titolo": "Milady: la sarabanda fredda"
+   "titolo": "Milady: la sarabanda fredda",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 23746,
    "c1": 25121,
-   "titolo": "il confronto e il galoppo"
+   "titolo": "il confronto e il galoppo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 25121,
    "c1": 25763,
-   "titolo": "\"vile!\", \"ma ella, ben bella!\""
+   "titolo": "\"vile!\", \"ma ella, ben bella!\"",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 25763,
    "c1": 27246,
-   "titolo": "l'alba e il balsamo della madre"
+   "titolo": "l'alba e il balsamo della madre",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 27246,
    "c1": 30592,
-   "titolo": "la lettera sparita e la collera"
+   "titolo": "la lettera sparita e la collera",
+   "colore": "#A8614F",
+   "umore": "ira"
   },
   {
    "c0": 30592,
    "c1": 31666,
-   "titolo": "\"ella vi è stata presa\""
+   "titolo": "\"ella vi è stata presa\"",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 31666,
    "c1": 32690,
-   "titolo": "Parigi: l'eroe entra a piedi"
+   "titolo": "Parigi: l'eroe entra a piedi",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 32690,
    "c1": 33786,
-   "titolo": "i galloni del padre e il sonno"
+   "titolo": "i galloni del padre e il sonno",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   }
  ],
  "letti": [

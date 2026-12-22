@@ -3,7 +3,7 @@
  "capitolo": 2,
  "titolo": "Prima notte",
  "caratteri": 23012,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,62 +22,86 @@
   {
    "c0": 0,
    "c1": 1059,
-   "titolo": "I · La notte bianca"
+   "titolo": "I · La notte bianca",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 1059,
    "c1": 1885,
-   "titolo": "II · Solo in città"
+   "titolo": "II · Solo in città",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 1885,
    "c1": 4406,
-   "titolo": "III · Il vecchietto e le case"
+   "titolo": "III · Il vecchietto e le case",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 4406,
    "c1": 5629,
-   "titolo": "IV · L'inquietudine"
+   "titolo": "IV · L'inquietudine",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 5629,
    "c1": 8281,
-   "titolo": "V · Tutti in campagna"
+   "titolo": "V · Tutti in campagna",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 8281,
    "c1": 10267,
-   "titolo": "VI · La campagna in fiore"
+   "titolo": "VI · La campagna in fiore",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 10267,
    "c1": 10692,
-   "titolo": "VII · Il ritorno lungo il fiume"
+   "titolo": "VII · Il ritorno lungo il fiume",
+   "colore": "#7DA67A",
+   "umore": "calma"
   },
   {
    "c0": 10692,
    "c1": 12162,
-   "titolo": "VIII · La donna al parapetto"
+   "titolo": "VIII · La donna al parapetto",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 12162,
    "c1": 13361,
-   "titolo": "IX · Il signore in frak"
+   "titolo": "IX · Il signore in frak",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 13361,
    "c1": 16390,
-   "titolo": "X · «Prendete il mio braccio»"
+   "titolo": "X · «Prendete il mio braccio»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 16390,
    "c1": 19162,
-   "titolo": "XI · I sogni"
+   "titolo": "XI · I sogni",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 19162,
    "c1": 23012,
-   "titolo": "XII · «A domani»"
+   "titolo": "XII · «A domani»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   }
  ],
  "letti": [

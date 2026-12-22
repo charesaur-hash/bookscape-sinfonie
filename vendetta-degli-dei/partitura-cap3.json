@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "La nave verso Aulide",
  "caratteri": 7828,
- "versione": 9,
+ "versione": 10,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,32 +22,44 @@
   {
    "c0": 0,
    "c1": 2981,
-   "titolo": "I · Il messaggero e la decisione"
+   "titolo": "I · Il messaggero e la decisione",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 2981,
    "c1": 3410,
-   "titolo": "II · Alba grigia e partenza"
+   "titolo": "II · Alba grigia e partenza",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 3410,
    "c1": 5746,
-   "titolo": "III · Sul mare: Achille"
+   "titolo": "III · Sul mare: Achille",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 5746,
    "c1": 6094,
-   "titolo": "IV · «Pensi che avrò dei figli?»"
+   "titolo": "IV · «Pensi che avrò dei figli?»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 6094,
    "c1": 7609,
-   "titolo": "V · La tunica"
+   "titolo": "V · La tunica",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 7609,
    "c1": 7828,
-   "titolo": "VI · Crepuscolo"
+   "titolo": "VI · Crepuscolo",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   }
  ],
  "letti": [

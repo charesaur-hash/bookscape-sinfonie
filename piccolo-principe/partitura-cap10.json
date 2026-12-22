@@ -3,7 +3,7 @@
  "capitolo": 10,
  "titolo": "La partenza",
  "caratteri": 2306,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,12 +23,16 @@
   {
    "c0": 0,
    "c1": 1140,
-   "titolo": "La partenza"
+   "titolo": "La partenza",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 1140,
    "c1": 2306,
-   "titolo": "Addio"
+   "titolo": "Addio",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   }
  ],
  "letti": [],

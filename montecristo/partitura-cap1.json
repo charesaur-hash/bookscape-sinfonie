@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Marsiglia – L'arrivo",
  "caratteri": 17792,
- "versione": 12,
+ "versione": 13,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,67 +23,93 @@
   {
    "c0": 0,
    "c1": 906,
-   "titolo": "Il Faraone in vista; il presentimento"
+   "titolo": "Il Faraone in vista; il presentimento",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 906,
    "c1": 1357,
-   "titolo": "La nave in lutto"
+   "titolo": "La nave in lutto",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 1357,
    "c1": 2118,
-   "titolo": "Il ritorno: una nave ben governata"
+   "titolo": "Il ritorno: una nave ben governata",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 2118,
    "c1": 2491,
-   "titolo": "Dantès e la notizia"
+   "titolo": "Dantès e la notizia",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 2491,
    "c1": 5789,
-   "titolo": "Il lutto e la manovra"
+   "titolo": "Il lutto e la manovra",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 5789,
    "c1": 8366,
-   "titolo": "Danglars"
+   "titolo": "Danglars",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8366,
    "c1": 10576,
-   "titolo": "L'isola d'Elba e l'Imperatore"
+   "titolo": "L'isola d'Elba e l'Imperatore",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 10576,
    "c1": 11682,
-   "titolo": "Il pacchetto e la lettera"
+   "titolo": "Il pacchetto e la lettera",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 11682,
    "c1": 14091,
-   "titolo": "Il padre e Mercedès"
+   "titolo": "Il padre e Mercedès",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 14091,
    "c1": 15568,
-   "titolo": "Capitano del Faraone"
+   "titolo": "Capitano del Faraone",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 15568,
    "c1": 16641,
-   "titolo": "L'ombra di Danglars e Monte-Cristo"
+   "titolo": "L'ombra di Danglars e Monte-Cristo",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 16641,
    "c1": 17526,
-   "titolo": "La lancia e la Cannebière"
+   "titolo": "La lancia e la Cannebière",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 17526,
    "c1": 17792,
-   "titolo": "Il doppio sguardo"
+   "titolo": "Il doppio sguardo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

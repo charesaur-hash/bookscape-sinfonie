@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Notte · 1",
  "caratteri": 3357,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,27 +23,37 @@
   {
    "c0": 0,
    "c1": 997,
-   "titolo": "La palestra e il ricordo delle feste"
+   "titolo": "La palestra e il ricordo delle feste",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 997,
    "c1": 1698,
-   "titolo": "L'attesa, lo struggimento"
+   "titolo": "L'attesa, lo struggimento",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 1698,
    "c1": 2170,
-   "titolo": "Le brande, le luci abbassate, le Zie"
+   "titolo": "Le brande, le luci abbassate, le Zie",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 2170,
    "c1": 2928,
-   "titolo": "Gli Angeli: paura e desiderio"
+   "titolo": "Gli Angeli: paura e desiderio",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 2928,
    "c1": 3357,
-   "titolo": "I sussurri, le mani, i nomi"
+   "titolo": "I sussurri, le mani, i nomi",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   }
  ],
  "letti": [

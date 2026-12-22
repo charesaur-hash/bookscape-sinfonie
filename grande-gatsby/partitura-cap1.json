@@ -3,7 +3,7 @@
  "capitolo": 1,
  "titolo": "Una calda sera piena di vento",
  "caratteri": 34816,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,82 +23,114 @@
   {
    "c0": 0,
    "c1": 1987,
-   "titolo": "Il consiglio del padre"
+   "titolo": "Il consiglio del padre",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 1987,
    "c1": 4366,
-   "titolo": "Gatsby: la speranza · I Carraway, la guerra, l'Est"
+   "titolo": "Gatsby: la speranza · I Carraway, la guerra, l'Est",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 4366,
    "c1": 6436,
-   "titolo": "Solo, in campagna · L'estate che ricomincia"
+   "titolo": "Solo, in campagna · L'estate che ricomincia",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 6436,
    "c1": 8382,
-   "titolo": "Le due uova e il palazzo"
+   "titolo": "Le due uova e il palazzo",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 8382,
    "c1": 10588,
-   "titolo": "East Egg: la ricchezza, Tom e Daisy · Una calda sera piena di vento"
+   "titolo": "East Egg: la ricchezza, Tom e Daisy · Una calda sera piena di vento",
+   "colore": "#C48B3F",
+   "umore": "estate"
   },
   {
    "c0": 10588,
    "c1": 12578,
-   "titolo": "Tom sulla veranda"
+   "titolo": "Tom sulla veranda",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 12578,
    "c1": 16363,
-   "titolo": "La stanza del vento · Daisy"
+   "titolo": "La stanza del vento · Daisy",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 16363,
    "c1": 18271,
-   "titolo": "La conversazione"
+   "titolo": "La conversazione",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 18271,
    "c1": 20647,
-   "titolo": "La cena sulla veranda rosa"
+   "titolo": "La cena sulla veranda rosa",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 20647,
    "c1": 22232,
-   "titolo": "«La civiltà sta andando a pezzi»"
+   "titolo": "«La civiltà sta andando a pezzi»",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 22232,
    "c1": 24687,
-   "titolo": "Il segreto e il crepuscolo"
+   "titolo": "Il segreto e il crepuscolo",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 24687,
    "c1": 26339,
-   "titolo": "La quinta ospite"
+   "titolo": "La quinta ospite",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 26339,
    "c1": 28898,
-   "titolo": "La veranda buia: Daisy si confida"
+   "titolo": "La veranda buia: Daisy si confida",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 28898,
    "c1": 31613,
-   "titolo": "La stanza cremisi"
+   "titolo": "La stanza cremisi",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 31613,
    "c1": 33216,
-   "titolo": "La partenza"
+   "titolo": "La partenza",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 33216,
    "c1": 34816,
-   "titolo": "La notte d'estate · Gatsby e la luce verde"
+   "titolo": "La notte d'estate · Gatsby e la luce verde",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [

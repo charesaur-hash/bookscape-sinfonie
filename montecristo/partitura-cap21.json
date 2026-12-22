@@ -3,7 +3,7 @@
  "capitolo": 21,
  "titolo": "L'isola di Tiboulen",
  "caratteri": 26647,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,97 +22,135 @@
   {
    "c0": 0,
    "c1": 866,
-   "titolo": "I · Il mare è il cimitero"
+   "titolo": "I · Il mare è il cimitero",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 866,
    "c1": 2017,
-   "titolo": "II · Il gigante di granito"
+   "titolo": "II · Il gigante di granito",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 2017,
    "c1": 2841,
-   "titolo": "III · Verso Tiboulen"
+   "titolo": "III · Verso Tiboulen",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 2841,
    "c1": 4311,
-   "titolo": "IV · Le parole di Faria"
+   "titolo": "IV · Le parole di Faria",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 4311,
    "c1": 5841,
-   "titolo": "V · Fino alla fine"
+   "titolo": "V · Fino alla fine",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 5841,
    "c1": 6274,
-   "titolo": "VI · Il sonno sullo scoglio"
+   "titolo": "VI · Il sonno sullo scoglio",
+   "colore": "#7DA67A",
+   "umore": "calma"
   },
   {
    "c0": 6274,
    "c1": 7819,
-   "titolo": "VII · La tempesta"
+   "titolo": "VII · La tempesta",
+   "colore": "#4A6491",
+   "umore": "tempesta"
   },
   {
    "c0": 7819,
    "c1": 9749,
-   "titolo": "VIII · Il naufragio"
+   "titolo": "VIII · Il naufragio",
+   "colore": "#4A6491",
+   "umore": "tempesta"
   },
   {
    "c0": 9749,
    "c1": 10171,
-   "titolo": "IX · Era giorno"
+   "titolo": "IX · Era giorno",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 10171,
    "c1": 11841,
-   "titolo": "X · «Oh! mio Dio!»"
+   "titolo": "X · «Oh! mio Dio!»",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 11841,
    "c1": 13904,
-   "titolo": "XI · La tartana genovese"
+   "titolo": "XI · La tartana genovese",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 13904,
    "c1": 15808,
-   "titolo": "XII · Le bordate"
+   "titolo": "XII · Le bordate",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 15808,
    "c1": 17314,
-   "titolo": "XIII · «Coraggio!»"
+   "titolo": "XIII · «Coraggio!»",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 17314,
    "c1": 18312,
-   "titolo": "XIV · Sul ponte"
+   "titolo": "XIV · Sul ponte",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 18312,
    "c1": 19157,
-   "titolo": "XV · Il marinaio maltese"
+   "titolo": "XV · Il marinaio maltese",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 19157,
    "c1": 21396,
-   "titolo": "XVI · Jacopo"
+   "titolo": "XVI · Jacopo",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 21396,
    "c1": 23705,
-   "titolo": "XVII · Al timone"
+   "titolo": "XVII · Al timone",
+   "colore": "#5E9BB5",
+   "umore": "mare"
   },
   {
    "c0": 23705,
    "c1": 25287,
-   "titolo": "XVIII · Il cannone del castello d'If"
+   "titolo": "XVIII · Il cannone del castello d'If",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 25287,
    "c1": 26647,
-   "titolo": "XIX · Quattordici anni"
+   "titolo": "XIX · Quattordici anni",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   }
  ],
  "letti": [

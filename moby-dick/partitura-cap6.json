@@ -3,7 +3,7 @@
  "capitolo": 6,
  "titolo": "La coltre",
  "caratteri": 9737,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,27 +23,37 @@
   {
    "c0": 0,
    "c1": 3080,
-   "titolo": "La coltre e il giorno più lungo"
+   "titolo": "La coltre e il giorno più lungo",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 3080,
    "c1": 3948,
-   "titolo": "La mano soprannaturale"
+   "titolo": "La mano soprannaturale",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 3948,
    "c1": 6768,
-   "titolo": "Il risveglio di Queequeg"
+   "titolo": "Il risveglio di Queequeg",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 6768,
    "c1": 8130,
-   "titolo": "Il cappello e gli stivali"
+   "titolo": "Il cappello e gli stivali",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 8130,
    "c1": 9737,
-   "titolo": "Il rasoio e il rampone"
+   "titolo": "Il rasoio e il rampone",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

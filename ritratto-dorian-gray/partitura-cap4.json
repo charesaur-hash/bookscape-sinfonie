@@ -3,7 +3,7 @@
  "capitolo": 4,
  "titolo": "Capitolo 4",
  "caratteri": 31428,
- "versione": 5,
+ "versione": 6,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,67 +23,93 @@
   {
    "c0": 0,
    "c1": 1418,
-   "titolo": "La biblioteca"
+   "titolo": "La biblioteca",
+   "colore": "#7DA67A",
+   "umore": "calma"
   },
   {
    "c0": 1418,
    "c1": 5161,
-   "titolo": "Lady Enrico"
+   "titolo": "Lady Enrico",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 5161,
    "c1": 5702,
-   "titolo": "Capelli color paglia"
+   "titolo": "Capelli color paglia",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 5702,
    "c1": 7428,
-   "titolo": "D'una attrice"
+   "titolo": "D'una attrice",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 7428,
    "c1": 8705,
-   "titolo": "Londra di sera"
+   "titolo": "Londra di sera",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 8705,
    "c1": 12600,
-   "titolo": "Il teatrino"
+   "titolo": "Il teatrino",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 12600,
    "c1": 15030,
-   "titolo": "Giulietta"
+   "titolo": "Giulietta",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 15030,
    "c1": 18666,
-   "titolo": "Ne ho amate troppe"
+   "titolo": "Ne ho amate troppe",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 18666,
    "c1": 21142,
-   "titolo": "Così timida"
+   "titolo": "Così timida",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 21142,
    "c1": 25236,
-   "titolo": "Tutte le eroine"
+   "titolo": "Tutte le eroine",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 25236,
    "c1": 30787,
-   "titolo": "L'esperimento"
+   "titolo": "L'esperimento",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 30787,
    "c1": 31228,
-   "titolo": "Il tramonto"
+   "titolo": "Il tramonto",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 31228,
    "c1": 31428,
-   "titolo": "Il telegramma"
+   "titolo": "Il telegramma",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   }
  ],
  "letti": [

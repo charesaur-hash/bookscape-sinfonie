@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "Il tempio di Artemide",
  "caratteri": 14272,
- "versione": 3,
+ "versione": 4,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,42 +22,58 @@
   {
    "c0": 0,
    "c1": 4005,
-   "titolo": "I · Il mercato del porto"
+   "titolo": "I · Il mercato del porto",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 4005,
    "c1": 6976,
-   "titolo": "II · Achille e Patroclo"
+   "titolo": "II · Achille e Patroclo",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 6976,
    "c1": 8229,
-   "titolo": "III · Il malinteso"
+   "titolo": "III · Il malinteso",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8229,
    "c1": 8733,
-   "titolo": "IV · Il mondo si inclina"
+   "titolo": "IV · Il mondo si inclina",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 8733,
    "c1": 10810,
-   "titolo": "V · La corsa al tempio"
+   "titolo": "V · La corsa al tempio",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   },
   {
    "c0": 10810,
    "c1": 12046,
-   "titolo": "VI · Agamennone sulla soglia"
+   "titolo": "VI · Agamennone sulla soglia",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 12046,
    "c1": 13372,
-   "titolo": "VII · L'altare"
+   "titolo": "VII · L'altare",
+   "colore": "#66788F",
+   "umore": "morte"
   },
   {
    "c0": 13372,
    "c1": 14272,
-   "titolo": "VIII · Il coltello"
+   "titolo": "VIII · Il coltello",
+   "colore": "#66788F",
+   "umore": "morte"
   }
  ],
  "letti": [

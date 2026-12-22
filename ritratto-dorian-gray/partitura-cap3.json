@@ -3,7 +3,7 @@
  "capitolo": 3,
  "titolo": "Capitolo 3",
  "caratteri": 25925,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,52 +23,72 @@
   {
    "c0": 0,
    "c1": 1927,
-   "titolo": "Verso via Albany"
+   "titolo": "Verso via Albany",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 1927,
    "c1": 3960,
-   "titolo": "Lord Fermor"
+   "titolo": "Lord Fermor",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 3960,
    "c1": 6712,
-   "titolo": "Margherita Devereux"
+   "titolo": "Margherita Devereux",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 6712,
    "c1": 8778,
-   "titolo": "Le americane"
+   "titolo": "Le americane",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 8778,
    "c1": 12619,
-   "titolo": "Uno squisito violino"
+   "titolo": "Uno squisito violino",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 12619,
    "c1": 21205,
-   "titolo": "Il pranzo"
+   "titolo": "Il pranzo",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 21205,
    "c1": 22549,
-   "titolo": "L'improvvisazione"
+   "titolo": "L'improvvisazione",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 22549,
    "c1": 23571,
-   "titolo": "La Realtà"
+   "titolo": "La Realtà",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 23571,
    "c1": 25419,
-   "titolo": "Il signor Erskine"
+   "titolo": "Il signor Erskine",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 25419,
    "c1": 25925,
-   "titolo": "Vengo con lei?"
+   "titolo": "Vengo con lei?",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   }
  ],
  "letti": [

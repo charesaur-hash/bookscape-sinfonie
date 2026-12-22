@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "Il pranzo degli sponsali",
  "caratteri": 27475,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,47 +22,65 @@
   {
    "c0": 0,
    "c1": 5662,
-   "titolo": "I · Il mattino delle nozze"
+   "titolo": "I · Il mattino delle nozze",
+   "colore": "#C97B84",
+   "umore": "amore"
   },
   {
    "c0": 5662,
    "c1": 10523,
-   "titolo": "II · La tavola"
+   "titolo": "II · La tavola",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 10523,
    "c1": 12934,
-   "titolo": "III · La festa"
+   "titolo": "III · La festa",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 12934,
    "c1": 16697,
-   "titolo": "IV · In nome della legge"
+   "titolo": "IV · In nome della legge",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 16697,
    "c1": 17302,
-   "titolo": "V · L'addio"
+   "titolo": "V · L'addio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 17302,
    "c1": 19966,
-   "titolo": "VI · Lo stupore"
+   "titolo": "VI · Lo stupore",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 19966,
    "c1": 21248,
-   "titolo": "VII · L'accusa"
+   "titolo": "VII · L'accusa",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 21248,
    "c1": 24425,
-   "titolo": "VIII · Il silenzio"
+   "titolo": "VIII · Il silenzio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 24425,
    "c1": 27475,
-   "titolo": "IX · Capitano provvisorio"
+   "titolo": "IX · Capitano provvisorio",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 4,
  "titolo": "Il sacco da viaggio",
  "caratteri": 8559,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,27 +23,37 @@
   {
    "c0": 0,
    "c1": 1642,
-   "titolo": "Il sacco da viaggio e Nantucket"
+   "titolo": "Il sacco da viaggio e Nantucket",
+   "colore": "#C9A15B",
+   "umore": "serena"
   },
   {
    "c0": 1642,
    "c1": 3538,
-   "titolo": "Pochi soldi e le vie gelate"
+   "titolo": "Pochi soldi e le vie gelate",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 3538,
    "c1": 5752,
-   "titolo": "Il buio, la chiesa nera e Peter Coffin"
+   "titolo": "Il buio, la chiesa nera e Peter Coffin",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 5752,
    "c1": 7039,
-   "titolo": "Euroclidone"
+   "titolo": "Euroclidone",
+   "colore": "#4A6491",
+   "umore": "tempesta"
   },
   {
    "c0": 7039,
    "c1": 8559,
-   "titolo": "Il povero Lazzaro e il ghiaccio"
+   "titolo": "Il povero Lazzaro e il ghiaccio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   }
  ],
  "letti": [

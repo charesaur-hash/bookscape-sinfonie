@@ -3,7 +3,7 @@
  "capitolo": 17,
  "titolo": "La Terra",
  "caratteri": 1340,
- "versione": 4,
+ "versione": 5,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,7 +23,9 @@
   {
    "c0": 0,
    "c1": 1340,
-   "titolo": "Il balletto dei lampionai"
+   "titolo": "Il balletto dei lampionai",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [],

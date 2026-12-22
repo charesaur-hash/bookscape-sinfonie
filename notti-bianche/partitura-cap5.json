@@ -3,7 +3,7 @@
  "capitolo": 5,
  "titolo": "Terza notte",
  "caratteri": 12804,
- "versione": 1,
+ "versione": 2,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,42 +22,58 @@
   {
    "c0": 0,
    "c1": 676,
-   "titolo": "I · Una giornata piovosa"
+   "titolo": "I · Una giornata piovosa",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 676,
    "c1": 2223,
-   "titolo": "II · Ieri"
+   "titolo": "II · Ieri",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 2223,
    "c1": 4774,
-   "titolo": "III · Luminosa di gioia"
+   "titolo": "III · Luminosa di gioia",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 4774,
    "c1": 6067,
-   "titolo": "IV · Il motivo dimenticato"
+   "titolo": "IV · Il motivo dimenticato",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 6067,
    "c1": 6822,
-   "titolo": "V · Allegra e civetta"
+   "titolo": "V · Allegra e civetta",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 6822,
    "c1": 8701,
-   "titolo": "VI · Le undici"
+   "titolo": "VI · Le undici",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 8701,
    "c1": 12194,
-   "titolo": "VII · «Perchè egli non è voi?»"
+   "titolo": "VII · «Perchè egli non è voi?»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 12194,
    "c1": 12804,
-   "titolo": "VIII · Solo, nella pioggia"
+   "titolo": "VIII · Solo, nella pioggia",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   }
  ],
  "letti": [

@@ -3,7 +3,7 @@
  "capitolo": 24,
  "titolo": "L'abbagliamento",
  "caratteri": 20915,
- "versione": 2,
+ "versione": 3,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -22,67 +22,93 @@
   {
    "c0": 0,
    "c1": 2362,
-   "titolo": "I · L'isola viva"
+   "titolo": "I · L'isola viva",
+   "colore": "#8FAE8A",
+   "umore": "natura"
   },
   {
    "c0": 2362,
    "c1": 4790,
-   "titolo": "II · Il filo di Faria"
+   "titolo": "II · Il filo di Faria",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 4790,
    "c1": 5808,
-   "titolo": "III · La mina"
+   "titolo": "III · La mina",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 5808,
    "c1": 7029,
-   "titolo": "IV · Il Titano"
+   "titolo": "IV · Il Titano",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 7029,
    "c1": 9447,
-   "titolo": "V · Il dubbio"
+   "titolo": "V · Il dubbio",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 9447,
    "c1": 10710,
-   "titolo": "VI · La luce azzurra"
+   "titolo": "VI · La luce azzurra",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 10710,
    "c1": 12404,
-   "titolo": "VII · La seconda apertura"
+   "titolo": "VII · La seconda apertura",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 12404,
    "c1": 13198,
-   "titolo": "VIII · Lo sconforto"
+   "titolo": "VIII · Lo sconforto",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 13198,
    "c1": 14764,
-   "titolo": "IX · La seconda grotta"
+   "titolo": "IX · La seconda grotta",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 14764,
    "c1": 15394,
-   "titolo": "X · L'ora dell'angoscia"
+   "titolo": "X · L'ora dell'angoscia",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 15394,
    "c1": 18090,
-   "titolo": "XI · Il forziere degli Spada"
+   "titolo": "XI · Il forziere degli Spada",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
   },
   {
    "c0": 18090,
    "c1": 18942,
-   "titolo": "XII · Il tesoro"
+   "titolo": "XII · Il tesoro",
+   "colore": "#C8A23E",
+   "umore": "festosa"
   },
   {
    "c0": 18942,
    "c1": 20915,
-   "titolo": "XIII · La notte terribile e deliziosa"
+   "titolo": "XIII · La notte terribile e deliziosa",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   }
  ],
  "letti": [

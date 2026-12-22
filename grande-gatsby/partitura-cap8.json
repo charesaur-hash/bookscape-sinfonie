@@ -3,7 +3,7 @@
  "capitolo": 8,
  "titolo": "L'olocausto",
  "caratteri": 26196,
- "versione": 6,
+ "versione": 7,
  "regole": {
   "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
   "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
@@ -23,67 +23,93 @@
   {
    "c0": 0,
    "c1": 2388,
-   "titolo": "La notte insonne"
+   "titolo": "La notte insonne",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 2388,
    "c1": 4449,
-   "titolo": "La casa di Daisy"
+   "titolo": "La casa di Daisy",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 4449,
    "c1": 6793,
-   "titolo": "L'ultimo pomeriggio"
+   "titolo": "L'ultimo pomeriggio",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
   },
   {
    "c0": 6793,
    "c1": 8840,
-   "titolo": "L'universo crepuscolare"
+   "titolo": "L'universo crepuscolare",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
   },
   {
    "c0": 8840,
    "c1": 10361,
-   "titolo": "Un fatto personale"
+   "titolo": "Un fatto personale",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
   },
   {
    "c0": 10361,
    "c1": 11844,
-   "titolo": "Il treno da Louisville"
+   "titolo": "Il treno da Louisville",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 11844,
    "c1": 13349,
-   "titolo": "«Valete più voi che tutti quanti»"
+   "titolo": "«Valete più voi che tutti quanti»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
   },
   {
    "c0": 13349,
    "c1": 15615,
-   "titolo": "La telefonata di Jordan"
+   "titolo": "La telefonata di Jordan",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
   },
   {
    "c0": 15615,
    "c1": 18757,
-   "titolo": "La notte nel garage"
+   "titolo": "La notte nel garage",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 18757,
    "c1": 20643,
-   "titolo": "Il guinzaglio"
+   "titolo": "Il guinzaglio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
   },
   {
    "c0": 20643,
    "c1": 22659,
-   "titolo": "«Dio vede tutto»"
+   "titolo": "«Dio vede tutto»",
+   "colore": "#4F72A8",
+   "umore": "paura"
   },
   {
    "c0": 22659,
    "c1": 25101,
-   "titolo": "Il materasso e il mondo nuovo"
+   "titolo": "Il materasso e il mondo nuovo",
+   "colore": "#3E8580",
+   "umore": "pericolo"
   },
   {
    "c0": 25101,
    "c1": 26196,
-   "titolo": "Gli spari"
+   "titolo": "Gli spari",
+   "colore": "#66788F",
+   "umore": "morte"
   }
  ],
  "letti": [
