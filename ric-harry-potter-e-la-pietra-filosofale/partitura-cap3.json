@@ -1,0 +1,539 @@
+{
+ "libro": "ric-harry-potter-e-la-pietra-filosofale",
+ "capitolo": 3,
+ "titolo": "Capitolo tre",
+ "caratteri": 24031,
+ "versione": 1,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2197,
+   "titolo": "I · L'estate",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 2197,
+   "c1": 4285,
+   "titolo": "II · La divisa",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4285,
+   "c1": 6174,
+   "titolo": "III · La lettera",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 6174,
+   "c1": 8723,
+   "titolo": "IV · Strappata di mano",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 8723,
+   "c1": 11116,
+   "titolo": "V · Di sopra",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11116,
+   "c1": 12789,
+   "titolo": "VI · Ce n'è un'altra",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 12789,
+   "c1": 15786,
+   "titolo": "VII · La cassetta sigillata",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 15786,
+   "c1": 16391,
+   "titolo": "VIII · La pioggia di lettere",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16391,
+   "c1": 19375,
+   "titolo": "IX · La fuga",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 19375,
+   "c1": 22026,
+   "titolo": "X · Lo scoglio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 22026,
+   "c1": 23870,
+   "titolo": "XI · La tempesta",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 23870,
+   "c1": 24030,
+   "titolo": "XII · Alla porta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap03-la-pioggia-sull-auto--fs646768",
+   "file": "rumori/amb-cap03-la-pioggia-sull-auto--fs646768.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     19375,
+     -99
+    ],
+    [
+     19423,
+     -22
+    ],
+    [
+     20280,
+     -22
+    ],
+    [
+     20328,
+     -99
+    ],
+    [
+     24030,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-il-mare-grigio--fs207787",
+   "file": "rumori/amb-cap03-il-mare-grigio--fs207787.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20280,
+     -99
+    ],
+    [
+     20328,
+     -22
+    ],
+    [
+     21310,
+     -22
+    ],
+    [
+     21358,
+     -31
+    ],
+    [
+     22026,
+     -31
+    ],
+    [
+     22074,
+     -27
+    ],
+    [
+     24030,
+     -27
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-il-vento-nelle-fessure--fs503677",
+   "file": "rumori/amb-cap03-il-vento-nelle-fessure--fs503677.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21310,
+     -99
+    ],
+    [
+     21358,
+     -23
+    ],
+    [
+     22026,
+     -23
+    ],
+    [
+     22074,
+     -99
+    ],
+    [
+     24030,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap03-la-tempesta--fs370286",
+   "file": "rumori/amb-cap03-la-tempesta--fs370286.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22026,
+     -99
+    ],
+    [
+     22074,
+     -20
+    ],
+    [
+     24030,
+     -20
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-l-estate",
+   "file": "anelli/c3-M1-l-estate.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 2197,
+   "anello": "c3-M2-la-divisa",
+   "file": "anelli/c3-M2-la-divisa.mp4",
+   "battuta_s": 0.6522,
+   "db": -9
+  },
+  {
+   "car": 4285,
+   "anello": "c3-M3-la-lettera",
+   "file": "anelli/c3-M3-la-lettera.mp4",
+   "battuta_s": 5.5263,
+   "db": -9
+  },
+  {
+   "car": 6174,
+   "anello": "c3-M4-strappata-di-mano",
+   "file": "anelli/c3-M4-strappata-di-mano.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 8723,
+   "anello": "c3-M5-di-sopra",
+   "file": "anelli/c3-M5-di-sopra.mp4",
+   "battuta_s": 2.069,
+   "db": -9
+  },
+  {
+   "car": 11116,
+   "anello": "c3-M6-ce-n-e-un-altra",
+   "file": "anelli/c3-M6-ce-n-e-un-altra.mp4",
+   "battuta_s": 3.0435,
+   "db": -9
+  },
+  {
+   "car": 12789,
+   "anello": "c3-M7-la-cassetta-sigillata",
+   "file": "anelli/c3-M7-la-cassetta-sigillata.mp4",
+   "battuta_s": 0.5,
+   "db": -9
+  },
+  {
+   "car": 15786,
+   "anello": "c3-M8-la-pioggia-di-lettere",
+   "file": "anelli/c3-M8-la-pioggia-di-lettere.mp4",
+   "battuta_s": 0.75,
+   "db": -9
+  },
+  {
+   "car": 16391,
+   "anello": "c3-M9-la-fuga",
+   "file": "anelli/c3-M9-la-fuga.mp4",
+   "battuta_s": 3.75,
+   "db": -9
+  },
+  {
+   "car": 19375,
+   "anello": "c3-M10-lo-scoglio",
+   "file": "anelli/c3-M10-lo-scoglio.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 22026,
+   "anello": "c3-M11-la-tempesta",
+   "file": "anelli/c3-M11-la-tempesta.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 23870,
+   "anello": "c3-M12-alla-porta",
+   "file": "anelli/c3-M12-alla-porta.mp4",
+   "battuta_s": 1.0345,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 4302,
+   "car_fine": 4402,
+   "id": "D1",
+   "file": "rumori/ev-cap03-la-buca-delle-lettere--fs32363.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.8
+  },
+  {
+   "car": 6006,
+   "car_fine": 6066,
+   "id": "D2",
+   "file": "rumori/ev-cap03-la-busta-strappata--fs593146.mp4",
+   "db": -19,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.7,
+   "durata_min_s": 1.7
+  },
+  {
+   "car": 7682,
+   "car_fine": 7757,
+   "id": "D3",
+   "file": "rumori/ev-cap03-la-porta-della-cucina--fs658072.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 3.0,
+   "durata_min_s": 3.0
+  },
+  {
+   "car": 8354,
+   "car_fine": 8456,
+   "id": "D4",
+   "file": "rumori/ev-cap03-i-passi-in-cucina--fs455865.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.6,
+   "durata_min_s": 3.6
+  },
+  {
+   "car": 11719,
+   "car_fine": 11819,
+   "id": "D5",
+   "file": "rumori/ev-cap03-il-bastone--fs676730.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "lontano",
+   "durata_max_s": 3.4,
+   "durata_min_s": 3.4
+  },
+  {
+   "car": 12806,
+   "car_fine": 12880,
+   "id": "D6",
+   "file": "rumori/ev-cap03-la-sveglia--fs14262.mp4",
+   "db": -26,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.6
+  },
+  {
+   "car": 12942,
+   "car_fine": 12993,
+   "id": "D7",
+   "file": "rumori/ev-cap03-le-scale-al-buio--fs104801.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.4,
+   "durata_min_s": 2.8
+  },
+  {
+   "car": 14734,
+   "car_fine": 14890,
+   "id": "D8",
+   "file": "rumori/ev-cap03-chiodi-e-martello--fs337813.mp4",
+   "db": -5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 2.9,
+   "durata_min_s": 2.9
+  },
+  {
+   "car": 15820,
+   "car_fine": 15991,
+   "id": "D9",
+   "file": "rumori/ev-cap03-le-lettere-dal-camino--fs686706.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 5.0,
+   "durata_min_s": 5.0
+  },
+  {
+   "car": 16260,
+   "car_fine": 16317,
+   "id": "D10",
+   "file": "rumori/ev-cap03-la-porta-sbattuta--fs389811.mp4",
+   "db": -17,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 2.6,
+   "durata_min_s": 2.6
+  },
+  {
+   "car": 16819,
+   "car_fine": 16876,
+   "id": "D11",
+   "file": "rumori/ev-cap03-la-macchina--fs511677.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.9,
+   "durata_min_s": 3.2
+  },
+  {
+   "car": 17941,
+   "car_fine": 17991,
+   "id": "D12",
+   "file": "rumori/ev-cap03-dudley-russa--fs180334.mp4",
+   "db": -22,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.3,
+   "durata_min_s": 2.8
+  },
+  {
+   "car": 20641,
+   "car_fine": 20690,
+   "id": "D13",
+   "file": "rumori/ev-cap03-le-mani--fs267930.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 1.3,
+   "durata_min_s": 1.3
+  },
+  {
+   "car": 21018,
+   "car_fine": 21221,
+   "id": "D14",
+   "file": "rumori/ev-cap03-i-remi--fs338345.mp4",
+   "db": -12,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 10.5,
+   "durata_min_s": 10.5
+  },
+  {
+   "car": 21613,
+   "car_fine": 21696,
+   "id": "D15",
+   "file": "rumori/ev-cap03-le-patatine--fs850557.mp4",
+   "db": -20,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.0,
+   "durata_min_s": 3.0
+  },
+  {
+   "car": 23240,
+   "car_fine": 23336,
+   "id": "D16",
+   "file": "rumori/ev-cap03-lo-scricchiolio--fs683415.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 3.0,
+   "durata_min_s": 3.0
+  },
+  {
+   "car": 23870,
+   "car_fine": 23905,
+   "id": "D17",
+   "file": "rumori/ev-cap03-il-colpo-alla-porta--fs266323.mp4",
+   "db": -4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "forte",
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.6
+  }
+ ]
+}
