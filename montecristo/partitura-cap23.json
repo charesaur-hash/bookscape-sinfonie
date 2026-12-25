@@ -3,111 +3,107 @@
  "capitolo": 23,
  "titolo": "L'isola di Monte-Cristo",
  "caratteri": 17345,
- "versione": 3,
+ "versione": 20,
  "regole": {
-  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
-  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
-  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
-  "distanza_minima_s": 1.2,
-  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
-  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
-  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
-  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
-  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+  "distanza_minima_s": 1.2
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1489,
-   "titolo": "I · La notte febbrile",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c1": 1657,
+   "titolo": "Pavimenti di smeraldo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
-   "c0": 1489,
-   "c1": 2300,
-   "titolo": "II · Il comando",
-   "colore": "#C9A15B",
-   "umore": "serena"
-  },
-  {
-   "c0": 2300,
+   "c0": 1657,
    "c1": 3348,
-   "titolo": "III · Solo al timone",
-   "colore": "#5E9BB5",
-   "umore": "mare"
+   "titolo": "Il timone, la notte, nessuno",
+   "umore": "mare",
+   "colore": "#5E9BB5"
   },
   {
    "c0": 3348,
-   "c1": 4320,
-   "titolo": "IV · L'isola s'ingrandisce",
-   "colore": "#8F6FB3",
-   "umore": "sogno"
+   "c1": 4597,
+   "titolo": "Tutti i colori del crepuscolo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 4320,
-   "c1": 5487,
-   "titolo": "V · L'angoscia della speranza",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 4597,
+   "c1": 5962,
+   "titolo": "Cascate di luce sugli scogli",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
-   "c0": 5487,
-   "c1": 5717,
-   "titolo": "VI · «Non vi sono grotte»",
-   "colore": "#9F8BBF",
-   "umore": "malinconica"
+   "c0": 5962,
+   "c1": 7156,
+   "titolo": "Bianco e silenzioso come un fantasma",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 5717,
-   "c1": 8011,
-   "titolo": "VII · Il carico nella notte",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "c0": 7156,
+   "c1": 8296,
+   "titolo": "Capre di roccia in roccia",
+   "umore": "estate",
+   "colore": "#C48B3F"
   },
   {
-   "c0": 8011,
-   "c1": 9059,
-   "titolo": "VIII · «Faria non può essersi ingannato»",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "c0": 8296,
+   "c1": 9631,
+   "titolo": "Un triste e dolce sorriso",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 9059,
+   "c0": 9631,
+   "c1": 10963,
+   "titolo": "Segni sotto il mirto e i licheni",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10963,
    "c1": 11860,
-   "titolo": "IX · I segni sulle rocce",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "titolo": "Una grossa roccia rotonda",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 11860,
    "c1": 13258,
-   "titolo": "X · Ferito",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "titolo": "Un dolore molto ben recitato",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 13258,
-   "c1": 16055,
-   "titolo": "XI · Restare solo",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "c1": 14740,
+   "titolo": "Non lasciamo un bravo compagno",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 16055,
+   "c0": 14740,
+   "c1": 16221,
+   "titolo": "Partite! Partite!",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 16221,
    "c1": 17345,
-   "titolo": "XII · «Apriti o Sesamo!»",
-   "colore": "#8F6FB3",
-   "umore": "sogno"
+   "titolo": "Apriti, Sesamo!",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
-   "id": "m21-tartana",
-   "file": "suoni/letto-m21-tartana.mp4",
+   "id": "A1",
+   "file": "rumori/L_mare_aperto-2.mp4",
    "volume": [
     [
      0,
@@ -115,83 +111,61 @@
     ],
     [
      2300,
-     -99
+     -20.7
     ],
     [
-     2340,
-     -24
-    ],
-    [
-     4761,
-     -24
-    ],
-    [
-     4821,
-     -99
-    ],
-    [
-     17344,
+     4743,
      -99
     ]
    ]
   },
   {
-   "id": "m23-riva",
-   "file": "suoni/letto-m23-riva.mp4",
+   "id": "A2",
+   "file": "rumori/L_mare_costa-4.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     4761,
-     -99
+     4743,
+     -15.1
     ],
     [
-     4821,
-     -24
-    ],
-    [
-     7549,
-     -24
-    ],
-    [
-     7649,
-     -99
-    ],
-    [
-     17344,
+     7156,
      -99
     ]
    ]
   },
   {
-   "id": "m23-isola",
-   "file": "suoni/letto-m23-isola.mp4",
+   "id": "A3",
+   "file": "rumori/L_cicale-4.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     7549,
+     7156,
+     -26.4
+    ],
+    [
+     16221,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
      -99
     ],
     [
-     7649,
-     -25
-    ],
-    [
-     17284,
-     -25
-    ],
-    [
-     17319,
-     -99
-    ],
-    [
-     17344,
-     -99
+     16221,
+     -15.0
     ]
    ]
   }
@@ -199,176 +173,436 @@
  "musica": [
   {
    "car": 0,
-   "anello": "m23-febbre",
-   "file": "musica/anello-m23-febbre.mp4",
-   "battuta_s": 4.0,
-   "db": -9
-  },
-  {
-   "car": 1489,
-   "anello": "m23-comando",
-   "file": "musica/anello-m23-comando.mp4",
-   "battuta_s": 3.2143,
+   "anello": "c23-M1-una-notte-di-febbre",
+   "file": "anelli/c23-M1-una-notte-di-febbre.mp4",
+   "battuta_s": 3.478261,
    "db": -8.5
   },
   {
-   "car": 2300,
-   "anello": "m23-notte",
-   "file": "musica/anello-m23-notte.mp4",
+   "car": 1657,
+   "anello": "c23-M2-la-notte-sotto-lo-sguardo",
+   "file": "anelli/c23-M2-la-notte-sotto-lo-sguardo.mp4",
    "battuta_s": 3.6,
-   "db": -8.5
+   "db": -8
   },
   {
    "car": 3348,
-   "anello": "m23-vista",
-   "file": "musica/anello-m23-vista.mp4",
-   "battuta_s": 3.2143,
+   "anello": "c23-M3-l-isola-s-ingrandisce",
+   "file": "anelli/c23-M3-l-isola-s-ingrandisce.mp4",
+   "battuta_s": 3.6,
+   "db": -8
+  },
+  {
+   "car": 4597,
+   "anello": "c23-M4-la-luna-sugli-scogli",
+   "file": "anelli/c23-M4-la-luna-sugli-scogli.mp4",
+   "battuta_s": 4.090909,
    "db": -8.5
   },
   {
-   "car": 4320,
-   "anello": "m23-speranza",
-   "file": "musica/anello-m23-speranza.mp4",
-   "battuta_s": 4.2857,
-   "db": -9
-  },
-  {
-   "car": 5487,
-   "anello": "m23-gelo",
-   "file": "musica/anello-m23-gelo.mp4",
+   "car": 5962,
+   "anello": "c23-M5-un-bastimento-fantasma",
+   "file": "anelli/c23-M5-un-bastimento-fantasma.mp4",
    "battuta_s": 3.6,
    "db": -9
   },
   {
-   "car": 5717,
-   "anello": "m23-carico",
-   "file": "musica/anello-m23-carico.mp4",
-   "battuta_s": 3.3333,
-   "db": -8.5
-  },
-  {
-   "car": 8011,
-   "anello": "m23-fede",
-   "file": "musica/anello-m23-fede.mp4",
+   "car": 7156,
+   "anello": "c23-M6-capre-selvagge",
+   "file": "anelli/c23-M6-capre-selvagge.mp4",
    "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 8296,
+   "anello": "c23-M7-un-tristo-e-dolce-sorriso",
+   "file": "anelli/c23-M7-un-tristo-e-dolce-sorriso.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 9631,
+   "anello": "c23-M8-segni-sotto-il-mirto",
+   "file": "anelli/c23-M8-segni-sotto-il-mirto.mp4",
+   "battuta_s": 3.333333,
    "db": -8.5
   },
   {
-   "car": 9059,
-   "anello": "m23-segni",
-   "file": "musica/anello-m23-segni.mp4",
-   "battuta_s": 4.4444,
-   "db": -8.5
+   "car": 10963,
+   "anello": "c23-M9-una-roccia-rotonda",
+   "file": "anelli/c23-M9-una-roccia-rotonda.mp4",
+   "battuta_s": 3.214286,
+   "db": -9
   },
   {
    "car": 11860,
-   "anello": "m23-ferito",
-   "file": "musica/anello-m23-ferito.mp4",
-   "battuta_s": 3.3333,
-   "db": -8.5
+   "anello": "c23-M10-ha-rotti-i-reni",
+   "file": "anelli/c23-M10-ha-rotti-i-reni.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
   },
   {
    "car": 13258,
-   "anello": "m23-resta",
-   "file": "musica/anello-m23-resta.mp4",
-   "battuta_s": 3.2143,
+   "anello": "c23-M11-non-lasciamo-un-compagno",
+   "file": "anelli/c23-M11-non-lasciamo-un-compagno.mp4",
+   "battuta_s": 3.333333,
+   "db": -9
+  },
+  {
+   "car": 13574,
+   "anello": "c23-M11-non-lasciamo-un-compagno",
+   "file": "anelli/c23-M11-non-lasciamo-un-compagno.mp4",
+   "battuta_s": 3.333333,
+   "db": -12
+  },
+  {
+   "car": 14740,
+   "anello": "c23-M12-partite-partite",
+   "file": "anelli/c23-M12-partite-partite.mp4",
+   "battuta_s": 2.5,
    "db": -8.5
   },
   {
-   "car": 16055,
-   "anello": "m23-addio",
-   "file": "musica/anello-m23-addio.mp4",
-   "battuta_s": 3.2143,
-   "db": -8.5
+   "car": 15081,
+   "anello": "c23-M12-partite-partite",
+   "file": "anelli/c23-M12-partite-partite.mp4",
+   "battuta_s": 2.5,
+   "db": -11.5
   },
   {
-   "car": 16652,
-   "anello": null,
-   "file": null,
-   "db": 0
+   "car": 16221,
+   "anello": "c23-M13-apriti-sesamo",
+   "file": "anelli/c23-M13-apriti-sesamo.mp4",
+   "battuta_s": 2.77284,
+   "db": -8,
+   "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 4320,
-   "id": "m23-t-isola",
-   "file": "musica/frase-m23-t-isola.mp4",
-   "db": -10,
+   "car": 951,
+   "car_fine": 1488,
+   "id": "D1",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 1683,
+   "car_fine": 2299,
+   "id": "D2",
+   "file": "rumori/argano-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "argano"
+  },
+  {
+   "car": 2366,
+   "car_fine": 3347,
+   "id": "D3",
+   "file": "rumori/vele-1.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "vele"
+  },
+  {
+   "car": 3086,
+   "car_fine": 3347,
+   "id": "D4",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 3378,
+   "car_fine": 4319,
+   "id": "D5",
+   "file": "rumori/vele-2.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "vele"
+  },
+  {
+   "car": 3628,
+   "car_fine": 4319,
+   "id": "D6",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 4173,
+   "car_fine": 4319,
+   "id": "D7",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 4478,
+   "car_fine": 5486,
+   "id": "D8",
+   "file": "rumori/cuore-2.mp4",
+   "db": -3.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cuore"
+  },
+  {
+   "car": 4900,
+   "car_fine": 5486,
+   "id": "D9",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
   },
   {
    "car": 6426,
-   "id": "m23-ancora",
-   "file": "suoni/ev-m23-ancora.mp4",
-   "db": -4,
+   "car_fine": 8010,
+   "id": "D10",
+   "file": "rumori/argano-2-lontano.mp4",
+   "db": -2.2,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -3
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "argano"
   },
   {
-   "car": 7749,
-   "id": "m23-sparo",
-   "file": "suoni/ev-m23-sparo.mp4",
-   "db": -4,
-   "pan": 0.2,
-   "priorita": 1,
-   "spazio_db": -5
+   "car": 6467,
+   "car_fine": 8010,
+   "id": "D11",
+   "file": "rumori/remi-5-lontano.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
   },
   {
-   "car": 8892,
-   "id": "m23-t-faria",
-   "file": "musica/frase-m23-t-faria.mp4",
-   "db": -10,
+   "car": 7739,
+   "car_fine": 8010,
+   "id": "D12",
+   "file": "rumori/fucilata-5.mp4",
+   "db": -17.2,
    "pan": 0,
    "priorita": 1,
-   "musica": true
+   "spazio_db": -6,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "fucilata"
+  },
+  {
+   "car": 8038,
+   "car_fine": 8295,
+   "id": "D13",
+   "file": "rumori/sassi-3.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "sassi"
+  },
+  {
+   "car": 8421,
+   "car_fine": 9058,
+   "id": "D14",
+   "file": "rumori/monete-2-lontano.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.68,
+   "durata_min_s": 1.18,
+   "nome": "monete"
+  },
+  {
+   "car": 10048,
+   "car_fine": 10670,
+   "id": "D15",
+   "file": "rumori/ramo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.78,
+   "durata_min_s": 0.55,
+   "nome": "ramo"
+  },
+  {
+   "car": 11231,
+   "car_fine": 11859,
+   "id": "D16",
+   "file": "rumori/sassi_acqua-5-lontano.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.11,
+   "durata_min_s": 1.48,
+   "nome": "sassi acqua"
   },
   {
    "car": 11490,
-   "id": "m23-segnale",
-   "file": "suoni/ev-m23-segnale.mp4",
-   "db": -4,
-   "pan": -0.4,
-   "priorita": 1,
-   "spazio_db": -4
+   "car_fine": 11859,
+   "id": "D17",
+   "file": "rumori/fucilata-1-lontano.mp4",
+   "db": -11.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "fucilata"
   },
   {
-   "car": 11759,
-   "id": "m23-caduta",
-   "file": "suoni/ev-m23-caduta.mp4",
-   "db": 1,
+   "car": 11831,
+   "car_fine": 11859,
+   "id": "D18",
+   "file": "rumori/caduta-2.mp4",
+   "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -5
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.32,
+   "durata_min_s": 0.22,
+   "nome": "caduta"
   },
   {
-   "car": 15660,
-   "id": "m23-t-jacopo",
-   "file": "musica/frase-m23-t-jacopo.mp4",
-   "db": -10,
+   "car": 12059,
+   "car_fine": 12559,
+   "id": "D19",
+   "file": "rumori/sassi-1.mp4",
+   "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.27,
+   "durata_min_s": 0.89,
+   "nome": "sassi"
   },
   {
-   "car": 16732,
-   "id": "m23-sesamo",
-   "file": "musica/frase-m23-sesamo.mp4",
-   "db": -8,
+   "car": 12131,
+   "car_fine": 12559,
+   "id": "D20",
+   "file": "rumori/vino-5.mp4",
+   "db": -10.0,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 13088,
+   "car_fine": 13257,
+   "id": "D21",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 14915,
+   "car_fine": 15080,
+   "id": "D22",
+   "file": "rumori/gabbiani-2-lontano.mp4",
+   "db": -18.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 15490,
+   "car_fine": 15574,
+   "id": "D23",
+   "file": "rumori/monete-3.mp4",
+   "db": -10.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.29,
+   "durata_min_s": 0.9,
+   "nome": "monete"
   },
   {
    "car": 16780,
-   "id": "m21-manovra",
-   "file": "suoni/ev-m21-manovra.mp4",
-   "db": -4,
+   "car_fine": 17233,
+   "id": "D24",
+   "file": "rumori/argano-3-lontano.mp4",
+   "db": -10.1,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "argano"
+  },
+  {
+   "car": 17149,
+   "car_fine": 17233,
+   "id": "D25",
+   "file": "rumori/sassi-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "sassi"
   }
  ]
 }

@@ -1,0 +1,441 @@
+{
+ "libro": "montecristo",
+ "capitolo": 20,
+ "titolo": "Il cimitero del castello d'If",
+ "caratteri": 10916,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1314,
+   "titolo": "Solo! Era ritornato solo",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 1314,
+   "c1": 2181,
+   "titolo": "Morire! Oh! no!",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2181,
+   "c1": 4192,
+   "titolo": "Prendiamo il posto dei morti",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4192,
+   "c1": 5714,
+   "titolo": "Tutti i modi di fallire",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 5714,
+   "c1": 7332,
+   "titolo": "Un passo doppio sulla scala",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 7332,
+   "c1": 8645,
+   "titolo": "L’aria della notte",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 8645,
+   "c1": 9866,
+   "titolo": "Il rumore delle onde, sempre più vicino",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 9866,
+   "c1": 10916,
+   "titolo": "Una! Due! E tre!",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_prigione-1.mp4",
+   "volume": [
+    [
+     0,
+     -14.4
+    ],
+    [
+     7512,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7512,
+     -20.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c20-M1-solo",
+   "file": "anelli/c20-M1-solo.mp4",
+   "battuta_s": 4.285714,
+   "db": -8.5
+  },
+  {
+   "car": 1314,
+   "anello": "c20-M2-voglio-vivere",
+   "file": "anelli/c20-M2-voglio-vivere.mp4",
+   "battuta_s": 3.157895,
+   "db": -12
+  },
+  {
+   "car": 2181,
+   "anello": "c20-M3-il-posto-dei-morti",
+   "file": "anelli/c20-M3-il-posto-dei-morti.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
+  },
+  {
+   "car": 2529,
+   "anello": "c20-M3-il-posto-dei-morti",
+   "file": "anelli/c20-M3-il-posto-dei-morti.mp4",
+   "battuta_s": 3.333333,
+   "db": -8.5
+  },
+  {
+   "car": 4192,
+   "anello": "c20-M4-tutti-i-modi-di-fallire",
+   "file": "anelli/c20-M4-tutti-i-modi-di-fallire.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 5714,
+   "anello": "c20-M5-le-sette-poi-le-dieci",
+   "file": "anelli/c20-M5-le-sette-poi-le-dieci.mp4",
+   "battuta_s": 3.809524,
+   "db": -9
+  },
+  {
+   "car": 7332,
+   "anello": "c20-M6-l-aria-della-notte",
+   "file": "anelli/c20-M6-l-aria-della-notte.mp4",
+   "battuta_s": 4.5,
+   "db": -8.5
+  },
+  {
+   "car": 8645,
+   "anello": "c20-M7-perche-questo-nodo",
+   "file": "anelli/c20-M7-perche-questo-nodo.mp4",
+   "battuta_s": 4.090909,
+   "db": -9
+  },
+  {
+   "car": 9133,
+   "anello": "c20-M7-perche-questo-nodo",
+   "file": "anelli/c20-M7-perche-questo-nodo.mp4",
+   "battuta_s": 4.090909,
+   "db": -12
+  },
+  {
+   "car": 9866,
+   "anello": "c20-M8-una-due-tre",
+   "file": "anelli/c20-M8-una-due-tre.mp4",
+   "battuta_s": 3.330159,
+   "db": -10.5,
+   "ripeti": false
+  },
+  {
+   "car": 10285,
+   "anello": "c20-M8-una-due-tre",
+   "file": "anelli/c20-M8-una-due-tre.mp4",
+   "battuta_s": 3.330159,
+   "db": -7.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 807,
+   "car_fine": 1313,
+   "id": "D1",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 2611,
+   "car_fine": 4191,
+   "id": "D2",
+   "file": "rumori/passi_pietra-1.mp4",
+   "db": -1.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 2974,
+   "car_fine": 4191,
+   "id": "D3",
+   "file": "rumori/abito-2.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 3032,
+   "car_fine": 4191,
+   "id": "D4",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 3477,
+   "car_fine": 4191,
+   "id": "D5",
+   "file": "rumori/letto_sposta-1.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 3786,
+   "car_fine": 4191,
+   "id": "D6",
+   "file": "rumori/cuore-2.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cuore"
+  },
+  {
+   "car": 4572,
+   "car_fine": 5713,
+   "id": "D7",
+   "file": "rumori/scavo-1-lontano.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "scavo"
+  },
+  {
+   "car": 5843,
+   "car_fine": 6114,
+   "id": "D8",
+   "file": "rumori/cuore-1.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cuore"
+  },
+  {
+   "car": 6318,
+   "car_fine": 6374,
+   "id": "D9",
+   "file": "rumori/scale_pietra-1-fuori.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 6756,
+   "car_fine": 7074,
+   "id": "D10",
+   "file": "rumori/legno_scricchiola-1-fuori.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 6782,
+   "car_fine": 7074,
+   "id": "D11",
+   "file": "rumori/porta_ferro-1.mp4",
+   "db": -7.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.94,
+   "durata_min_s": 2.06,
+   "nome": "porta ferro"
+  },
+  {
+   "car": 7033,
+   "car_fine": 7074,
+   "id": "D12",
+   "file": "rumori/abito-3.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.15,
+   "durata_min_s": 1.5,
+   "nome": "abito"
+  },
+  {
+   "car": 7729,
+   "car_fine": 8121,
+   "id": "D13",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 8081,
+   "car_fine": 8137,
+   "id": "D14",
+   "file": "rumori/passi_pietra-2.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 8942,
+   "car_fine": 9132,
+   "id": "D15",
+   "file": "rumori/catene-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "catene"
+  },
+  {
+   "car": 8988,
+   "car_fine": 9132,
+   "id": "D16",
+   "file": "rumori/abito-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 9308,
+   "car_fine": 9649,
+   "id": "D17",
+   "file": "rumori/porta_ferro-2.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.63,
+   "durata_min_s": 0.44,
+   "nome": "porta ferro"
+  },
+  {
+   "car": 9730,
+   "car_fine": 9763,
+   "id": "D18",
+   "file": "rumori/risate-1.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "risate"
+  },
+  {
+   "car": 10107,
+   "car_fine": 10284,
+   "id": "D19",
+   "file": "rumori/passi_pietra-3.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 10644,
+   "car_fine": 10768,
+   "id": "D20",
+   "file": "rumori/tuffo-1.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "tuffo"
+  }
+ ]
+}

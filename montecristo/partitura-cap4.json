@@ -3,86 +3,90 @@
  "capitolo": 4,
  "titolo": "Il complotto",
  "caratteri": 12983,
- "versione": 3,
+ "versione": 20,
  "regole": {
-  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
-  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s).",
-  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
-  "distanza_minima_s": 1.2,
-  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro, anche di poche righe, rumori e frasi si risentono (dalla 0.50).",
-  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
-  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
-  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
-  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita."
+  "distanza_minima_s": 1.2
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1559,
-   "titolo": "I · Il veleno",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "c1": 1298,
+   "titolo": "Un rimedio alla cosa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 1559,
-   "c1": 6551,
-   "titolo": "II · L'assenza come la morte",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "c0": 1298,
+   "c1": 2601,
+   "titolo": "Papà Panfilo, vino!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 6551,
-   "c1": 11040,
-   "titolo": "III · Carta, penna e calamaio",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 2601,
+   "c1": 3932,
+   "titolo": "La muraglia di una prigione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 11040,
-   "c1": 12032,
-   "titolo": "IV · Il brindisi",
-   "colore": "#C8A23E",
-   "umore": "festosa"
+   "c0": 3932,
+   "c1": 6353,
+   "titolo": "Alla tua salute, Dantès!",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 12032,
+   "c0": 6353,
+   "c1": 7788,
+   "titolo": "Carta, penna e calamaio",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7788,
+   "c1": 10376,
+   "titolo": "La mano sinistra",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 10376,
+   "c1": 11967,
+   "titolo": "Non è che uno scherzo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11967,
    "c1": 12983,
-   "titolo": "V · Il foglio",
-   "colore": "#3E8580",
-   "umore": "pericolo"
+   "titolo": "L’affare è incamminato",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   }
  ],
  "letti": [
   {
-   "id": "m3-pergolato",
-   "file": "suoni/letto-m3-pergolato.mp4",
+   "id": "A1",
+   "file": "rumori/L_giardino-1.mp4",
    "volume": [
     [
      0,
-     -21
-    ],
+     -23.5
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-5.mp4",
+   "volume": [
     [
-     6551,
-     -23
-    ],
-    [
-     12032,
-     -24
-    ],
-    [
-     12892,
-     -26
-    ],
-    [
-     12932,
+     0,
      -99
     ],
     [
-     12982,
-     -99
+     12129,
+     -23.0
     ]
    ]
   }
@@ -90,190 +94,324 @@
  "musica": [
   {
    "car": 0,
-   "anello": "m4b-rancore",
-   "file": "musica/anello-m4b-rancore.mp4",
-   "battuta_s": 4.2857,
-   "db": -8.5
-  },
-  {
-   "car": 1559,
-   "anello": "m4b-ubriaco",
-   "file": "musica/anello-m4b-ubriaco.mp4",
-   "battuta_s": 3.2143,
-   "db": -8.5
-  },
-  {
-   "car": 3332,
-   "anello": "m4b-trama",
-   "file": "musica/anello-m4b-trama.mp4",
-   "battuta_s": 4.4444,
+   "anello": "c4-M1-un-rimedio-alla-cosa",
+   "file": "anelli/c4-M1-un-rimedio-alla-cosa.mp4",
+   "battuta_s": 3.157895,
    "db": -9
   },
   {
-   "car": 6551,
-   "anello": "m4b-penna",
-   "file": "musica/anello-m4b-penna.mp4",
-   "battuta_s": 4.4444,
-   "db": -9
+   "car": 1298,
+   "anello": "c4-M2-papa-panfilo-vino",
+   "file": "anelli/c4-M2-papa-panfilo-vino.mp4",
+   "battuta_s": 3.214286,
+   "db": -12.5
   },
   {
-   "car": 9904,
-   "anello": "m4b-falsa",
-   "file": "musica/anello-m4b-falsa.mp4",
+   "car": 2601,
+   "anello": "c4-M3-la-lapide-di-una-tomba",
+   "file": "anelli/c4-M3-la-lapide-di-una-tomba.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 3286,
+   "anello": "c4-M3-la-lapide-di-una-tomba",
+   "file": "anelli/c4-M3-la-lapide-di-una-tomba.mp4",
+   "battuta_s": 4.0,
+   "db": -9.5
+  },
+  {
+   "car": 3932,
+   "anello": "c4-M4-alla-tua-salute-dantes",
+   "file": "anelli/c4-M4-alla-tua-salute-dantes.mp4",
+   "battuta_s": 2.727273,
+   "db": -9.5
+  },
+  {
+   "car": 6353,
+   "anello": "c4-M5-carta-penna-e-calamaio",
+   "file": "anelli/c4-M5-carta-penna-e-calamaio.mp4",
    "battuta_s": 3.0,
-   "db": -8.5
+   "db": -12
   },
   {
-   "car": 11040,
-   "anello": "m4b-barcolla",
-   "file": "musica/anello-m4b-barcolla.mp4",
-   "battuta_s": 3.2143,
-   "db": -8.5
+   "car": 7788,
+   "anello": "c4-M6-la-mano-sinistra",
+   "file": "anelli/c4-M6-la-mano-sinistra.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
   },
   {
-   "car": 12032,
-   "anello": "m4b-slancio",
-   "file": "musica/anello-m4b-slancio.mp4",
-   "battuta_s": 4.1379,
-   "db": -9
+   "car": 10376,
+   "anello": "c4-M7-uno-scherzo",
+   "file": "anelli/c4-M7-uno-scherzo.mp4",
+   "battuta_s": 2.884615,
+   "db": -13
   },
   {
-   "car": 12574,
-   "anello": null,
-   "file": null,
-   "db": 0
+   "car": 11967,
+   "anello": "c4-M8-l-affare-e-incamminato",
+   "file": "anelli/c4-M8-l-affare-e-incamminato.mp4",
+   "battuta_s": 3.383333,
+   "db": -8.5,
+   "ripeti": false
+  },
+  {
+   "car": 12459,
+   "anello": "c4-M8-l-affare-e-incamminato",
+   "file": "anelli/c4-M8-l-affare-e-incamminato.mp4",
+   "battuta_s": 3.383333,
+   "db": -11.5,
+   "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 2047,
-   "id": "m4-bicchiere-battuto",
-   "file": "suoni/ev-m4-bicchiere-battuto.mp4",
-   "db": -2,
-   "pan": 0.2,
-   "priorita": 1
+   "car": 165,
+   "car_fine": 1080,
+   "id": "D1",
+   "file": "rumori/sedia-6.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 2022,
+   "car_fine": 2066,
+   "id": "D2",
+   "file": "rumori/bicchiere-1.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 2449,
+   "car_fine": 2600,
+   "id": "D3",
+   "file": "rumori/vino-3.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 2864,
+   "car_fine": 2920,
+   "id": "D4",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -17.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
   },
   {
    "car": 3286,
-   "id": "m4-si-alza",
-   "file": "suoni/ev-m4-si-alza.mp4",
-   "db": -5,
-   "pan": -0.1,
-   "priorita": 1
-  },
-  {
-   "car": 5681,
-   "id": "m4-uccidere",
-   "file": "musica/frase-m4-uccidere.mp4",
-   "db": -12,
+   "car_fine": 5535,
+   "id": "D5",
+   "file": "rumori/sedia-7.mp4",
+   "db": -13.0,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
   },
   {
-   "car": 6671,
-   "id": "m4-cameriere",
-   "file": "suoni/ev-m4-cameriere.mp4",
-   "db": 0,
-   "pan": 0.3,
-   "priorita": 1
+   "car": 4245,
+   "car_fine": 4290,
+   "id": "D6",
+   "file": "rumori/bicchiere-4.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 5223,
+   "car_fine": 5269,
+   "id": "D7",
+   "file": "rumori/sedia-1.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "sedia"
+  },
+  {
+   "car": 6055,
+   "car_fine": 6114,
+   "id": "D8",
+   "file": "rumori/vino-4.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 6858,
+   "car_fine": 6907,
+   "id": "D9",
+   "file": "rumori/foglio-1.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 7346,
+   "car_fine": 7422,
+   "id": "D10",
+   "file": "rumori/vino-5.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 7595,
+   "car_fine": 7635,
+   "id": "D11",
+   "file": "rumori/bicchiere-5.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.43,
+   "durata_min_s": 0.3,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 8816,
+   "car_fine": 8885,
+   "id": "D12",
+   "file": "rumori/penna-3.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
   },
   {
    "car": 9006,
-   "id": "m4b-danglars",
-   "file": "musica/frase-m4b-danglars.mp4",
-   "db": -9,
+   "car_fine": 9063,
+   "id": "D13",
+   "file": "rumori/penna-4.mp4",
+   "db": -7.2,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
   },
   {
-   "car": 9006,
-   "id": "m4-scrive",
-   "file": "suoni/ev-m4-scrive.mp4",
-   "db": -2,
-   "pan": 0.05,
-   "priorita": 1,
-   "spazio_db": -4
+   "car": 10009,
+   "car_fine": 10065,
+   "id": "D14",
+   "file": "rumori/penna-5.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
   },
   {
-   "car": 9964,
-   "id": "m4-piega",
-   "file": "suoni/ev-m4-piega.mp4",
+   "car": 10624,
+   "car_fine": 10687,
+   "id": "D15",
+   "file": "rumori/foglio-2.mp4",
    "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -3
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
   },
   {
-   "car": 10655,
-   "id": "m4-getta",
-   "file": "suoni/ev-m4-getta.mp4",
-   "db": -7,
-   "pan": 0.3,
-   "priorita": 1,
-   "spazio_db": -3
-  },
-  {
-   "car": 11080,
-   "id": "m4-vino",
-   "file": "suoni/ev-m4-vino.mp4",
-   "db": -2,
-   "pan": 0.2,
-   "priorita": 1,
-   "spazio_db": -3
-  },
-  {
-   "car": 11160,
-   "id": "m4b-caderousse",
-   "file": "musica/frase-m4b-caderousse.mp4",
-   "db": -10,
+   "car": 11382,
+   "car_fine": 11483,
+   "id": "D16",
+   "file": "rumori/campana-3-lontano.mp4",
+   "db": -17.3,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "campana"
   },
   {
-   "car": 11287,
-   "id": "m4-barcolla",
-   "file": "suoni/ev-m4-barcolla.mp4",
-   "db": -5,
-   "pan": 0.2,
-   "priorita": 1
-  },
-  {
-   "car": 12152,
-   "id": "m4-se-ne-vanno",
-   "file": "suoni/ev-m4-se-ne-vanno.mp4",
-   "db": -1,
-   "pan": 0.0,
-   "priorita": 1,
-   "pan_a": 0.7
-  },
-  {
-   "car": 12341,
-   "id": "m4-fernando-foglio",
-   "file": "suoni/ev-m4-fernando-foglio.mp4",
-   "db": -4,
-   "pan": -0.4,
-   "priorita": 1
-  },
-  {
-   "car": 12361,
-   "id": "m4b-fernando",
-   "file": "musica/frase-m4b-fernando.mp4",
-   "db": -9,
+   "car": 12214,
+   "car_fine": 12270,
+   "id": "D17",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -4.3,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
   },
   {
-   "car": 12584,
-   "id": "m4-avviato",
-   "file": "musica/frase-m4-avviato.mp4",
-   "db": -8.5,
+   "car": 12332,
+   "car_fine": 12388,
+   "id": "D18",
+   "file": "rumori/foglio-3-lontano.mp4",
+   "db": -2.7,
    "pan": 0,
-   "priorita": 1,
-   "musica": true
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 12401,
+   "car_fine": 12457,
+   "id": "D19",
+   "file": "rumori/passi_corsa-1-parte.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
   }
  ]
 }

@@ -1,0 +1,365 @@
+{
+ "libro": "montecristo",
+ "capitolo": 32,
+ "titolo": "Risvegliamento",
+ "caratteri": 12889,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1519,
+   "titolo": "Uno sguardo di pietà",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1519,
+   "c1": 2941,
+   "titolo": "L’onda che muore sulla spiaggia",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 2941,
+   "c1": 4264,
+   "titolo": "Due fazzoletti e un cannone",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4264,
+   "c1": 5632,
+   "titolo": "Impenetrabile come l’avvenire",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5632,
+   "c1": 6969,
+   "titolo": "Come chi compie un dovere",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6969,
+   "c1": 8740,
+   "titolo": "Non è una nave, è un uccello",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 8740,
+   "c1": 10622,
+   "titolo": "Roma, il sabato sera",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 10622,
+   "c1": 12889,
+   "titolo": "Non si troveranno cavalli",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.1
+    ],
+    [
+     647,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     647,
+     -19.3
+    ],
+    [
+     8740,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9108,
+     -14.0
+    ],
+    [
+     10622,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c32-M1-un-raggio-come-uno-sguardo",
+   "file": "anelli/c32-M1-un-raggio-come-uno-sguardo.mp4",
+   "battuta_s": 3.636364,
+   "db": -8.5
+  },
+  {
+   "car": 1519,
+   "anello": "c32-M2-l-incanto-delle-cose",
+   "file": "anelli/c32-M2-l-incanto-delle-cose.mp4",
+   "battuta_s": 3.75,
+   "db": -7.5
+  },
+  {
+   "car": 2941,
+   "anello": "c32-M3-una-nube-di-fumo",
+   "file": "anelli/c32-M3-una-nube-di-fumo.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
+  },
+  {
+   "car": 4264,
+   "anello": "c32-M4-un-muro-impenetrabile",
+   "file": "anelli/c32-M4-un-muro-impenetrabile.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 4661,
+   "anello": "c32-M4-un-muro-impenetrabile",
+   "file": "anelli/c32-M4-un-muro-impenetrabile.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 5632,
+   "anello": "c32-M5-una-forza-invincibile",
+   "file": "anelli/c32-M5-una-forza-invincibile.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 6969,
+   "anello": "c32-M6-se-la-ride-dei-magistrati",
+   "file": "anelli/c32-M6-se-la-ride-dei-magistrati.mp4",
+   "battuta_s": 3.214286,
+   "db": -12
+  },
+  {
+   "car": 8740,
+   "anello": "c32-M7-quattro-grandi-avvenimenti",
+   "file": "anelli/c32-M7-quattro-grandi-avvenimenti.mp4",
+   "battuta_s": 1.666667,
+   "db": -8
+  },
+  {
+   "car": 10622,
+   "anello": "c32-M8-una-carrozza-a-sei-cavalli",
+   "file": "anelli/c32-M8-una-carrozza-a-sei-cavalli.mp4",
+   "battuta_s": 1.888333,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 11006,
+   "anello": "c32-M8-una-carrozza-a-sei-cavalli",
+   "file": "anelli/c32-M8-una-carrozza-a-sei-cavalli.mp4",
+   "battuta_s": 1.888333,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1050,
+   "car_fine": 2760,
+   "id": "D1",
+   "file": "rumori/sassi_acqua-2.mp4",
+   "db": -0.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "sassi acqua"
+  },
+  {
+   "car": 3964,
+   "car_fine": 4013,
+   "id": "D2",
+   "file": "rumori/cannone-2-lontano.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.27,
+   "durata_min_s": 1.59,
+   "nome": "cannone"
+  },
+  {
+   "car": 4110,
+   "car_fine": 4227,
+   "id": "D3",
+   "file": "rumori/fucilata-2.mp4",
+   "db": -15.0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "fucilata"
+  },
+  {
+   "car": 4641,
+   "car_fine": 4660,
+   "id": "D4",
+   "file": "rumori/acciarino-1.mp4",
+   "db": -13.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "acciarino"
+  },
+  {
+   "car": 5206,
+   "car_fine": 6102,
+   "id": "D5",
+   "file": "rumori/raschio-2.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "raschio"
+  },
+  {
+   "car": 5882,
+   "car_fine": 6102,
+   "id": "D6",
+   "file": "rumori/fucilata-3-lontano.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.38,
+   "durata_min_s": 1.67,
+   "nome": "fucilata"
+  },
+  {
+   "car": 6393,
+   "car_fine": 6968,
+   "id": "D7",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 7640,
+   "car_fine": 8739,
+   "id": "D8",
+   "file": "rumori/vele-1-lontano.mp4",
+   "db": -11.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "vele"
+  },
+  {
+   "car": 8509,
+   "car_fine": 8739,
+   "id": "D9",
+   "file": "rumori/remi-2.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 9152,
+   "car_fine": 11005,
+   "id": "D10",
+   "file": "rumori/carrozza_passa-2.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 9986,
+   "car_fine": 11005,
+   "id": "D11",
+   "file": "rumori/folla_grido-1-lontano.mp4",
+   "db": -17.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "folla grido"
+  },
+  {
+   "car": 10346,
+   "car_fine": 11005,
+   "id": "D12",
+   "file": "rumori/scale-1.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale"
+  },
+  {
+   "car": 12811,
+   "car_fine": 12888,
+   "id": "D13",
+   "file": "rumori/posate-2.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "posate"
+  }
+ ]
+}

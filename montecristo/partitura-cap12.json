@@ -1,0 +1,465 @@
+{
+ "libro": "montecristo",
+ "capitolo": 12,
+ "titolo": "Il padre ed il figlio",
+ "caratteri": 14554,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1495,
+   "titolo": "La porta richiusa due volte",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1495,
+   "c1": 3550,
+   "titolo": "Sono io il vice-presidente",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3550,
+   "c1": 5645,
+   "titolo": "Un bagno nella Senna a gennaio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5645,
+   "c1": 7148,
+   "titolo": "L’Imperatore è sulla strada",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7148,
+   "c1": 9492,
+   "titolo": "Un’ambizione che spera",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9492,
+   "c1": 11134,
+   "titolo": "Il rasoio in una mano ferma",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11134,
+   "c1": 13323,
+   "titolo": "Rapido come l’aquila che porta",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 13323,
+   "c1": 14554,
+   "titolo": "Le prove nel caminetto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -3.8
+    ],
+    [
+     14291,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14291,
+     -10.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c12-M1-la-porta-richiusa",
+   "file": "anelli/c12-M1-la-porta-richiusa.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 610,
+   "anello": "c12-M1-la-porta-richiusa",
+   "file": "anelli/c12-M1-la-porta-richiusa.mp4",
+   "battuta_s": 2.857143,
+   "db": -12
+  },
+  {
+   "car": 1495,
+   "anello": "c12-M2-vice-presidente",
+   "file": "anelli/c12-M2-vice-presidente.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 3550,
+   "anello": "c12-M3-un-bagno-nella-senna",
+   "file": "anelli/c12-M3-un-bagno-nella-senna.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
+  },
+  {
+   "car": 5645,
+   "anello": "c12-M4-a-dimani-la-rivincita",
+   "file": "anelli/c12-M4-a-dimani-la-rivincita.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
+  },
+  {
+   "car": 7148,
+   "anello": "c12-M5-una-ambizione-che-spera",
+   "file": "anelli/c12-M5-una-ambizione-che-spera.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 9492,
+   "anello": "c12-M6-il-rasoio",
+   "file": "anelli/c12-M6-il-rasoio.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.5
+  },
+  {
+   "car": 11134,
+   "anello": "c12-M7-come-l-aquila",
+   "file": "anelli/c12-M7-come-l-aquila.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 13323,
+   "anello": "c12-M8-nel-mezzo-di-due-uomini",
+   "file": "anelli/c12-M8-nel-mezzo-di-due-uomini.mp4",
+   "battuta_s": 3.28,
+   "db": -8.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 192,
+   "car_fine": 609,
+   "id": "D1",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "porta apre"
+  },
+  {
+   "car": 260,
+   "car_fine": 609,
+   "id": "D2",
+   "file": "rumori/passi_legno-1-parte.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 424,
+   "car_fine": 609,
+   "id": "D3",
+   "file": "rumori/porta_chiude-1.mp4",
+   "db": -8.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 980,
+   "car_fine": 1160,
+   "id": "D4",
+   "file": "rumori/sedia-2.mp4",
+   "db": -22.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "sedia"
+  },
+  {
+   "car": 2594,
+   "car_fine": 2764,
+   "id": "D5",
+   "file": "rumori/cavallo_galoppo-1-lontano.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 3449,
+   "car_fine": 3549,
+   "id": "D6",
+   "file": "rumori/carta_brucia-1.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "carta brucia"
+  },
+  {
+   "car": 4079,
+   "car_fine": 9491,
+   "id": "D7",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 4581,
+   "car_fine": 9491,
+   "id": "D8",
+   "file": "rumori/tuffo-2-lontano.mp4",
+   "db": -18.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.95,
+   "durata_min_s": 1.36,
+   "nome": "tuffo"
+  },
+  {
+   "car": 5466,
+   "car_fine": 9491,
+   "id": "D9",
+   "file": "rumori/porta_chiude-2-fuori.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 6411,
+   "car_fine": 9491,
+   "id": "D10",
+   "file": "rumori/tamburo_militare-1-lontano.mp4",
+   "db": -13.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "tamburo militare"
+  },
+  {
+   "car": 7257,
+   "car_fine": 9491,
+   "id": "D11",
+   "file": "rumori/cancello-1-lontano.mp4",
+   "db": -25.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.05,
+   "durata_min_s": 1.43,
+   "nome": "cancello"
+  },
+  {
+   "car": 7830,
+   "car_fine": 9491,
+   "id": "D12",
+   "file": "rumori/posate-2.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "posate"
+  },
+  {
+   "car": 8818,
+   "car_fine": 9491,
+   "id": "D13",
+   "file": "rumori/foglio-1.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 9509,
+   "car_fine": 11133,
+   "id": "D14",
+   "file": "rumori/sedia-3.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 9659,
+   "car_fine": 9752,
+   "id": "D15",
+   "file": "rumori/rasoio-1.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "rasoio"
+  },
+  {
+   "car": 10072,
+   "car_fine": 11133,
+   "id": "D16",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 10368,
+   "car_fine": 11133,
+   "id": "D17",
+   "file": "rumori/fischio_bastone-2.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.0,
+   "durata_min_s": 0.7,
+   "nome": "fischio bastone"
+  },
+  {
+   "car": 11959,
+   "car_fine": 14553,
+   "id": "D18",
+   "file": "rumori/tamburo_militare-2-lontano.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "tamburo militare"
+  },
+  {
+   "car": 12610,
+   "car_fine": 14553,
+   "id": "D19",
+   "file": "rumori/carrozza_passa-2-lontano.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 13402,
+   "car_fine": 14553,
+   "id": "D20",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 13568,
+   "car_fine": 14553,
+   "id": "D21",
+   "file": "rumori/tenda-1.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.06,
+   "nome": "tenda"
+  },
+  {
+   "car": 14088,
+   "car_fine": 14553,
+   "id": "D22",
+   "file": "rumori/legno_spezza-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.74,
+   "durata_min_s": 0.52,
+   "nome": "legno spezza"
+  },
+  {
+   "car": 14291,
+   "car_fine": 14553,
+   "id": "D23",
+   "file": "rumori/carrozza_parte-2.mp4",
+   "db": -6.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  }
+ ]
+}
