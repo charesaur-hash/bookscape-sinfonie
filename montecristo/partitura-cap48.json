@@ -1,0 +1,157 @@
+{
+ "libro": "montecristo",
+ "capitolo": 48,
+ "titolo": "Haydée",
+ "caratteri": 6405,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1424,
+   "titolo": "Un’ora per salire da Haydée",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1424,
+   "c1": 3376,
+   "titolo": "La bella greca",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 3376,
+   "c1": 4664,
+   "titolo": "Libera di far che?",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4664,
+   "c1": 6405,
+   "titolo": "La malinconia, l’amore, la riconoscenza",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c48-M1-luce-di-paradiso",
+   "file": "anelli/c48-M1-luce-di-paradiso.mp4",
+   "battuta_s": 3.333333,
+   "db": -8
+  },
+  {
+   "car": 1424,
+   "anello": "c48-M2-una-rosa-color-porpora",
+   "file": "anelli/c48-M2-una-rosa-color-porpora.mp4",
+   "battuta_s": 3.5,
+   "db": -7
+  },
+  {
+   "car": 3376,
+   "anello": "c48-M3-perche-non-mi-dici-tu",
+   "file": "anelli/c48-M3-perche-non-mi-dici-tu.mp4",
+   "battuta_s": 3.157895,
+   "db": -8
+  },
+  {
+   "car": 3936,
+   "anello": "c48-M3-perche-non-mi-dici-tu",
+   "file": "anelli/c48-M3-perche-non-mi-dici-tu.mp4",
+   "battuta_s": 3.157895,
+   "db": -11
+  },
+  {
+   "car": 4664,
+   "anello": "c48-M4-tre-sentimenti",
+   "file": "anelli/c48-M4-tre-sentimenti.mp4",
+   "battuta_s": 3.411765,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1122,
+   "car_fine": 3039,
+   "id": "D1",
+   "file": "rumori/campanello-5-lontano.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "campanello"
+  },
+  {
+   "car": 2278,
+   "car_fine": 3039,
+   "id": "D2",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 3529,
+   "car_fine": 3876,
+   "id": "D3",
+   "file": "rumori/tenda-1.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.06,
+   "nome": "tenda"
+  },
+  {
+   "car": 3575,
+   "car_fine": 3876,
+   "id": "D4",
+   "file": "rumori/abito-2.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 6329,
+   "car_fine": 6430,
+   "id": "D5",
+   "file": "rumori/carrozza_parte-5-fuori.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  }
+ ]
+}
