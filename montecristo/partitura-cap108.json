@@ -1,0 +1,292 @@
+{
+ "libro": "montecristo",
+ "capitolo": 108,
+ "titolo": "Le assise",
+ "caratteri": 12655,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1347,
+   "titolo": "Un errore della giustizia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1347,
+   "c1": 2679,
+   "titolo": "Uno dei più bei giorni di settembre",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2679,
+   "c1": 4015,
+   "titolo": "Principi senza principato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4015,
+   "c1": 5356,
+   "titolo": "La lente all’occhio",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5356,
+   "c1": 7164,
+   "titolo": "La si diceva partita",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7164,
+   "c1": 8416,
+   "titolo": "Voi non eravate che bello",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8416,
+   "c1": 9847,
+   "titolo": "Il giovine Edoardo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9847,
+   "c1": 11093,
+   "titolo": "Un attore nel dramma",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11093,
+   "c1": 12655,
+   "titolo": "Ai nostri posti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_teatro-1.mp4",
+   "volume": [
+    [
+     0,
+     -20.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c108-M1-una-enorme-sensazione",
+   "file": "anelli/c108-M1-una-enorme-sensazione.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 1347,
+   "anello": "c108-M2-la-fila-al-cancello",
+   "file": "anelli/c108-M2-la-fila-al-cancello.mp4",
+   "battuta_s": 3.913043,
+   "db": -8.5
+  },
+  {
+   "car": 2679,
+   "anello": "c108-M3-nobilta-da-corda",
+   "file": "anelli/c108-M3-nobilta-da-corda.mp4",
+   "battuta_s": 1.730769,
+   "db": -8.5
+  },
+  {
+   "car": 3346,
+   "anello": "c108-M3-nobilta-da-corda",
+   "file": "anelli/c108-M3-nobilta-da-corda.mp4",
+   "battuta_s": 1.730769,
+   "db": -11.5
+  },
+  {
+   "car": 4015,
+   "anello": "c108-M4-vi-regalo-la-mia-frase",
+   "file": "anelli/c108-M4-vi-regalo-la-mia-frase.mp4",
+   "battuta_s": 2.0,
+   "db": -11.5
+  },
+  {
+   "car": 5356,
+   "anello": "c108-M5-una-donna-velata-in-tribunale",
+   "file": "anelli/c108-M5-una-donna-velata-in-tribunale.mp4",
+   "battuta_s": 1.875,
+   "db": -11
+  },
+  {
+   "car": 7164,
+   "anello": "c108-M6-perche-si-muore-cosi-spesso",
+   "file": "anelli/c108-M6-perche-si-muore-cosi-spesso.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.5
+  },
+  {
+   "car": 8416,
+   "anello": "c108-M7-tre-gocce-del-suo-elixir",
+   "file": "anelli/c108-M7-tre-gocce-del-suo-elixir.mp4",
+   "battuta_s": 2.222222,
+   "db": -10.5
+  },
+  {
+   "car": 9847,
+   "anello": "c108-M8-e-incredibile",
+   "file": "anelli/c108-M8-e-incredibile.mp4",
+   "battuta_s": 2.4,
+   "db": -11
+  },
+  {
+   "car": 11093,
+   "anello": "c108-M9-ecco-la-corte",
+   "file": "anelli/c108-M9-ecco-la-corte.mp4",
+   "battuta_s": 3.468889,
+   "db": -10.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 329,
+   "car_fine": 1346,
+   "id": "D1",
+   "file": "rumori/foglio-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 1856,
+   "car_fine": 2678,
+   "id": "D2",
+   "file": "rumori/passi_ghiaia-5-lontano.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 2947,
+   "car_fine": 3345,
+   "id": "D3",
+   "file": "rumori/sedia-3.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 5022,
+   "car_fine": 5151,
+   "id": "D4",
+   "file": "rumori/risate-1.mp4",
+   "db": -18.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "risate"
+  },
+  {
+   "car": 6433,
+   "car_fine": 6645,
+   "id": "D5",
+   "file": "rumori/abito-1.mp4",
+   "db": -0.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 7387,
+   "car_fine": 7478,
+   "id": "D6",
+   "file": "rumori/sedia-4.mp4",
+   "db": -12.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 8716,
+   "car_fine": 8805,
+   "id": "D7",
+   "file": "rumori/risate-2.mp4",
+   "db": -12.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "risate"
+  },
+  {
+   "car": 10596,
+   "car_fine": 10625,
+   "id": "D8",
+   "file": "rumori/sedia-5.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "sedia"
+  },
+  {
+   "car": 11392,
+   "car_fine": 11442,
+   "id": "D9",
+   "file": "rumori/sedia-6.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 12485,
+   "car_fine": 12654,
+   "id": "D10",
+   "file": "rumori/porta_apre-1-lontano.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "porta apre"
+  }
+ ]
+}
