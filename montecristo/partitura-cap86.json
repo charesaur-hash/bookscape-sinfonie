@@ -1,0 +1,313 @@
+{
+ "libro": "montecristo",
+ "capitolo": 86,
+ "titolo": "La provocazione",
+ "caratteri": 13434,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1780,
+   "titolo": "La mia vita è finita",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 1780,
+   "c1": 3168,
+   "titolo": "Non dal cielo: da un uomo",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 3168,
+   "c1": 5072,
+   "titolo": "Da un banchiere di Parigi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5072,
+   "c1": 6326,
+   "titolo": "Ma era troppo tardi",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 6326,
+   "c1": 7785,
+   "titolo": "Quasi della famiglia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7785,
+   "c1": 9462,
+   "titolo": "È forse mia colpa?",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 9462,
+   "c1": 11673,
+   "titolo": "Il vostro amico",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11673,
+   "c1": 13434,
+   "titolo": "Tutto ciò era uno studio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5226,
+     -16.6
+    ],
+    [
+     5604,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5604,
+     -22.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c86-M1-uscii-coll-anima-addolorata",
+   "file": "anelli/c86-M1-uscii-coll-anima-addolorata.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 1780,
+   "anello": "c86-M2-la-mano-che-ha-scagliato",
+   "file": "anelli/c86-M2-la-mano-che-ha-scagliato.mp4",
+   "battuta_s": 2.4,
+   "db": -11
+  },
+  {
+   "car": 3168,
+   "anello": "c86-M3-un-chiaror-nelle-tenebre",
+   "file": "anelli/c86-M3-un-chiaror-nelle-tenebre.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
+  },
+  {
+   "car": 5072,
+   "anello": "c86-M4-vo-fare-dei-bei-funerali",
+   "file": "anelli/c86-M4-vo-fare-dei-bei-funerali.mp4",
+   "battuta_s": 1.818182,
+   "db": -10.5
+  },
+  {
+   "car": 6326,
+   "anello": "c86-M5-uno-rimarra-sul-terreno",
+   "file": "anelli/c86-M5-uno-rimarra-sul-terreno.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
+  },
+  {
+   "car": 7785,
+   "anello": "c86-M6-un-cane-arrabbiato",
+   "file": "anelli/c86-M6-un-cane-arrabbiato.mp4",
+   "battuta_s": 1.304348,
+   "db": -10.5
+  },
+  {
+   "car": 9462,
+   "anello": "c86-M7-scrivete-a-giannina",
+   "file": "anelli/c86-M7-scrivete-a-giannina.mp4",
+   "battuta_s": 3.478261,
+   "db": -10.5
+  },
+  {
+   "car": 11209,
+   "anello": "c86-M7-scrivete-a-giannina",
+   "file": "anelli/c86-M7-scrivete-a-giannina.mp4",
+   "battuta_s": 3.478261,
+   "db": -7.5
+  },
+  {
+   "car": 11673,
+   "anello": "c86-M8-egli-sapeva-tutto",
+   "file": "anelli/c86-M8-egli-sapeva-tutto.mp4",
+   "battuta_s": 3.087719,
+   "db": -7.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 149,
+   "car_fine": 1170,
+   "id": "D1",
+   "file": "rumori/porta_apre-3-lontano.mp4",
+   "db": -19.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 2397,
+   "car_fine": 2657,
+   "id": "D2",
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 3615,
+   "car_fine": 3822,
+   "id": "D3",
+   "file": "rumori/foglio-3.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 5226,
+   "car_fine": 6077,
+   "id": "D4",
+   "file": "rumori/carrozza_arriva-4.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 5825,
+   "car_fine": 6077,
+   "id": "D5",
+   "file": "rumori/porta_sbatte-4.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.55,
+   "durata_min_s": 0.39,
+   "nome": "porta sbatte"
+  },
+  {
+   "car": 6992,
+   "car_fine": 7399,
+   "id": "D6",
+   "file": "rumori/sedia-7.mp4",
+   "db": -14.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
+  },
+  {
+   "car": 8229,
+   "car_fine": 8434,
+   "id": "D7",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 10061,
+   "car_fine": 10150,
+   "id": "D8",
+   "file": "rumori/cassetto-4.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "cassetto"
+  },
+  {
+   "car": 10529,
+   "car_fine": 10549,
+   "id": "D9",
+   "file": "rumori/foglio-4.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "foglio"
+  },
+  {
+   "car": 11673,
+   "car_fine": 12921,
+   "id": "D10",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -17.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 13285,
+   "car_fine": 13433,
+   "id": "D11",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  }
+ ]
+}

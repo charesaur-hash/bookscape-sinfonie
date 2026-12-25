@@ -1,0 +1,326 @@
+{
+ "libro": "montecristo",
+ "capitolo": 82,
+ "titolo": "La mano di Dio",
+ "caratteri": 12555,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1386,
+   "titolo": "Il conte mi ha assassinato",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 1386,
+   "c1": 2744,
+   "titolo": "Quel giovine còrso",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 2744,
+   "c1": 4131,
+   "titolo": "La firma",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4131,
+   "c1": 5570,
+   "titolo": "Io non mi credo autorizzato",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5570,
+   "c1": 7048,
+   "titolo": "Ascolta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7048,
+   "c1": 8536,
+   "titolo": "Dio non si stanca",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8536,
+   "c1": 9813,
+   "titolo": "Vedi, sei nudo",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9813,
+   "c1": 11044,
+   "titolo": "Chi siete dunque?",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 11044,
+   "c1": 12555,
+   "titolo": "Uno!",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -25.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c82-M1-soccorso-soccorso",
+   "file": "anelli/c82-M1-soccorso-soccorso.mp4",
+   "battuta_s": 3.636364,
+   "db": -10
+  },
+  {
+   "car": 1386,
+   "anello": "c82-M2-il-mio-compagno-di-catena",
+   "file": "anelli/c82-M2-il-mio-compagno-di-catena.mp4",
+   "battuta_s": 3.75,
+   "db": -10.5
+  },
+  {
+   "car": 1972,
+   "anello": "c82-M2-il-mio-compagno-di-catena",
+   "file": "anelli/c82-M2-il-mio-compagno-di-catena.mp4",
+   "battuta_s": 3.75,
+   "db": -7.5
+  },
+  {
+   "car": 2744,
+   "anello": "c82-M3-io-moro-assassinato",
+   "file": "anelli/c82-M3-io-moro-assassinato.mp4",
+   "battuta_s": 3.333333,
+   "db": -11
+  },
+  {
+   "car": 4131,
+   "anello": "c82-M4-la-giustizia-di-dio",
+   "file": "anelli/c82-M4-la-giustizia-di-dio.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 5570,
+   "anello": "c82-M5-ti-ha-dato-la-salute",
+   "file": "anelli/c82-M5-ti-ha-dato-la-salute.mp4",
+   "battuta_s": 4.137931,
+   "db": -10.5
+  },
+  {
+   "car": 7048,
+   "anello": "c82-M6-tre-volte-la-fortuna",
+   "file": "anelli/c82-M6-tre-volte-la-fortuna.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.5
+  },
+  {
+   "car": 8536,
+   "anello": "c82-M7-io-non-credo-in-dio",
+   "file": "anelli/c82-M7-io-non-credo-in-dio.mp4",
+   "battuta_s": 4.444444,
+   "db": -10
+  },
+  {
+   "car": 9813,
+   "anello": "c82-M8-la-voce-dei-primi-anni",
+   "file": "anelli/c82-M8-la-voce-dei-primi-anni.mp4",
+   "battuta_s": 3.913043,
+   "db": -11
+  },
+  {
+   "car": 11044,
+   "anello": "c82-M9-il-nome-all-orecchio",
+   "file": "anelli/c82-M9-il-nome-all-orecchio.mp4",
+   "battuta_s": 5.592593,
+   "db": -10,
+   "ripeti": false
+  },
+  {
+   "car": 11645,
+   "anello": "c82-M9-il-nome-all-orecchio",
+   "file": "anelli/c82-M9-il-nome-all-orecchio.mp4",
+   "battuta_s": 5.592593,
+   "db": -7,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 325,
+   "car_fine": 576,
+   "id": "D1",
+   "file": "rumori/letto_sposta-2.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 579,
+   "car_fine": 1039,
+   "id": "D2",
+   "file": "rumori/porta_chiude-3-lontano.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 1918,
+   "car_fine": 1971,
+   "id": "D3",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -17.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 2744,
+   "car_fine": 2856,
+   "id": "D4",
+   "file": "rumori/penna-2.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 3018,
+   "car_fine": 3215,
+   "id": "D5",
+   "file": "rumori/letto_sposta-3.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 3229,
+   "car_fine": 3468,
+   "id": "D6",
+   "file": "rumori/respiro_malato-2.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "respiro malato"
+  },
+  {
+   "car": 4350,
+   "car_fine": 4477,
+   "id": "D7",
+   "file": "rumori/letto_sposta-4.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 6778,
+   "car_fine": 7047,
+   "id": "D8",
+   "file": "rumori/respiro_malato-3.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.36,
+   "durata_min_s": 3.05,
+   "nome": "respiro malato"
+  },
+  {
+   "car": 8179,
+   "car_fine": 8298,
+   "id": "D9",
+   "file": "rumori/bicchiere-2.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 10298,
+   "car_fine": 10439,
+   "id": "D10",
+   "file": "rumori/abito-1.mp4",
+   "db": -0.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 12134,
+   "car_fine": 12265,
+   "id": "D11",
+   "file": "rumori/caduta-3.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "caduta"
+  },
+  {
+   "car": 12378,
+   "car_fine": 12554,
+   "id": "D12",
+   "file": "rumori/carrozza_arriva-2-fuori.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  }
+ ]
+}
