@@ -38,9 +38,131 @@
   },
   "ric-harry-potter-e-la-pietra-filosofale": {
    "versione": "3"
+  },
+  "i-sei-libri-bruciati": {
+   "versione": "1"
   }
  },
  "libri": [
+  {
+   "title": "I sei libri bruciati",
+   "author": "Romanzo vivo BookSpace",
+   "edition": "Romanzo vivo · 1 capitolo finora",
+   "look": "brace",
+   "tagline": "",
+   "chars": 10437,
+   "cpp": 1100,
+   "pages": 10,
+   "firstPage": 1,
+   "hasText": true,
+   "chapters": [
+    {
+     "title": "Ventitré monete",
+     "num": "1",
+     "c0": 0,
+     "start": 1
+    }
+   ],
+   "segments": [
+    {
+     "title": "Ventitré monete",
+     "cue": "«Il professor Aurelio Sanna scese tra le rovine alle quattro del mattino, con le scarpe buone.»",
+     "kind": "scene",
+     "theme": "brace",
+     "amb": [],
+     "c0": 0,
+     "c1": 10437,
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "anticipazione": [
+    "La Sibilla bruciò sei dei suoi nove libri di profezie, e nessuno si è mai chiesto che cosa contenessero. Oggi, a Roma, un professore viene ucciso dove cadde Cesare, accanto a una lapide con un nome cancellato."
+   ],
+   "romanzo": {
+    "sottotitolo": "Il romanzo che decidono i lettori",
+    "presentazione": "La Sibilla bruciò sei dei suoi nove libri di profezie, e nessuno si è mai chiesto che cosa contenessero. Oggi, a Roma, un professore viene ucciso dove cadde Cesare, accanto a una lapide con un nome cancellato.",
+    "citta": [
+     {
+      "nome": "Roma",
+      "da": 1,
+      "a": 4
+     },
+     {
+      "nome": "Firenze",
+      "da": 5,
+      "a": 8
+     },
+     {
+      "nome": "Urbino",
+      "da": 9,
+      "a": 11
+     },
+     {
+      "nome": "Venezia",
+      "da": 12,
+      "a": 15
+     },
+     {
+      "nome": "Milano",
+      "da": 16,
+      "a": 19
+     },
+     {
+      "nome": "Palermo",
+      "da": 20,
+      "a": 23
+     },
+     {
+      "nome": "Roma",
+      "da": 24,
+      "a": 25
+     }
+    ],
+    "voti": {
+     "1": {
+      "domanda": "Che cosa deve fare Livia?",
+      "chiude": "2027-01-03T22:59:00Z",
+      "opzioni": [
+       {
+        "id": "A",
+        "titolo": "Dire la verità alla commissaria",
+        "testo": "Tornare indietro, consegnare la moneta e rivelare il nome sulla lapide. Avrebbe la protezione della polizia, ma Lanteri le ha guardato la cicatrice come chi la conosceva già.",
+        "breve": "La commissaria"
+       },
+       {
+        "id": "B",
+        "titolo": "Andare da Corrado",
+        "testo": "Presentarsi alle otto e pretendere le risposte che lui le deve. Marco lo scagiona, ma nessuno le ha ancora detto da che cosa.",
+        "breve": "Corrado"
+       },
+       {
+        "id": "C",
+        "titolo": "Entrare nello studio di Sanna",
+        "testo": "Arrivarci con Nico prima della polizia e scoprire che cosa voleva dirle il professore, lasciando però le proprie tracce.",
+        "breve": "Lo studio di Sanna"
+       },
+       {
+        "id": "D",
+        "titolo": "Tornare nello scavo",
+        "testo": "Scendere da sola, al buio, dove Marco è morto, a cercare chi ha portato via quella moneta dal fuoco.",
+        "breve": "Lo scavo"
+       }
+      ]
+     }
+    },
+    "inizio": "2026-12-27T23:00:00Z",
+    "prossimo": {
+     "num": 2,
+     "uscita": "2027-01-04T17:00:00Z"
+    },
+    "finito": false,
+    "cittaTitolo": "Sei città, sei enigmi"
+   },
+   "rev": "50371f382741",
+   "id": "i-sei-libri-bruciati",
+   "cover": "copertina"
+  },
   {
    "title": "La bella e la bestia",
    "author": "Fiaba classica",

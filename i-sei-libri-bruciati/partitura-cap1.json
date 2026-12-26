@@ -1,0 +1,419 @@
+{
+ "libro": "i-sei-libri-bruciati",
+ "capitolo": 1,
+ "titolo": "Ventitré monete",
+ "caratteri": 10437,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1199,
+   "titolo": "Le scarpe buone",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 1199,
+   "c1": 1498,
+   "titolo": "Chi scende",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 1498,
+   "c1": 2288,
+   "titolo": "La mano di bronzo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2288,
+   "c1": 3467,
+   "titolo": "Tre chiamate",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3467,
+   "c1": 4599,
+   "titolo": "Ventitré denari",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4599,
+   "c1": 5843,
+   "titolo": "La parola che manca",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5843,
+   "c1": 6642,
+   "titolo": "Quarantadue giorni",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 6642,
+   "c1": 7818,
+   "titolo": "Cento lire",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 7818,
+   "c1": 8719,
+   "titolo": "Gommalacca e incenso",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 8719,
+   "c1": 9724,
+   "titolo": "Una voce al telefono",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 9724,
+   "c1": 10437,
+   "titolo": "Quattro parole",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_pioggia_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -14.5
+    ],
+    [
+     1498,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_alba-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1498,
+     -25.6
+    ],
+    [
+     2878,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_traffico-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2878,
+     -20.5
+    ],
+    [
+     5843,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_traffico-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6364,
+     -20.7
+    ],
+    [
+     7818,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_furgone-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7818,
+     -21.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-le-scarpe-buone",
+   "file": "anelli/c1-M1-le-scarpe-buone.mp4",
+   "battuta_s": 2.195122,
+   "db": -9
+  },
+  {
+   "car": 1199,
+   "anello": "c1-M2-chi-scende",
+   "file": "anelli/c1-M2-chi-scende.mp4",
+   "battuta_s": 1.935484,
+   "db": -8.5
+  },
+  {
+   "car": 1498,
+   "anello": "c1-M3-la-mano-di-bronzo",
+   "file": "anelli/c1-M3-la-mano-di-bronzo.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 2288,
+   "anello": "c1-M4-tre-chiamate",
+   "file": "anelli/c1-M4-tre-chiamate.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 3467,
+   "anello": "c1-M5-ventitre-denari",
+   "file": "anelli/c1-M5-ventitre-denari.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 4228,
+   "anello": "c1-M5-ventitre-denari",
+   "file": "anelli/c1-M5-ventitre-denari.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 4599,
+   "anello": "c1-M6-la-parola-che-manca",
+   "file": "anelli/c1-M6-la-parola-che-manca.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 5843,
+   "anello": "c1-M7-il-nome",
+   "file": "anelli/c1-M7-il-nome.mp4",
+   "battuta_s": 1.875,
+   "db": -8
+  },
+  {
+   "car": 6642,
+   "anello": "c1-M8-cento-lire",
+   "file": "anelli/c1-M8-cento-lire.mp4",
+   "battuta_s": 3.191489,
+   "db": -9
+  },
+  {
+   "car": 7818,
+   "anello": "c1-M9-gommalacca-e-incenso",
+   "file": "anelli/c1-M9-gommalacca-e-incenso.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 8121,
+   "anello": "c1-M9-gommalacca-e-incenso",
+   "file": "anelli/c1-M9-gommalacca-e-incenso.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 8719,
+   "anello": "c1-M10-la-voce-che-ricordo",
+   "file": "anelli/c1-M10-la-voce-che-ricordo.mp4",
+   "battuta_s": 2.368421,
+   "db": -9
+  },
+  {
+   "car": 9254,
+   "anello": "c1-M10-la-voce-che-ricordo",
+   "file": "anelli/c1-M10-la-voce-che-ricordo.mp4",
+   "battuta_s": 2.368421,
+   "db": -12
+  },
+  {
+   "car": 9724,
+   "anello": "c1-M11-quattro-parole",
+   "file": "anelli/c1-M11-quattro-parole.mp4",
+   "battuta_s": 1.7,
+   "db": -8.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 27,
+   "car_fine": 92,
+   "id": "D1",
+   "file": "rumori/passi_pietra-2.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "le scarpe buone sulla pietra"
+  },
+  {
+   "car": 1199,
+   "car_fine": 1255,
+   "id": "D2",
+   "file": "rumori/passi_ferro-1.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi sulla scala di ferro"
+  },
+  {
+   "car": 1465,
+   "car_fine": 1521,
+   "id": "D3",
+   "file": "rumori/passi_ferro-2-lontano.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "il secondo paio di passi"
+  },
+  {
+   "car": 1856,
+   "car_fine": 1889,
+   "id": "D4",
+   "file": "rumori/vetrina-1.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.48,
+   "durata_min_s": 0.34,
+   "nome": "la vetrina che si chiude"
+  },
+  {
+   "car": 1915,
+   "car_fine": 1993,
+   "id": "D5",
+   "file": "rumori/russare-1-fuori.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "il notaio che russa in fondo al corridoio"
+  },
+  {
+   "car": 2571,
+   "car_fine": 2632,
+   "id": "D6",
+   "file": "rumori/telefono_vibra-1.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "il telefono che vibra"
+  },
+  {
+   "car": 4967,
+   "car_fine": 5022,
+   "id": "D7",
+   "file": "rumori/penna-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "la penna sul taccuino"
+  },
+  {
+   "car": 5843,
+   "car_fine": 5922,
+   "id": "S1",
+   "file": "rumori/c1-S1-il-traffico-si-spegne.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "durata_max_s": 5.31,
+   "durata_min_s": 5.31,
+   "nome": "il traffico si spegne"
+  },
+  {
+   "car": 7489,
+   "car_fine": 7540,
+   "id": "D8",
+   "file": "rumori/moneta-1.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.99,
+   "durata_min_s": 0.69,
+   "nome": "la moneta presa dal vassoio"
+  },
+  {
+   "car": 8719,
+   "car_fine": 8766,
+   "id": "D9",
+   "file": "rumori/telefono_vibra-1.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "il telefono nel furgone"
+  },
+  {
+   "car": 10416,
+   "car_fine": 10546,
+   "id": "S2",
+   "file": "rumori/c1-S2-quattro-note.mp4",
+   "db": -20.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "durata_max_s": 8.69,
+   "durata_min_s": 8.69,
+   "nome": "quattro note per quattro parole"
+  }
+ ]
+}
