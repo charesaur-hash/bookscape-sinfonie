@@ -1,0 +1,338 @@
+{
+ "libro": "montecristo",
+ "capitolo": 41,
+ "titolo": "Bertuccio",
+ "caratteri": 9299,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1763,
+   "titolo": "Diecimila franchi l’uno",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1763,
+   "c1": 3590,
+   "titolo": "E il notaro? È nel salotto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3590,
+   "c1": 5439,
+   "titolo": "Auteuil",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5439,
+   "c1": 7447,
+   "titolo": "Una confessione da verificare",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7447,
+   "c1": 9299,
+   "titolo": "I cavalli di S. E.!",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -19.9
+    ],
+    [
+     972,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     972,
+     -19.1
+    ],
+    [
+     2281,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2281,
+     -23.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c41-M1-campi-elisi",
+   "file": "anelli/c41-M1-campi-elisi.mp4",
+   "battuta_s": 3.0,
+   "db": -7.5
+  },
+  {
+   "car": 1763,
+   "anello": "c41-M2-tre-scalini",
+   "file": "anelli/c41-M2-tre-scalini.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 2281,
+   "anello": "c41-M2-tre-scalini",
+   "file": "anelli/c41-M2-tre-scalini.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 2857,
+   "anello": "c41-M2-tre-scalini",
+   "file": "anelli/c41-M2-tre-scalini.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 3590,
+   "anello": "c41-M3-la-casa-che-compra",
+   "file": "anelli/c41-M3-la-casa-che-compra.mp4",
+   "battuta_s": 3.0,
+   "db": -11
+  },
+  {
+   "car": 5439,
+   "anello": "c41-M4-fra-un-ora-sapro-tutto",
+   "file": "anelli/c41-M4-fra-un-ora-sapro-tutto.mp4",
+   "battuta_s": 3.0,
+   "db": -11
+  },
+  {
+   "car": 6436,
+   "anello": "c41-M4-fra-un-ora-sapro-tutto",
+   "file": "anelli/c41-M4-fra-un-ora-sapro-tutto.mp4",
+   "battuta_s": 3.0,
+   "db": -8
+  },
+  {
+   "car": 7447,
+   "anello": "c41-M5-i-cavalli-di-s-e",
+   "file": "anelli/c41-M5-i-cavalli-di-s-e.mp4",
+   "battuta_s": 2.728986,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 259,
+   "car_fine": 971,
+   "id": "D1",
+   "file": "rumori/cavallo_galoppo-4-lontano.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 1032,
+   "car_fine": 1356,
+   "id": "D2",
+   "file": "rumori/cancello-4.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "cancello"
+  },
+  {
+   "car": 1298,
+   "car_fine": 1387,
+   "id": "D3",
+   "file": "rumori/carrozza_arriva-4.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 1711,
+   "car_fine": 1767,
+   "id": "D4",
+   "file": "rumori/passi_pietra-4.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 2467,
+   "car_fine": 2544,
+   "id": "D5",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.89,
+   "durata_min_s": 0.62,
+   "nome": "porta apre"
+  },
+  {
+   "car": 3075,
+   "car_fine": 3212,
+   "id": "D6",
+   "file": "rumori/foglio-4.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "foglio"
+  },
+  {
+   "car": 5282,
+   "car_fine": 5438,
+   "id": "D7",
+   "file": "rumori/penna-4.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 5543,
+   "car_fine": 5699,
+   "id": "D8",
+   "file": "rumori/foglio-1.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 6436,
+   "car_fine": 6595,
+   "id": "D9",
+   "file": "rumori/porta_chiude-4.mp4",
+   "db": -6.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 6765,
+   "car_fine": 6841,
+   "id": "D10",
+   "file": "rumori/chiavi-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.59,
+   "durata_min_s": 1.11,
+   "nome": "chiavi"
+  },
+  {
+   "car": 7252,
+   "car_fine": 7446,
+   "id": "D11",
+   "file": "rumori/campanello-4.mp4",
+   "db": -14.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.82,
+   "durata_min_s": 0.57,
+   "nome": "campanello"
+  },
+  {
+   "car": 8574,
+   "car_fine": 8686,
+   "id": "D12",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
+  },
+  {
+   "car": 8687,
+   "car_fine": 8780,
+   "id": "D13",
+   "file": "rumori/penna-5.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 8781,
+   "car_fine": 8844,
+   "id": "D14",
+   "file": "rumori/carrozza_arriva-5-lontano.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.59,
+   "durata_min_s": 3.91,
+   "nome": "carrozza arriva"
+  }
+ ]
+}
