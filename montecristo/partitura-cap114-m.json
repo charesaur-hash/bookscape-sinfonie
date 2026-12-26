@@ -1,0 +1,827 @@
+{
+ "libro": "montecristo",
+ "capitolo": 114,
+ "titolo": "Peppino",
+ "caratteri": 22929,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1555,
+   "titolo": "Da Firenze a Roma",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1555,
+   "c1": 2792,
+   "titolo": "Dieci discendenti di Mario",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2792,
+   "c1": 4150,
+   "titolo": "Industriosi senza industria",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4150,
+   "c1": 5514,
+   "titolo": "Eccoti qui, Peppino",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5514,
+   "c1": 6696,
+   "titolo": "All’erta! all’erta!",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6696,
+   "c1": 8197,
+   "titolo": "Leggero come a vent’anni",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 8197,
+   "c1": 9410,
+   "titolo": "Giuocò alla morra",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9410,
+   "c1": 10868,
+   "titolo": "La strada d’Ancona",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10868,
+   "c1": 12292,
+   "titolo": "Una mano richiuse lo sportello",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12292,
+   "c1": 13781,
+   "titolo": "Ehi! mio caro",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 13781,
+   "c1": 15031,
+   "titolo": "Mi riconducono a Roma",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 15031,
+   "c1": 16721,
+   "titolo": "La via Appia",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 16721,
+   "c1": 17914,
+   "titolo": "Le faine e le volpi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 17914,
+   "c1": 19256,
+   "titolo": "Buona preda, capitano",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19256,
+   "c1": 20432,
+   "titolo": "Quale letto?",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 20432,
+   "c1": 21754,
+   "titolo": "Un letto di pelli di capra",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21754,
+   "c1": 22929,
+   "titolo": "Il proprio riscatto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -11.2
+    ],
+    [
+     1555,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1555,
+     -15.4
+    ],
+    [
+     3419,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_locanda-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3419,
+     -28.3
+    ],
+    [
+     6696,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6696,
+     -17.2
+    ],
+    [
+     9410,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9410,
+     -9.5
+    ],
+    [
+     16034,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_notte_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16034,
+     -17.8
+    ],
+    [
+     18075,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18075,
+     -24.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c114-M1-allegro-e-moderato",
+   "file": "anelli/c114-M1-allegro-e-moderato.mp4",
+   "battuta_s": 2.727273,
+   "db": -9
+  },
+  {
+   "car": 1555,
+   "anello": "c114-M2-la-casa-thomson-e-french",
+   "file": "anelli/c114-M2-la-casa-thomson-e-french.mp4",
+   "battuta_s": 3.333333,
+   "db": -12
+  },
+  {
+   "car": 1957,
+   "anello": "c114-M2-la-casa-thomson-e-french",
+   "file": "anelli/c114-M2-la-casa-thomson-e-french.mp4",
+   "battuta_s": 3.333333,
+   "db": -9
+  },
+  {
+   "car": 2792,
+   "anello": "c114-M3-un-uomo-si-stacco-dal-gruppo",
+   "file": "anelli/c114-M3-un-uomo-si-stacco-dal-gruppo.mp4",
+   "battuta_s": 2.5,
+   "db": -8.5
+  },
+  {
+   "car": 3857,
+   "anello": "c114-M3-un-uomo-si-stacco-dal-gruppo",
+   "file": "anelli/c114-M3-un-uomo-si-stacco-dal-gruppo.mp4",
+   "battuta_s": 2.5,
+   "db": -11.5
+  },
+  {
+   "car": 4150,
+   "anello": "c114-M4-hai-odorato-alcun-che",
+   "file": "anelli/c114-M4-hai-odorato-alcun-che.mp4",
+   "battuta_s": 2.068966,
+   "db": -11.5
+  },
+  {
+   "car": 5514,
+   "anello": "c114-M5-la-somma-e-rotonda",
+   "file": "anelli/c114-M5-la-somma-e-rotonda.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
+  },
+  {
+   "car": 6696,
+   "anello": "c114-M6-sono-venuto-per-toccare",
+   "file": "anelli/c114-M6-sono-venuto-per-toccare.mp4",
+   "battuta_s": 1.304348,
+   "db": -8.5
+  },
+  {
+   "car": 7210,
+   "anello": "c114-M6-sono-venuto-per-toccare",
+   "file": "anelli/c114-M6-sono-venuto-per-toccare.mp4",
+   "battuta_s": 1.304348,
+   "db": -11.5
+  },
+  {
+   "car": 8197,
+   "anello": "c114-M7-eccellenza-per-un-baiocco",
+   "file": "anelli/c114-M7-eccellenza-per-un-baiocco.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 9410,
+   "anello": "c114-M8-ha-fatto-facilmente-banca-rotta",
+   "file": "anelli/c114-M8-ha-fatto-facilmente-banca-rotta.mp4",
+   "battuta_s": 3.6,
+   "db": -12
+  },
+  {
+   "car": 10032,
+   "anello": "c114-M8-ha-fatto-facilmente-banca-rotta",
+   "file": "anelli/c114-M8-ha-fatto-facilmente-banca-rotta.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 10868,
+   "anello": "c114-M9-acquedotti-pietrificati",
+   "file": "anelli/c114-M9-acquedotti-pietrificati.mp4",
+   "battuta_s": 3.333333,
+   "db": -7.5
+  },
+  {
+   "car": 12292,
+   "anello": "c114-M10-dentro-la-testa",
+   "file": "anelli/c114-M10-dentro-la-testa.mp4",
+   "battuta_s": 2.727273,
+   "db": -7
+  },
+  {
+   "car": 13781,
+   "anello": "c114-M11-acquedotti-a-sinistra",
+   "file": "anelli/c114-M11-acquedotti-a-sinistra.mp4",
+   "battuta_s": 2.857143,
+   "db": -10
+  },
+  {
+   "car": 15031,
+   "anello": "c114-M12-scendi",
+   "file": "anelli/c114-M12-scendi.mp4",
+   "battuta_s": 3.333333,
+   "db": -7
+  },
+  {
+   "car": 15469,
+   "anello": "c114-M12-scendi",
+   "file": "anelli/c114-M12-scendi.mp4",
+   "battuta_s": 3.333333,
+   "db": -10
+  },
+  {
+   "car": 16721,
+   "anello": "c114-M13-una-roccia-come-una-palpebra",
+   "file": "anelli/c114-M13-una-roccia-come-una-palpebra.mp4",
+   "battuta_s": 3.26087,
+   "db": -7.5
+  },
+  {
+   "car": 17914,
+   "anello": "c114-M14-le-catacombe",
+   "file": "anelli/c114-M14-le-catacombe.mp4",
+   "battuta_s": 3.809524,
+   "db": -6.5
+  },
+  {
+   "car": 18737,
+   "anello": "c114-M14-le-catacombe",
+   "file": "anelli/c114-M14-le-catacombe.mp4",
+   "battuta_s": 3.809524,
+   "db": -9.5
+  },
+  {
+   "car": 19256,
+   "anello": "c114-M15-si-conduca-al-suo-letto",
+   "file": "anelli/c114-M15-si-conduca-al-suo-letto.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
+  },
+  {
+   "car": 20432,
+   "anello": "c114-M16-l-alloggio-dei-forestieri",
+   "file": "anelli/c114-M16-l-alloggio-dei-forestieri.mp4",
+   "battuta_s": 1.5,
+   "db": -11
+  },
+  {
+   "car": 21185,
+   "anello": "c114-M16-l-alloggio-dei-forestieri",
+   "file": "anelli/c114-M16-l-alloggio-dei-forestieri.mp4",
+   "battuta_s": 1.5,
+   "db": -8
+  },
+  {
+   "car": 21754,
+   "anello": "c114-M17-ottomila-scudi",
+   "file": "anelli/c114-M17-ottomila-scudi.mp4",
+   "battuta_s": 2.114035,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 806,
+   "car_fine": 1554,
+   "id": "D1",
+   "file": "rumori/frusta-3.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.69,
+   "durata_min_s": 0.48,
+   "nome": "frusta"
+  },
+  {
+   "car": 1439,
+   "car_fine": 1554,
+   "id": "D2",
+   "file": "rumori/foglio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 1641,
+   "car_fine": 1956,
+   "id": "D3",
+   "file": "rumori/carrozza_arriva-3.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 2996,
+   "car_fine": 3364,
+   "id": "D4",
+   "file": "rumori/passi_pietra-3.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 3786,
+   "car_fine": 3856,
+   "id": "D5",
+   "file": "rumori/bussa-3.mp4",
+   "db": -0.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "bussa"
+  },
+  {
+   "car": 4179,
+   "car_fine": 4646,
+   "id": "D6",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -19.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 4456,
+   "car_fine": 4646,
+   "id": "D7",
+   "file": "rumori/penna-3.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 5228,
+   "car_fine": 5307,
+   "id": "D8",
+   "file": "rumori/monete-3.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.29,
+   "durata_min_s": 0.9,
+   "nome": "monete"
+  },
+  {
+   "car": 5780,
+   "car_fine": 5960,
+   "id": "D9",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 6624,
+   "car_fine": 6695,
+   "id": "D10",
+   "file": "rumori/penna-4.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 7644,
+   "car_fine": 9409,
+   "id": "D11",
+   "file": "rumori/carrozza_parte-3.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 8126,
+   "car_fine": 9409,
+   "id": "D12",
+   "file": "rumori/letto_sposta-3.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 8305,
+   "car_fine": 9409,
+   "id": "D13",
+   "file": "rumori/vino-3.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 9304,
+   "car_fine": 9409,
+   "id": "D14",
+   "file": "rumori/monete-4.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "monete"
+  },
+  {
+   "car": 9501,
+   "car_fine": 9980,
+   "id": "D15",
+   "file": "rumori/carrozza_parte-4.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 10418,
+   "car_fine": 12333,
+   "id": "D16",
+   "file": "rumori/cavallo_galoppo-3.mp4",
+   "db": -9.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 11562,
+   "car_fine": 12333,
+   "id": "D17",
+   "file": "rumori/carrozza_arriva-4.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 12231,
+   "car_fine": 12333,
+   "id": "D18",
+   "file": "rumori/porta_chiude-4.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 12560,
+   "car_fine": 12629,
+   "id": "D19",
+   "file": "rumori/finestra-3.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "finestra"
+  },
+  {
+   "car": 13630,
+   "car_fine": 13780,
+   "id": "D20",
+   "file": "rumori/cavallo_galoppo-2.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 14013,
+   "car_fine": 14543,
+   "id": "D21",
+   "file": "rumori/cavallo_galoppo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 14622,
+   "car_fine": 15030,
+   "id": "D22",
+   "file": "rumori/frusta-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.44,
+   "durata_min_s": 0.31,
+   "nome": "frusta"
+  },
+  {
+   "car": 15969,
+   "car_fine": 16050,
+   "id": "D23",
+   "file": "rumori/cavallo_sbuffa-3.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.26,
+   "nome": "cavallo sbuffa"
+  },
+  {
+   "car": 16375,
+   "car_fine": 16720,
+   "id": "D24",
+   "file": "rumori/passi_erba-3.mp4",
+   "db": -6.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi erba"
+  },
+  {
+   "car": 17289,
+   "car_fine": 18736,
+   "id": "D25",
+   "file": "rumori/passi_erba-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi erba"
+  },
+  {
+   "car": 18232,
+   "car_fine": 18736,
+   "id": "D26",
+   "file": "rumori/acciarino-1.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "acciarino"
+  },
+  {
+   "car": 18701,
+   "car_fine": 18736,
+   "id": "D27",
+   "file": "rumori/legno_scricchiola-4.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.42,
+   "durata_min_s": 1.69,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 19104,
+   "car_fine": 19393,
+   "id": "D28",
+   "file": "rumori/passi_pietra-4.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 20432,
+   "car_fine": 21184,
+   "id": "D29",
+   "file": "rumori/scale_pietra-1.mp4",
+   "db": -0.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 21251,
+   "car_fine": 21298,
+   "id": "D30",
+   "file": "rumori/catenaccio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.35,
+   "durata_min_s": 0.94,
+   "nome": "catenaccio"
+  },
+  {
+   "car": 22812,
+   "car_fine": 22928,
+   "id": "D31",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  }
+ ]
+}
