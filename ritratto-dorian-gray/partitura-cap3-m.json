@@ -1,0 +1,348 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 3,
+ "titolo": "Capitolo 3",
+ "caratteri": 25640,
+ "versione": 5,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1905,
+   "titolo": "Verso via Albany",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 1905,
+   "c1": 3912,
+   "titolo": "Lord Fermor",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 3912,
+   "c1": 6625,
+   "titolo": "Margherita Devereux",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 6625,
+   "c1": 8673,
+   "titolo": "Le americane",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 8673,
+   "c1": 12488,
+   "titolo": "Uno squisito violino",
+   "colore": "#D08A6E",
+   "umore": "tenera"
+  },
+  {
+   "c0": 12488,
+   "c1": 20918,
+   "titolo": "Il pranzo",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 20918,
+   "c1": 22254,
+   "titolo": "L'improvvisazione",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 22254,
+   "c1": 23282,
+   "titolo": "La Realtà",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 23282,
+   "c1": 25138,
+   "titolo": "Il signor Erskine",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 25138,
+   "c1": 25639,
+   "titolo": "Vengo con lei?",
+   "colore": "#D08A6E",
+   "umore": "tenera"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-c3-strada",
+   "file": "rumori/amb-c3-strada.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     0,
+     -99
+    ],
+    [
+     48,
+     -21
+    ],
+    [
+     1905,
+     -21
+    ],
+    [
+     1958,
+     -99
+    ],
+    [
+     25639,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c3-stanza-fermor",
+   "file": "rumori/amb-c3-stanza-fermor.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1905,
+     -99
+    ],
+    [
+     1958,
+     -20
+    ],
+    [
+     8591,
+     -20
+    ],
+    [
+     8626,
+     -99
+    ],
+    [
+     25639,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c3-strada-pomeriggio",
+   "file": "rumori/amb-c3-strada-pomeriggio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8591,
+     -99
+    ],
+    [
+     8626,
+     -21
+    ],
+    [
+     12315,
+     -21
+    ],
+    [
+     12353,
+     -99
+    ],
+    [
+     25639,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c3-sala-da-pranzo",
+   "file": "rumori/amb-c3-sala-da-pranzo.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12315,
+     -99
+    ],
+    [
+     12353,
+     -20
+    ],
+    [
+     25138,
+     -20
+    ],
+    [
+     25180,
+     -99
+    ],
+    [
+     25639,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c3-uscita",
+   "file": "rumori/amb-c3-uscita.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     25138,
+     -99
+    ],
+    [
+     25180,
+     -21
+    ],
+    [
+     25639,
+     -21
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d3-M1-verso-via-albany",
+   "file": "anelli/d3-M1-verso-via-albany.mp4",
+   "battuta_s": 2.7273,
+   "db": -9
+  },
+  {
+   "car": 1905,
+   "anello": "d3-M2-lord-fermor",
+   "file": "anelli/d3-M2-lord-fermor.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 3912,
+   "anello": "d3-M3-margherita-devereux",
+   "file": "anelli/d3-M3-margherita-devereux.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 6625,
+   "anello": "d3-M4-le-americane",
+   "file": "anelli/d3-M4-le-americane.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 8673,
+   "anello": "d3-M5-uno-squisito-violino",
+   "file": "anelli/d3-M5-uno-squisito-violino.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 12488,
+   "anello": "d3-M6-il-pranzo",
+   "file": "anelli/d3-M6-il-pranzo.mp4",
+   "battuta_s": 1.8,
+   "db": -9
+  },
+  {
+   "car": 20918,
+   "anello": "d3-M7-l-improvvisazione",
+   "file": "anelli/d3-M7-l-improvvisazione.mp4",
+   "battuta_s": 1.3636,
+   "db": -9
+  },
+  {
+   "car": 22254,
+   "anello": "d3-M8-la-realta",
+   "file": "anelli/d3-M8-la-realta.mp4",
+   "battuta_s": 1.9565,
+   "db": -9
+  },
+  {
+   "car": 23282,
+   "anello": "d3-M9-il-signor-erskine",
+   "file": "anelli/d3-M9-il-signor-erskine.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 25138,
+   "anello": "d3-M10-vengo-con-lei",
+   "file": "anelli/d3-M10-vengo-con-lei.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1981,
+   "car_fine": 2004,
+   "id": "D1",
+   "file": "rumori/ev-c3-giornale.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.3,
+   "durata_min_s": 1.3
+  },
+  {
+   "car": 6772,
+   "car_fine": 6803,
+   "id": "D2",
+   "file": "rumori/ev-c3-pugno.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.6
+  },
+  {
+   "car": 8541,
+   "car_fine": 8579,
+   "id": "D3",
+   "file": "rumori/ev-c3-campanello.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.8
+  }
+ ]
+}
