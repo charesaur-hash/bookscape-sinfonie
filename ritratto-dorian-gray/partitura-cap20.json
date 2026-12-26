@@ -1,0 +1,416 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 20,
+ "titolo": "Capitolo XX",
+ "caratteri": 10787,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1219,
+   "titolo": "Il canto di un tordo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1219,
+   "c1": 2374,
+   "titolo": "La rosa bianca",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 2374,
+   "c1": 3729,
+   "titolo": "Frammenti d’argento",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 3729,
+   "c1": 5171,
+   "titolo": "Ah! una vita nuova",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5171,
+   "c1": 6580,
+   "titolo": "La smorfia dell’ipocrita",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 6580,
+   "c1": 7831,
+   "titolo": "Uno specchio ingiusto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7831,
+   "c1": 9049,
+   "titolo": "Il coltello e la tela",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 9049,
+   "c1": 10246,
+   "titolo": "Una finestra accesa",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 10246,
+   "c1": 10787,
+   "titolo": "Lo splendido ritratto",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1056,
+     -18.1
+    ],
+    [
+     5171,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5171,
+     -22.8
+    ],
+    [
+     9049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9049,
+     -22.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c20-M1-il-canto-di-un-tordo",
+   "file": "anelli/c20-M1-il-canto-di-un-tordo.mp4",
+   "battuta_s": 5.0,
+   "db": -8
+  },
+  {
+   "car": 1219,
+   "anello": "c20-M2-la-rosa-bianca",
+   "file": "anelli/c20-M2-la-rosa-bianca.mp4",
+   "battuta_s": 2.068966,
+   "db": -8
+  },
+  {
+   "car": 2374,
+   "anello": "c20-M3-frammenti-d-argento",
+   "file": "anelli/c20-M3-frammenti-d-argento.mp4",
+   "battuta_s": 1.818182,
+   "db": -7
+  },
+  {
+   "car": 3729,
+   "anello": "c20-M4-una-vita-nuova",
+   "file": "anelli/c20-M4-una-vita-nuova.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 5171,
+   "anello": "c20-M5-la-smorfia-dell-ipocrita",
+   "file": "anelli/c20-M5-la-smorfia-dell-ipocrita.mp4",
+   "battuta_s": 2.0,
+   "db": -7
+  },
+  {
+   "car": 6580,
+   "anello": "c20-M6-uno-specchio-ingiusto",
+   "file": "anelli/c20-M6-uno-specchio-ingiusto.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 7831,
+   "anello": "c20-M7-il-coltello-e-la-tela",
+   "file": "anelli/c20-M7-il-coltello-e-la-tela.mp4",
+   "battuta_s": 1.428572,
+   "db": -7
+  },
+  {
+   "car": 9049,
+   "anello": "c20-M8-una-finestra-accesa",
+   "file": "anelli/c20-M8-una-finestra-accesa.mp4",
+   "battuta_s": 2.4,
+   "db": -8
+  },
+  {
+   "car": 10246,
+   "anello": "c20-M9-lo-splendido-ritratto",
+   "file": "anelli/c20-M9-lo-splendido-ritratto.mp4",
+   "battuta_s": 1.5,
+   "db": -7,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 171,
+   "car_fine": 862,
+   "id": "D1",
+   "file": "rumori/cerino-1.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "cerino"
+  },
+  {
+   "car": 881,
+   "car_fine": 1055,
+   "id": "D2",
+   "file": "rumori/tordo-1.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.2,
+   "durata_min_s": 3.64,
+   "nome": "Il tordo"
+  },
+  {
+   "car": 1115,
+   "car_fine": 1218,
+   "id": "D3",
+   "file": "rumori/porta_chiude-1.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 2211,
+   "car_fine": 2332,
+   "id": "D4",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -16.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 3072,
+   "car_fine": 3594,
+   "id": "D5",
+   "file": "rumori/vetro_rompe-1.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.2,
+   "durata_min_s": 0.84,
+   "nome": "Lo specchio in frantumi"
+  },
+  {
+   "car": 4506,
+   "car_fine": 4627,
+   "id": "D6",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -16.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 5190,
+   "car_fine": 5511,
+   "id": "D7",
+   "file": "rumori/scale-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale"
+  },
+  {
+   "car": 5592,
+   "car_fine": 6309,
+   "id": "D8",
+   "file": "rumori/abito-3.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.15,
+   "durata_min_s": 1.5,
+   "nome": "Il drappo di porpora"
+  },
+  {
+   "car": 6479,
+   "car_fine": 6579,
+   "id": "D9",
+   "file": "rumori/goccia-1.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Una goccia"
+  },
+  {
+   "car": 7127,
+   "car_fine": 7494,
+   "id": "D10",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "Il pavimento della soffitta"
+  },
+  {
+   "car": 9024,
+   "car_fine": 9048,
+   "id": "D11",
+   "file": "rumori/tela_strappa-2.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.11,
+   "durata_min_s": 0.78,
+   "nome": "La tela"
+  },
+  {
+   "car": 9049,
+   "car_fine": 9431,
+   "id": "D12",
+   "file": "rumori/grido-1.mp4",
+   "db": -17.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Un grido"
+  },
+  {
+   "car": 9132,
+   "car_fine": 9431,
+   "id": "D13",
+   "file": "rumori/caduta-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.32,
+   "durata_min_s": 0.22,
+   "nome": "Il tonfo"
+  },
+  {
+   "car": 9374,
+   "car_fine": 9431,
+   "id": "D14",
+   "file": "rumori/campanello_casa-1-lontano.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.56,
+   "durata_min_s": 0.39,
+   "nome": "campanello casa"
+  },
+  {
+   "car": 9943,
+   "car_fine": 10030,
+   "id": "D15",
+   "file": "rumori/singhiozzo-1-lontano.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "singhiozzo"
+  },
+  {
+   "car": 10122,
+   "car_fine": 10368,
+   "id": "D16",
+   "file": "rumori/bussa-1.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "Bussano alla soffitta"
+  },
+  {
+   "car": 10297,
+   "car_fine": 10368,
+   "id": "D17",
+   "file": "rumori/finestra-1.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.55,
+   "durata_min_s": 1.08,
+   "nome": "finestra"
+  }
+ ]
+}

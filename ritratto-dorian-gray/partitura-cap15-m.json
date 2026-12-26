@@ -1,0 +1,501 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 15,
+ "titolo": "Capitolo XV",
+ "caratteri": 17710,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1462,
+   "titolo": "Violette di Parma",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1462,
+   "c1": 2987,
+   "titolo": "Il berretto e i mulini",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2987,
+   "c1": 4392,
+   "titolo": "Una riunione noiosa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4392,
+   "c1": 5876,
+   "titolo": "Un calice dopo l’altro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5876,
+   "c1": 7395,
+   "titolo": "Quattro mariti",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7395,
+   "c1": 9031,
+   "titolo": "Fin de siècle",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 9031,
+   "c1": 10529,
+   "titolo": "Una grande delusione",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10529,
+   "c1": 11991,
+   "titolo": "La bandiera sui pinnacoli",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11991,
+   "c1": 13174,
+   "titolo": "Piedi di porcellana",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 13174,
+   "c1": 14457,
+   "titolo": "Che cosa hai fatto dopo?",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14457,
+   "c1": 15710,
+   "titolo": "Stoffa e cuoio nel fuoco",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 15710,
+   "c1": 17131,
+   "titolo": "La scatoletta di lacca",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 17131,
+   "c1": 17710,
+   "titolo": "Verso il fiume",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_salotto-1.mp4",
+   "volume": [
+    [
+     0,
+     -28.2
+    ],
+    [
+     14794,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14794,
+     0
+    ],
+    [
+     17131,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-M1-violette-di-parma",
+   "file": "anelli/c15-M1-violette-di-parma.mp4",
+   "battuta_s": 1.428571,
+   "db": -8
+  },
+  {
+   "car": 1462,
+   "anello": "c15-M2-il-berretto-e-i-mulini",
+   "file": "anelli/c15-M2-il-berretto-e-i-mulini.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 2987,
+   "anello": "c15-M3-una-riunione-noiosa",
+   "file": "anelli/c15-M3-una-riunione-noiosa.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 4392,
+   "anello": "c15-M4-un-calice-dopo-l-altro",
+   "file": "anelli/c15-M4-un-calice-dopo-l-altro.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 5022,
+   "anello": "c15-M4-un-calice-dopo-l-altro",
+   "file": "anelli/c15-M4-un-calice-dopo-l-altro.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 5876,
+   "anello": "c15-M5-quattro-mariti",
+   "file": "anelli/c15-M5-quattro-mariti.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 7395,
+   "anello": "c15-M6-fin-de-siecle",
+   "file": "anelli/c15-M6-fin-de-siecle.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 9031,
+   "anello": "c15-M7-una-grande-delusione",
+   "file": "anelli/c15-M7-una-grande-delusione.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 10529,
+   "anello": "c15-M8-la-bandiera-sui-pinnacoli",
+   "file": "anelli/c15-M8-la-bandiera-sui-pinnacoli.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 11280,
+   "anello": "c15-M8-la-bandiera-sui-pinnacoli",
+   "file": "anelli/c15-M8-la-bandiera-sui-pinnacoli.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 11991,
+   "anello": "c15-M9-piedi-di-porcellana",
+   "file": "anelli/c15-M9-piedi-di-porcellana.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 13174,
+   "anello": "c15-M10-dove-sei-stato-ieri-sera",
+   "file": "anelli/c15-M10-dove-sei-stato-ieri-sera.mp4",
+   "battuta_s": 1.363636,
+   "db": -11
+  },
+  {
+   "car": 14457,
+   "anello": "c15-M11-stoffa-e-cuoio",
+   "file": "anelli/c15-M11-stoffa-e-cuoio.mp4",
+   "battuta_s": 1.875,
+   "db": -11
+  },
+  {
+   "car": 14794,
+   "anello": "c15-M11-stoffa-e-cuoio",
+   "file": "anelli/c15-M11-stoffa-e-cuoio.mp4",
+   "battuta_s": 1.875,
+   "db": -8
+  },
+  {
+   "car": 15710,
+   "anello": "c15-M12-la-scatoletta-cinese",
+   "file": "anelli/c15-M12-la-scatoletta-cinese.mp4",
+   "battuta_s": 4.038462,
+   "db": -8
+  },
+  {
+   "car": 17131,
+   "anello": "c15-M13-una-carrozza-verso-il-fiume",
+   "file": "anelli/c15-M13-una-carrozza-verso-il-fiume.mp4",
+   "battuta_s": 1.07037,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 857,
+   "car_fine": 930,
+   "id": "D1",
+   "file": "rumori/brindisi-1-lontano.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "Bicchieri nel salone"
+  },
+  {
+   "car": 2192,
+   "car_fine": 2986,
+   "id": "D2",
+   "file": "rumori/abito-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il ventaglio"
+  },
+  {
+   "car": 4104,
+   "car_fine": 4391,
+   "id": "D3",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -17.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 4432,
+   "car_fine": 4557,
+   "id": "D4",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 4908,
+   "car_fine": 5021,
+   "id": "D5",
+   "file": "rumori/vino-1.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Lo champagne"
+  },
+  {
+   "car": 5892,
+   "car_fine": 6215,
+   "id": "D6",
+   "file": "rumori/posate-1.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Le posate"
+  },
+  {
+   "car": 7101,
+   "car_fine": 7234,
+   "id": "D7",
+   "file": "rumori/abito-2.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un colpo di ventaglio"
+  },
+  {
+   "car": 8947,
+   "car_fine": 8985,
+   "id": "D8",
+   "file": "rumori/bicchiere-1.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 10100,
+   "car_fine": 10161,
+   "id": "D9",
+   "file": "rumori/sedia-4.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 11280,
+   "car_fine": 11990,
+   "id": "D10",
+   "file": "rumori/risate-1.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Gli uomini ridono"
+  },
+  {
+   "car": 12382,
+   "car_fine": 12427,
+   "id": "D11",
+   "file": "rumori/posate-2.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Si sparecchia"
+  },
+  {
+   "car": 13801,
+   "car_fine": 14241,
+   "id": "D12",
+   "file": "rumori/bicchiere-2.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 14794,
+   "car_fine": 14939,
+   "id": "D13",
+   "file": "rumori/carrozza_passa-2.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza verso casa"
+  },
+  {
+   "car": 15196,
+   "car_fine": 15327,
+   "id": "D14",
+   "file": "rumori/serratura-1.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "serratura"
+  },
+  {
+   "car": 15394,
+   "car_fine": 15709,
+   "id": "D15",
+   "file": "rumori/fuoco_stoffa-2.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La stoffa nel fuoco"
+  },
+  {
+   "car": 16127,
+   "car_fine": 16860,
+   "id": "D16",
+   "file": "rumori/cerino-1.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "cerino"
+  },
+  {
+   "car": 16407,
+   "car_fine": 16860,
+   "id": "D17",
+   "file": "rumori/cassetto-1.mp4",
+   "db": -5.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.09,
+   "durata_min_s": 0.76,
+   "nome": "cassetto"
+  },
+  {
+   "car": 17131,
+   "car_fine": 17296,
+   "id": "D18",
+   "file": "rumori/campana-1-lontano.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Mezzanotte"
+  },
+  {
+   "car": 17647,
+   "car_fine": 17710,
+   "id": "D19",
+   "file": "rumori/carrozza_parte-1.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  }
+ ]
+}

@@ -1,0 +1,658 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 14,
+ "titolo": "Capitolo XIV",
+ "caratteri": 23627,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 848,
+   "titolo": "Un mattino di maggio a novembre",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 848,
+   "c1": 2100,
+   "titolo": "I ricordi coi piedi macchiati",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 2100,
+   "c1": 3255,
+   "titolo": "La spilla e gli anelli",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3255,
+   "c1": 4809,
+   "titolo": "La città di perle e di rose",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 4809,
+   "c1": 6283,
+   "titolo": "L’Obelisco che piange granito",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6283,
+   "c1": 7702,
+   "titolo": "E se fosse fuori dall’Inghilterra?",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7702,
+   "c1": 8828,
+   "titolo": "Diciotto mesi di musica",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 8828,
+   "c1": 10098,
+   "titolo": "Il tempo coi piedi di piombo",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 10098,
+   "c1": 11329,
+   "titolo": "Di vita o di morte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11329,
+   "c1": 12741,
+   "titolo": "Un pugno di cenere",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 12741,
+   "c1": 14074,
+   "titolo": "Sei pazzo, ti dico!",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 14074,
+   "c1": 15353,
+   "titolo": "Un esperimento scientifico",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 15353,
+   "c1": 16564,
+   "titolo": "I morti a volte si attardano",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 16564,
+   "c1": 18056,
+   "titolo": "Il foglietto piegato",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 18056,
+   "c1": 19768,
+   "titolo": "Una mosca, e un orologio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 19768,
+   "c1": 21082,
+   "titolo": "Nessuna orchidea bianca",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21082,
+   "c1": 22294,
+   "titolo": "La rugiada rossa",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 22294,
+   "c1": 23627,
+   "titolo": "La sedia vuota",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_londra-3.mp4",
+   "volume": [
+    [
+     0,
+     -18.6
+    ],
+    [
+     1885,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1885,
+     -0.1
+    ],
+    [
+     21268,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21268,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c14-M1-un-mattino-di-maggio",
+   "file": "anelli/c14-M1-un-mattino-di-maggio.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 848,
+   "anello": "c14-M2-i-piedi-macchiati-di-sangue",
+   "file": "anelli/c14-M2-i-piedi-macchiati-di-sangue.mp4",
+   "battuta_s": 1.935484,
+   "db": -9
+  },
+  {
+   "car": 2100,
+   "anello": "c14-M3-la-spilla-e-gli-anelli",
+   "file": "anelli/c14-M3-la-spilla-e-gli-anelli.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 3255,
+   "anello": "c14-M4-la-citta-di-perle-e-di-rose",
+   "file": "anelli/c14-M4-la-citta-di-perle-e-di-rose.mp4",
+   "battuta_s": 6.666667,
+   "db": -8
+  },
+  {
+   "car": 4809,
+   "anello": "c14-M5-l-obelisco-che-piange",
+   "file": "anelli/c14-M5-l-obelisco-che-piange.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 6283,
+   "anello": "c14-M6-dov-e-alan-campbell",
+   "file": "anelli/c14-M6-dov-e-alan-campbell.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 7702,
+   "anello": "c14-M7-diciotto-mesi-di-musica",
+   "file": "anelli/c14-M7-diciotto-mesi-di-musica.mp4",
+   "battuta_s": 1.8,
+   "db": -8
+  },
+  {
+   "car": 8828,
+   "anello": "c14-M8-coi-piedi-di-piombo",
+   "file": "anelli/c14-M8-coi-piedi-di-piombo.mp4",
+   "battuta_s": 1.578947,
+   "db": -8
+  },
+  {
+   "car": 10098,
+   "anello": "c14-M9-questione-di-vita-o-di-morte",
+   "file": "anelli/c14-M9-questione-di-vita-o-di-morte.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 11329,
+   "anello": "c14-M10-un-pugno-di-cenere",
+   "file": "anelli/c14-M10-un-pugno-di-cenere.mp4",
+   "battuta_s": 2.142857,
+   "db": -7
+  },
+  {
+   "car": 11781,
+   "anello": "c14-M10-un-pugno-di-cenere",
+   "file": "anelli/c14-M10-un-pugno-di-cenere.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
+  },
+  {
+   "car": 12741,
+   "anello": "c14-M11-sei-pazzo-ti-dico",
+   "file": "anelli/c14-M11-sei-pazzo-ti-dico.mp4",
+   "battuta_s": 1.111111,
+   "db": -12
+  },
+  {
+   "car": 14074,
+   "anello": "c14-M12-un-esperimento-scientifico",
+   "file": "anelli/c14-M12-un-esperimento-scientifico.mp4",
+   "battuta_s": 3.75,
+   "db": -12
+  },
+  {
+   "car": 15353,
+   "anello": "c14-M13-i-morti-a-volte-si-attardano",
+   "file": "anelli/c14-M13-i-morti-a-volte-si-attardano.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 16564,
+   "anello": "c14-M14-il-foglietto-piegato",
+   "file": "anelli/c14-M14-il-foglietto-piegato.mp4",
+   "battuta_s": 2.068966,
+   "db": -8
+  },
+  {
+   "car": 16915,
+   "anello": "c14-M14-il-foglietto-piegato",
+   "file": "anelli/c14-M14-il-foglietto-piegato.mp4",
+   "battuta_s": 2.068966,
+   "db": -11
+  },
+  {
+   "car": 17615,
+   "anello": "c14-M14-il-foglietto-piegato",
+   "file": "anelli/c14-M14-il-foglietto-piegato.mp4",
+   "battuta_s": 2.068966,
+   "db": -8
+  },
+  {
+   "car": 18056,
+   "anello": "c14-M15-una-mosca-e-un-martello",
+   "file": "anelli/c14-M15-una-mosca-e-un-martello.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 18517,
+   "anello": "c14-M15-una-mosca-e-un-martello",
+   "file": "anelli/c14-M15-una-mosca-e-un-martello.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 19265,
+   "anello": "c14-M15-una-mosca-e-un-martello",
+   "file": "anelli/c14-M15-una-mosca-e-un-martello.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 19768,
+   "anello": "c14-M16-nessuna-orchidea-bianca",
+   "file": "anelli/c14-M16-nessuna-orchidea-bianca.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 20570,
+   "anello": "c14-M16-nessuna-orchidea-bianca",
+   "file": "anelli/c14-M16-nessuna-orchidea-bianca.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 21082,
+   "anello": "c14-M17-la-rugiada-rossa",
+   "file": "anelli/c14-M17-la-rugiada-rossa.mp4",
+   "battuta_s": 2.222222,
+   "db": -7
+  },
+  {
+   "car": 22294,
+   "anello": "c14-M18-la-sedia-vuota",
+   "file": "anelli/c14-M18-la-sedia-vuota.mp4",
+   "battuta_s": 2.466667,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 31,
+   "car_fine": 251,
+   "id": "D1",
+   "file": "rumori/vassoio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Il vassoio della cioccolata"
+  },
+  {
+   "car": 98,
+   "car_fine": 251,
+   "id": "D2",
+   "file": "rumori/tenda-1.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.06,
+   "nome": "Le persiane"
+  },
+  {
+   "car": 1885,
+   "car_fine": 2497,
+   "id": "D3",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 2360,
+   "car_fine": 2497,
+   "id": "D4",
+   "file": "rumori/carta_strappa-3.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.23,
+   "durata_min_s": 0.86,
+   "nome": "La lettera strappata"
+  },
+  {
+   "car": 2616,
+   "car_fine": 2717,
+   "id": "D5",
+   "file": "rumori/penna-3.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Due lettere"
+  },
+  {
+   "car": 2827,
+   "car_fine": 3254,
+   "id": "D6",
+   "file": "rumori/cerino-1.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "cerino"
+  },
+  {
+   "car": 3548,
+   "car_fine": 3722,
+   "id": "D7",
+   "file": "rumori/foglio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Le pagine di Gautier"
+  },
+  {
+   "car": 4584,
+   "car_fine": 4808,
+   "id": "D8",
+   "file": "rumori/passeri-3-lontano.mp4",
+   "db": -12.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Gli uccelli del campanile"
+  },
+  {
+   "car": 6578,
+   "car_fine": 6788,
+   "id": "D9",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -17.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 8996,
+   "car_fine": 9141,
+   "id": "D10",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -0.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Su e giù per la stanza"
+  },
+  {
+   "car": 10098,
+   "car_fine": 10215,
+   "id": "D11",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 11141,
+   "car_fine": 11328,
+   "id": "D12",
+   "file": "rumori/sedia-1.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "sedia"
+  },
+  {
+   "car": 13709,
+   "car_fine": 13849,
+   "id": "D13",
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "Un pugno sul tavolo"
+  },
+  {
+   "car": 14629,
+   "car_fine": 15352,
+   "id": "D14",
+   "file": "rumori/carrozza_passa-3-lontano.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 16593,
+   "car_fine": 16794,
+   "id": "D15",
+   "file": "rumori/foglio-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il foglietto"
+  },
+  {
+   "car": 18657,
+   "car_fine": 18786,
+   "id": "D16",
+   "file": "rumori/campanello-3.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.73,
+   "durata_min_s": 1.21,
+   "nome": "campanello"
+  },
+  {
+   "car": 18959,
+   "car_fine": 19264,
+   "id": "D17",
+   "file": "rumori/mosche-3.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Una mosca"
+  },
+  {
+   "car": 19768,
+   "car_fine": 19980,
+   "id": "D18",
+   "file": "rumori/bussa-3.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "bussa"
+  },
+  {
+   "car": 19839,
+   "car_fine": 19980,
+   "id": "D19",
+   "file": "rumori/fiala-1.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.66,
+   "durata_min_s": 0.46,
+   "nome": "Le boccette di acidi"
+  },
+  {
+   "car": 21336,
+   "car_fine": 21481,
+   "id": "D20",
+   "file": "rumori/serratura-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.56,
+   "durata_min_s": 0.39,
+   "nome": "serratura"
+  },
+  {
+   "car": 22540,
+   "car_fine": 22565,
+   "id": "D21",
+   "file": "rumori/abito-3.mp4",
+   "db": -6.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.15,
+   "durata_min_s": 1.5,
+   "nome": "Il drappo di porpora"
+  },
+  {
+   "car": 23176,
+   "car_fine": 23215,
+   "id": "D22",
+   "file": "rumori/serratura-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.24,
+   "durata_min_s": 0.87,
+   "nome": "serratura"
+  },
+  {
+   "car": 23472,
+   "car_fine": 23626,
+   "id": "D23",
+   "file": "rumori/porta_chiude-3-lontano.mp4",
+   "db": -14.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  }
+ ]
+}

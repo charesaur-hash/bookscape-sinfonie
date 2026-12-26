@@ -1,0 +1,567 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 18,
+ "titolo": "Capitolo XVIII",
+ "caratteri": 18200,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1363,
+   "titolo": "Foglie morte sui vetri",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1363,
+   "c1": 2697,
+   "titolo": "I fantasmi del castigo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2697,
+   "c1": 3983,
+   "titolo": "Un mattino profumato di pino",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 3983,
+   "c1": 5316,
+   "titolo": "La battuta",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 5316,
+   "c1": 6759,
+   "titolo": "Due grida nel boschetto",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 6759,
+   "c1": 7985,
+   "titolo": "Un cattivo presagio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7985,
+   "c1": 9269,
+   "titolo": "Ali mostruose nell’aria di piombo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9269,
+   "c1": 10430,
+   "titolo": "Le cose pericolose",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 10430,
+   "c1": 11761,
+   "titolo": "Oh! Se potessi amare",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 11761,
+   "c1": 13676,
+   "titolo": "Il bottone del fioretto",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 13676,
+   "c1": 15137,
+   "titolo": "La morte alla luce del sole",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 15137,
+   "c1": 16559,
+   "titolo": "Sembra un marinaio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16559,
+   "c1": 17225,
+   "titolo": "Una processione spettrale",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 17225,
+   "c1": 18200,
+   "titolo": "Finalmente salvo",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.3
+    ],
+    [
+     2697,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_bosco-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2697,
+     -18.7
+    ],
+    [
+     12435,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13676,
+     -1.7
+    ],
+    [
+     16559,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16559,
+     -22.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c18-M1-foglie-morte-sui-vetri",
+   "file": "anelli/c18-M1-foglie-morte-sui-vetri.mp4",
+   "battuta_s": 2.068966,
+   "db": -9
+  },
+  {
+   "car": 1363,
+   "anello": "c18-M2-fantasmi-del-castigo",
+   "file": "anelli/c18-M2-fantasmi-del-castigo.mp4",
+   "battuta_s": 2.142857,
+   "db": -8
+  },
+  {
+   "car": 2697,
+   "anello": "c18-M3-un-mattino-profumato-di-pino",
+   "file": "anelli/c18-M3-un-mattino-profumato-di-pino.mp4",
+   "battuta_s": 4.285714,
+   "db": -8
+  },
+  {
+   "car": 3983,
+   "anello": "c18-M4-la-battuta",
+   "file": "anelli/c18-M4-la-battuta.mp4",
+   "battuta_s": 3.103448,
+   "db": -8
+  },
+  {
+   "car": 5316,
+   "anello": "c18-M5-due-grida",
+   "file": "anelli/c18-M5-due-grida.mp4",
+   "battuta_s": 2.0,
+   "db": -10
+  },
+  {
+   "car": 6033,
+   "anello": "c18-M5-due-grida",
+   "file": "anelli/c18-M5-due-grida.mp4",
+   "battuta_s": 2.0,
+   "db": -7
+  },
+  {
+   "car": 6759,
+   "anello": "c18-M6-un-cattivo-presagio",
+   "file": "anelli/c18-M6-un-cattivo-presagio.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 7985,
+   "anello": "c18-M7-ali-nell-aria-di-piombo",
+   "file": "anelli/c18-M7-ali-nell-aria-di-piombo.mp4",
+   "battuta_s": 3.571429,
+   "db": -8
+  },
+  {
+   "car": 8560,
+   "anello": "c18-M7-ali-nell-aria-di-piombo",
+   "file": "anelli/c18-M7-ali-nell-aria-di-piombo.mp4",
+   "battuta_s": 3.571429,
+   "db": -11
+  },
+  {
+   "car": 8951,
+   "anello": "c18-M7-ali-nell-aria-di-piombo",
+   "file": "anelli/c18-M7-ali-nell-aria-di-piombo.mp4",
+   "battuta_s": 3.571429,
+   "db": -8
+  },
+  {
+   "car": 9269,
+   "anello": "c18-M8-le-cose-pericolose",
+   "file": "anelli/c18-M8-le-cose-pericolose.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 9671,
+   "anello": "c18-M8-le-cose-pericolose",
+   "file": "anelli/c18-M8-le-cose-pericolose.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 10430,
+   "anello": "c18-M9-se-potessi-amare",
+   "file": "anelli/c18-M9-se-potessi-amare.mp4",
+   "battuta_s": 6.315789,
+   "db": -11
+  },
+  {
+   "car": 11761,
+   "anello": "c18-M10-il-bottone-del-fioretto",
+   "file": "anelli/c18-M10-il-bottone-del-fioretto.mp4",
+   "battuta_s": 1.730769,
+   "db": -12
+  },
+  {
+   "car": 13676,
+   "anello": "c18-M11-la-morte-alla-luce-del-sole",
+   "file": "anelli/c18-M11-la-morte-alla-luce-del-sole.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 15137,
+   "anello": "c18-M12-sembra-un-marinaio",
+   "file": "anelli/c18-M12-sembra-un-marinaio.mp4",
+   "battuta_s": 3.26087,
+   "db": -11
+  },
+  {
+   "car": 16559,
+   "anello": "c18-M13-una-processione-spettrale",
+   "file": "anelli/c18-M13-una-processione-spettrale.mp4",
+   "battuta_s": 2.608696,
+   "db": -7
+  },
+  {
+   "car": 17225,
+   "anello": "c18-M14-finalmente-salvo",
+   "file": "anelli/c18-M14-finalmente-salvo.mp4",
+   "battuta_s": 1.803703,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 239,
+   "car_fine": 596,
+   "id": "D1",
+   "file": "rumori/tenda-1.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.06,
+   "nome": "L’arazzo si muove"
+  },
+  {
+   "car": 1559,
+   "car_fine": 1679,
+   "id": "D2",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -18.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 2646,
+   "car_fine": 2696,
+   "id": "D3",
+   "file": "rumori/singhiozzo-1.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Dorian piange"
+  },
+  {
+   "car": 3664,
+   "car_fine": 3982,
+   "id": "D4",
+   "file": "rumori/carrozza_passa-5.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza nel parco"
+  },
+  {
+   "car": 4669,
+   "car_fine": 4866,
+   "id": "D5",
+   "file": "rumori/fucilate_caccia-5-lontano.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "I fucili lontani"
+  },
+  {
+   "car": 5380,
+   "car_fine": 5423,
+   "id": "D6",
+   "file": "rumori/fucilata-5.mp4",
+   "db": -20.8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Lo sparo"
+  },
+  {
+   "car": 5761,
+   "car_fine": 5800,
+   "id": "D7",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
+  },
+  {
+   "car": 6083,
+   "car_fine": 6278,
+   "id": "D8",
+   "file": "rumori/ramo-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "Le frasche"
+  },
+  {
+   "car": 6559,
+   "car_fine": 6603,
+   "id": "D9",
+   "file": "rumori/fagiano-3.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il fagiano"
+  },
+  {
+   "car": 7150,
+   "car_fine": 7369,
+   "id": "D10",
+   "file": "rumori/passi_erba-3.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi erba"
+  },
+  {
+   "car": 8868,
+   "car_fine": 8950,
+   "id": "D11",
+   "file": "rumori/ramo-2-lontano.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.75,
+   "durata_min_s": 0.52,
+   "nome": "Qualcosa fra gli alberi"
+  },
+  {
+   "car": 10252,
+   "car_fine": 10295,
+   "id": "D12",
+   "file": "rumori/cerino-1.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "cerino"
+  },
+  {
+   "car": 11284,
+   "car_fine": 11377,
+   "id": "D13",
+   "file": "rumori/passi_ghiaia-5.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La duchessa sulla ghiaia"
+  },
+  {
+   "car": 12521,
+   "car_fine": 12650,
+   "id": "D14",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -14.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 14135,
+   "car_fine": 14510,
+   "id": "D15",
+   "file": "rumori/campanello-5.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "campanello"
+  },
+  {
+   "car": 14709,
+   "car_fine": 14897,
+   "id": "D16",
+   "file": "rumori/bussa-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "bussa"
+  },
+  {
+   "car": 14926,
+   "car_fine": 14994,
+   "id": "D17",
+   "file": "rumori/cassetto-5.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.99,
+   "durata_min_s": 0.69,
+   "nome": "cassetto"
+  },
+  {
+   "car": 16588,
+   "car_fine": 16964,
+   "id": "D18",
+   "file": "rumori/cavallo_galoppo-3.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo galoppo"
+  },
+  {
+   "car": 17026,
+   "car_fine": 17224,
+   "id": "D19",
+   "file": "rumori/cavallo_sbuffa-3.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.26,
+   "nome": "cavallo sbuffa"
+  },
+  {
+   "car": 17335,
+   "car_fine": 17643,
+   "id": "D20",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  }
+ ]
+}

@@ -1,558 +1,630 @@
 {
  "libro": "ritratto-dorian-gray",
  "capitolo": 5,
- "titolo": "Capitolo 5",
- "caratteri": 24999,
- "versione": 6,
+ "titolo": "Capitolo V",
+ "caratteri": 24863,
+ "versione": 20,
  "regole": {
-  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
-  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
-  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
-  "distanza_minima_s": 1.2,
-  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
-  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
-  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
-  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
-  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
-  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+  "distanza_minima_s": 1.2
  },
  "scene": [
   {
-   "c0": 2,
-   "c1": 268,
-   "titolo": "Come sono felice!",
-   "colore": "#C8A23E",
-   "umore": "festosa"
+   "c0": 0,
+   "c1": 1514,
+   "titolo": "Mamma, come sono felice!",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 268,
-   "c1": 1117,
-   "titolo": "La signora Vane",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 1514,
+   "c1": 2838,
+   "titolo": "Libera nella sua prigione",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
-   "c0": 1117,
-   "c1": 4375,
-   "titolo": "Il Principe Grazioso",
-   "colore": "#C97B84",
-   "umore": "amore"
+   "c0": 2838,
+   "c1": 4380,
+   "titolo": "Come lo eri tu vent’anni fa",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 4375,
-   "c1": 6907,
-   "titolo": "James Vane",
-   "colore": "#A8614F",
-   "umore": "ira"
+   "c0": 4380,
+   "c1": 6709,
+   "titolo": "Un terribile vecchio orso",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 6907,
-   "c1": 10506,
-   "titolo": "Il figlio e la madre",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "c0": 6709,
+   "c1": 8197,
+   "titolo": "Un figlio ruvido e brusco",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 10506,
-   "c1": 11139,
-   "titolo": "La via Euston",
-   "colore": "#A98AA6",
-   "umore": "nostalgica"
+   "c0": 8197,
+   "c1": 9486,
+   "titolo": "Un perfetto gentiluomo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 11139,
-   "c1": 13385,
-   "titolo": "L'oro dell'Australia",
-   "colore": "#8F6FB3",
-   "umore": "sogno"
+   "c0": 9486,
+   "c1": 11123,
+   "titolo": "Il giardiniere e la rosa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 13385,
-   "c1": 15211,
-   "titolo": "Stizzito",
-   "colore": "#A8614F",
-   "umore": "ira"
+   "c0": 11123,
+   "c1": 13354,
+   "titolo": "Il più grosso filone d’oro",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 15211,
-   "c1": 16901,
-   "titolo": "Io l'amo",
-   "colore": "#C97B84",
-   "umore": "amore"
+   "c0": 13354,
+   "c1": 14649,
+   "titolo": "Qualcosa da chiederle",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 16901,
-   "c1": 18206,
-   "titolo": "Al Parco",
-   "colore": "#C48B3F",
-   "umore": "estate"
+   "c0": 14649,
+   "c1": 16537,
+   "titolo": "Una danza di fiori nei cieli",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 18206,
-   "c1": 18751,
-   "titolo": "Eccolo",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 16537,
+   "c1": 17999,
+   "titolo": "Tulipani nel Parco",
+   "umore": "estate",
+   "colore": "#C48B3F"
   },
   {
-   "c0": 18751,
-   "c1": 20441,
-   "titolo": "Il giuramento",
-   "colore": "#3E8580",
-   "umore": "pericolo"
+   "c0": 17999,
+   "c1": 18925,
+   "titolo": "Se ti farà del male, lo ucciderò",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   },
   {
-   "c0": 20441,
-   "c1": 22095,
-   "titolo": "L'addio",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "c0": 18925,
+   "c1": 20309,
+   "titolo": "Sei pazzo, Jim!",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 22095,
-   "c1": 23484,
-   "titolo": "La domanda",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 20309,
+   "c1": 21945,
+   "titolo": "Le mosche sulla tovaglia",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 23484,
-   "c1": 24245,
-   "titolo": "Ora devo andare",
-   "colore": "#7E9AB8",
-   "umore": "triste"
+   "c0": 21945,
+   "c1": 23330,
+   "titolo": "Dimmi la verità",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 24245,
-   "c1": 24999,
-   "titolo": "La partenza",
-   "colore": "#9F8BBF",
-   "umore": "malinconica"
+   "c0": 23330,
+   "c1": 24863,
+   "titolo": "Te lo giuro!",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   }
  ],
  "letti": [
   {
-   "id": "amb-c5-salotto",
-   "file": "rumori/amb-c5-salotto.mp4",
+   "id": "A1",
+   "file": "rumori/L_mercato_alba-2.mp4",
    "volume": [
     [
      0,
-     -99
+     -20.4
     ],
     [
-     2,
-     -99
-    ],
-    [
-     50,
-     -20
-    ],
-    [
-     10506,
-     -20
-    ],
-    [
-     10554,
-     -99
-    ],
-    [
-     24999,
+     10482,
      -99
     ]
    ]
   },
   {
-   "id": "amb-c5-via-euston",
-   "file": "rumori/amb-c5-via-euston.mp4",
+   "id": "A2",
+   "file": "rumori/L_mercato_alba-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     10506,
-     -99
+     10482,
+     -16.1
     ],
     [
-     10554,
-     -21
-    ],
-    [
-     17320,
-     -21
-    ],
-    [
-     17368,
-     -99
-    ],
-    [
-     24999,
+     17264,
      -99
     ]
    ]
   },
   {
-   "id": "amb-c5-parco",
-   "file": "rumori/amb-c5-parco.mp4",
+   "id": "A3",
+   "file": "rumori/L_giardino-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     17320,
-     -99
+     17264,
+     -18.0
     ],
     [
-     17368,
-     -20
-    ],
-    [
-     20441,
-     -20
-    ],
-    [
-     20489,
-     -99
-    ],
-    [
-     24999,
+     20309,
      -99
     ]
    ]
   },
   {
-   "id": "amb-c5-strada",
-   "file": "rumori/amb-c5-strada.mp4",
+   "id": "A4",
+   "file": "rumori/L_mercato_alba-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     20441,
-     -99
-    ],
-    [
-     20489,
-     -21
-    ],
-    [
-     20793,
-     -21
-    ],
-    [
-     20841,
-     -99
-    ],
-    [
-     24999,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "amb-c5-casa",
-   "file": "rumori/amb-c5-casa.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     20793,
-     -99
-    ],
-    [
-     20841,
-     -20
-    ],
-    [
-     21397,
-     -20
-    ],
-    [
-     21445,
-     -99
-    ],
-    [
-     24999,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "amb-c5-casa-rombo",
-   "file": "rumori/amb-c5-casa-rombo.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     21397,
-     -99
-    ],
-    [
-     21445,
-     -20
-    ],
-    [
-     24999,
-     -20
+     20309,
+     -17.9
     ]
    ]
   }
  ],
  "musica": [
   {
-   "car": 2,
-   "anello": "d5-M1-come-sono-felice",
-   "file": "anelli/d5-M1-come-sono-felice.mp4",
-   "battuta_s": 2.1429,
-   "db": -9
-  },
-  {
-   "car": 268,
-   "anello": "d5-M2-la-signora-vane",
-   "file": "anelli/d5-M2-la-signora-vane.mp4",
+   "car": 0,
+   "anello": "c5-M1-mamma-come-sono-felice",
+   "file": "anelli/c5-M1-mamma-come-sono-felice.mp4",
    "battuta_s": 1.875,
+   "db": -8
+  },
+  {
+   "car": 657,
+   "anello": "c5-M1-mamma-come-sono-felice",
+   "file": "anelli/c5-M1-mamma-come-sono-felice.mp4",
+   "battuta_s": 1.875,
+   "db": -11
+  },
+  {
+   "car": 1107,
+   "anello": "c5-M1-mamma-come-sono-felice",
+   "file": "anelli/c5-M1-mamma-come-sono-felice.mp4",
+   "battuta_s": 1.875,
+   "db": -8
+  },
+  {
+   "car": 1514,
+   "anello": "c5-M2-la-prigione-di-passione",
+   "file": "anelli/c5-M2-la-prigione-di-passione.mp4",
+   "battuta_s": 2.857143,
+   "db": -12
+  },
+  {
+   "car": 1947,
+   "anello": "c5-M2-la-prigione-di-passione",
+   "file": "anelli/c5-M2-la-prigione-di-passione.mp4",
+   "battuta_s": 2.857143,
    "db": -9
   },
   {
-   "car": 1117,
-   "anello": "d5-M3-il-principe-grazioso",
-   "file": "anelli/d5-M3-il-principe-grazioso.mp4",
-   "battuta_s": 3.8095,
+   "car": 2838,
+   "anello": "c5-M3-vent-anni-fa",
+   "file": "anelli/c5-M3-vent-anni-fa.mp4",
+   "battuta_s": 1.8,
    "db": -9
   },
   {
-   "car": 4375,
-   "anello": "d5-M4-james-vane",
-   "file": "anelli/d5-M4-james-vane.mp4",
-   "battuta_s": 3.3333,
+   "car": 3791,
+   "anello": "c5-M3-vent-anni-fa",
+   "file": "anelli/c5-M3-vent-anni-fa.mp4",
+   "battuta_s": 1.8,
+   "db": -12
+  },
+  {
+   "car": 4380,
+   "anello": "c5-M4-un-terribile-vecchio-orso",
+   "file": "anelli/c5-M4-un-terribile-vecchio-orso.mp4",
+   "battuta_s": 2.678571,
    "db": -9
   },
   {
-   "car": 6907,
-   "anello": "d5-M5-il-figlio-e-la-madre",
-   "file": "anelli/d5-M5-il-figlio-e-la-madre.mp4",
-   "battuta_s": 4.0,
+   "car": 4885,
+   "anello": "c5-M4-un-terribile-vecchio-orso",
+   "file": "anelli/c5-M4-un-terribile-vecchio-orso.mp4",
+   "battuta_s": 2.678571,
+   "db": -12
+  },
+  {
+   "car": 6709,
+   "anello": "c5-M5-un-figlio-ruvido",
+   "file": "anelli/c5-M5-un-figlio-ruvido.mp4",
+   "battuta_s": 1.578947,
    "db": -9
   },
   {
-   "car": 10506,
-   "anello": "d5-M6-la-via-euston",
-   "file": "anelli/d5-M6-la-via-euston.mp4",
-   "battuta_s": 2.8571,
+   "car": 7886,
+   "anello": "c5-M5-un-figlio-ruvido",
+   "file": "anelli/c5-M5-un-figlio-ruvido.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 8197,
+   "anello": "c5-M6-un-perfetto-gentiluomo",
+   "file": "anelli/c5-M6-un-perfetto-gentiluomo.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 9486,
+   "anello": "c5-M7-via-euston",
+   "file": "anelli/c5-M7-via-euston.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 10570,
+   "anello": "c5-M7-via-euston",
+   "file": "anelli/c5-M7-via-euston.mp4",
+   "battuta_s": 1.25,
    "db": -9
   },
   {
-   "car": 11139,
-   "anello": "d5-M7-l-oro-dell-australia",
-   "file": "anelli/d5-M7-l-oro-dell-australia.mp4",
+   "car": 11123,
+   "anello": "c5-M8-un-filone-d-oro",
+   "file": "anelli/c5-M8-un-filone-d-oro.mp4",
+   "battuta_s": 2.368421,
+   "db": -9
+  },
+  {
+   "car": 13354,
+   "anello": "c5-M9-qualcosa-da-chiederle",
+   "file": "anelli/c5-M9-qualcosa-da-chiederle.mp4",
+   "battuta_s": 2.777778,
+   "db": -9
+  },
+  {
+   "car": 14649,
+   "anello": "c5-M10-una-danza-di-fiori",
+   "file": "anelli/c5-M10-una-danza-di-fiori.mp4",
+   "battuta_s": 1.8,
+   "db": -10
+  },
+  {
+   "car": 16537,
+   "anello": "c5-M11-tulipani-nel-parco",
+   "file": "anelli/c5-M11-tulipani-nel-parco.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 16849,
+   "anello": "c5-M11-tulipani-nel-parco",
+   "file": "anelli/c5-M11-tulipani-nel-parco.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 17999,
+   "anello": "c5-M12-lo-uccidero",
+   "file": "anelli/c5-M12-lo-uccidero.mp4",
+   "battuta_s": 2.380952,
+   "db": -8
+  },
+  {
+   "car": 18925,
+   "anello": "c5-M13-sei-pazzo-jim",
+   "file": "anelli/c5-M13-sei-pazzo-jim.mp4",
    "battuta_s": 1.5,
    "db": -9
   },
   {
-   "car": 13385,
-   "anello": "d5-M8-stizzito",
-   "file": "anelli/d5-M8-stizzito.mp4",
-   "battuta_s": 4.4444,
+   "car": 19542,
+   "anello": "c5-M13-sei-pazzo-jim",
+   "file": "anelli/c5-M13-sei-pazzo-jim.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 20309,
+   "anello": "c5-M14-le-mosche-sulla-tovaglia",
+   "file": "anelli/c5-M14-le-mosche-sulla-tovaglia.mp4",
+   "battuta_s": 1.875,
    "db": -9
   },
   {
-   "car": 15211,
-   "anello": "d5-M9-io-l-amo",
-   "file": "anelli/d5-M9-io-l-amo.mp4",
-   "battuta_s": 2.25,
+   "car": 21945,
+   "anello": "c5-M15-dimmi-la-verita",
+   "file": "anelli/c5-M15-dimmi-la-verita.mp4",
+   "battuta_s": 1.818182,
    "db": -9
   },
   {
-   "car": 16901,
-   "anello": "d5-M10-al-parco",
-   "file": "anelli/d5-M10-al-parco.mp4",
-   "battuta_s": 2.0455,
-   "db": -9
-  },
-  {
-   "car": 18206,
-   "anello": "d5-M11-eccolo",
-   "file": "anelli/d5-M11-eccolo.mp4",
-   "battuta_s": 3.6364,
-   "db": -9
-  },
-  {
-   "car": 18751,
-   "anello": "d5-M12-il-giuramento",
-   "file": "anelli/d5-M12-il-giuramento.mp4",
-   "battuta_s": 4.0,
-   "db": -9
-  },
-  {
-   "car": 20441,
-   "anello": "d5-M13-l-addio",
-   "file": "anelli/d5-M13-l-addio.mp4",
-   "battuta_s": 4.0,
-   "db": -9
-  },
-  {
-   "car": 22095,
-   "anello": "d5-M14-la-domanda",
-   "file": "anelli/d5-M14-la-domanda.mp4",
-   "battuta_s": 4.6154,
-   "db": -9
-  },
-  {
-   "car": 23484,
-   "anello": "d5-M15-ora-devo-andare",
-   "file": "anelli/d5-M15-ora-devo-andare.mp4",
-   "battuta_s": 4.2857,
-   "db": -9
-  },
-  {
-   "car": 24245,
-   "anello": "d5-M16-la-partenza",
-   "file": "anelli/d5-M16-la-partenza.mp4",
-   "battuta_s": 3.6364,
-   "db": -9
+   "car": 23330,
+   "anello": "c5-M16-te-lo-giuro",
+   "file": "anelli/c5-M16-te-lo-giuro.mp4",
+   "battuta_s": 3.928205,
+   "db": -9,
+   "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 4375,
-   "car_fine": 4406,
+   "car": 978,
+   "car_fine": 1023,
    "id": "D1",
-   "file": "rumori/ev-c5-porta-jim.mp4",
-   "db": -10,
+   "file": "rumori/passi_donna-2.mp4",
+   "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 2.8,
-   "durata_min_s": 1.7
-  },
-  {
-   "car": 6854,
-   "car_fine": 6906,
-   "id": "D2",
-   "file": "rumori/ev-c5-scale.mp4",
-   "db": -11,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.9
+   "durata_min_s": 2.8,
+   "nome": "passi donna"
   },
   {
-   "car": 9560,
-   "car_fine": 9615,
+   "car": 3502,
+   "car_fine": 3790,
+   "id": "D2",
+   "file": "rumori/abito-4.mp4",
+   "db": -0.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Sibilla abbraccia la madre"
+  },
+  {
+   "car": 4380,
+   "car_fine": 4477,
    "id": "D3",
-   "file": "rumori/ev-c5-vetri.mp4",
-   "db": -11,
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -2.4,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 4.7,
-   "durata_min_s": 3.1
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.89,
+   "durata_min_s": 0.62,
+   "nome": "porta apre"
   },
   {
-   "car": 9654,
-   "car_fine": 9692,
+   "car": 5421,
+   "car_fine": 5626,
    "id": "D4",
-   "file": "rumori/ev-c5-porta-sibilla.mp4",
-   "db": -10,
+   "file": "rumori/abito-5.mp4",
+   "db": -4.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 1.7,
-   "durata_min_s": 1.7
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "L’abito di scena"
   },
   {
-   "car": 18311,
-   "car_fine": 18348,
+   "car": 6774,
+   "car_fine": 6898,
    "id": "D5",
-   "file": "rumori/ev-c5-vittoria.mp4",
-   "db": -11,
+   "file": "rumori/scale-1.mp4",
+   "db": 0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 3.3,
-   "durata_min_s": 2.1
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale"
   },
   {
-   "car": 18487,
-   "car_fine": 18556,
+   "car": 6899,
+   "car_fine": 7022,
    "id": "D6",
-   "file": "rumori/ev-c5-tiro-a-quattro.mp4",
-   "db": -9,
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -1.6,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 5.8,
-   "durata_min_s": 3.8
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
   },
   {
-   "car": 20441,
-   "car_fine": 20482,
+   "car": 9615,
+   "car_fine": 9660,
    "id": "D7",
-   "file": "rumori/ev-c5-omnibus.mp4",
-   "db": -10,
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -4.0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 3.7,
-   "durata_min_s": 2.3
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "porta apre"
   },
   {
-   "car": 21318,
-   "car_fine": 21357,
+   "car": 10482,
+   "car_fine": 10569,
    "id": "D8",
-   "file": "rumori/ev-c5-mosche.mp4",
-   "db": -15,
+   "file": "rumori/porta_chiude-4.mp4",
+   "db": -10.3,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.2
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "porta chiude"
   },
   {
-   "car": 21891,
-   "car_fine": 21914,
+   "car": 10570,
+   "car_fine": 10814,
    "id": "D9",
-   "file": "rumori/ev-c5-sei.mp4",
-   "db": -9,
+   "file": "rumori/carrozza_passa-2.mp4",
+   "db": -8.6,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 2.3,
-   "durata_min_s": 1.3
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
   },
   {
-   "car": 24245,
-   "car_fine": 24279,
+   "car": 13354,
+   "car_fine": 14022,
    "id": "D10",
-   "file": "rumori/ev-c5-valigie.mp4",
-   "db": -9,
+   "file": "rumori/passi_pietra-1.mp4",
+   "db": -3.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.6
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
   },
   {
-   "car": 24565,
-   "car_fine": 24608,
+   "car": 17264,
+   "car_fine": 17640,
    "id": "D11",
-   "file": "rumori/ev-c5-carrozza-via.mp4",
-   "db": -10,
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -12.7,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 3.8,
-   "durata_min_s": 2.4
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "Si siedono"
+  },
+  {
+   "car": 18067,
+   "car_fine": 18168,
+   "id": "D12",
+   "file": "rumori/carrozza_passa-3.mp4",
+   "db": -3.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 18409,
+   "car_fine": 18560,
+   "id": "D13",
+   "file": "rumori/cavallo_trotto-1.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il tiro a quattro"
+  },
+  {
+   "car": 18969,
+   "car_fine": 19057,
+   "id": "D14",
+   "file": "rumori/passi_ghiaia-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 20309,
+   "car_fine": 20660,
+   "id": "D15",
+   "file": "rumori/carrozza_arriva-1.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "L’omnibus a cavalli"
+  },
+  {
+   "car": 20980,
+   "car_fine": 21403,
+   "id": "D16",
+   "file": "rumori/porta_chiude-1.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 21181,
+   "car_fine": 21403,
+   "id": "D17",
+   "file": "rumori/mosche-1.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "mosche"
+  },
+  {
+   "car": 21741,
+   "car_fine": 21991,
+   "id": "D18",
+   "file": "rumori/orologio_batte-6.mp4",
+   "db": -16.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 16.65,
+   "durata_min_s": 16.65,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 24102,
+   "car_fine": 24862,
+   "id": "D19",
+   "file": "rumori/trascina-1.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le valigie"
+  },
+  {
+   "car": 24435,
+   "car_fine": 24862,
+   "id": "D20",
+   "file": "rumori/carrozza_parte-1.mp4",
+   "db": -12.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
   }
  ]
 }

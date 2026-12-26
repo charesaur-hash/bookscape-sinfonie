@@ -1,0 +1,551 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 19,
+ "titolo": "Capitolo XIX",
+ "caratteri": 19414,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1375,
+   "titolo": "Una coppa d’acqua di rose",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1375,
+   "c1": 2731,
+   "titolo": "Hetty sotto i meli",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2731,
+   "c1": 4168,
+   "titolo": "Come Ofelia",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4168,
+   "c1": 5570,
+   "titolo": "Visto a San Francisco",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5570,
+   "c1": 6988,
+   "titolo": "La casa vuota",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6988,
+   "c1": 8328,
+   "titolo": "Se ti confessassi",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 8328,
+   "c1": 9564,
+   "titolo": "Un pappagallo di Giava",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9564,
+   "c1": 11235,
+   "titolo": "Una faccia senza un cuore",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11235,
+   "c1": 12461,
+   "titolo": "Se perde la propria anima",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 12461,
+   "c1": 14363,
+   "titolo": "Il notturno",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 14363,
+   "c1": 15525,
+   "titolo": "Apollo e Marsia",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 15525,
+   "c1": 16844,
+   "titolo": "I tuoi giorni sono sonetti",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 16844,
+   "c1": 17997,
+   "titolo": "Una luna color miele",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 17997,
+   "c1": 19414,
+   "titolo": "Lillà nel Parco",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_londra-2.mp4",
+   "volume": [
+    [
+     0,
+     -14.1
+    ],
+    [
+     4168,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_salotto-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4168,
+     -26.7
+    ],
+    [
+     6343,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6343,
+     -21.2
+    ],
+    [
+     16844,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16844,
+     -19.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c19-M1-una-coppa-d-acqua-di-rose",
+   "file": "anelli/c19-M1-una-coppa-d-acqua-di-rose.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 1375,
+   "anello": "c19-M2-hetty-sotto-i-meli",
+   "file": "anelli/c19-M2-hetty-sotto-i-meli.mp4",
+   "battuta_s": 4.736842,
+   "db": -11
+  },
+  {
+   "car": 1879,
+   "anello": "c19-M2-hetty-sotto-i-meli",
+   "file": "anelli/c19-M2-hetty-sotto-i-meli.mp4",
+   "battuta_s": 4.736842,
+   "db": -8
+  },
+  {
+   "car": 2231,
+   "anello": "c19-M2-hetty-sotto-i-meli",
+   "file": "anelli/c19-M2-hetty-sotto-i-meli.mp4",
+   "battuta_s": 4.736842,
+   "db": -11
+  },
+  {
+   "car": 2731,
+   "anello": "c19-M3-come-ofelia",
+   "file": "anelli/c19-M3-come-ofelia.mp4",
+   "battuta_s": 6.0,
+   "db": -12
+  },
+  {
+   "car": 4168,
+   "anello": "c19-M4-visto-a-san-francisco",
+   "file": "anelli/c19-M4-visto-a-san-francisco.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 4672,
+   "anello": "c19-M4-visto-a-san-francisco",
+   "file": "anelli/c19-M4-visto-a-san-francisco.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 5190,
+   "anello": "c19-M4-visto-a-san-francisco",
+   "file": "anelli/c19-M4-visto-a-san-francisco.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 5570,
+   "anello": "c19-M5-la-casa-vuota",
+   "file": "anelli/c19-M5-la-casa-vuota.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 6343,
+   "anello": "c19-M5-la-casa-vuota",
+   "file": "anelli/c19-M5-la-casa-vuota.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 6988,
+   "anello": "c19-M6-se-ti-confessassi",
+   "file": "anelli/c19-M6-se-ti-confessassi.mp4",
+   "battuta_s": 2.0,
+   "db": -11
+  },
+  {
+   "car": 8328,
+   "anello": "c19-M7-un-pappagallo-di-giava",
+   "file": "anelli/c19-M7-un-pappagallo-di-giava.mp4",
+   "battuta_s": 2.884615,
+   "db": -12
+  },
+  {
+   "car": 9015,
+   "anello": "c19-M7-un-pappagallo-di-giava",
+   "file": "anelli/c19-M7-un-pappagallo-di-giava.mp4",
+   "battuta_s": 2.884615,
+   "db": -9
+  },
+  {
+   "car": 9564,
+   "anello": "c19-M8-una-faccia-senza-cuore",
+   "file": "anelli/c19-M8-una-faccia-senza-cuore.mp4",
+   "battuta_s": 2.068966,
+   "db": -11
+  },
+  {
+   "car": 10859,
+   "anello": "c19-M8-una-faccia-senza-cuore",
+   "file": "anelli/c19-M8-una-faccia-senza-cuore.mp4",
+   "battuta_s": 2.068966,
+   "db": -8
+  },
+  {
+   "car": 11235,
+   "anello": "c19-M9-se-perde-la-propria-anima",
+   "file": "anelli/c19-M9-se-perde-la-propria-anima.mp4",
+   "battuta_s": 2.222222,
+   "db": -7
+  },
+  {
+   "car": 11544,
+   "anello": "c19-M9-se-perde-la-propria-anima",
+   "file": "anelli/c19-M9-se-perde-la-propria-anima.mp4",
+   "battuta_s": 2.222222,
+   "db": -10
+  },
+  {
+   "car": 11992,
+   "anello": "c19-M9-se-perde-la-propria-anima",
+   "file": "anelli/c19-M9-se-perde-la-propria-anima.mp4",
+   "battuta_s": 2.222222,
+   "db": -7
+  },
+  {
+   "car": 12461,
+   "anello": "c19-M10-il-notturno",
+   "file": "anelli/c19-M10-il-notturno.mp4",
+   "battuta_s": 2.068966,
+   "db": -10
+  },
+  {
+   "car": 14363,
+   "anello": "c19-M11-apollo-e-marsia",
+   "file": "anelli/c19-M11-apollo-e-marsia.mp4",
+   "battuta_s": 1.956522,
+   "db": -8
+  },
+  {
+   "car": 15042,
+   "anello": "c19-M11-apollo-e-marsia",
+   "file": "anelli/c19-M11-apollo-e-marsia.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
+  },
+  {
+   "car": 15525,
+   "anello": "c19-M12-i-tuoi-giorni-sono-sonetti",
+   "file": "anelli/c19-M12-i-tuoi-giorni-sono-sonetti.mp4",
+   "battuta_s": 1.935484,
+   "db": -7
+  },
+  {
+   "car": 16844,
+   "anello": "c19-M13-luna-color-miele",
+   "file": "anelli/c19-M13-luna-color-miele.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 17368,
+   "anello": "c19-M13-luna-color-miele",
+   "file": "anelli/c19-M13-luna-color-miele.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 17997,
+   "anello": "c19-M14-lilla-nel-parco",
+   "file": "anelli/c19-M14-lilla-nel-parco.mp4",
+   "battuta_s": 1.388235,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1202,
+   "car_fine": 1374,
+   "id": "D1",
+   "file": "rumori/cucchiaino-3.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le fragole e lo zucchero"
+  },
+  {
+   "car": 1988,
+   "car_fine": 2230,
+   "id": "D2",
+   "file": "rumori/passeri-3-lontano.mp4",
+   "db": -11.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il frutteto di Hetty"
+  },
+  {
+   "car": 3682,
+   "car_fine": 4167,
+   "id": "D3",
+   "file": "rumori/cavallo_trotto-3-lontano.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "A cavallo davanti alla fattoria"
+  },
+  {
+   "car": 4274,
+   "car_fine": 4349,
+   "id": "D4",
+   "file": "rumori/vino-3.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 5252,
+   "car_fine": 5380,
+   "id": "D5",
+   "file": "rumori/bicchiere-3.mp4",
+   "db": -8.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.56,
+   "durata_min_s": 0.39,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 6496,
+   "car_fine": 6644,
+   "id": "D6",
+   "file": "rumori/tazza-1.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Il caffè"
+  },
+  {
+   "car": 7352,
+   "car_fine": 7496,
+   "id": "D7",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -19.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 9338,
+   "car_fine": 9563,
+   "id": "D8",
+   "file": "rumori/legno_scricchiola-4.mp4",
+   "db": -10.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.42,
+   "durata_min_s": 1.69,
+   "nome": "Il trespolo del pappagallo"
+  },
+  {
+   "car": 11046,
+   "car_fine": 11089,
+   "id": "D9",
+   "file": "rumori/sedia-2.mp4",
+   "db": -18.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "La poltrona"
+  },
+  {
+   "car": 11482,
+   "car_fine": 11592,
+   "id": "S1",
+   "file": "rumori/c19-S1-la-musica-stona.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "durata_max_s": 7.5,
+   "durata_min_s": 7.5,
+   "nome": "il pianoforte stona e si spegne"
+  },
+  {
+   "car": 12117,
+   "car_fine": 12460,
+   "id": "D10",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -17.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 13654,
+   "car_fine": 14362,
+   "id": "D11",
+   "file": "rumori/carrozza_passa-3-lontano.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza nella sera"
+  },
+  {
+   "car": 16581,
+   "car_fine": 16843,
+   "id": "D12",
+   "file": "rumori/piano_coperchio-3.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.48,
+   "durata_min_s": 0.34,
+   "nome": "Il coperchio del pianoforte"
+  },
+  {
+   "car": 17485,
+   "car_fine": 17597,
+   "id": "D13",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -20.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 19356,
+   "car_fine": 19413,
+   "id": "D14",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -7.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "porta chiude"
+  }
+ ]
+}

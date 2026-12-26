@@ -1,197 +1,173 @@
 {
  "libro": "ritratto-dorian-gray",
  "capitolo": 4,
- "titolo": "Capitolo 4",
- "caratteri": 31428,
- "versione": 6,
+ "titolo": "Capitolo IV",
+ "caratteri": 30954,
+ "versione": 20,
  "regole": {
-  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
-  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
-  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
-  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
-  "distanza_minima_s": 1.2,
-  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
-  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
-  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
-  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
-  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
-  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
-  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
-  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+  "distanza_minima_s": 1.2
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1418,
-   "titolo": "La biblioteca",
-   "colore": "#7DA67A",
-   "umore": "calma"
+   "c1": 1416,
+   "titolo": "Luce color albicocca",
+   "umore": "estate",
+   "colore": "#C48B3F"
   },
   {
-   "c0": 1418,
-   "c1": 5161,
-   "titolo": "Lady Enrico",
-   "colore": "#C9A15B",
-   "umore": "serena"
+   "c0": 1416,
+   "c1": 2748,
+   "titolo": "Diciassette fotografie",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 5161,
-   "c1": 5702,
-   "titolo": "Capelli color paglia",
-   "colore": "#C9A15B",
-   "umore": "serena"
+   "c0": 2748,
+   "c1": 4252,
+   "titolo": "Due pianisti alla volta",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 5702,
-   "c1": 7428,
-   "titolo": "D'una attrice",
-   "colore": "#C97B84",
-   "umore": "amore"
+   "c0": 4252,
+   "c1": 5535,
+   "titolo": "Non sposarti mai, Dorian",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 7428,
-   "c1": 8705,
-   "titolo": "Londra di sera",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "c0": 5535,
+   "c1": 7290,
+   "titolo": "Si chiama Sibilla Vane",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 8705,
-   "c1": 12600,
-   "titolo": "Il teatrino",
-   "colore": "#A98AA6",
-   "umore": "nostalgica"
+   "c0": 7290,
+   "c1": 8540,
+   "titolo": "Un veleno squisito nell’aria",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 12600,
-   "c1": 15030,
-   "titolo": "Giulietta",
-   "colore": "#C97B84",
-   "umore": "amore"
+   "c0": 8540,
+   "c1": 10352,
+   "titolo": "Le lampade a gas",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 15030,
-   "c1": 18666,
-   "titolo": "Ne ho amate troppe",
-   "colore": "#9F8BBF",
-   "umore": "malinconica"
+   "c0": 10352,
+   "c1": 12390,
+   "titolo": "Cupidi e cornucopie",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 18666,
-   "c1": 21142,
-   "titolo": "Così timida",
-   "colore": "#D08A6E",
-   "umore": "tenera"
+   "c0": 12390,
+   "c1": 14182,
+   "titolo": "Ma Giulietta!",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 21142,
-   "c1": 25236,
-   "titolo": "Tutte le eroine",
-   "colore": "#8F6FB3",
-   "umore": "sogno"
+   "c0": 14182,
+   "c1": 15596,
+   "titolo": "L’unica cosa degna d’amore",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 25236,
-   "c1": 30787,
-   "titolo": "L'esperimento",
-   "colore": "#6A5FA8",
-   "umore": "mistero"
+   "c0": 15596,
+   "c1": 17873,
+   "titolo": "Cinque fallimenti per il Bardo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 30787,
-   "c1": 31228,
-   "titolo": "Il tramonto",
-   "colore": "#A98AA6",
-   "umore": "nostalgica"
+   "c0": 17873,
+   "c1": 19668,
+   "titolo": "Principe Grazioso",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 31228,
-   "c1": 31428,
-   "titolo": "Il telegramma",
-   "colore": "#5F6FAE",
-   "umore": "tesa"
+   "c0": 19668,
+   "c1": 21379,
+   "titolo": "Dio mio, Enrico, come la adoro!",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 21379,
+   "c1": 23031,
+   "titolo": "Fiori di fiamma viva",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 23031,
+   "c1": 24770,
+   "titolo": "Un mese più giovane di me",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 24770,
+   "c1": 26331,
+   "titolo": "Il crogiolo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 26331,
+   "c1": 27784,
+   "titolo": "Una sua creazione",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 27784,
+   "c1": 29232,
+   "titolo": "Anima e corpo, corpo e anima",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 29232,
+   "c1": 30954,
+   "titolo": "Oro rosso sulle finestre",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
-   "id": "amb-c4-biblioteca",
-   "file": "rumori/amb-c4-biblioteca.mp4",
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
-     -99
+     -19.8
     ],
     [
-     1,
-     -99
-    ],
-    [
-     49,
-     -20
-    ],
-    [
-     30937,
-     -20
-    ],
-    [
-     30985,
-     -99
-    ],
-    [
-     31428,
+     30309,
      -99
     ]
    ]
   },
   {
-   "id": "amb-c4-via-al-tramonto",
-   "file": "rumori/amb-c4-via-al-tramonto.mp4",
+   "id": "A2",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     30937,
-     -99
-    ],
-    [
-     30985,
-     -21
-    ],
-    [
-     31228,
-     -21
-    ],
-    [
-     31276,
-     -99
-    ],
-    [
-     31428,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "amb-c4-anticamera",
-   "file": "rumori/amb-c4-anticamera.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     31228,
-     -99
-    ],
-    [
-     31276,
-     -20
-    ],
-    [
-     31428,
-     -20
+     30765,
+     -19.6
     ]
    ]
   }
@@ -199,156 +175,455 @@
  "musica": [
   {
    "car": 0,
-   "anello": "d4-M1-la-biblioteca",
-   "file": "anelli/d4-M1-la-biblioteca.mp4",
-   "battuta_s": 4.0,
+   "anello": "c4-M1-luce-color-albicocca",
+   "file": "anelli/c4-M1-luce-color-albicocca.mp4",
+   "battuta_s": 1.666667,
    "db": -9
   },
   {
-   "car": 1418,
-   "anello": "d4-M2-lady-enrico",
-   "file": "anelli/d4-M2-lady-enrico.mp4",
-   "battuta_s": 1.3043,
+   "car": 1416,
+   "anello": "c4-M2-diciassette-fotografie",
+   "file": "anelli/c4-M2-diciassette-fotografie.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 2748,
+   "anello": "c4-M3-due-pianisti-alla-volta",
+   "file": "anelli/c4-M3-due-pianisti-alla-volta.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 4252,
+   "anello": "c4-M4-non-sposarti-mai",
+   "file": "anelli/c4-M4-non-sposarti-mai.mp4",
+   "battuta_s": 1.621622,
+   "db": -12
+  },
+  {
+   "car": 5535,
+   "anello": "c4-M5-si-chiama-sibilla-vane",
+   "file": "anelli/c4-M5-si-chiama-sibilla-vane.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 7290,
+   "anello": "c4-M6-un-veleno-squisito",
+   "file": "anelli/c4-M6-un-veleno-squisito.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 7734,
+   "anello": "c4-M6-un-veleno-squisito",
+   "file": "anelli/c4-M6-un-veleno-squisito.mp4",
+   "battuta_s": 1.363636,
    "db": -9
   },
   {
-   "car": 5161,
-   "anello": "d4-M3-capelli-color-paglia",
-   "file": "anelli/d4-M3-capelli-color-paglia.mp4",
-   "battuta_s": 3.8095,
+   "car": 8540,
+   "anello": "c4-M7-le-lampade-a-gas",
+   "file": "anelli/c4-M7-le-lampade-a-gas.mp4",
+   "battuta_s": 1.111111,
    "db": -9
   },
   {
-   "car": 5702,
-   "anello": "d4-M4-d-una-attrice",
-   "file": "anelli/d4-M4-d-una-attrice.mp4",
-   "battuta_s": 4.0,
+   "car": 9342,
+   "anello": "c4-M7-le-lampade-a-gas",
+   "file": "anelli/c4-M7-le-lampade-a-gas.mp4",
+   "battuta_s": 1.111111,
+   "db": -12
+  },
+  {
+   "car": 10352,
+   "anello": "c4-M8-cupidi-e-cornucopie",
+   "file": "anelli/c4-M8-cupidi-e-cornucopie.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 11782,
+   "anello": "c4-M8-cupidi-e-cornucopie",
+   "file": "anelli/c4-M8-cupidi-e-cornucopie.mp4",
+   "battuta_s": 1.363636,
    "db": -9
   },
   {
-   "car": 7428,
-   "anello": "d4-M5-londra-di-sera",
-   "file": "anelli/d4-M5-londra-di-sera.mp4",
-   "battuta_s": 4.4444,
+   "car": 12390,
+   "anello": "c4-M9-ma-giulietta",
+   "file": "anelli/c4-M9-ma-giulietta.mp4",
+   "battuta_s": 2.142857,
+   "db": -7
+  },
+  {
+   "car": 14182,
+   "anello": "c4-M10-nessun-incanto-le-trasfigura",
+   "file": "anelli/c4-M10-nessun-incanto-le-trasfigura.mp4",
+   "battuta_s": 1.666667,
    "db": -9
   },
   {
-   "car": 8705,
-   "anello": "d4-M6-il-teatrino",
-   "file": "anelli/d4-M6-il-teatrino.mp4",
-   "battuta_s": 1.6071,
+   "car": 14785,
+   "anello": "c4-M10-nessun-incanto-le-trasfigura",
+   "file": "anelli/c4-M10-nessun-incanto-le-trasfigura.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 15596,
+   "anello": "c4-M11-un-munifico-protettore",
+   "file": "anelli/c4-M11-un-munifico-protettore.mp4",
+   "battuta_s": 1.276595,
+   "db": -12
+  },
+  {
+   "car": 17873,
+   "anello": "c4-M12-principe-grazioso",
+   "file": "anelli/c4-M12-principe-grazioso.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
+  },
+  {
+   "car": 18599,
+   "anello": "c4-M12-principe-grazioso",
+   "file": "anelli/c4-M12-principe-grazioso.mp4",
+   "battuta_s": 2.727273,
+   "db": -8
+  },
+  {
+   "car": 18998,
+   "anello": "c4-M12-principe-grazioso",
+   "file": "anelli/c4-M12-principe-grazioso.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
+  },
+  {
+   "car": 19668,
+   "anello": "c4-M13-come-la-adoro",
+   "file": "anelli/c4-M13-come-la-adoro.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 21379,
+   "anello": "c4-M14-fiori-di-fiamma",
+   "file": "anelli/c4-M14-fiori-di-fiamma.mp4",
+   "battuta_s": 1.463415,
    "db": -9
   },
   {
-   "car": 12600,
-   "anello": "d4-M7-giulietta",
-   "file": "anelli/d4-M7-giulietta.mp4",
-   "battuta_s": 2.5,
+   "car": 21718,
+   "anello": "c4-M14-fiori-di-fiamma",
+   "file": "anelli/c4-M14-fiori-di-fiamma.mp4",
+   "battuta_s": 1.463415,
+   "db": -12
+  },
+  {
+   "car": 23031,
+   "anello": "c4-M15-un-mese-piu-giovane-di-me",
+   "file": "anelli/c4-M15-un-mese-piu-giovane-di-me.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 23928,
+   "anello": "c4-M15-un-mese-piu-giovane-di-me",
+   "file": "anelli/c4-M15-un-mese-piu-giovane-di-me.mp4",
+   "battuta_s": 1.5,
    "db": -9
   },
   {
-   "car": 15030,
-   "anello": "d4-M8-ne-ho-amate-troppe",
-   "file": "anelli/d4-M8-ne-ho-amate-troppe.mp4",
-   "battuta_s": 3.3333,
+   "car": 24770,
+   "anello": "c4-M16-il-crogiolo",
+   "file": "anelli/c4-M16-il-crogiolo.mp4",
+   "battuta_s": 3.5,
    "db": -9
   },
   {
-   "car": 18666,
-   "anello": "d4-M9-cosi-timida",
-   "file": "anelli/d4-M9-cosi-timida.mp4",
-   "battuta_s": 2.3684,
+   "car": 26331,
+   "anello": "c4-M17-una-sua-creazione",
+   "file": "anelli/c4-M17-una-sua-creazione.mp4",
+   "battuta_s": 1.714285,
    "db": -9
   },
   {
-   "car": 21142,
-   "anello": "d4-M10-tutte-le-eroine",
-   "file": "anelli/d4-M10-tutte-le-eroine.mp4",
-   "battuta_s": 3.3333,
+   "car": 27784,
+   "anello": "c4-M18-anima-e-corpo",
+   "file": "anelli/c4-M18-anima-e-corpo.mp4",
+   "battuta_s": 2.142857,
    "db": -9
   },
   {
-   "car": 25236,
-   "anello": "d4-M11-l-esperimento",
-   "file": "anelli/d4-M11-l-esperimento.mp4",
-   "battuta_s": 4.4444,
-   "db": -9
-  },
-  {
-   "car": 30787,
-   "anello": "d4-M12-il-tramonto",
-   "file": "anelli/d4-M12-il-tramonto.mp4",
-   "battuta_s": 4.2857,
-   "db": -9
-  },
-  {
-   "car": 31228,
-   "anello": "d4-M13-il-telegramma",
-   "file": "anelli/d4-M13-il-telegramma.mp4",
-   "battuta_s": 4.0,
-   "db": -9
+   "car": 29232,
+   "anello": "c4-M19-il-telegramma",
+   "file": "anelli/c4-M19-il-telegramma.mp4",
+   "battuta_s": 2.206411,
+   "db": -9,
+   "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1219,
-   "car_fine": 1280,
+   "car": 1071,
+   "car_fine": 1155,
    "id": "D1",
-   "file": "rumori/ev-c4-tic-tac.mp4",
-   "db": -11,
+   "file": "rumori/album-1.mp4",
+   "db": -0.1,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 5.2,
-   "durata_min_s": 3.4
-  },
-  {
-   "car": 1327,
-   "car_fine": 1376,
-   "id": "D2",
-   "file": "rumori/ev-c4-passo-e-porta.mp4",
-   "db": -9,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 4.3,
-   "durata_min_s": 2.7
-  },
-  {
-   "car": 4910,
-   "car_fine": 4943,
-   "id": "D3",
-   "file": "rumori/ev-c4-porta-chiusa.mp4",
-   "db": -9,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 1.8
+   "durata_min_s": 2.1,
+   "nome": "Le pagine della «Manon»"
   },
   {
-   "car": 30835,
-   "car_fine": 30854,
+   "car": 1309,
+   "car_fine": 1373,
+   "id": "D2",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "porta apre"
+  },
+  {
+   "car": 2665,
+   "car_fine": 2747,
+   "id": "D3",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Le mani nervose di Lady Vittoria"
+  },
+  {
+   "car": 4815,
+   "car_fine": 5054,
    "id": "D4",
-   "file": "rumori/ev-c4-bussare.mp4",
-   "db": -9,
+   "file": "rumori/porta_chiude-1.mp4",
+   "db": -11.3,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.7,
-   "durata_min_s": 0.7
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "porta chiude"
   },
   {
-   "car": 31323,
-   "car_fine": 31363,
+   "car": 5005,
+   "car_fine": 5054,
    "id": "D5",
-   "file": "rumori/ev-c4-telegramma.mp4",
-   "db": -10,
+   "file": "rumori/cerino-1.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "cerino"
+  },
+  {
+   "car": 5651,
+   "car_fine": 5678,
+   "id": "D6",
+   "file": "rumori/abito-2.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Lord Enrico alza le spalle"
+  },
+  {
+   "car": 7156,
+   "car_fine": 7192,
+   "id": "D7",
+   "file": "rumori/abito-3.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.15,
+   "durata_min_s": 1.5,
+   "nome": "Dorian si agita"
+  },
+  {
+   "car": 9728,
+   "car_fine": 9756,
+   "id": "D8",
+   "file": "rumori/sedia-6.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "Dorian si muove sulla poltrona"
+  },
+  {
+   "car": 12684,
+   "car_fine": 12910,
+   "id": "D9",
+   "file": "rumori/abito-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un gesto di Dorian"
+  },
+  {
+   "car": 15502,
+   "car_fine": 15595,
+   "id": "D10",
+   "file": "rumori/cerino-2.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.63,
+   "nome": "cerino"
+  },
+  {
+   "car": 15596,
+   "car_fine": 15664,
+   "id": "D11",
+   "file": "rumori/sedia-7.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
+  },
+  {
+   "car": 19440,
+   "car_fine": 19485,
+   "id": "D12",
+   "file": "rumori/abito-5.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Lord Enrico si guarda gli anelli"
+  },
+  {
+   "car": 21232,
+   "car_fine": 21288,
+   "id": "D13",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 24552,
+   "car_fine": 24660,
+   "id": "D14",
+   "file": "rumori/fiala-1.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.66,
+   "durata_min_s": 0.46,
+   "nome": "fiala"
+  },
+  {
+   "car": 24770,
+   "car_fine": 24859,
+   "id": "D15",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 27784,
+   "car_fine": 27910,
+   "id": "D16",
+   "file": "rumori/carrozza_passa-3-fuori.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza, giù in strada"
+  },
+  {
+   "car": 30365,
+   "car_fine": 30764,
+   "id": "D17",
+   "file": "rumori/bussa-1.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "bussa"
+  },
+  {
+   "car": 30466,
+   "car_fine": 30764,
+   "id": "D18",
+   "file": "rumori/carrozza_passa-4-fuori.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 30854,
+   "car_fine": 30895,
+   "id": "D19",
+   "file": "rumori/lettera_apre-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il telegramma"
+  },
+  {
+   "car": 30896,
+   "car_fine": 31028,
+   "id": "S1",
+   "file": "rumori/c4-S1-il-nome-di-sibilla.mp4",
+   "db": -18.4,
    "pan": 0,
    "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 1.7,
-   "durata_min_s": 1.7
+   "spazio_db": -3,
+   "durata_max_s": 8.82,
+   "durata_min_s": 8.82,
+   "nome": "il tema di Sibilla"
   }
  ]
 }

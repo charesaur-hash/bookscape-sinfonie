@@ -1,0 +1,308 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 17,
+ "titolo": "Capitolo XVII",
+ "caratteri": 10572,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1405,
+   "titolo": "L’ora del tè nella serra",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1405,
+   "c1": 2805,
+   "titolo": "Principe Paradosso",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2805,
+   "c1": 4301,
+   "titolo": "Le sette virtù mortali",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 4301,
+   "c1": 5659,
+   "titolo": "Definire è limitare",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5659,
+   "c1": 7217,
+   "titolo": "Un cappello fatto di niente",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 7217,
+   "c1": 9328,
+   "titolo": "Greci contro Greci",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 9328,
+   "c1": 10572,
+   "titolo": "Una faccia contro il vetro",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_salotto-3.mp4",
+   "volume": [
+    [
+     0,
+     -26.5
+    ],
+    [
+     9770,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9770,
+     -1.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c17-M1-la-serra-di-selby",
+   "file": "anelli/c17-M1-la-serra-di-selby.mp4",
+   "battuta_s": 4.21875,
+   "db": -8
+  },
+  {
+   "car": 995,
+   "anello": "c17-M1-la-serra-di-selby",
+   "file": "anelli/c17-M1-la-serra-di-selby.mp4",
+   "battuta_s": 4.21875,
+   "db": -11
+  },
+  {
+   "car": 1405,
+   "anello": "c17-M2-principe-paradosso",
+   "file": "anelli/c17-M2-principe-paradosso.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 2805,
+   "anello": "c17-M3-le-sette-virtu-mortali",
+   "file": "anelli/c17-M3-le-sette-virtu-mortali.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 4301,
+   "anello": "c17-M4-definire-e-limitare",
+   "file": "anelli/c17-M4-definire-e-limitare.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 5659,
+   "anello": "c17-M5-un-cappello-fatto-di-niente",
+   "file": "anelli/c17-M5-un-cappello-fatto-di-niente.mp4",
+   "battuta_s": 1.551724,
+   "db": -12
+  },
+  {
+   "car": 7217,
+   "anello": "c17-M6-greci-contro-greci",
+   "file": "anelli/c17-M6-greci-contro-greci.mp4",
+   "battuta_s": 1.8,
+   "db": -12
+  },
+  {
+   "car": 9328,
+   "anello": "c17-M7-la-faccia-contro-il-vetro",
+   "file": "anelli/c17-M7-la-faccia-contro-il-vetro.mp4",
+   "battuta_s": 3.187179,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 288,
+   "car_fine": 559,
+   "id": "D1",
+   "file": "rumori/te_versa-2.mp4",
+   "db": -6.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il tè"
+  },
+  {
+   "car": 1039,
+   "car_fine": 1193,
+   "id": "D2",
+   "file": "rumori/tazza-1.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "tazza"
+  },
+  {
+   "car": 2406,
+   "car_fine": 2438,
+   "id": "D3",
+   "file": "rumori/sedia-3.mp4",
+   "db": -10.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 3807,
+   "car_fine": 3840,
+   "id": "D4",
+   "file": "rumori/cucchiaino-2.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un cucchiaino"
+  },
+  {
+   "car": 4822,
+   "car_fine": 4917,
+   "id": "D5",
+   "file": "rumori/tazza-2.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "tazza"
+  },
+  {
+   "car": 5731,
+   "car_fine": 5957,
+   "id": "D6",
+   "file": "rumori/abito-4.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La seta della duchessa"
+  },
+  {
+   "car": 6749,
+   "car_fine": 7080,
+   "id": "D7",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -20.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 7862,
+   "car_fine": 7915,
+   "id": "D8",
+   "file": "rumori/sedia-2.mp4",
+   "db": -21.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Dorian si alza"
+  },
+  {
+   "car": 8918,
+   "car_fine": 8942,
+   "id": "D9",
+   "file": "rumori/abito-2.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 9481,
+   "car_fine": 9769,
+   "id": "D10",
+   "file": "rumori/caduta-4.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.53,
+   "durata_min_s": 0.37,
+   "nome": "Un corpo che cade"
+  },
+  {
+   "car": 9628,
+   "car_fine": 9769,
+   "id": "D11",
+   "file": "rumori/ramo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.78,
+   "durata_min_s": 0.55,
+   "nome": "Le palme"
+  },
+  {
+   "car": 10334,
+   "car_fine": 10571,
+   "id": "D12",
+   "file": "rumori/posate-2.mp4",
+   "db": -10.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "A cena"
+  }
+ ]
+}
