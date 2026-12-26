@@ -1,0 +1,323 @@
+{
+ "libro": "montecristo",
+ "capitolo": 67,
+ "titolo": "Un ballo in estate",
+ "caratteri": 12761,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1276,
+   "titolo": "Siate il ben venuto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1276,
+   "c1": 2744,
+   "titolo": "Una sensazione simpatica",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2744,
+   "c1": 3976,
+   "titolo": "Allora vi detestate?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3976,
+   "c1": 5405,
+   "titolo": "Vostro padre è stato molto felice?",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 5405,
+   "c1": 6838,
+   "titolo": "Quattro lettere a Franz",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6838,
+   "c1": 8384,
+   "titolo": "Il colpo di mannaia e la spilla",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8384,
+   "c1": 10085,
+   "titolo": "I balli in estate sono alla moda",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 10085,
+   "c1": 11522,
+   "titolo": "La contessa de Morcerf?",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 11522,
+   "c1": 12761,
+   "titolo": "Un’ora e mezzo al palazzo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -21.9
+    ],
+    [
+     457,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     520,
+     -23.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c67-M1-un-muro",
+   "file": "anelli/c67-M1-un-muro.mp4",
+   "battuta_s": 2.222222,
+   "db": -9
+  },
+  {
+   "car": 1276,
+   "anello": "c67-M2-scossa-elettrica",
+   "file": "anelli/c67-M2-scossa-elettrica.mp4",
+   "battuta_s": 1.551724,
+   "db": -12
+  },
+  {
+   "car": 2744,
+   "anello": "c67-M3-commovente-simpatia",
+   "file": "anelli/c67-M3-commovente-simpatia.mp4",
+   "battuta_s": 2.307692,
+   "db": -12
+  },
+  {
+   "car": 3976,
+   "anello": "c67-M4-un-angiolo-del-cielo",
+   "file": "anelli/c67-M4-un-angiolo-del-cielo.mp4",
+   "battuta_s": 2.25,
+   "db": -12
+  },
+  {
+   "car": 5405,
+   "anello": "c67-M5-eccentrico-ma-non-tanto",
+   "file": "anelli/c67-M5-eccentrico-ma-non-tanto.mp4",
+   "battuta_s": 2.727273,
+   "db": -9
+  },
+  {
+   "car": 5774,
+   "anello": "c67-M5-eccentrico-ma-non-tanto",
+   "file": "anelli/c67-M5-eccentrico-ma-non-tanto.mp4",
+   "battuta_s": 2.727273,
+   "db": -12
+  },
+  {
+   "car": 6838,
+   "anello": "c67-M6-una-spilla",
+   "file": "anelli/c67-M6-una-spilla.mp4",
+   "battuta_s": 1.5,
+   "db": -11.5
+  },
+  {
+   "car": 8384,
+   "anello": "c67-M7-un-ballo-di-sangue-purissimo",
+   "file": "anelli/c67-M7-un-ballo-di-sangue-purissimo.mp4",
+   "battuta_s": 1.607143,
+   "db": -12
+  },
+  {
+   "car": 10085,
+   "anello": "c67-M8-mia-madre-ve-ne-prega",
+   "file": "anelli/c67-M8-mia-madre-ve-ne-prega.mp4",
+   "battuta_s": 2.5,
+   "db": -11.5
+  },
+  {
+   "car": 11522,
+   "anello": "c67-M9-una-piccola-terra-in-normandia",
+   "file": "anelli/c67-M9-una-piccola-terra-in-normandia.mp4",
+   "battuta_s": 2.824444,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 188,
+   "car_fine": 519,
+   "id": "D1",
+   "file": "rumori/carrozza_arriva-2.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 271,
+   "car_fine": 519,
+   "id": "D2",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 457,
+   "car_fine": 560,
+   "id": "D3",
+   "file": "rumori/carrozza_passa-2-lontano.mp4",
+   "db": -10.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 2239,
+   "car_fine": 2296,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-2.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 4058,
+   "car_fine": 4102,
+   "id": "D5",
+   "file": "rumori/serratura-2.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.24,
+   "durata_min_s": 0.87,
+   "nome": "serratura"
+  },
+  {
+   "car": 5774,
+   "car_fine": 5906,
+   "id": "D6",
+   "file": "rumori/abito-4.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 7647,
+   "car_fine": 7788,
+   "id": "D7",
+   "file": "rumori/ramo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.78,
+   "durata_min_s": 0.55,
+   "nome": "ramo"
+  },
+  {
+   "car": 10085,
+   "car_fine": 10135,
+   "id": "D8",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 11445,
+   "car_fine": 11521,
+   "id": "D9",
+   "file": "rumori/sedia-6.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 12237,
+   "car_fine": 12336,
+   "id": "D10",
+   "file": "rumori/carrozza_parte-2-lontano.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 12735,
+   "car_fine": 12761,
+   "id": "D11",
+   "file": "rumori/cavallo_trotto-2-parte.mp4",
+   "db": -7.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo trotto"
+  }
+ ]
+}
