@@ -1,0 +1,435 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 6,
+ "titolo": "Non si può ripetere il passato",
+ "caratteri": 24421,
+ "versione": 7,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2102,
+   "titolo": "Le leggende e James Gatz",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 2102,
+   "c1": 4017,
+   "titolo": "Un figlio di Dio",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
+  },
+  {
+   "c0": 4017,
+   "c1": 6985,
+   "titolo": "Lo yacht di Dan Cody",
+   "colore": "#5E9BB5",
+   "umore": "mare"
+  },
+  {
+   "c0": 6985,
+   "c1": 9405,
+   "titolo": "Tom a cavallo",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 9405,
+   "c1": 11807,
+   "titolo": "La cena rifiutata",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 11807,
+   "c1": 13412,
+   "titolo": "Una festa oppressiva",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 13412,
+   "c1": 14790,
+   "titolo": "Le celebrità e il fox-trot",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 14790,
+   "c1": 17154,
+   "titolo": "La tavola degli ubriachi",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 17154,
+   "c1": 19016,
+   "titolo": "Il disprezzo",
+   "colore": "#A8614F",
+   "umore": "ira"
+  },
+  {
+   "c0": 19016,
+   "c1": 20904,
+   "titolo": "Il piccolo valzer",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 20904,
+   "c1": 22385,
+   "titolo": "«Non le è piaciuto»",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
+  },
+  {
+   "c0": 22385,
+   "c1": 24420,
+   "titolo": "Il bacio",
+   "colore": "#C97B84",
+   "umore": "amore"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap06-la-mattina-a-west-egg--fs435206-fs711995",
+   "file": "rumori/amb-cap06-la-mattina-a-west-egg--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6,
+     -99
+    ],
+    [
+     61,
+     -19
+    ],
+    [
+     7788,
+     -19
+    ],
+    [
+     7832,
+     -99
+    ],
+    [
+     24420,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap06-la-domenica-da-gatsby--fs754436-fs435206",
+   "file": "rumori/amb-cap06-la-domenica-da-gatsby--fs754436-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7788,
+     -99
+    ],
+    [
+     7832,
+     -18
+    ],
+    [
+     10819,
+     -18
+    ],
+    [
+     10870,
+     -99
+    ],
+    [
+     24420,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap06-la-veranda-d-agosto--fs435206-fs711995",
+   "file": "rumori/amb-cap06-la-veranda-d-agosto--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10819,
+     -99
+    ],
+    [
+     10870,
+     -18
+    ],
+    [
+     12710,
+     -18
+    ],
+    [
+     12759,
+     -99
+    ],
+    [
+     24420,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap06-la-festa-del-sabato--fs640254-fs325195-fs435206-fs522298",
+   "file": "rumori/amb-cap06-la-festa-del-sabato--fs640254-fs325195-fs435206-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12710,
+     -99
+    ],
+    [
+     12759,
+     -17
+    ],
+    [
+     17732,
+     -17
+    ],
+    [
+     17798,
+     -99
+    ],
+    [
+     24420,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap06-i-gradini-nel-buio--fs522298-fs435206-fs640254",
+   "file": "rumori/amb-cap06-i-gradini-nel-buio--fs522298-fs435206-fs640254.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17732,
+     -99
+    ],
+    [
+     17798,
+     -18
+    ],
+    [
+     20595,
+     -18
+    ],
+    [
+     20639,
+     -99
+    ],
+    [
+     24420,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap06-il-giardino-a-tarda-notte--fs522298-fs435206",
+   "file": "rumori/amb-cap06-il-giardino-a-tarda-notte--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20595,
+     -99
+    ],
+    [
+     20639,
+     -18
+    ],
+    [
+     24420,
+     -18
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "g6-M1-le-leggende-e-james-gatz",
+   "file": "anelli/g6-M1-le-leggende-e-james-gatz.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 2102,
+   "anello": "g6-M2-un-figlio-di-dio",
+   "file": "anelli/g6-M2-un-figlio-di-dio.mp4",
+   "battuta_s": 2.8571,
+   "db": -9
+  },
+  {
+   "car": 4017,
+   "anello": "g6-M3-lo-yacht-di-dan-cody",
+   "file": "anelli/g6-M3-lo-yacht-di-dan-cody.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 6985,
+   "anello": "g6-M4-tom-a-cavallo",
+   "file": "anelli/g6-M4-tom-a-cavallo.mp4",
+   "battuta_s": 1.3043,
+   "db": -9
+  },
+  {
+   "car": 9405,
+   "anello": "g6-M5-la-cena-rifiutata",
+   "file": "anelli/g6-M5-la-cena-rifiutata.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 11807,
+   "anello": "g6-M6-una-festa-oppressiva",
+   "file": "anelli/g6-M6-una-festa-oppressiva.mp4",
+   "battuta_s": 2.2222,
+   "db": -9
+  },
+  {
+   "car": 13412,
+   "anello": "g6-M7-le-celebrita-e-il-fox-trot",
+   "file": "anelli/g6-M7-le-celebrita-e-il-fox-trot.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 14790,
+   "anello": "g6-M8-la-tavola-degli-ubriachi",
+   "file": "anelli/g6-M8-la-tavola-degli-ubriachi.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 17154,
+   "anello": "g6-M9-il-disprezzo",
+   "file": "anelli/g6-M9-il-disprezzo.mp4",
+   "battuta_s": 1.6667,
+   "db": -9
+  },
+  {
+   "car": 19016,
+   "anello": "g6-M10-il-piccolo-valzer",
+   "file": "anelli/g6-M10-il-piccolo-valzer.mp4",
+   "battuta_s": 2.1429,
+   "db": -9
+  },
+  {
+   "car": 20904,
+   "anello": "g6-M11-non-le-e-piaciuto",
+   "file": "anelli/g6-M11-non-le-e-piaciuto.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 22385,
+   "anello": "g6-M12-il-bacio",
+   "file": "anelli/g6-M12-il-bacio.mp4",
+   "battuta_s": 3.1034,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 8019,
+   "car_fine": 8057,
+   "id": "D1",
+   "file": "rumori/ev-cap06-i-cavalli-arrivano--fs675422.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.4
+  },
+  {
+   "car": 8355,
+   "car_fine": 8407,
+   "id": "D2",
+   "file": "rumori/ev-cap06-i-campanelli--fs438229.mp4",
+   "db": -26,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 2.6,
+   "durata_min_s": 2.6
+  },
+  {
+   "car": 11627,
+   "car_fine": 11704,
+   "id": "D3",
+   "file": "rumori/ev-cap06-il-trotto-veloce--fs675422.mp4",
+   "db": -15,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 6.3,
+   "durata_min_s": 4.2
+  },
+  {
+   "car": 18448,
+   "car_fine": 18501,
+   "id": "D4",
+   "file": "rumori/ev-cap06-la-ghiaia-del-viale--fs480597.mp4",
+   "db": -16,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.5,
+   "durata_min_s": 2.9
+  },
+  {
+   "car": 19763,
+   "car_fine": 19809,
+   "id": "D5",
+   "file": "rumori/ev-cap06-la-berlina--fs675209.mp4",
+   "db": -21,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 3.7,
+   "durata_min_s": 2.3
+  }
+ ]
+}
