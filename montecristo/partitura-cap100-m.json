@@ -1,0 +1,378 @@
+{
+ "libro": "montecristo",
+ "capitolo": 100,
+ "titolo": "Locusta",
+ "caratteri": 11581,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1092,
+   "titolo": "I secondi e il cuore",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1092,
+   "c1": 2306,
+   "titolo": "L’unghia contro il legno",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 2306,
+   "c1": 3568,
+   "titolo": "Valentina! disse una voce sommessa",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 3568,
+   "c1": 4816,
+   "titolo": "La palpebra che non ubbidisce",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 4816,
+   "c1": 6055,
+   "titolo": "Nel frutto che coglierete",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6055,
+   "c1": 7206,
+   "titolo": "È per lui che si commettono?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7206,
+   "c1": 8630,
+   "titolo": "Voi vivrete",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 8630,
+   "c1": 10207,
+   "titolo": "Mio nonno e Massimiliano",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 10207,
+   "c1": 11581,
+   "titolo": "Un angiolo ai piedi del Signore",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -19.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c100-M1-il-doppio-piu-lenti",
+   "file": "anelli/c100-M1-il-doppio-piu-lenti.mp4",
+   "battuta_s": 4.0,
+   "db": -8
+  },
+  {
+   "car": 1092,
+   "anello": "c100-M2-venti-eterni-minuti",
+   "file": "anelli/c100-M2-venti-eterni-minuti.mp4",
+   "battuta_s": 2.368421,
+   "db": -7
+  },
+  {
+   "car": 2306,
+   "anello": "c100-M3-una-donna-in-pettinatore-bianco",
+   "file": "anelli/c100-M3-una-donna-in-pettinatore-bianco.mp4",
+   "battuta_s": 2.142857,
+   "db": -6.5
+  },
+  {
+   "car": 3568,
+   "anello": "c100-M4-una-specie-di-coltello",
+   "file": "anelli/c100-M4-una-specie-di-coltello.mp4",
+   "battuta_s": 4.137931,
+   "db": -6
+  },
+  {
+   "car": 4816,
+   "anello": "c100-M5-la-mano-che-vi-perseguita",
+   "file": "anelli/c100-M5-la-mano-che-vi-perseguita.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.5
+  },
+  {
+   "car": 6055,
+   "anello": "c100-M6-voi-siete-un-angiolo",
+   "file": "anelli/c100-M6-voi-siete-un-angiolo.mp4",
+   "battuta_s": 4.5,
+   "db": -10.5
+  },
+  {
+   "car": 7206,
+   "anello": "c100-M7-ricordatevi-perugia",
+   "file": "anelli/c100-M7-ricordatevi-perugia.mp4",
+   "battuta_s": 3.478261,
+   "db": -10.5
+  },
+  {
+   "car": 8630,
+   "anello": "c100-M8-doveste-svegliarvi-in-una-bara",
+   "file": "anelli/c100-M8-doveste-svegliarvi-in-una-bara.mp4",
+   "battuta_s": 4.8,
+   "db": -10
+  },
+  {
+   "car": 9719,
+   "anello": "c100-M8-doveste-svegliarvi-in-una-bara",
+   "file": "anelli/c100-M8-doveste-svegliarvi-in-una-bara.mp4",
+   "battuta_s": 4.8,
+   "db": -7
+  },
+  {
+   "car": 10207,
+   "anello": "c100-M9-una-pastiglia-di-smeraldo",
+   "file": "anelli/c100-M9-una-pastiglia-di-smeraldo.mp4",
+   "battuta_s": 4.278788,
+   "db": -7,
+   "ripeti": false
+  },
+  {
+   "car": 10830,
+   "anello": "c100-M9-una-pastiglia-di-smeraldo",
+   "file": "anelli/c100-M9-una-pastiglia-di-smeraldo.mp4",
+   "battuta_s": 4.278788,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 101,
+   "car_fine": 544,
+   "id": "D1",
+   "file": "rumori/orologio_batte-12-lontano.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 32.05,
+   "durata_min_s": 32.05,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 405,
+   "car_fine": 461,
+   "id": "D2",
+   "file": "rumori/cuore-1.mp4",
+   "db": -1.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cuore"
+  },
+  {
+   "car": 1700,
+   "car_fine": 1821,
+   "id": "D3",
+   "file": "rumori/orologio_batte-13.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 1771,
+   "car_fine": 1912,
+   "id": "D4",
+   "file": "rumori/raschio-1-lontano.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "raschio"
+  },
+  {
+   "car": 2006,
+   "car_fine": 2305,
+   "id": "D5",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 2145,
+   "car_fine": 2305,
+   "id": "D6",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "porta apre"
+  },
+  {
+   "car": 2419,
+   "car_fine": 2441,
+   "id": "D7",
+   "file": "rumori/abito-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 2850,
+   "car_fine": 3311,
+   "id": "D8",
+   "file": "rumori/vino-1-lontano.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 3391,
+   "car_fine": 3428,
+   "id": "D9",
+   "file": "rumori/letto_sposta-1.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "letto sposta"
+  },
+  {
+   "car": 4361,
+   "car_fine": 4519,
+   "id": "D10",
+   "file": "rumori/vino-2-lontano.mp4",
+   "db": -10.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 4520,
+   "car_fine": 4653,
+   "id": "D11",
+   "file": "rumori/raschio-2.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "raschio"
+  },
+  {
+   "car": 5570,
+   "car_fine": 5612,
+   "id": "D12",
+   "file": "rumori/bicchiere-1.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 7459,
+   "car_fine": 7535,
+   "id": "D13",
+   "file": "rumori/singhiozzo-1.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "singhiozzo"
+  },
+  {
+   "car": 10151,
+   "car_fine": 10206,
+   "id": "D14",
+   "file": "rumori/abito-2.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 10497,
+   "car_fine": 10829,
+   "id": "D15",
+   "file": "rumori/tappo-1.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.75,
+   "durata_min_s": 0.52,
+   "nome": "tappo"
+  },
+  {
+   "car": 11265,
+   "car_fine": 11580,
+   "id": "D16",
+   "file": "rumori/vino-3.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  }
+ ]
+}
