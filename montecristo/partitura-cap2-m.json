@@ -1,0 +1,333 @@
+{
+ "libro": "montecristo",
+ "capitolo": 2,
+ "titolo": "Il padre ed il figlio",
+ "caratteri": 13427,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2440,
+   "titolo": "Quattro piani di scale",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2440,
+   "c1": 5066,
+   "titolo": "Sessanta franchi",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5066,
+   "c1": 7169,
+   "titolo": "Il vicino Caderousse",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7169,
+   "c1": 8924,
+   "titolo": "Il pranzo rifiutato",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 8924,
+   "c1": 10721,
+   "titolo": "Una bella giovinetta",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 10721,
+   "c1": 12979,
+   "titolo": "All’angolo della strada",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 12979,
+   "c1": 13427,
+   "titolo": "I primi giorni della primavera",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -24.9
+    ],
+    [
+     10627,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10627,
+     -18.4
+    ],
+    [
+     13181,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13181,
+     -20.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-quattro-piani",
+   "file": "anelli/c2-M1-quattro-piani.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.5
+  },
+  {
+   "car": 1079,
+   "anello": "c2-M1-quattro-piani",
+   "file": "anelli/c2-M1-quattro-piani.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 2440,
+   "anello": "c2-M2-sessanta-franchi",
+   "file": "anelli/c2-M2-sessanta-franchi.mp4",
+   "battuta_s": 4.0,
+   "db": -13
+  },
+  {
+   "car": 5066,
+   "anello": "c2-M3-caderousse",
+   "file": "anelli/c2-M3-caderousse.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
+  },
+  {
+   "car": 7169,
+   "anello": "c2-M4-il-pranzo-rifiutato",
+   "file": "anelli/c2-M4-il-pranzo-rifiutato.mp4",
+   "battuta_s": 3.0,
+   "db": -10
+  },
+  {
+   "car": 7550,
+   "anello": "c2-M4-il-pranzo-rifiutato",
+   "file": "anelli/c2-M4-il-pranzo-rifiutato.mp4",
+   "battuta_s": 3.0,
+   "db": -13
+  },
+  {
+   "car": 8924,
+   "anello": "c2-M5-una-bella-giovinetta",
+   "file": "anelli/c2-M5-una-bella-giovinetta.mp4",
+   "battuta_s": 2.368421,
+   "db": -13
+  },
+  {
+   "car": 10721,
+   "anello": "c2-M6-all-angolo-della-strada",
+   "file": "anelli/c2-M6-all-angolo-della-strada.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
+  },
+  {
+   "car": 12979,
+   "anello": "c2-M7-i-primi-giorni-di-primavera",
+   "file": "anelli/c2-M7-i-primi-giorni-di-primavera.mp4",
+   "battuta_s": 3.16,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 330,
+   "car_fine": 410,
+   "id": "D1",
+   "file": "rumori/scale-1.mp4",
+   "db": -0.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale"
+  },
+  {
+   "car": 2519,
+   "car_fine": 2538,
+   "id": "D2",
+   "file": "rumori/caduta-3-fuori.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "caduta"
+  },
+  {
+   "car": 2777,
+   "car_fine": 2801,
+   "id": "D3",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -19.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 4221,
+   "car_fine": 4353,
+   "id": "D4",
+   "file": "rumori/monete-3.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.29,
+   "durata_min_s": 0.9,
+   "nome": "monete"
+  },
+  {
+   "car": 4963,
+   "car_fine": 5014,
+   "id": "D5",
+   "file": "rumori/passi_legno-1-fuori.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 6390,
+   "car_fine": 6480,
+   "id": "D6",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -16.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 7388,
+   "car_fine": 7438,
+   "id": "D7",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "monete conta"
+  },
+  {
+   "car": 8023,
+   "car_fine": 8117,
+   "id": "D8",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -21.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "campana"
+  },
+  {
+   "car": 10544,
+   "car_fine": 10595,
+   "id": "D9",
+   "file": "rumori/passi_legno-2-parte.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 10627,
+   "car_fine": 10683,
+   "id": "D10",
+   "file": "rumori/scale-2-parte.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale"
+  },
+  {
+   "car": 13048,
+   "car_fine": 13119,
+   "id": "D11",
+   "file": "rumori/passi_ghiaia-2.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 13135,
+   "car_fine": 13181,
+   "id": "D12",
+   "file": "rumori/bicchiere-2.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  }
+ ]
+}

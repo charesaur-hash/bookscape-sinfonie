@@ -1,0 +1,643 @@
+{
+ "libro": "montecristo",
+ "capitolo": 7,
+ "titolo": "L'interrogatorio",
+ "caratteri": 24713,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1979,
+   "titolo": "La maschera e lo specchio",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1979,
+   "c1": 4665,
+   "titolo": "Morrel ferma il sostituto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4665,
+   "c1": 6022,
+   "titolo": "Una gentilezza di ghiaccio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6022,
+   "c1": 7476,
+   "titolo": "Un cristallo appannato",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7476,
+   "c1": 9352,
+   "titolo": "Due promessi sposi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 9352,
+   "c1": 10859,
+   "titolo": "Tre sentimenti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10859,
+   "c1": 12381,
+   "titolo": "L’eloquenza del cuore",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 12381,
+   "c1": 13839,
+   "titolo": "Ecco il foglio accusatore",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13839,
+   "c1": 15776,
+   "titolo": "L’anello del capitano morente",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 15776,
+   "c1": 17208,
+   "titolo": "Feci vela per Marsiglia",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 17208,
+   "c1": 17936,
+   "titolo": "Per tal modo io sono libero?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 17936,
+   "c1": 19357,
+   "titolo": "Al signor Noirtier",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19357,
+   "c1": 21304,
+   "titolo": "La lettera riletta tre volte",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 21304,
+   "c1": 22620,
+   "titolo": "La lettera nel fuoco",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 22620,
+   "c1": 23795,
+   "titolo": "Lo giuro",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 23795,
+   "c1": 24713,
+   "titolo": "Farà forse la mia fortuna",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-2.mp4",
+   "volume": [
+    [
+     0,
+     -23.2
+    ],
+    [
+     1526,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1526,
+     -25.1
+    ],
+    [
+     5659,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6790,
+     -3.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-davanti-allo-specchio",
+   "file": "anelli/c7-M1-davanti-allo-specchio.mp4",
+   "battuta_s": 2.368421,
+   "db": -9
+  },
+  {
+   "car": 1979,
+   "anello": "c7-M2-morrel-per-la-strada",
+   "file": "anelli/c7-M2-morrel-per-la-strada.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 4665,
+   "anello": "c7-M3-gentilezza-di-ghiaccio",
+   "file": "anelli/c7-M3-gentilezza-di-ghiaccio.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 5659,
+   "anello": "c7-M3-gentilezza-di-ghiaccio",
+   "file": "anelli/c7-M3-gentilezza-di-ghiaccio.mp4",
+   "battuta_s": 2.857143,
+   "db": -9.5
+  },
+  {
+   "car": 6022,
+   "anello": "c7-M4-un-cristallo-appannato",
+   "file": "anelli/c7-M4-un-cristallo-appannato.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
+  },
+  {
+   "car": 7476,
+   "anello": "c7-M5-due-promessi-sposi",
+   "file": "anelli/c7-M5-due-promessi-sposi.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.5
+  },
+  {
+   "car": 9352,
+   "anello": "c7-M6-tre-sentimenti",
+   "file": "anelli/c7-M6-tre-sentimenti.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
+  },
+  {
+   "car": 10504,
+   "anello": "c7-M6-tre-sentimenti",
+   "file": "anelli/c7-M6-tre-sentimenti.mp4",
+   "battuta_s": 1.956522,
+   "db": -9.5
+  },
+  {
+   "car": 10859,
+   "anello": "c7-M7-l-eloquenza-del-cuore",
+   "file": "anelli/c7-M7-l-eloquenza-del-cuore.mp4",
+   "battuta_s": 3.75,
+   "db": -9
+  },
+  {
+   "car": 11383,
+   "anello": "c7-M7-l-eloquenza-del-cuore",
+   "file": "anelli/c7-M7-l-eloquenza-del-cuore.mp4",
+   "battuta_s": 3.75,
+   "db": -12
+  },
+  {
+   "car": 12381,
+   "anello": "c7-M8-ecco-il-foglio",
+   "file": "anelli/c7-M8-ecco-il-foglio.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 13839,
+   "anello": "c7-M9-l-anello-del-capitano",
+   "file": "anelli/c7-M9-l-anello-del-capitano.mp4",
+   "battuta_s": 4.285714,
+   "db": -12
+  },
+  {
+   "car": 15776,
+   "anello": "c7-M10-feci-vela-per-marsiglia",
+   "file": "anelli/c7-M10-feci-vela-per-marsiglia.mp4",
+   "battuta_s": 3.214286,
+   "db": -12
+  },
+  {
+   "car": 17208,
+   "anello": "c7-M11-io-sono-libero",
+   "file": "anelli/c7-M11-io-sono-libero.mp4",
+   "battuta_s": 2.608696,
+   "db": -12
+  },
+  {
+   "car": 17936,
+   "anello": "c7-M12-al-signor-noirtier",
+   "file": "anelli/c7-M12-al-signor-noirtier.mp4",
+   "battuta_s": 3.809524,
+   "db": -8.5
+  },
+  {
+   "car": 18418,
+   "anello": "c7-M12-al-signor-noirtier",
+   "file": "anelli/c7-M12-al-signor-noirtier.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 19357,
+   "anello": "c7-M13-la-terza-lettura",
+   "file": "anelli/c7-M13-la-terza-lettura.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 19957,
+   "anello": "c7-M13-la-terza-lettura",
+   "file": "anelli/c7-M13-la-terza-lettura.mp4",
+   "battuta_s": 4.0,
+   "db": -12
+  },
+  {
+   "car": 20444,
+   "anello": "c7-M13-la-terza-lettura",
+   "file": "anelli/c7-M13-la-terza-lettura.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 21304,
+   "anello": "c7-M14-la-lettera-nel-fuoco",
+   "file": "anelli/c7-M14-la-lettera-nel-fuoco.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
+  },
+  {
+   "car": 22620,
+   "anello": "c7-M15-lo-giuro",
+   "file": "anelli/c7-M15-lo-giuro.mp4",
+   "battuta_s": 2.727273,
+   "db": -12
+  },
+  {
+   "car": 23795,
+   "anello": "c7-M16-la-mia-fortuna",
+   "file": "anelli/c7-M16-la-mia-fortuna.mp4",
+   "battuta_s": 2.678261,
+   "db": -11.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 0,
+   "car_fine": 52,
+   "id": "D1",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 2645,
+   "car_fine": 2731,
+   "id": "D2",
+   "file": "rumori/passi_pietra-2.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 3204,
+   "car_fine": 5658,
+   "id": "D3",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -21.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "campana"
+  },
+  {
+   "car": 5490,
+   "car_fine": 5563,
+   "id": "D4",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 5857,
+   "car_fine": 5920,
+   "id": "D5",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 6877,
+   "car_fine": 7475,
+   "id": "D6",
+   "file": "rumori/sedia-1.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "sedia"
+  },
+  {
+   "car": 7527,
+   "car_fine": 7596,
+   "id": "D7",
+   "file": "rumori/foglio-2.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 7953,
+   "car_fine": 8345,
+   "id": "D8",
+   "file": "rumori/penna-2.mp4",
+   "db": -15.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 9245,
+   "car_fine": 9354,
+   "id": "D9",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -21.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 9608,
+   "car_fine": 9902,
+   "id": "D10",
+   "file": "rumori/penna-3.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 10593,
+   "car_fine": 11382,
+   "id": "D11",
+   "file": "rumori/passi_pietra-3-fuori.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 13223,
+   "car_fine": 13315,
+   "id": "D12",
+   "file": "rumori/lettera_apre-2.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "lettera apre"
+  },
+  {
+   "car": 14095,
+   "car_fine": 14174,
+   "id": "D13",
+   "file": "rumori/foglio-3.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 16028,
+   "car_fine": 17207,
+   "id": "D14",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -16.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 18082,
+   "car_fine": 18417,
+   "id": "D15",
+   "file": "rumori/sedia-2.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "sedia"
+  },
+  {
+   "car": 18197,
+   "car_fine": 18260,
+   "id": "D16",
+   "file": "rumori/foglio-4.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "foglio"
+  },
+  {
+   "car": 19826,
+   "car_fine": 19956,
+   "id": "D17",
+   "file": "rumori/lettera_apre-3.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "lettera apre"
+  },
+  {
+   "car": 20107,
+   "car_fine": 20443,
+   "id": "D18",
+   "file": "rumori/sedia-3.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 20634,
+   "car_fine": 21065,
+   "id": "D19",
+   "file": "rumori/foglio-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 21884,
+   "car_fine": 21963,
+   "id": "D20",
+   "file": "rumori/carta_brucia-1.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "carta brucia"
+  },
+  {
+   "car": 23322,
+   "car_fine": 24712,
+   "id": "D21",
+   "file": "rumori/campanello-2.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.21,
+   "durata_min_s": 0.85,
+   "nome": "campanello"
+  },
+  {
+   "car": 23648,
+   "car_fine": 24712,
+   "id": "D22",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 23735,
+   "car_fine": 24712,
+   "id": "D23",
+   "file": "rumori/sedia-4.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 24636,
+   "car_fine": 24712,
+   "id": "D24",
+   "file": "rumori/passi_legno-2-parte.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  }
+ ]
+}

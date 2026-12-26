@@ -1,0 +1,700 @@
+{
+ "libro": "montecristo",
+ "capitolo": 8,
+ "titolo": "Il castello d'If",
+ "caratteri": 24109,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1555,
+   "titolo": "Il corridoio che fa tremare",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1555,
+   "c1": 2897,
+   "titolo": "Quattr’ore al buio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2897,
+   "c1": 4781,
+   "titolo": "Una prigione che corre",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4781,
+   "c1": 6251,
+   "titolo": "L’aria è quasi la libertà",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 6251,
+   "c1": 8364,
+   "titolo": "Un sol lume ai Catalani",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 8364,
+   "c1": 9939,
+   "titolo": "Gendarme, abbiate pietà",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9939,
+   "c1": 11742,
+   "titolo": "Il castello d’If",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 11742,
+   "c1": 13032,
+   "titolo": "Quattro mani lo trattengono",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 13032,
+   "c1": 15342,
+   "titolo": "Come attraverso una nebbia",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 15342,
+   "c1": 17223,
+   "titolo": "La prima notte in piedi",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 17223,
+   "c1": 19229,
+   "titolo": "Dieci volte poteva gettarsi in mare",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 19229,
+   "c1": 21261,
+   "titolo": "I regolamenti della prigione",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 21261,
+   "c1": 22672,
+   "titolo": "Due righe a Mercedès",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 22672,
+   "c1": 24109,
+   "titolo": "I pazzi coi pazzi",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_prigione-1.mp4",
+   "volume": [
+    [
+     0,
+     -14.3
+    ],
+    [
+     3104,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5149,
+     -16.0
+    ],
+    [
+     14188,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_prigione-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14188,
+     -15.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c8-M1-il-corridoio",
+   "file": "anelli/c8-M1-il-corridoio.mp4",
+   "battuta_s": 3.809524,
+   "db": -9
+  },
+  {
+   "car": 1555,
+   "anello": "c8-M2-quattr-ore-al-buio",
+   "file": "anelli/c8-M2-quattr-ore-al-buio.mp4",
+   "battuta_s": 3.636364,
+   "db": -9.5
+  },
+  {
+   "car": 2897,
+   "anello": "c8-M3-una-prigione-che-corre",
+   "file": "anelli/c8-M3-una-prigione-che-corre.mp4",
+   "battuta_s": 3.461538,
+   "db": -9
+  },
+  {
+   "car": 4781,
+   "anello": "c8-M4-l-aria-e-quasi-la-liberta",
+   "file": "anelli/c8-M4-l-aria-e-quasi-la-liberta.mp4",
+   "battuta_s": 4.090909,
+   "db": -9
+  },
+  {
+   "car": 6251,
+   "anello": "c8-M5-un-sol-lume",
+   "file": "anelli/c8-M5-un-sol-lume.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.5
+  },
+  {
+   "car": 8364,
+   "anello": "c8-M6-dove-mi-conducete",
+   "file": "anelli/c8-M6-dove-mi-conducete.mp4",
+   "battuta_s": 3.75,
+   "db": -9.5
+  },
+  {
+   "car": 9939,
+   "anello": "c8-M7-la-roccia-nera",
+   "file": "anelli/c8-M7-la-roccia-nera.mp4",
+   "battuta_s": 4.285714,
+   "db": -11.5
+  },
+  {
+   "car": 10576,
+   "anello": "c8-M7-la-roccia-nera",
+   "file": "anelli/c8-M7-la-roccia-nera.mp4",
+   "battuta_s": 4.285714,
+   "db": -8.5
+  },
+  {
+   "car": 11742,
+   "anello": "c8-M8-slanciarsi-in-mare",
+   "file": "anelli/c8-M8-slanciarsi-in-mare.mp4",
+   "battuta_s": 2.4,
+   "db": -8.5
+  },
+  {
+   "car": 12043,
+   "anello": "c8-M8-slanciarsi-in-mare",
+   "file": "anelli/c8-M8-slanciarsi-in-mare.mp4",
+   "battuta_s": 2.4,
+   "db": -11.5
+  },
+  {
+   "car": 12495,
+   "anello": "c8-M8-slanciarsi-in-mare",
+   "file": "anelli/c8-M8-slanciarsi-in-mare.mp4",
+   "battuta_s": 2.4,
+   "db": -8.5
+  },
+  {
+   "car": 13032,
+   "anello": "c8-M9-come-in-una-nebbia",
+   "file": "anelli/c8-M9-come-in-una-nebbia.mp4",
+   "battuta_s": 4.444444,
+   "db": -9
+  },
+  {
+   "car": 15342,
+   "anello": "c8-M10-la-prima-notte",
+   "file": "anelli/c8-M10-la-prima-notte.mp4",
+   "battuta_s": 4.8,
+   "db": -12.5
+  },
+  {
+   "car": 17223,
+   "anello": "c8-M11-quel-che-poteva-fare",
+   "file": "anelli/c8-M11-quel-che-poteva-fare.mp4",
+   "battuta_s": 4.5,
+   "db": -8.5
+  },
+  {
+   "car": 19229,
+   "anello": "c8-M12-i-regolamenti",
+   "file": "anelli/c8-M12-i-regolamenti.mp4",
+   "battuta_s": 3.809524,
+   "db": -9.5
+  },
+  {
+   "car": 19659,
+   "anello": "c8-M12-i-regolamenti",
+   "file": "anelli/c8-M12-i-regolamenti.mp4",
+   "battuta_s": 3.809524,
+   "db": -12.5
+  },
+  {
+   "car": 21261,
+   "anello": "c8-M13-due-righe-a-mercedes",
+   "file": "anelli/c8-M13-due-righe-a-mercedes.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 22672,
+   "anello": "c8-M14-i-pazzi-coi-pazzi",
+   "file": "anelli/c8-M14-i-pazzi-coi-pazzi.mp4",
+   "battuta_s": 3.946667,
+   "db": -11.5,
+   "ripeti": false
+  },
+  {
+   "car": 23527,
+   "anello": "c8-M14-i-pazzi-coi-pazzi",
+   "file": "anelli/c8-M14-i-pazzi-coi-pazzi.mp4",
+   "battuta_s": 3.946667,
+   "db": -8.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 267,
+   "car_fine": 329,
+   "id": "D1",
+   "file": "rumori/passi_pietra-5.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 851,
+   "car_fine": 955,
+   "id": "D2",
+   "file": "rumori/bussa_forte-5.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "bussa forte"
+  },
+  {
+   "car": 1074,
+   "car_fine": 1208,
+   "id": "D3",
+   "file": "rumori/porta_ferro-5.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta ferro"
+  },
+  {
+   "car": 2068,
+   "car_fine": 2850,
+   "id": "D4",
+   "file": "rumori/sedia-4.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 2277,
+   "car_fine": 2353,
+   "id": "D5",
+   "file": "rumori/passi_pietra-1.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 2353,
+   "car_fine": 2396,
+   "id": "D6",
+   "file": "rumori/chiavi-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.59,
+   "durata_min_s": 1.11,
+   "nome": "chiavi"
+  },
+  {
+   "car": 2396,
+   "car_fine": 2850,
+   "id": "D7",
+   "file": "rumori/catenaccio-5.mp4",
+   "db": -0.4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "catenaccio"
+  },
+  {
+   "car": 3624,
+   "car_fine": 3719,
+   "id": "D8",
+   "file": "rumori/carrozza_parte-5.mp4",
+   "db": -1.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 3959,
+   "car_fine": 4058,
+   "id": "D9",
+   "file": "rumori/cavallo_trotto-5.mp4",
+   "db": -10.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cavallo trotto"
+  },
+  {
+   "car": 4259,
+   "car_fine": 4346,
+   "id": "D10",
+   "file": "rumori/passi_pietra-2.mp4",
+   "db": -1.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 5199,
+   "car_fine": 5275,
+   "id": "D11",
+   "file": "rumori/remi-5.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 5282,
+   "car_fine": 5324,
+   "id": "D12",
+   "file": "rumori/catene-1-lontano.mp4",
+   "db": -3.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "catene"
+  },
+  {
+   "car": 5955,
+   "car_fine": 6028,
+   "id": "D13",
+   "file": "rumori/remi-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 8447,
+   "car_fine": 8521,
+   "id": "D14",
+   "file": "rumori/vele-1.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "vele"
+  },
+  {
+   "car": 10576,
+   "car_fine": 11139,
+   "id": "D15",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 11994,
+   "car_fine": 12042,
+   "id": "D16",
+   "file": "rumori/caduta-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.32,
+   "durata_min_s": 0.22,
+   "nome": "caduta"
+  },
+  {
+   "car": 13059,
+   "car_fine": 13166,
+   "id": "D17",
+   "file": "rumori/caduta-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.32,
+   "durata_min_s": 0.22,
+   "nome": "caduta"
+  },
+  {
+   "car": 13417,
+   "car_fine": 13492,
+   "id": "D18",
+   "file": "rumori/scale_pietra-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 13895,
+   "car_fine": 15341,
+   "id": "D19",
+   "file": "rumori/porta_ferro-1-fuori.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.94,
+   "durata_min_s": 2.06,
+   "nome": "porta ferro"
+  },
+  {
+   "car": 14342,
+   "car_fine": 14398,
+   "id": "D20",
+   "file": "rumori/passi_pietra-3-lontano.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 16055,
+   "car_fine": 17041,
+   "id": "D21",
+   "file": "rumori/porta_ferro-2.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.63,
+   "durata_min_s": 0.44,
+   "nome": "porta ferro"
+  },
+  {
+   "car": 16447,
+   "car_fine": 17041,
+   "id": "D22",
+   "file": "rumori/passi_pietra-4-arriva.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 17342,
+   "car_fine": 19228,
+   "id": "D23",
+   "file": "rumori/catenaccio-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.3,
+   "durata_min_s": 0.91,
+   "nome": "catenaccio"
+  },
+  {
+   "car": 17408,
+   "car_fine": 17502,
+   "id": "D24",
+   "file": "rumori/singhiozzo-1.mp4",
+   "db": -15.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "singhiozzo"
+  },
+  {
+   "car": 19206,
+   "car_fine": 19229,
+   "id": "D25",
+   "file": "rumori/chiavi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.13,
+   "durata_min_s": 1.49,
+   "nome": "chiavi"
+  },
+  {
+   "car": 20264,
+   "car_fine": 20883,
+   "id": "D26",
+   "file": "rumori/chiavi-3.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.25,
+   "durata_min_s": 0.88,
+   "nome": "chiavi"
+  },
+  {
+   "car": 21646,
+   "car_fine": 22105,
+   "id": "D27",
+   "file": "rumori/catene-2-lontano.mp4",
+   "db": -7.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "catene"
+  },
+  {
+   "car": 22925,
+   "car_fine": 22995,
+   "id": "D28",
+   "file": "rumori/sedia-5.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "sedia"
+  },
+  {
+   "car": 23301,
+   "car_fine": 23357,
+   "id": "D29",
+   "file": "rumori/passi_pietra-5.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 23638,
+   "car_fine": 23683,
+   "id": "D30",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 23789,
+   "car_fine": 24108,
+   "id": "D31",
+   "file": "rumori/porta_ferro-3.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.01,
+   "durata_min_s": 0.71,
+   "nome": "porta ferro"
+  }
+ ]
+}

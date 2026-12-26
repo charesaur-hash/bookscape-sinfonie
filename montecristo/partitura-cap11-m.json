@@ -1,0 +1,460 @@
+{
+ "libro": "montecristo",
+ "capitolo": 11,
+ "titolo": "Il lupo di Corsica",
+ "caratteri": 15347,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1318,
+   "titolo": "Sbarcato in Francia",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1318,
+   "c1": 2631,
+   "titolo": "Egli s’avanza",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 2631,
+   "c1": 4063,
+   "titolo": "Dal telegrafo, Sire",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4063,
+   "c1": 5678,
+   "titolo": "Cadere, scacciato dal ridicolo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5678,
+   "c1": 7357,
+   "titolo": "Farsi un amico con una bugia",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7357,
+   "c1": 8879,
+   "titolo": "L’affare di S. Jacques",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8879,
+   "c1": 10720,
+   "titolo": "L’uomo dal soprabito blu",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 10720,
+   "c1": 12394,
+   "titolo": "Lo vedrete, almeno?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12394,
+   "c1": 13713,
+   "titolo": "La croce della Legion d’onore",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 13713,
+   "c1": 15347,
+   "titolo": "I figli fanno fare anticamera al padre",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -3.9
+    ],
+    [
+     13479,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13479,
+     -23.4
+    ],
+    [
+     13862,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13862,
+     -24.2
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c11-M1-un-colpo-nel-viso",
+   "file": "anelli/c11-M1-un-colpo-nel-viso.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 1318,
+   "anello": "c11-M2-egli-s-avanza",
+   "file": "anelli/c11-M2-egli-s-avanza.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.5
+  },
+  {
+   "car": 2631,
+   "anello": "c11-M3-avvisati-dal-telegrafo",
+   "file": "anelli/c11-M3-avvisati-dal-telegrafo.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 4063,
+   "anello": "c11-M4-cadere-scacciato-dal-ridicolo",
+   "file": "anelli/c11-M4-cadere-scacciato-dal-ridicolo.mp4",
+   "battuta_s": 3.103448,
+   "db": -11.5
+  },
+  {
+   "car": 5678,
+   "anello": "c11-M5-l-artifizio",
+   "file": "anelli/c11-M5-l-artifizio.mp4",
+   "battuta_s": 2.25,
+   "db": -12.5
+  },
+  {
+   "car": 7357,
+   "anello": "c11-M6-la-strada-s-jacques",
+   "file": "anelli/c11-M6-la-strada-s-jacques.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
+  },
+  {
+   "car": 8879,
+   "anello": "c11-M7-l-uomo-dal-soprabito-blu",
+   "file": "anelli/c11-M7-l-uomo-dal-soprabito-blu.mp4",
+   "battuta_s": 3.636364,
+   "db": -12
+  },
+  {
+   "car": 10720,
+   "anello": "c11-M8-un-lampo-negli-occhi",
+   "file": "anelli/c11-M8-un-lampo-negli-occhi.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
+  },
+  {
+   "car": 12394,
+   "anello": "c11-M9-la-croce",
+   "file": "anelli/c11-M9-la-croce.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 13713,
+   "anello": "c11-M10-mio-padre",
+   "file": "anelli/c11-M10-mio-padre.mp4",
+   "battuta_s": 3.541667,
+   "db": -8.5,
+   "ripeti": false
+  },
+  {
+   "car": 14167,
+   "anello": "c11-M10-mio-padre",
+   "file": "anelli/c11-M10-mio-padre.mp4",
+   "battuta_s": 3.541667,
+   "db": -11.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 42,
+   "car_fine": 294,
+   "id": "D1",
+   "file": "rumori/tavolo_colpo-2.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.0,
+   "durata_min_s": 0.7,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 1382,
+   "car_fine": 2630,
+   "id": "D2",
+   "file": "rumori/sedia-6.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 2420,
+   "car_fine": 2630,
+   "id": "D3",
+   "file": "rumori/tamburo_militare-2-lontano.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "tamburo militare"
+  },
+  {
+   "car": 3391,
+   "car_fine": 3473,
+   "id": "D4",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 3668,
+   "car_fine": 5677,
+   "id": "D5",
+   "file": "rumori/orologio_batte-13-lontano.mp4",
+   "db": -21.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "orologio batte"
+  },
+  {
+   "car": 5344,
+   "car_fine": 5677,
+   "id": "D6",
+   "file": "rumori/foglio-2.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 6094,
+   "car_fine": 6678,
+   "id": "D7",
+   "file": "rumori/passi_legno-2-fuori.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 6800,
+   "car_fine": 8009,
+   "id": "D8",
+   "file": "rumori/tuono-4-lontano.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "tuono"
+  },
+  {
+   "car": 8034,
+   "car_fine": 8878,
+   "id": "D9",
+   "file": "rumori/sedia-7.mp4",
+   "db": -17.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
+  },
+  {
+   "car": 9162,
+   "car_fine": 9229,
+   "id": "D10",
+   "file": "rumori/passi_pietra-4-lontano.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 10494,
+   "car_fine": 10719,
+   "id": "D11",
+   "file": "rumori/sedia-1.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "sedia"
+  },
+  {
+   "car": 11688,
+   "car_fine": 12663,
+   "id": "D12",
+   "file": "rumori/carrozza_passa-4-lontano.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza passa"
+  },
+  {
+   "car": 12410,
+   "car_fine": 12663,
+   "id": "D13",
+   "file": "rumori/abito-4.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 13479,
+   "car_fine": 13712,
+   "id": "D14",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 13713,
+   "car_fine": 13844,
+   "id": "D15",
+   "file": "rumori/carrozza_parte-4.mp4",
+   "db": -6.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 14035,
+   "car_fine": 14166,
+   "id": "D16",
+   "file": "rumori/campanello-4.mp4",
+   "db": -13.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.82,
+   "durata_min_s": 0.57,
+   "nome": "campanello"
+  },
+  {
+   "car": 14093,
+   "car_fine": 14166,
+   "id": "D17",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 14801,
+   "car_fine": 14954,
+   "id": "D18",
+   "file": "rumori/passi_legno-3-arriva.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 15296,
+   "car_fine": 15346,
+   "id": "D19",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  }
+ ]
+}

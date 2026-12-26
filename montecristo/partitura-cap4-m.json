@@ -1,0 +1,417 @@
+{
+ "libro": "montecristo",
+ "capitolo": 4,
+ "titolo": "Il complotto",
+ "caratteri": 12687,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1243,
+   "titolo": "Un rimedio alla cosa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1243,
+   "c1": 2504,
+   "titolo": "Papà Panfilo, vino!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2504,
+   "c1": 3839,
+   "titolo": "La muraglia di una prigione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3839,
+   "c1": 6206,
+   "titolo": "Alla tua salute, Dantès!",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6206,
+   "c1": 7585,
+   "titolo": "Carta, penna e calamaio",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7585,
+   "c1": 10117,
+   "titolo": "La mano sinistra",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 10117,
+   "c1": 11686,
+   "titolo": "Non è che uno scherzo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11686,
+   "c1": 12687,
+   "titolo": "L’affare è incamminato",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -23.5
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-5.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11846,
+     -23.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-M1-un-rimedio-alla-cosa",
+   "file": "anelli/c4-M1-un-rimedio-alla-cosa.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
+  },
+  {
+   "car": 1243,
+   "anello": "c4-M2-papa-panfilo-vino",
+   "file": "anelli/c4-M2-papa-panfilo-vino.mp4",
+   "battuta_s": 3.214286,
+   "db": -12.5
+  },
+  {
+   "car": 2504,
+   "anello": "c4-M3-la-lapide-di-una-tomba",
+   "file": "anelli/c4-M3-la-lapide-di-una-tomba.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 3197,
+   "anello": "c4-M3-la-lapide-di-una-tomba",
+   "file": "anelli/c4-M3-la-lapide-di-una-tomba.mp4",
+   "battuta_s": 4.0,
+   "db": -9.5
+  },
+  {
+   "car": 3839,
+   "anello": "c4-M4-alla-tua-salute-dantes",
+   "file": "anelli/c4-M4-alla-tua-salute-dantes.mp4",
+   "battuta_s": 2.727273,
+   "db": -9.5
+  },
+  {
+   "car": 6206,
+   "anello": "c4-M5-carta-penna-e-calamaio",
+   "file": "anelli/c4-M5-carta-penna-e-calamaio.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 7585,
+   "anello": "c4-M6-la-mano-sinistra",
+   "file": "anelli/c4-M6-la-mano-sinistra.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 10117,
+   "anello": "c4-M7-uno-scherzo",
+   "file": "anelli/c4-M7-uno-scherzo.mp4",
+   "battuta_s": 2.884615,
+   "db": -13
+  },
+  {
+   "car": 11686,
+   "anello": "c4-M8-l-affare-e-incamminato",
+   "file": "anelli/c4-M8-l-affare-e-incamminato.mp4",
+   "battuta_s": 3.383333,
+   "db": -8.5,
+   "ripeti": false
+  },
+  {
+   "car": 12177,
+   "anello": "c4-M8-l-affare-e-incamminato",
+   "file": "anelli/c4-M8-l-affare-e-incamminato.mp4",
+   "battuta_s": 3.383333,
+   "db": -11.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 176,
+   "car_fine": 1026,
+   "id": "D1",
+   "file": "rumori/sedia-6.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 1948,
+   "car_fine": 1989,
+   "id": "D2",
+   "file": "rumori/bicchiere-1.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 2352,
+   "car_fine": 2503,
+   "id": "D3",
+   "file": "rumori/vino-3.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 2766,
+   "car_fine": 2819,
+   "id": "D4",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -17.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 3197,
+   "car_fine": 5421,
+   "id": "D5",
+   "file": "rumori/sedia-7.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
+  },
+  {
+   "car": 4171,
+   "car_fine": 4218,
+   "id": "D6",
+   "file": "rumori/bicchiere-4.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 5100,
+   "car_fine": 5143,
+   "id": "D7",
+   "file": "rumori/sedia-1.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "sedia"
+  },
+  {
+   "car": 5918,
+   "car_fine": 5977,
+   "id": "D8",
+   "file": "rumori/vino-4.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 6684,
+   "car_fine": 6737,
+   "id": "D9",
+   "file": "rumori/foglio-1.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 7153,
+   "car_fine": 7229,
+   "id": "D10",
+   "file": "rumori/vino-5.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 7397,
+   "car_fine": 7438,
+   "id": "D11",
+   "file": "rumori/bicchiere-5.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.43,
+   "durata_min_s": 0.3,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 8568,
+   "car_fine": 8642,
+   "id": "D12",
+   "file": "rumori/penna-3.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 8765,
+   "car_fine": 8840,
+   "id": "D13",
+   "file": "rumori/penna-4.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 9775,
+   "car_fine": 9822,
+   "id": "D14",
+   "file": "rumori/penna-5.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 10357,
+   "car_fine": 10420,
+   "id": "D15",
+   "file": "rumori/foglio-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "foglio"
+  },
+  {
+   "car": 11102,
+   "car_fine": 11208,
+   "id": "D16",
+   "file": "rumori/campana-3-lontano.mp4",
+   "db": -17.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "campana"
+  },
+  {
+   "car": 11927,
+   "car_fine": 11987,
+   "id": "D17",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 12046,
+   "car_fine": 12109,
+   "id": "D18",
+   "file": "rumori/foglio-3-lontano.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 12120,
+   "car_fine": 12176,
+   "id": "D19",
+   "file": "rumori/passi_corsa-1-parte.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
+  }
+ ]
+}

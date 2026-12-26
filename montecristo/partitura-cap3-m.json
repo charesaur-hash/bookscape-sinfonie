@@ -1,0 +1,593 @@
+{
+ "libro": "montecristo",
+ "capitolo": 3,
+ "titolo": "I Catalani",
+ "caratteri": 21803,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1398,
+   "titolo": "Uno stormo venuto dalla Spagna",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 1398,
+   "c1": 2692,
+   "titolo": "La ragazza che sfoglia l’erica",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 2692,
+   "c1": 4797,
+   "titolo": "La centesima volta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4797,
+   "c1": 6916,
+   "titolo": "I sogni del pescatore",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6916,
+   "c1": 8450,
+   "titolo": "Il coltello catalano",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 8450,
+   "c1": 9247,
+   "titolo": "Eccolo qua",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9247,
+   "c1": 11637,
+   "titolo": "La mano al nemico",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 11637,
+   "c1": 14489,
+   "titolo": "Sotto il pergolato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 14489,
+   "c1": 15994,
+   "titolo": "Parole come piombo fuso",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15994,
+   "c1": 17966,
+   "titolo": "Il toro e i giostratori",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 17966,
+   "c1": 19218,
+   "titolo": "Ammenochè io non vi prenda parte",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 19218,
+   "c1": 21147,
+   "titolo": "Domani, o dopo domani",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 21147,
+   "c1": 21803,
+   "titolo": "Un’eccellente idea",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -13.4
+    ],
+    [
+     1276,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1276,
+     -19.4
+    ],
+    [
+     8450,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8898,
+     -18.5
+    ],
+    [
+     11637,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11637,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-lo-stormo",
+   "file": "anelli/c3-M1-lo-stormo.mp4",
+   "battuta_s": 1.956522,
+   "db": -9
+  },
+  {
+   "car": 1398,
+   "anello": "c3-M2-l-erica",
+   "file": "anelli/c3-M2-l-erica.mp4",
+   "battuta_s": 1.818182,
+   "db": -9.5
+  },
+  {
+   "car": 2692,
+   "anello": "c3-M3-la-centesima-volta",
+   "file": "anelli/c3-M3-la-centesima-volta.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.5
+  },
+  {
+   "car": 4797,
+   "anello": "c3-M4-i-sogni-del-pescatore",
+   "file": "anelli/c3-M4-i-sogni-del-pescatore.mp4",
+   "battuta_s": 2.045455,
+   "db": -12.5
+  },
+  {
+   "car": 6916,
+   "anello": "c3-M5-il-coltello-catalano",
+   "file": "anelli/c3-M5-il-coltello-catalano.mp4",
+   "battuta_s": 3.157895,
+   "db": -12
+  },
+  {
+   "car": 7675,
+   "anello": "c3-M5-il-coltello-catalano",
+   "file": "anelli/c3-M5-il-coltello-catalano.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
+  },
+  {
+   "car": 8450,
+   "anello": "c3-M6-eccolo",
+   "file": "anelli/c3-M6-eccolo.mp4",
+   "battuta_s": 3.461538,
+   "db": -11.5
+  },
+  {
+   "car": 9247,
+   "anello": "c3-M7-la-mano-al-nemico",
+   "file": "anelli/c3-M7-la-mano-al-nemico.mp4",
+   "battuta_s": 3.809524,
+   "db": -12
+  },
+  {
+   "car": 9846,
+   "anello": "c3-M7-la-mano-al-nemico",
+   "file": "anelli/c3-M7-la-mano-al-nemico.mp4",
+   "battuta_s": 3.809524,
+   "db": -9
+  },
+  {
+   "car": 10299,
+   "anello": "c3-M7-la-mano-al-nemico",
+   "file": "anelli/c3-M7-la-mano-al-nemico.mp4",
+   "battuta_s": 3.809524,
+   "db": -12
+  },
+  {
+   "car": 11637,
+   "anello": "c3-M8-sotto-il-pergolato",
+   "file": "anelli/c3-M8-sotto-il-pergolato.mp4",
+   "battuta_s": 3.6,
+   "db": -13
+  },
+  {
+   "car": 14489,
+   "anello": "c3-M9-parole-come-piombo",
+   "file": "anelli/c3-M9-parole-come-piombo.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.5
+  },
+  {
+   "car": 15653,
+   "anello": "c3-M9-parole-come-piombo",
+   "file": "anelli/c3-M9-parole-come-piombo.mp4",
+   "battuta_s": 3.636364,
+   "db": -9.5
+  },
+  {
+   "car": 15994,
+   "anello": "c3-M10-il-toro-e-i-giostratori",
+   "file": "anelli/c3-M10-il-toro-e-i-giostratori.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 16495,
+   "anello": "c3-M10-il-toro-e-i-giostratori",
+   "file": "anelli/c3-M10-il-toro-e-i-giostratori.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 17539,
+   "anello": "c3-M10-il-toro-e-i-giostratori",
+   "file": "anelli/c3-M10-il-toro-e-i-giostratori.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 17966,
+   "anello": "c3-M11-un-sinistro-sorriso",
+   "file": "anelli/c3-M11-un-sinistro-sorriso.mp4",
+   "battuta_s": 3.333333,
+   "db": -9.5
+  },
+  {
+   "car": 19218,
+   "anello": "c3-M12-il-pranzo-degli-sponsali",
+   "file": "anelli/c3-M12-il-pranzo-degli-sponsali.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 21147,
+   "anello": "c3-M13-una-lettera-un-idea",
+   "file": "anelli/c3-M13-una-lettera-un-idea.mp4",
+   "battuta_s": 2.741667,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1081,
+   "car_fine": 2691,
+   "id": "D1",
+   "file": "rumori/gabbiani-1.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 1322,
+   "car_fine": 1398,
+   "id": "D2",
+   "file": "rumori/passi_pietra-5.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 2240,
+   "car_fine": 2691,
+   "id": "D3",
+   "file": "rumori/sedia-3.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 4740,
+   "car_fine": 4796,
+   "id": "D4",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -6.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "monete conta"
+  },
+  {
+   "car": 6566,
+   "car_fine": 6619,
+   "id": "D5",
+   "file": "rumori/gabbiani-2-lontano.mp4",
+   "db": -22.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 6916,
+   "car_fine": 6960,
+   "id": "D6",
+   "file": "rumori/tavolo_colpo-2-fuori.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.0,
+   "durata_min_s": 0.7,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 7885,
+   "car_fine": 8077,
+   "id": "D7",
+   "file": "rumori/sedia-4.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 7907,
+   "car_fine": 7958,
+   "id": "D8",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi legno"
+  },
+  {
+   "car": 8644,
+   "car_fine": 8678,
+   "id": "D9",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 8800,
+   "car_fine": 9664,
+   "id": "D10",
+   "file": "rumori/sedia-5.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "sedia"
+  },
+  {
+   "car": 11472,
+   "car_fine": 11534,
+   "id": "D11",
+   "file": "rumori/passi_corsa-1-parte.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
+  },
+  {
+   "car": 12673,
+   "car_fine": 12679,
+   "id": "D12",
+   "file": "rumori/sedia-6.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 13067,
+   "car_fine": 13122,
+   "id": "D13",
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 13364,
+   "car_fine": 13397,
+   "id": "D14",
+   "file": "rumori/risate-1.mp4",
+   "db": -20.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "risate"
+  },
+  {
+   "car": 15423,
+   "car_fine": 15520,
+   "id": "D15",
+   "file": "rumori/vino-5.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 16240,
+   "car_fine": 16279,
+   "id": "D16",
+   "file": "rumori/vino-1.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 16451,
+   "car_fine": 16494,
+   "id": "D17",
+   "file": "rumori/vetro_rompe-2.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.82,
+   "durata_min_s": 0.57,
+   "nome": "vetro rompe"
+  },
+  {
+   "car": 16545,
+   "car_fine": 16839,
+   "id": "D18",
+   "file": "rumori/gabbiani-3-lontano.mp4",
+   "db": -22.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 17933,
+   "car_fine": 17965,
+   "id": "D19",
+   "file": "rumori/sedia-7.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "sedia"
+  },
+  {
+   "car": 18876,
+   "car_fine": 19217,
+   "id": "D20",
+   "file": "rumori/tavolo_colpo-4.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.63,
+   "durata_min_s": 0.44,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 19702,
+   "car_fine": 20110,
+   "id": "D21",
+   "file": "rumori/campana-5-lontano.mp4",
+   "db": -13.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "campana"
+  },
+  {
+   "car": 21532,
+   "car_fine": 21592,
+   "id": "D22",
+   "file": "rumori/passi_ghiaia-5-parte.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  }
+ ]
+}
