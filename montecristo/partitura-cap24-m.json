@@ -1,0 +1,709 @@
+{
+ "libro": "montecristo",
+ "capitolo": 24,
+ "titolo": "L'abbagliamento",
+ "caratteri": 20445,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1767,
+   "titolo": "Migliaia di cicale invisibili",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 1767,
+   "c1": 3292,
+   "titolo": "Un seno nascosto come il bagno di una ninfa",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 3292,
+   "c1": 4908,
+   "titolo": "La roccia che era scesa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4908,
+   "c1": 6270,
+   "titolo": "La roccia cede",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 6270,
+   "c1": 7744,
+   "titolo": "Vediamo, siamo uomini",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7744,
+   "c1": 9108,
+   "titolo": "Borgia, con una fiaccola",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9108,
+   "c1": 10464,
+   "titolo": "Un chiarore azzurro",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 10464,
+   "c1": 12110,
+   "titolo": "Una parte del muro risponde",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12110,
+   "c1": 13548,
+   "titolo": "La zappa che pesa e poi non pesa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 13548,
+   "c1": 14968,
+   "titolo": "Il ferro suona sopra un altro ferro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14968,
+   "c1": 16477,
+   "titolo": "L’arme della famiglia Spada",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16477,
+   "c1": 18096,
+   "titolo": "Chiuse gli occhi come i bambini",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 18096,
+   "c1": 19118,
+   "titolo": "Corre per l’isola gridando",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 19118,
+   "c1": 20445,
+   "titolo": "Mille verghe, venticinquemila scudi",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_cicale-1.mp4",
+   "volume": [
+    [
+     0,
+     -26.8
+    ],
+    [
+     9108,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9108,
+     -24.8
+    ],
+    [
+     12722,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_cicale-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12722,
+     -27.2
+    ],
+    [
+     13043,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13043,
+     -24.2
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c24-M1-migliaia-di-cicale",
+   "file": "anelli/c24-M1-migliaia-di-cicale.mp4",
+   "battuta_s": 4.090909,
+   "db": -8.5
+  },
+  {
+   "car": 1767,
+   "anello": "c24-M2-statua-del-suo-piedistallo",
+   "file": "anelli/c24-M2-statua-del-suo-piedistallo.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
+  },
+  {
+   "car": 3292,
+   "anello": "c24-M3-l-invenzione-infernale",
+   "file": "anelli/c24-M3-l-invenzione-infernale.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.5
+  },
+  {
+   "car": 4908,
+   "anello": "c24-M4-sisifo",
+   "file": "anelli/c24-M4-sisifo.mp4",
+   "battuta_s": 3.0,
+   "db": -8
+  },
+  {
+   "car": 6270,
+   "anello": "c24-M5-siamo-uomini",
+   "file": "anelli/c24-M5-siamo-uomini.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 6935,
+   "anello": "c24-M5-siamo-uomini",
+   "file": "anelli/c24-M5-siamo-uomini.mp4",
+   "battuta_s": 4.0,
+   "db": -12
+  },
+  {
+   "car": 7744,
+   "anello": "c24-M6-cesare-borgia-e-due-sgherri",
+   "file": "anelli/c24-M6-cesare-borgia-e-due-sgherri.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 9108,
+   "anello": "c24-M7-un-chiarore-azzurrognolo",
+   "file": "anelli/c24-M7-un-chiarore-azzurrognolo.mp4",
+   "battuta_s": 3.809524,
+   "db": -8.5
+  },
+  {
+   "car": 10044,
+   "anello": "c24-M7-un-chiarore-azzurrognolo",
+   "file": "anelli/c24-M7-un-chiarore-azzurrognolo.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 10464,
+   "anello": "c24-M8-un-eco-piu-sordo",
+   "file": "anelli/c24-M8-un-eco-piu-sordo.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
+  },
+  {
+   "car": 12110,
+   "anello": "c24-M9-sul-punto-di-svenire",
+   "file": "anelli/c24-M9-sul-punto-di-svenire.mp4",
+   "battuta_s": 4.090909,
+   "db": -9
+  },
+  {
+   "car": 13548,
+   "anello": "c24-M10-ferro-sopra-ferro",
+   "file": "anelli/c24-M10-ferro-sopra-ferro.mp4",
+   "battuta_s": 3.636364,
+   "db": -8.5
+  },
+  {
+   "car": 14968,
+   "anello": "c24-M11-una-spada-sullo-scudo",
+   "file": "anelli/c24-M11-una-spada-sullo-scudo.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.5
+  },
+  {
+   "car": 16477,
+   "anello": "c24-M12-e-rimase-abbagliato",
+   "file": "anelli/c24-M12-e-rimase-abbagliato.mp4",
+   "battuta_s": 3.478261,
+   "db": -7.5
+  },
+  {
+   "car": 18096,
+   "anello": "c24-M13-solissimo",
+   "file": "anelli/c24-M13-solissimo.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 19118,
+   "anello": "c24-M14-una-preghiera-a-dio-soltanto",
+   "file": "anelli/c24-M14-una-preghiera-a-dio-soltanto.mp4",
+   "battuta_s": 2.8,
+   "db": -8.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 366,
+   "car_fine": 1766,
+   "id": "D1",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 1608,
+   "car_fine": 1766,
+   "id": "D2",
+   "file": "rumori/vele-1-lontano.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "vele"
+  },
+  {
+   "car": 2142,
+   "car_fine": 2290,
+   "id": "D3",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 2817,
+   "car_fine": 3291,
+   "id": "D4",
+   "file": "rumori/remi-3-lontano.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 3403,
+   "car_fine": 4606,
+   "id": "D5",
+   "file": "rumori/sassi-3.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "sassi"
+  },
+  {
+   "car": 4145,
+   "car_fine": 4256,
+   "id": "D6",
+   "file": "rumori/scavo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "scavo"
+  },
+  {
+   "car": 4330,
+   "car_fine": 4606,
+   "id": "D7",
+   "file": "rumori/ramo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.78,
+   "durata_min_s": 0.55,
+   "nome": "ramo"
+  },
+  {
+   "car": 4940,
+   "car_fine": 5618,
+   "id": "D8",
+   "file": "rumori/scavo-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "scavo"
+  },
+  {
+   "car": 5253,
+   "car_fine": 5618,
+   "id": "D9",
+   "file": "rumori/acciarino-1.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.35,
+   "nome": "acciarino"
+  },
+  {
+   "car": 5281,
+   "car_fine": 5618,
+   "id": "D10",
+   "file": "rumori/cannone-3.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.53,
+   "durata_min_s": 1.07,
+   "nome": "cannone"
+  },
+  {
+   "car": 5883,
+   "car_fine": 6269,
+   "id": "D11",
+   "file": "rumori/pietra_muove-1.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "pietra muove"
+  },
+  {
+   "car": 6126,
+   "car_fine": 6269,
+   "id": "D12",
+   "file": "rumori/tuffo-3.mp4",
+   "db": -0.3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "tuffo"
+  },
+  {
+   "car": 6438,
+   "car_fine": 6814,
+   "id": "D13",
+   "file": "rumori/cuore-1.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "cuore"
+  },
+  {
+   "car": 6677,
+   "car_fine": 6814,
+   "id": "D14",
+   "file": "rumori/pietra_muove-2.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "pietra muove"
+  },
+  {
+   "car": 8027,
+   "car_fine": 8769,
+   "id": "D15",
+   "file": "rumori/passi_pietra-3-lontano.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi pietra"
+  },
+  {
+   "car": 9108,
+   "car_fine": 9241,
+   "id": "D16",
+   "file": "rumori/scale_pietra-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 10734,
+   "car_fine": 11580,
+   "id": "D17",
+   "file": "rumori/piccone-3.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "piccone"
+  },
+  {
+   "car": 11401,
+   "car_fine": 11580,
+   "id": "D18",
+   "file": "rumori/raschio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "raschio"
+  },
+  {
+   "car": 11728,
+   "car_fine": 12109,
+   "id": "D19",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 12574,
+   "car_fine": 12721,
+   "id": "D20",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "scale pietra"
+  },
+  {
+   "car": 13017,
+   "car_fine": 13547,
+   "id": "D21",
+   "file": "rumori/vino-3.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  },
+  {
+   "car": 13490,
+   "car_fine": 13547,
+   "id": "D22",
+   "file": "rumori/pietra_muove-3.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "pietra muove"
+  },
+  {
+   "car": 13651,
+   "car_fine": 13689,
+   "id": "D23",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.02,
+   "nome": "sassi"
+  },
+  {
+   "car": 14651,
+   "car_fine": 14967,
+   "id": "D24",
+   "file": "rumori/scavo-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "scavo"
+  },
+  {
+   "car": 14703,
+   "car_fine": 14967,
+   "id": "D25",
+   "file": "rumori/lima-3.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "lima"
+  },
+  {
+   "car": 15441,
+   "car_fine": 15670,
+   "id": "D26",
+   "file": "rumori/ramo-3.mp4",
+   "db": -0.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "ramo"
+  },
+  {
+   "car": 15851,
+   "car_fine": 16476,
+   "id": "D27",
+   "file": "rumori/scavo-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "scavo"
+  },
+  {
+   "car": 17154,
+   "car_fine": 17662,
+   "id": "D28",
+   "file": "rumori/legno_spezza-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.74,
+   "durata_min_s": 0.52,
+   "nome": "legno spezza"
+  },
+  {
+   "car": 17931,
+   "car_fine": 18483,
+   "id": "D29",
+   "file": "rumori/monete-1.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "monete"
+  },
+  {
+   "car": 18689,
+   "car_fine": 20444,
+   "id": "D30",
+   "file": "rumori/sassi-3.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "sassi"
+  },
+  {
+   "car": 19509,
+   "car_fine": 20444,
+   "id": "D31",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "monete conta"
+  },
+  {
+   "car": 20174,
+   "car_fine": 20444,
+   "id": "D32",
+   "file": "rumori/pietra_muove-1.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "pietra muove"
+  }
+ ]
+}

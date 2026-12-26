@@ -1,0 +1,531 @@
+{
+ "libro": "montecristo",
+ "capitolo": 22,
+ "titolo": "I contrabbandieri",
+ "caratteri": 17122,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2099,
+   "titolo": "La Giovane Amelia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2099,
+   "c1": 2822,
+   "titolo": "Non fece alcuna confessione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2822,
+   "c1": 4320,
+   "titolo": "Non si conosceva da sé stesso",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4320,
+   "c1": 5791,
+   "titolo": "Gli occhi della iena e del lupo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5791,
+   "c1": 7349,
+   "titolo": "Un berretto rosso e una stiva piena",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7349,
+   "c1": 9181,
+   "titolo": "Uno scoglio di granito rosa",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 9181,
+   "c1": 10509,
+   "titolo": "Fuochi sulla costa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10509,
+   "c1": 11806,
+   "titolo": "Dolore, tu non sei un male",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 11806,
+   "c1": 13651,
+   "titolo": "A che serve imparare tutte queste cose?",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 13651,
+   "c1": 15167,
+   "titolo": "Venti volte davanti all’isola",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15167,
+   "c1": 17122,
+   "titolo": "Un nome detto da un altro",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -22.1
+    ],
+    [
+     2822,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7349,
+     -21.9
+    ],
+    [
+     15033,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_locanda-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15167,
+     -24.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c22-M1-la-giovane-amelia",
+   "file": "anelli/c22-M1-la-giovane-amelia.mp4",
+   "battuta_s": 1.730769,
+   "db": -9
+  },
+  {
+   "car": 2099,
+   "anello": "c22-M2-non-fece-alcuna-confessione",
+   "file": "anelli/c22-M2-non-fece-alcuna-confessione.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 2822,
+   "anello": "c22-M3-lo-specchio-del-barbiere",
+   "file": "anelli/c22-M3-lo-specchio-del-barbiere.mp4",
+   "battuta_s": 4.090909,
+   "db": -8.5
+  },
+  {
+   "car": 4320,
+   "anello": "c22-M4-un-suono-di-strana-dolcezza",
+   "file": "anelli/c22-M4-un-suono-di-strana-dolcezza.mp4",
+   "battuta_s": 3.636364,
+   "db": -8.5
+  },
+  {
+   "car": 5791,
+   "anello": "c22-M5-mussoline-e-polvere-inglese",
+   "file": "anelli/c22-M5-mussoline-e-polvere-inglese.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 7349,
+   "anello": "c22-M6-una-rosea-tinta",
+   "file": "anelli/c22-M6-una-rosea-tinta.mp4",
+   "battuta_s": 3.75,
+   "db": -8
+  },
+  {
+   "car": 9181,
+   "anello": "c22-M7-fuochi-sulla-costa",
+   "file": "anelli/c22-M7-fuochi-sulla-costa.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 10509,
+   "anello": "c22-M8-dolore-tu-non-sei-un-male",
+   "file": "anelli/c22-M8-dolore-tu-non-sei-un-male.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.5
+  },
+  {
+   "car": 11806,
+   "anello": "c22-M9-jacopo-alla-bussola",
+   "file": "anelli/c22-M9-jacopo-alla-bussola.mp4",
+   "battuta_s": 3.157895,
+   "db": -9
+  },
+  {
+   "car": 13651,
+   "anello": "c22-M10-due-mesi-e-mezzo",
+   "file": "anelli/c22-M10-due-mesi-e-mezzo.mp4",
+   "battuta_s": 2.727273,
+   "db": -9
+  },
+  {
+   "car": 15167,
+   "anello": "c22-M11-l-osteria-di-via-dell-olio",
+   "file": "anelli/c22-M11-l-osteria-di-via-dell-olio.mp4",
+   "battuta_s": 2.035417,
+   "db": -8.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 561,
+   "car_fine": 910,
+   "id": "D1",
+   "file": "rumori/remi-2-lontano.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 1417,
+   "car_fine": 1856,
+   "id": "D2",
+   "file": "rumori/vele-1-lontano.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "vele"
+  },
+  {
+   "car": 1665,
+   "car_fine": 1856,
+   "id": "D3",
+   "file": "rumori/cannone-2-lontano.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.27,
+   "durata_min_s": 1.59,
+   "nome": "cannone"
+  },
+  {
+   "car": 2853,
+   "car_fine": 5790,
+   "id": "D4",
+   "file": "rumori/gabbiani-1-lontano.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 3702,
+   "car_fine": 5790,
+   "id": "D5",
+   "file": "rumori/rasoio-1.mp4",
+   "db": -1.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "rasoio"
+  },
+  {
+   "car": 5915,
+   "car_fine": 6766,
+   "id": "D6",
+   "file": "rumori/monete-3.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.29,
+   "durata_min_s": 0.9,
+   "nome": "monete"
+  },
+  {
+   "car": 6978,
+   "car_fine": 7348,
+   "id": "D7",
+   "file": "rumori/argano-1-lontano.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "argano"
+  },
+  {
+   "car": 7491,
+   "car_fine": 7971,
+   "id": "D8",
+   "file": "rumori/vele-2.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "vele"
+  },
+  {
+   "car": 7687,
+   "car_fine": 7971,
+   "id": "D9",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "legno scricchiola"
+  },
+  {
+   "car": 8044,
+   "car_fine": 9180,
+   "id": "D10",
+   "file": "rumori/gabbiani-2-lontano.mp4",
+   "db": -17.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 8749,
+   "car_fine": 9180,
+   "id": "D11",
+   "file": "rumori/foglio-3-lontano.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 9914,
+   "car_fine": 9988,
+   "id": "D12",
+   "file": "rumori/remi-3.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "remi"
+  },
+  {
+   "car": 10319,
+   "car_fine": 10372,
+   "id": "D13",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "monete conta"
+  },
+  {
+   "car": 10754,
+   "car_fine": 10979,
+   "id": "D14",
+   "file": "rumori/fucilata-2-lontano.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "fucilata"
+  },
+  {
+   "car": 11671,
+   "car_fine": 11805,
+   "id": "D15",
+   "file": "rumori/caduta-3.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "caduta"
+  },
+  {
+   "car": 12932,
+   "car_fine": 13401,
+   "id": "D16",
+   "file": "rumori/vele-3.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "vele"
+  },
+  {
+   "car": 13071,
+   "car_fine": 13401,
+   "id": "D17",
+   "file": "rumori/foglio-4.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "foglio"
+  },
+  {
+   "car": 14030,
+   "car_fine": 14628,
+   "id": "D18",
+   "file": "rumori/gabbiani-3-lontano.mp4",
+   "db": -18.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "gabbiani"
+  },
+  {
+   "car": 14322,
+   "car_fine": 14628,
+   "id": "D19",
+   "file": "rumori/monete-4-lontano.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "monete"
+  },
+  {
+   "car": 15057,
+   "car_fine": 15900,
+   "id": "D20",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 15307,
+   "car_fine": 15900,
+   "id": "D21",
+   "file": "rumori/bicchiere-2.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "bicchiere"
+  },
+  {
+   "car": 15933,
+   "car_fine": 16284,
+   "id": "D22",
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -0.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "tavolo colpo"
+  },
+  {
+   "car": 16335,
+   "car_fine": 17121,
+   "id": "D23",
+   "file": "rumori/sedia-4.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 16932,
+   "car_fine": 17121,
+   "id": "D24",
+   "file": "rumori/vino-2.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "vino"
+  }
+ ]
+}
