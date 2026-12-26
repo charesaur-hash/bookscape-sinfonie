@@ -1,0 +1,354 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 4,
+ "titolo": "Capitolo 4",
+ "caratteri": 30954,
+ "versione": 6,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1418,
+   "titolo": "La biblioteca",
+   "colore": "#7DA67A",
+   "umore": "calma"
+  },
+  {
+   "c0": 1418,
+   "c1": 5057,
+   "titolo": "Lady Enrico",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 5057,
+   "c1": 5603,
+   "titolo": "Capelli color paglia",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 5603,
+   "c1": 7295,
+   "titolo": "D'una attrice",
+   "colore": "#C97B84",
+   "umore": "amore"
+  },
+  {
+   "c0": 7295,
+   "c1": 8540,
+   "titolo": "Londra di sera",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 8540,
+   "c1": 12390,
+   "titolo": "Il teatrino",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 12390,
+   "c1": 14787,
+   "titolo": "Giulietta",
+   "colore": "#C97B84",
+   "umore": "amore"
+  },
+  {
+   "c0": 14787,
+   "c1": 18348,
+   "titolo": "Ne ho amate troppe",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
+  },
+  {
+   "c0": 18348,
+   "c1": 20697,
+   "titolo": "Così timida",
+   "colore": "#D08A6E",
+   "umore": "tenera"
+  },
+  {
+   "c0": 20697,
+   "c1": 24791,
+   "titolo": "Tutte le eroine",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
+  },
+  {
+   "c0": 24791,
+   "c1": 30309,
+   "titolo": "L'esperimento",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 30309,
+   "c1": 30765,
+   "titolo": "Il tramonto",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 30765,
+   "c1": 30953,
+   "titolo": "Il telegramma",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-c4-biblioteca",
+   "file": "rumori/amb-c4-biblioteca.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     0,
+     -99
+    ],
+    [
+     41,
+     -20
+    ],
+    [
+     30476,
+     -20
+    ],
+    [
+     30528,
+     -99
+    ],
+    [
+     30953,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c4-via-al-tramonto",
+   "file": "rumori/amb-c4-via-al-tramonto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     30476,
+     -99
+    ],
+    [
+     30528,
+     -21
+    ],
+    [
+     30765,
+     -21
+    ],
+    [
+     30812,
+     -99
+    ],
+    [
+     30953,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c4-anticamera",
+   "file": "rumori/amb-c4-anticamera.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     30765,
+     -99
+    ],
+    [
+     30812,
+     -20
+    ],
+    [
+     30953,
+     -20
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d4-M1-la-biblioteca",
+   "file": "anelli/d4-M1-la-biblioteca.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 1418,
+   "anello": "d4-M2-lady-enrico",
+   "file": "anelli/d4-M2-lady-enrico.mp4",
+   "battuta_s": 1.3043,
+   "db": -9
+  },
+  {
+   "car": 5057,
+   "anello": "d4-M3-capelli-color-paglia",
+   "file": "anelli/d4-M3-capelli-color-paglia.mp4",
+   "battuta_s": 3.8095,
+   "db": -9
+  },
+  {
+   "car": 5603,
+   "anello": "d4-M4-d-una-attrice",
+   "file": "anelli/d4-M4-d-una-attrice.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 7295,
+   "anello": "d4-M5-londra-di-sera",
+   "file": "anelli/d4-M5-londra-di-sera.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 8540,
+   "anello": "d4-M6-il-teatrino",
+   "file": "anelli/d4-M6-il-teatrino.mp4",
+   "battuta_s": 1.6071,
+   "db": -9
+  },
+  {
+   "car": 12390,
+   "anello": "d4-M7-giulietta",
+   "file": "anelli/d4-M7-giulietta.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 14787,
+   "anello": "d4-M8-ne-ho-amate-troppe",
+   "file": "anelli/d4-M8-ne-ho-amate-troppe.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 18348,
+   "anello": "d4-M9-cosi-timida",
+   "file": "anelli/d4-M9-cosi-timida.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 20697,
+   "anello": "d4-M10-tutte-le-eroine",
+   "file": "anelli/d4-M10-tutte-le-eroine.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 24791,
+   "anello": "d4-M11-l-esperimento",
+   "file": "anelli/d4-M11-l-esperimento.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 30309,
+   "anello": "d4-M12-il-tramonto",
+   "file": "anelli/d4-M12-il-tramonto.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 30765,
+   "anello": "d4-M13-il-telegramma",
+   "file": "anelli/d4-M13-il-telegramma.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1198,
+   "car_fine": 1273,
+   "id": "D1",
+   "file": "rumori/ev-c4-tic-tac.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.2,
+   "durata_min_s": 3.4
+  },
+  {
+   "car": 1320,
+   "car_fine": 1373,
+   "id": "D2",
+   "file": "rumori/ev-c4-passo-e-porta.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.3,
+   "durata_min_s": 2.7
+  },
+  {
+   "car": 4815,
+   "car_fine": 4848,
+   "id": "D3",
+   "file": "rumori/ev-c4-porta-chiusa.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.0,
+   "durata_min_s": 1.8
+  },
+  {
+   "car": 30365,
+   "car_fine": 30394,
+   "id": "D4",
+   "file": "rumori/ev-c4-bussare.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.7
+  },
+  {
+   "car": 30854,
+   "car_fine": 30895,
+   "id": "D5",
+   "file": "rumori/ev-c4-telegramma.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.7,
+   "durata_min_s": 1.7
+  }
+ ]
+}
