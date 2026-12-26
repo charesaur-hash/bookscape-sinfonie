@@ -1,0 +1,320 @@
+{
+ "libro": "montecristo",
+ "capitolo": 111,
+ "titolo": "La partenza",
+ "caratteri": 9228,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1325,
+   "titolo": "Tre catastrofi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1325,
+   "c1": 2540,
+   "titolo": "Risuonò il campanello",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2540,
+   "c1": 3813,
+   "titolo": "Riconducetelo guarito",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 3813,
+   "c1": 5233,
+   "titolo": "Non mi dimenticate",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5233,
+   "c1": 6648,
+   "titolo": "Addormentatevi in pace",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6648,
+   "c1": 8146,
+   "titolo": "La salita di Villejuif",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8146,
+   "c1": 9228,
+   "titolo": "Gran città",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_salotto-1.mp4",
+   "volume": [
+    [
+     0,
+     -27.6
+    ],
+    [
+     5708,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5708,
+     -20.8
+    ],
+    [
+     7195,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7195,
+     -16.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c111-M1-il-genio-cattivo",
+   "file": "anelli/c111-M1-il-genio-cattivo.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  },
+  {
+   "car": 435,
+   "anello": "c111-M1-il-genio-cattivo",
+   "file": "anelli/c111-M1-il-genio-cattivo.mp4",
+   "battuta_s": 2.25,
+   "db": -12
+  },
+  {
+   "car": 1325,
+   "anello": "c111-M2-sono-uscito-da-un-sogno",
+   "file": "anelli/c111-M2-sono-uscito-da-un-sogno.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 1790,
+   "anello": "c111-M2-sono-uscito-da-un-sogno",
+   "file": "anelli/c111-M2-sono-uscito-da-un-sogno.mp4",
+   "battuta_s": 3.809524,
+   "db": -8.5
+  },
+  {
+   "car": 2540,
+   "anello": "c111-M3-da-prima-a-marsiglia",
+   "file": "anelli/c111-M3-da-prima-a-marsiglia.mp4",
+   "battuta_s": 4.090909,
+   "db": -11.5
+  },
+  {
+   "car": 3813,
+   "anello": "c111-M4-un-uomo-debole-e-vanitoso",
+   "file": "anelli/c111-M4-un-uomo-debole-e-vanitoso.mp4",
+   "battuta_s": 4.444444,
+   "db": -11
+  },
+  {
+   "car": 5233,
+   "anello": "c111-M5-sindbad-il-marinaro",
+   "file": "anelli/c111-M5-sindbad-il-marinaro.mp4",
+   "battuta_s": 3.913043,
+   "db": -11
+  },
+  {
+   "car": 6648,
+   "anello": "c111-M6-un-mare-di-lumi",
+   "file": "anelli/c111-M6-un-mare-di-lumi.mp4",
+   "battuta_s": 3.6,
+   "db": -7.5
+  },
+  {
+   "car": 8146,
+   "anello": "c111-M7-addio-parigi",
+   "file": "anelli/c111-M7-addio-parigi.mp4",
+   "battuta_s": 4.159259,
+   "db": -9.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1839,
+   "car_fine": 2304,
+   "id": "D1",
+   "file": "rumori/campanello-4.mp4",
+   "db": -17.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.82,
+   "durata_min_s": 0.57,
+   "nome": "campanello"
+  },
+  {
+   "car": 1955,
+   "car_fine": 2304,
+   "id": "D2",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "porta apre"
+  },
+  {
+   "car": 2480,
+   "car_fine": 2539,
+   "id": "D3",
+   "file": "rumori/sedia-5.mp4",
+   "db": -13.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "sedia"
+  },
+  {
+   "car": 2741,
+   "car_fine": 2795,
+   "id": "D4",
+   "file": "rumori/abito-4.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "abito"
+  },
+  {
+   "car": 3046,
+   "car_fine": 3133,
+   "id": "D5",
+   "file": "rumori/sedia-6.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "sedia"
+  },
+  {
+   "car": 5028,
+   "car_fine": 5232,
+   "id": "D6",
+   "file": "rumori/singhiozzo-2.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "singhiozzo"
+  },
+  {
+   "car": 6294,
+   "car_fine": 6647,
+   "id": "D7",
+   "file": "rumori/cavallo_sbuffa-2.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "cavallo sbuffa"
+  },
+  {
+   "car": 7035,
+   "car_fine": 8145,
+   "id": "D8",
+   "file": "rumori/carrozza_parte-4.mp4",
+   "db": -17.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  },
+  {
+   "car": 7257,
+   "car_fine": 8145,
+   "id": "D9",
+   "file": "rumori/campanello-5.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "campanello"
+  },
+  {
+   "car": 7776,
+   "car_fine": 8145,
+   "id": "D10",
+   "file": "rumori/passi_ghiaia-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 9082,
+   "car_fine": 9227,
+   "id": "D11",
+   "file": "rumori/carrozza_parte-5.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "carrozza parte"
+  }
+ ]
+}
