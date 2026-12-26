@@ -1,0 +1,346 @@
+{
+ "libro": "ritratto-dorian-gray",
+ "capitolo": 1,
+ "titolo": "Capitolo 1",
+ "caratteri": 27096,
+ "versione": 5,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -6 = abbassa di 6 dB) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso), così il rumore si sente chiaro."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1980,
+   "titolo": "Lo studio",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 1980,
+   "c1": 5796,
+   "titolo": "L'opera migliore",
+   "colore": "#C9A15B",
+   "umore": "serena"
+  },
+  {
+   "c0": 5796,
+   "c1": 7552,
+   "titolo": "Il suo nome",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 7552,
+   "c1": 8318,
+   "titolo": "Nel giardino",
+   "colore": "#8FAE8A",
+   "umore": "natura"
+  },
+  {
+   "c0": 8318,
+   "c1": 9645,
+   "titolo": "Ogni ritratto",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 9645,
+   "c1": 10338,
+   "titolo": "Tutta la storia",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 10338,
+   "c1": 12942,
+   "titolo": "Gli occhi",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
+  },
+  {
+   "c0": 12942,
+   "c1": 17407,
+   "titolo": "Lady Brandon",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 17407,
+   "c1": 21581,
+   "titolo": "Ogni giorno",
+   "colore": "#C97B84",
+   "umore": "amore"
+  },
+  {
+   "c0": 21581,
+   "c1": 24158,
+   "titolo": "È molto preso di te?",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 24158,
+   "c1": 26071,
+   "titolo": "I passeri",
+   "colore": "#8FAE8A",
+   "umore": "natura"
+  },
+  {
+   "c0": 26071,
+   "c1": 27095,
+   "titolo": "È nello studio",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-c1-studio",
+   "file": "rumori/amb-c1-studio.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     0,
+     -99
+    ],
+    [
+     49,
+     -20
+    ],
+    [
+     7552,
+     -20
+    ],
+    [
+     7597,
+     -99
+    ],
+    [
+     27095,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-c1-giardino",
+   "file": "rumori/amb-c1-giardino.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7552,
+     -99
+    ],
+    [
+     7597,
+     -19
+    ],
+    [
+     27095,
+     -19
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "d1-M1-lo-studio",
+   "file": "anelli/d1-M1-lo-studio.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 1980,
+   "anello": "d1-M2-l-opera-migliore",
+   "file": "anelli/d1-M2-l-opera-migliore.mp4",
+   "battuta_s": 3.8095,
+   "db": -9
+  },
+  {
+   "car": 5796,
+   "anello": "d1-M3-il-suo-nome",
+   "file": "anelli/d1-M3-il-suo-nome.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 7552,
+   "anello": "d1-M4-nel-giardino",
+   "file": "anelli/d1-M4-nel-giardino.mp4",
+   "battuta_s": 2.1429,
+   "db": -9
+  },
+  {
+   "car": 8318,
+   "anello": "d1-M5-ogni-ritratto",
+   "file": "anelli/d1-M5-ogni-ritratto.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 9645,
+   "anello": "d1-M6-tutta-la-storia",
+   "file": "anelli/d1-M6-tutta-la-storia.mp4",
+   "battuta_s": 3.6364,
+   "db": -9
+  },
+  {
+   "car": 10338,
+   "anello": "d1-M7-gli-occhi",
+   "file": "anelli/d1-M7-gli-occhi.mp4",
+   "battuta_s": 4.8,
+   "db": -9
+  },
+  {
+   "car": 12942,
+   "anello": "d1-M8-lady-brandon",
+   "file": "anelli/d1-M8-lady-brandon.mp4",
+   "battuta_s": 1.7308,
+   "db": -9
+  },
+  {
+   "car": 17407,
+   "anello": "d1-M9-ogni-giorno",
+   "file": "anelli/d1-M9-ogni-giorno.mp4",
+   "battuta_s": 4.1379,
+   "db": -9
+  },
+  {
+   "car": 21581,
+   "anello": "d1-M10-preso-di-te",
+   "file": "anelli/d1-M10-preso-di-te.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  },
+  {
+   "car": 24158,
+   "anello": "d1-M11-i-passeri",
+   "file": "anelli/d1-M11-i-passeri.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 26071,
+   "anello": "d1-M12-e-nello-studio",
+   "file": "anelli/d1-M12-e-nello-studio.mp4",
+   "battuta_s": 4.0,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 956,
+   "car_fine": 1032,
+   "id": "D1",
+   "file": "rumori/ev-c1-api.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.0
+  },
+  {
+   "car": 1201,
+   "car_fine": 1278,
+   "id": "D2",
+   "file": "rumori/ev-c1-londra.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.9,
+   "durata_min_s": 3.9
+  },
+  {
+   "car": 9251,
+   "car_fine": 9295,
+   "id": "D3",
+   "file": "rumori/ev-c1-vento.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.8,
+   "durata_min_s": 2.4
+  },
+  {
+   "car": 9387,
+   "car_fine": 9426,
+   "id": "D4",
+   "file": "rumori/ev-c1-cicala.mp4",
+   "db": -13,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.4,
+   "durata_min_s": 2.1
+  },
+  {
+   "car": 19979,
+   "car_fine": 20026,
+   "id": "D5",
+   "file": "rumori/ev-c1-ghiaia.mp4",
+   "db": -10,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.2,
+   "durata_min_s": 2.7
+  },
+  {
+   "car": 23982,
+   "car_fine": 24040,
+   "id": "D6",
+   "file": "rumori/ev-c1-cerino.mp4",
+   "db": -9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.6,
+   "durata_min_s": 2.6
+  },
+  {
+   "car": 24158,
+   "car_fine": 24233,
+   "id": "D7",
+   "file": "rumori/ev-c1-passeri.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.9,
+   "durata_min_s": 3.9
+  },
+  {
+   "car": 26121,
+   "car_fine": 26167,
+   "id": "D8",
+   "file": "rumori/ev-c1-maggiordomo.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 4.2,
+   "durata_min_s": 2.7
+  }
+ ]
+}
