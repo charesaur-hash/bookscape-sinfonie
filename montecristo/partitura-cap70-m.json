@@ -1,0 +1,185 @@
+{
+ "libro": "montecristo",
+ "capitolo": 70,
+ "titolo": "Il pane ed il sale",
+ "caratteri": 7246,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1378,
+   "titolo": "Sotto la volta di tigli",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 1378,
+   "c1": 2920,
+   "titolo": "Il grappolo, la pesca, il sale",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 2920,
+   "c1": 4445,
+   "titolo": "Quando ritornai era maritata",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4445,
+   "c1": 5866,
+   "titolo": "Le avete perdonato?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5866,
+   "c1": 7246,
+   "titolo": "Due mani in una",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_notte_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -20.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c70-M1-la-mano-tremava",
+   "file": "anelli/c70-M1-la-mano-tremava.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
+  },
+  {
+   "car": 682,
+   "anello": "c70-M1-la-mano-tremava",
+   "file": "anelli/c70-M1-la-mano-tremava.mp4",
+   "battuta_s": 2.727273,
+   "db": -8
+  },
+  {
+   "car": 1378,
+   "anello": "c70-M2-non-mangio-mai-moscatello",
+   "file": "anelli/c70-M2-non-mangio-mai-moscatello.mp4",
+   "battuta_s": 3.103448,
+   "db": -7
+  },
+  {
+   "car": 1863,
+   "anello": "c70-M2-non-mangio-mai-moscatello",
+   "file": "anelli/c70-M2-non-mangio-mai-moscatello.mp4",
+   "battuta_s": 3.103448,
+   "db": -10
+  },
+  {
+   "car": 2920,
+   "anello": "c70-M3-a-malta-amavo-una-giovinetta",
+   "file": "anelli/c70-M3-a-malta-amavo-una-giovinetta.mp4",
+   "battuta_s": 3.103448,
+   "db": -9
+  },
+  {
+   "car": 4445,
+   "anello": "c70-M4-inflessibile",
+   "file": "anelli/c70-M4-inflessibile.mp4",
+   "battuta_s": 4.0,
+   "db": -7.5
+  },
+  {
+   "car": 5106,
+   "anello": "c70-M4-inflessibile",
+   "file": "anelli/c70-M4-inflessibile.mp4",
+   "battuta_s": 4.0,
+   "db": -10.5
+  },
+  {
+   "car": 5866,
+   "anello": "c70-M5-siamo-amici",
+   "file": "anelli/c70-M5-siamo-amici.mp4",
+   "battuta_s": 3.589744,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 0,
+   "car_fine": 135,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-1-lontano.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 1082,
+   "car_fine": 1377,
+   "id": "D2",
+   "file": "rumori/ramo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.78,
+   "durata_min_s": 0.55,
+   "nome": "ramo"
+  },
+  {
+   "car": 2895,
+   "car_fine": 2950,
+   "id": "D3",
+   "file": "rumori/passi_ghiaia-2.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "passi ghiaia"
+  },
+  {
+   "car": 4888,
+   "car_fine": 4985,
+   "id": "D4",
+   "file": "rumori/ramo-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "ramo"
+  },
+  {
+   "car": 5071,
+   "car_fine": 5112,
+   "id": "D5",
+   "file": "rumori/passi_corsa-1-arriva.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "passi corsa"
+  }
+ ]
+}
