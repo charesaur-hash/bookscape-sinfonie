@@ -1,0 +1,341 @@
+{
+ "libro": "montecristo",
+ "capitolo": 38,
+ "titolo": "Il convegno",
+ "caratteri": 13250,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1754,
+   "titolo": "Merita due ringraziamenti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1754,
+   "c1": 3625,
+   "titolo": "Aprirmi le porte di quel mondo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3625,
+   "c1": 5788,
+   "titolo": "Il giorno e l’ora precisa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5788,
+   "c1": 7536,
+   "titolo": "Fredda come quella di un morto",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 7536,
+   "c1": 9574,
+   "titolo": "Tutto si spiega benissimo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 9574,
+   "c1": 11336,
+   "titolo": "Chi è, donde viene?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11336,
+   "c1": 12693,
+   "titolo": "Siete pazzo, Franz!",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12693,
+   "c1": 13250,
+   "titolo": "Due strade si separano",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -18.1
+    ],
+    [
+     3625,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3625,
+     -23.2
+    ],
+    [
+     6740,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6740,
+     -27.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c38-M1-due-ringraziamenti",
+   "file": "anelli/c38-M1-due-ringraziamenti.mp4",
+   "battuta_s": 1.8,
+   "db": -9
+  },
+  {
+   "car": 738,
+   "anello": "c38-M1-due-ringraziamenti",
+   "file": "anelli/c38-M1-due-ringraziamenti.mp4",
+   "battuta_s": 1.8,
+   "db": -12
+  },
+  {
+   "car": 1754,
+   "anello": "c38-M2-non-conosco-parigi",
+   "file": "anelli/c38-M2-non-conosco-parigi.mp4",
+   "battuta_s": 2.727273,
+   "db": -12
+  },
+  {
+   "car": 3625,
+   "anello": "c38-M3-ventuno-maggio-dieci-e-mezzo",
+   "file": "anelli/c38-M3-ventuno-maggio-dieci-e-mezzo.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 4431,
+   "anello": "c38-M3-ventuno-maggio-dieci-e-mezzo",
+   "file": "anelli/c38-M3-ventuno-maggio-dieci-e-mezzo.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 5788,
+   "anello": "c38-M4-ghiaccio-come-quella-di-un-morto",
+   "file": "anelli/c38-M4-ghiaccio-come-quella-di-un-morto.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.5
+  },
+  {
+   "car": 7536,
+   "anello": "c38-M5-ha-comprato-un-isola",
+   "file": "anelli/c38-M5-ha-comprato-un-isola.mp4",
+   "battuta_s": 3.6,
+   "db": -8.5
+  },
+  {
+   "car": 8720,
+   "anello": "c38-M5-ha-comprato-un-isola",
+   "file": "anelli/c38-M5-ha-comprato-un-isola.mp4",
+   "battuta_s": 3.6,
+   "db": -11.5
+  },
+  {
+   "car": 9574,
+   "anello": "c38-M6-chi-e-donde-viene",
+   "file": "anelli/c38-M6-chi-e-donde-viene.mp4",
+   "battuta_s": 2.4,
+   "db": -12
+  },
+  {
+   "car": 11336,
+   "anello": "c38-M7-siete-pazzo-franz",
+   "file": "anelli/c38-M7-siete-pazzo-franz.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 12693,
+   "anello": "c38-M8-un-biglietto-da-visita",
+   "file": "anelli/c38-M8-un-biglietto-da-visita.mp4",
+   "battuta_s": 2.74359,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 411,
+   "car_fine": 737,
+   "id": "D1",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "porta apre"
+  },
+  {
+   "car": 1164,
+   "car_fine": 1753,
+   "id": "D2",
+   "file": "rumori/sedia-3.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "sedia"
+  },
+  {
+   "car": 2937,
+   "car_fine": 3303,
+   "id": "D3",
+   "file": "rumori/abito-1.mp4",
+   "db": -1.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "abito"
+  },
+  {
+   "car": 5067,
+   "car_fine": 5273,
+   "id": "D4",
+   "file": "rumori/foglio-3.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "foglio"
+  },
+  {
+   "car": 5543,
+   "car_fine": 5648,
+   "id": "D5",
+   "file": "rumori/penna-5.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  },
+  {
+   "car": 6740,
+   "car_fine": 6812,
+   "id": "D6",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "porta chiude"
+  },
+  {
+   "car": 7536,
+   "car_fine": 7566,
+   "id": "D7",
+   "file": "rumori/sedia-4.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "sedia"
+  },
+  {
+   "car": 9081,
+   "car_fine": 9573,
+   "id": "D8",
+   "file": "rumori/tazza-1.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "tazza"
+  },
+  {
+   "car": 12187,
+   "car_fine": 12382,
+   "id": "D9",
+   "file": "rumori/sedia-5.mp4",
+   "db": -16.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "sedia"
+  },
+  {
+   "car": 12693,
+   "car_fine": 12907,
+   "id": "D10",
+   "file": "rumori/carrozza_arriva-5-arriva.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.59,
+   "durata_min_s": 3.91,
+   "nome": "carrozza arriva"
+  },
+  {
+   "car": 13155,
+   "car_fine": 13249,
+   "id": "D11",
+   "file": "rumori/penna-1.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "penna"
+  }
+ ]
+}
