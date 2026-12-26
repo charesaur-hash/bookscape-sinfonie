@@ -1,0 +1,486 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 8,
+ "titolo": "L'olocausto",
+ "caratteri": 26683,
+ "versione": 7,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2463,
+   "titolo": "La notte insonne",
+   "colore": "#7E9AB8",
+   "umore": "triste"
+  },
+  {
+   "c0": 2463,
+   "c1": 4470,
+   "titolo": "La casa di Daisy",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 4470,
+   "c1": 6812,
+   "titolo": "L'ultimo pomeriggio",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 6812,
+   "c1": 8828,
+   "titolo": "L'universo crepuscolare",
+   "colore": "#8F6FB3",
+   "umore": "sogno"
+  },
+  {
+   "c0": 8828,
+   "c1": 10426,
+   "titolo": "Un fatto personale",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
+  },
+  {
+   "c0": 10426,
+   "c1": 11989,
+   "titolo": "Il treno da Louisville",
+   "colore": "#7E9AB8",
+   "umore": "triste"
+  },
+  {
+   "c0": 11989,
+   "c1": 13523,
+   "titolo": "«Valete più voi che tutti quanti»",
+   "colore": "#D08A6E",
+   "umore": "tenera"
+  },
+  {
+   "c0": 13523,
+   "c1": 15940,
+   "titolo": "La telefonata di Jordan",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 15940,
+   "c1": 19089,
+   "titolo": "La notte nel garage",
+   "colore": "#4F72A8",
+   "umore": "paura"
+  },
+  {
+   "c0": 19089,
+   "c1": 21076,
+   "titolo": "Il guinzaglio",
+   "colore": "#7E9AB8",
+   "umore": "triste"
+  },
+  {
+   "c0": 21076,
+   "c1": 23213,
+   "titolo": "«Dio vede tutto»",
+   "colore": "#4F72A8",
+   "umore": "paura"
+  },
+  {
+   "c0": 23213,
+   "c1": 25586,
+   "titolo": "Il materasso e il mondo nuovo",
+   "colore": "#3E8580",
+   "umore": "pericolo"
+  },
+  {
+   "c0": 25586,
+   "c1": 26682,
+   "titolo": "Gli spari",
+   "colore": "#66788F",
+   "umore": "morte"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap08-la-notte-insonne--fs522298-fs435206",
+   "file": "rumori/amb-cap08-la-notte-insonne--fs522298-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     25,
+     -99
+    ],
+    [
+     64,
+     -19
+    ],
+    [
+     402,
+     -19
+    ],
+    [
+     456,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-la-casa-di-gatsby-all-alba--fs754436-fs522298",
+   "file": "rumori/amb-cap08-la-casa-di-gatsby-all-alba--fs754436-fs522298.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     402,
+     -99
+    ],
+    [
+     456,
+     -18
+    ],
+    [
+     8828,
+     -18
+    ],
+    [
+     8873,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-l-alba-in-giardino--fs435206-fs711995",
+   "file": "rumori/amb-cap08-l-alba-in-giardino--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8828,
+     -99
+    ],
+    [
+     8873,
+     -19
+    ],
+    [
+     11569,
+     -19
+    ],
+    [
+     11615,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-il-giardino-d-autunno--fs435206",
+   "file": "rumori/amb-cap08-il-giardino-d-autunno--fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11569,
+     -99
+    ],
+    [
+     11615,
+     -20
+    ],
+    [
+     13560,
+     -20
+    ],
+    [
+     13591,
+     -99
+    ],
+    [
+     25690,
+     -99
+    ],
+    [
+     25722,
+     -19
+    ],
+    [
+     26682,
+     -19
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-l-ufficio--fs754436-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap08-l-ufficio--fs754436-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13560,
+     -99
+    ],
+    [
+     13591,
+     -18
+    ],
+    [
+     15940,
+     -18
+    ],
+    [
+     15991,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-la-notte-nel-garage--fs553733-fs522298-fs534471",
+   "file": "rumori/amb-cap08-la-notte-nel-garage--fs553733-fs522298-fs534471.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15940,
+     -99
+    ],
+    [
+     15991,
+     -18
+    ],
+    [
+     21787,
+     -18
+    ],
+    [
+     21835,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-l-alba-nella-valle--fs553733-fs620099",
+   "file": "rumori/amb-cap08-l-alba-nella-valle--fs553733-fs620099.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21787,
+     -99
+    ],
+    [
+     21835,
+     -18
+    ],
+    [
+     23213,
+     -18
+    ],
+    [
+     23252,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap08-il-treno-del-pomeriggio--fs438769",
+   "file": "rumori/amb-cap08-il-treno-del-pomeriggio--fs438769.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     23213,
+     -99
+    ],
+    [
+     23252,
+     -19
+    ],
+    [
+     25690,
+     -19
+    ],
+    [
+     25722,
+     -99
+    ],
+    [
+     26682,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "g8-M1-la-notte-insonne",
+   "file": "anelli/g8-M1-la-notte-insonne.mp4",
+   "battuta_s": 4.2857,
+   "db": -9
+  },
+  {
+   "car": 2463,
+   "anello": "g8-M2-la-casa-di-daisy",
+   "file": "anelli/g8-M2-la-casa-di-daisy.mp4",
+   "battuta_s": 2.6087,
+   "db": -9
+  },
+  {
+   "car": 4470,
+   "anello": "g8-M3-l-ultimo-pomeriggio",
+   "file": "anelli/g8-M3-l-ultimo-pomeriggio.mp4",
+   "battuta_s": 3.1034,
+   "db": -9
+  },
+  {
+   "car": 6812,
+   "anello": "g8-M4-l-universo-crepuscolare",
+   "file": "anelli/g8-M4-l-universo-crepuscolare.mp4",
+   "battuta_s": 3.1579,
+   "db": -9
+  },
+  {
+   "car": 8828,
+   "anello": "g8-M5-un-fatto-personale",
+   "file": "anelli/g8-M5-un-fatto-personale.mp4",
+   "battuta_s": 3.4783,
+   "db": -9
+  },
+  {
+   "car": 10426,
+   "anello": "g8-M6-il-treno-da-louisville",
+   "file": "anelli/g8-M6-il-treno-da-louisville.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 11989,
+   "anello": "g8-M7-valete-piu-voi-che-tutti",
+   "file": "anelli/g8-M7-valete-piu-voi-che-tutti.mp4",
+   "battuta_s": 2.3684,
+   "db": -9
+  },
+  {
+   "car": 13523,
+   "anello": "g8-M8-la-telefonata-di-jordan",
+   "file": "anelli/g8-M8-la-telefonata-di-jordan.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 15940,
+   "anello": "g8-M9-la-notte-nel-garage",
+   "file": "anelli/g8-M9-la-notte-nel-garage.mp4",
+   "battuta_s": 4.4444,
+   "db": -9
+  },
+  {
+   "car": 19089,
+   "anello": "g8-M10-il-guinzaglio",
+   "file": "anelli/g8-M10-il-guinzaglio.mp4",
+   "battuta_s": 1.7143,
+   "db": -9
+  },
+  {
+   "car": 21076,
+   "anello": "g8-M11-dio-vede-tutto",
+   "file": "anelli/g8-M11-dio-vede-tutto.mp4",
+   "battuta_s": 3.4615,
+   "db": -9
+  },
+  {
+   "car": 23213,
+   "anello": "g8-M12-il-materasso-e-il-mondo-nuovo",
+   "file": "anelli/g8-M12-il-materasso-e-il-mondo-nuovo.mp4",
+   "battuta_s": 0.4,
+   "db": -9
+  },
+  {
+   "car": 25586,
+   "anello": "g8-M13-gli-spari",
+   "file": "anelli/g8-M13-gli-spari.mp4",
+   "battuta_s": 5.0,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 176,
+   "car_fine": 235,
+   "id": "D1",
+   "file": "rumori/ev-cap08-una-macchina-nel-viale--fs675209.mp4",
+   "db": -24,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "lontano",
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.2
+  },
+  {
+   "car": 13708,
+   "car_fine": 13777,
+   "id": "D2",
+   "file": "rumori/ev-cap08-il-telefono--fs456433.mp4",
+   "db": -27,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.2,
+   "durata_min_s": 2.7
+  }
+ ]
+}
