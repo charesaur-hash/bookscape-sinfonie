@@ -1,0 +1,448 @@
+{
+ "libro": "grande-gatsby",
+ "capitolo": 4,
+ "titolo": "Il racconto di Jordan",
+ "caratteri": 32221,
+ "versione": 7,
+ "regole": {
+  "posizione": "Tutte le posizioni sono caratteri del testo del capitolo (paragrafi uniti da un a capo). L'app segue il carattere che il lettore sta leggendo.",
+  "letti": "I sottofondi girano in loop continuo. Il volume (dB) si calcola interpolando i punti [carattere, dB] sul carattere corrente, ammorbidito su 1,5 s. -99 = spento (non va suonato).",
+  "musica": "Un solo anello musicale alla volta. Al cambio, il nuovo anello entra all'inizio della battuta successiva di quello che sta suonando, con dissolvenza incrociata di 2 s. 'anello': null = silenzio (dissolvenza in uscita di 3 s). In questo capitolo la musica non va mai in silenzio: non ci sono anelli null. In questo capitolo la musica non va mai in silenzio: non ci sono anelli null.",
+  "eventi": "Un evento parte quando il lettore raggiunge 'car', anticipato di 0,3 s, una volta sola. Le frasi musicali ('musica': true) partono all'inizio della battuta successiva dell'anello in corso.",
+  "distanza_minima_s": 1.2,
+  "coda": "Due rumori a meno di 1,2 s: il secondo aspetta. Con più di 2 rumori in attesa, quelli con priorita 3 si saltano, poi quelli con priorita 2.",
+  "salti": "Se il lettore salta in avanti, si suonano solo gli eventi entro 80 caratteri dalla posizione nuova. Tornando indietro gli eventi non si ripetono.",
+  "spazio": "Eventi con 'spazio_db': letti e musica scendono di quei dB in 0,25 s con curva morbida (coseno), restano giù 0,6 s e risalgono in 1,5 s con curva morbida. Mai gradini: se due eventi con spazio si sovrappongono, si segue l'abbassamento più forte e la risalita parte dalla fine dell'ultimo, senza salti.",
+  "pausa": "Lettore fermo: letti e musica continuano; dopo 20 s scendono di 6 dB.",
+  "pan": "-1 sinistra, 0 centro, 1 destra. 'pan_a' = il suono si sposta durante l'esecuzione.",
+  "livelli": "Sottofondi e anelli sono salvati a -20 dBFS RMS, eventi e frasi a picco -1 dBFS: i dB della partitura sono guadagni da applicare.",
+  "sfumature": "Nessun suono va mai interrotto di colpo. Se l'app deve fermare un evento, un anello o un letto prima della sua fine (salto, pausa, cambio scena, uscita), lo sfuma in 0,3 s. Tutti i file degli eventi hanno già sfumatura in entrata (5 ms) e in uscita.",
+  "eventi_fine": "NUOVO: un evento con 'car_fine' non va mai oltre la sua frase: dura al massimo 'durata_max_s' (si sfuma in 1,5 s) e, se il lettore supera car_fine, si sfuma in 1,5 s ma non prima di 'durata_min_s'. Lo 'spazio_db' dei descrittivi (negativo: -3 = abbassa di 3 dB; 0 per i suoni lievi o lontani, -1 per i medi, -2 per i forti) dura quanto l'evento: letti e musica scendono di quei dB all'inizio e risalgono in 1,5 s quando l'evento finisce (non a un tempo fisso)."
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 4514,
+   "titolo": "La domenica mattina · I nomi sull'orario ferroviario · I nomi sull'orario ferroviario",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 4514,
+   "c1": 6641,
+   "titolo": "La macchina color crema · La macchina color crema",
+   "colore": "#C48B3F",
+   "umore": "estate"
+  },
+  {
+   "c0": 6641,
+   "c1": 8687,
+   "titolo": "Il racconto di Gatsby",
+   "colore": "#6A5FA8",
+   "umore": "mistero"
+  },
+  {
+   "c0": 8687,
+   "c1": 12347,
+   "titolo": "La guerra · La medaglia del Montenegro",
+   "colore": "#A98AA6",
+   "umore": "nostalgica"
+  },
+  {
+   "c0": 12347,
+   "c1": 14225,
+   "titolo": "La corsa verso la città · Il grande ponte",
+   "colore": "#C8A23E",
+   "umore": "festosa"
+  },
+  {
+   "c0": 14225,
+   "c1": 15806,
+   "titolo": "Il signor Wolfsheim",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 15806,
+   "c1": 19107,
+   "titolo": "Il vecchio Metropole · Il vecchio Metropole",
+   "colore": "#66788F",
+   "umore": "morte"
+  },
+  {
+   "c0": 19107,
+   "c1": 22039,
+   "titolo": "Il campionato alterato · Tom e Gatsby",
+   "colore": "#5F6FAE",
+   "umore": "tesa"
+  },
+  {
+   "c0": 22039,
+   "c1": 24937,
+   "titolo": "Louisville, 1917 · Louisville, 1917",
+   "colore": "#C97B84",
+   "umore": "amore"
+  },
+  {
+   "c0": 24937,
+   "c1": 26747,
+   "titolo": "Le nozze · La lettera nella vasca",
+   "colore": "#7E9AB8",
+   "umore": "triste"
+  },
+  {
+   "c0": 26747,
+   "c1": 28716,
+   "titolo": "«Dov'è andato Tom?» · Il nome di Gatsby",
+   "colore": "#9F8BBF",
+   "umore": "malinconica"
+  },
+  {
+   "c0": 28716,
+   "c1": 32220,
+   "titolo": "La carrozza nel parco · Jordan tra le braccia",
+   "colore": "#C97B84",
+   "umore": "amore"
+  }
+ ],
+ "letti": [
+  {
+   "id": "amb-cap04-il-prato-la-domenica--fs435206-fs711995",
+   "file": "rumori/amb-cap04-il-prato-la-domenica--fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     0,
+     -99
+    ],
+    [
+     83,
+     -18
+    ],
+    [
+     4514,
+     -18
+    ],
+    [
+     4555,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-un-mattino-di-luglio--fs568819-fs435206-fs711995",
+   "file": "rumori/amb-cap04-un-mattino-di-luglio--fs568819-fs435206-fs711995.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4514,
+     -99
+    ],
+    [
+     4555,
+     -17
+    ],
+    [
+     6044,
+     -17
+    ],
+    [
+     6118,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-l-automobile-color-crema--fs675209-fs435206",
+   "file": "rumori/amb-cap04-l-automobile-color-crema--fs675209-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6044,
+     -99
+    ],
+    [
+     6118,
+     -16
+    ],
+    [
+     14203,
+     -16
+    ],
+    [
+     14257,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-il-boato-del-mezzogiorno--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap04-il-boato-del-mezzogiorno--fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14203,
+     -99
+    ],
+    [
+     14225,
+     -17
+    ],
+    [
+     14286,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-la-cantina-della-42a-strada--fs754436-fs468142-fs382648-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000",
+   "file": "rumori/amb-cap04-la-cantina-della-42a-strada--fs754436-fs468142-fs382648-fs438429-fs438190-fs437103-fs437092-fs437093-fs675209-fs479993-fs480000.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14225,
+     -99
+    ],
+    [
+     14286,
+     -17
+    ],
+    [
+     22039,
+     -17
+    ],
+    [
+     22092,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-il-giardino-da-te-del-plaza--fs754436-fs391497-fs460242",
+   "file": "rumori/amb-cap04-il-giardino-da-te-del-plaza--fs754436-fs391497-fs460242.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22039,
+     -99
+    ],
+    [
+     22092,
+     -18
+    ],
+    [
+     28817,
+     -18
+    ],
+    [
+     28840,
+     -99
+    ],
+    [
+     32220,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "amb-cap04-la-carrozza-nel-parco--fs437103-fs435206",
+   "file": "rumori/amb-cap04-la-carrozza-nel-parco--fs437103-fs435206.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     28817,
+     -99
+    ],
+    [
+     28840,
+     -16
+    ],
+    [
+     32220,
+     -16
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "g4-M1-la-domenica-e-l-orario",
+   "file": "anelli/g4-M1-la-domenica-e-l-orario.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 4514,
+   "anello": "g4-M2-la-macchina-color-crema",
+   "file": "anelli/g4-M2-la-macchina-color-crema.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 6641,
+   "anello": "g4-M3-il-racconto-di-gatsby",
+   "file": "anelli/g4-M3-il-racconto-di-gatsby.mp4",
+   "battuta_s": 4.0404,
+   "db": -9
+  },
+  {
+   "car": 8687,
+   "anello": "g4-M4-la-guerra-e-la-medaglia",
+   "file": "anelli/g4-M4-la-guerra-e-la-medaglia.mp4",
+   "battuta_s": 3.3333,
+   "db": -9
+  },
+  {
+   "car": 12347,
+   "anello": "g4-M5-la-corsa-e-il-ponte",
+   "file": "anelli/g4-M5-la-corsa-e-il-ponte.mp4",
+   "battuta_s": 2.0408,
+   "db": -9
+  },
+  {
+   "car": 14225,
+   "anello": "g4-M6-wolfsheim",
+   "file": "anelli/g4-M6-wolfsheim.mp4",
+   "battuta_s": 1.8182,
+   "db": -9
+  },
+  {
+   "car": 15806,
+   "anello": "g4-M7-il-vecchio-metropole",
+   "file": "anelli/g4-M7-il-vecchio-metropole.mp4",
+   "battuta_s": 5.1282,
+   "db": -9
+  },
+  {
+   "car": 19107,
+   "anello": "g4-M8-il-campionato-e-tom",
+   "file": "anelli/g4-M8-il-campionato-e-tom.mp4",
+   "battuta_s": 1.5152,
+   "db": -9
+  },
+  {
+   "car": 22039,
+   "anello": "g4-M9-louisville-1917",
+   "file": "anelli/g4-M9-louisville-1917.mp4",
+   "battuta_s": 2.1429,
+   "db": -9
+  },
+  {
+   "car": 24937,
+   "anello": "g4-M10-le-nozze-e-la-lettera",
+   "file": "anelli/g4-M10-le-nozze-e-la-lettera.mp4",
+   "battuta_s": 3.3241,
+   "db": -9
+  },
+  {
+   "car": 26747,
+   "anello": "g4-M11-dove-e-andato-tom",
+   "file": "anelli/g4-M11-dove-e-andato-tom.mp4",
+   "battuta_s": 2.381,
+   "db": -9
+  },
+  {
+   "car": 28716,
+   "anello": "g4-M12-la-carrozza-e-jordan",
+   "file": "anelli/g4-M12-la-carrozza-e-jordan.mp4",
+   "battuta_s": 3.0303,
+   "db": -9
+  }
+ ],
+ "eventi": [
+  {
+   "car": 21,
+   "car_fine": 91,
+   "id": "D1",
+   "file": "rumori/ev-cap04-le-campane--fs824588.mp4",
+   "db": -25,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -1,
+   "natura": "lontano",
+   "durata_max_s": 5.6,
+   "durata_min_s": 3.7
+  },
+  {
+   "car": 4637,
+   "car_fine": 4698,
+   "id": "D2",
+   "file": "rumori/ev-cap04-la-sirena-a-tre-note--fs828938.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 1.7,
+   "durata_min_s": 1.7
+  },
+  {
+   "car": 12487,
+   "car_fine": 12581,
+   "id": "D3",
+   "file": "rumori/ev-cap04-la-motocicletta--fs737775.mp4",
+   "db": -18,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "natura": "medio",
+   "durata_max_s": 6.2,
+   "durata_min_s": 5.5
+  },
+  {
+   "car": 22617,
+   "car_fine": 22666,
+   "id": "D4",
+   "file": "rumori/ev-cap04-le-bandiere--fs448975.mp4",
+   "db": -7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -2,
+   "natura": "lieve",
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8
+  }
+ ]
+}
