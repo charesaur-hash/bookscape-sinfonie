@@ -1,0 +1,631 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 29,
+ "titolo": "Parte quinta, capitolo III",
+ "caratteri": 30775,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1800,
+   "titolo": "«Proteggetemi voi!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1800,
+   "c1": 3091,
+   "titolo": "Cento rubli",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3091,
+   "c1": 6240,
+   "titolo": "L’esperienza di Lugin",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 6240,
+   "c1": 7779,
+   "titolo": "«Io non vi ho preso niente»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7779,
+   "c1": 9600,
+   "titolo": "«Frugatela!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 9600,
+   "c1": 11464,
+   "titolo": "Le tasche rovesciate",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 11464,
+   "c1": 12960,
+   "titolo": "Non la vedete?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 12960,
+   "c1": 14593,
+   "titolo": "Una dolorosa pietà",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 14593,
+   "c1": 15679,
+   "titolo": "«Che bassezza!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15679,
+   "c1": 18055,
+   "titolo": "«Io ho visto»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 18055,
+   "c1": 20900,
+   "titolo": "Il ragionamento di Lebesiatnicov",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 20900,
+   "c1": 24600,
+   "titolo": "La chiave dell’indovinello",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 24600,
+   "c1": 27900,
+   "titolo": "Con le spalle al muro",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 27900,
+   "c1": 28782,
+   "titolo": "Sonia sola",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 28782,
+   "c1": 30775,
+   "titolo": "Sul lastrico",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_locanda-2.mp4",
+   "volume": [
+    [
+     0,
+     -25.4
+    ],
+    [
+     28700,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     28700,
+     -18.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c29-M1-proteggetemi-voi",
+   "file": "anelli/c29-M1-proteggetemi-voi.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 853,
+   "anello": "c29-M1-proteggetemi-voi",
+   "file": "anelli/c29-M1-proteggetemi-voi.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 1800,
+   "anello": "c29-M2-cento-rubli",
+   "file": "anelli/c29-M2-cento-rubli.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 2708,
+   "anello": "c29-M2-cento-rubli",
+   "file": "anelli/c29-M2-cento-rubli.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 3091,
+   "anello": "c29-M3-l-esperienza-di-lugin",
+   "file": "anelli/c29-M3-l-esperienza-di-lugin.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 6240,
+   "anello": "c29-M4-io-non-ho-preso-niente",
+   "file": "anelli/c29-M4-io-non-ho-preso-niente.mp4",
+   "battuta_s": 2.0,
+   "db": -11
+  },
+  {
+   "car": 6812,
+   "anello": "c29-M4-io-non-ho-preso-niente",
+   "file": "anelli/c29-M4-io-non-ho-preso-niente.mp4",
+   "battuta_s": 2.0,
+   "db": -8
+  },
+  {
+   "car": 7252,
+   "anello": "c29-M4-io-non-ho-preso-niente",
+   "file": "anelli/c29-M4-io-non-ho-preso-niente.mp4",
+   "battuta_s": 2.0,
+   "db": -11
+  },
+  {
+   "car": 7779,
+   "anello": "c29-M5-frugatela",
+   "file": "anelli/c29-M5-frugatela.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 8145,
+   "anello": "c29-M5-frugatela",
+   "file": "anelli/c29-M5-frugatela.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 8521,
+   "anello": "c29-M5-frugatela",
+   "file": "anelli/c29-M5-frugatela.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 9600,
+   "anello": "c29-M6-le-tasche-rovesciate",
+   "file": "anelli/c29-M6-le-tasche-rovesciate.mp4",
+   "battuta_s": 1.363636,
+   "db": -11
+  },
+  {
+   "car": 10501,
+   "anello": "c29-M6-le-tasche-rovesciate",
+   "file": "anelli/c29-M6-le-tasche-rovesciate.mp4",
+   "battuta_s": 1.363636,
+   "db": -8
+  },
+  {
+   "car": 11464,
+   "anello": "c29-M7-il-suo-dito-mignolo",
+   "file": "anelli/c29-M7-il-suo-dito-mignolo.mp4",
+   "battuta_s": 1.904762,
+   "db": -10
+  },
+  {
+   "car": 12644,
+   "anello": "c29-M7-il-suo-dito-mignolo",
+   "file": "anelli/c29-M7-il-suo-dito-mignolo.mp4",
+   "battuta_s": 1.904762,
+   "db": -7
+  },
+  {
+   "car": 12960,
+   "anello": "c29-M8-una-dolorosa-pieta",
+   "file": "anelli/c29-M8-una-dolorosa-pieta.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 14112,
+   "anello": "c29-M8-una-dolorosa-pieta",
+   "file": "anelli/c29-M8-una-dolorosa-pieta.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 14593,
+   "anello": "c29-M9-che-bassezza",
+   "file": "anelli/c29-M9-che-bassezza.mp4",
+   "battuta_s": 1.25,
+   "db": -11
+  },
+  {
+   "car": 15679,
+   "anello": "c29-M10-io-ho-visto",
+   "file": "anelli/c29-M10-io-ho-visto.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 18055,
+   "anello": "c29-M11-il-ragionamento-di-lebesiatnicov",
+   "file": "anelli/c29-M11-il-ragionamento-di-lebesiatnicov.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 20222,
+   "anello": "c29-M11-il-ragionamento-di-lebesiatnicov",
+   "file": "anelli/c29-M11-il-ragionamento-di-lebesiatnicov.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 20556,
+   "anello": "c29-M11-il-ragionamento-di-lebesiatnicov",
+   "file": "anelli/c29-M11-il-ragionamento-di-lebesiatnicov.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 20900,
+   "anello": "c29-M12-la-chiave-dell-indovinello",
+   "file": "anelli/c29-M12-la-chiave-dell-indovinello.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 24600,
+   "anello": "c29-M13-con-le-spalle-al-muro",
+   "file": "anelli/c29-M13-con-le-spalle-al-muro.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 24955,
+   "anello": "c29-M13-con-le-spalle-al-muro",
+   "file": "anelli/c29-M13-con-le-spalle-al-muro.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 26358,
+   "anello": "c29-M13-con-le-spalle-al-muro",
+   "file": "anelli/c29-M13-con-le-spalle-al-muro.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 27452,
+   "anello": "c29-M13-con-le-spalle-al-muro",
+   "file": "anelli/c29-M13-con-le-spalle-al-muro.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 27900,
+   "anello": "c29-M14-sonia-sola",
+   "file": "anelli/c29-M14-sonia-sola.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 28782,
+   "anello": "c29-M15-sul-lastrico",
+   "file": "anelli/c29-M15-sul-lastrico.mp4",
+   "battuta_s": 1.619512,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 29391,
+   "anello": "c29-M15-sul-lastrico",
+   "file": "anelli/c29-M15-sul-lastrico.mp4",
+   "battuta_s": 1.619512,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 29962,
+   "anello": "c29-M15-sul-lastrico",
+   "file": "anelli/c29-M15-sul-lastrico.mp4",
+   "battuta_s": 1.619512,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 527,
+   "car_fine": 852,
+   "id": "D1",
+   "file": "rumori/risate-1.mp4",
+   "db": -19.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Qualcuno ride"
+  },
+  {
+   "car": 891,
+   "car_fine": 942,
+   "id": "D2",
+   "file": "rumori/sedia-4.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "Le sedie si scostano"
+  },
+  {
+   "car": 3673,
+   "car_fine": 6687,
+   "id": "D3",
+   "file": "rumori/foglio-4-lontano.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Le banconote contate"
+  },
+  {
+   "car": 6761,
+   "car_fine": 6811,
+   "id": "D4",
+   "file": "rumori/foglio-2.mp4",
+   "db": -0.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "I dieci rubli"
+  },
+  {
+   "car": 8758,
+   "car_fine": 9775,
+   "id": "D5",
+   "file": "rumori/risate-3.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La risata di Caterina"
+  },
+  {
+   "car": 10441,
+   "car_fine": 10500,
+   "id": "D6",
+   "file": "rumori/foglio-3.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Le tasche rovesciate"
+  },
+  {
+   "car": 11430,
+   "car_fine": 11475,
+   "id": "D7",
+   "file": "rumori/singhiozzo-4.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Sonia piange"
+  },
+  {
+   "car": 13710,
+   "car_fine": 14111,
+   "id": "D8",
+   "file": "rumori/folla_accorre-2.mp4",
+   "db": -18.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un mormorio nella stanza"
+  },
+  {
+   "car": 14560,
+   "car_fine": 14606,
+   "id": "D9",
+   "file": "rumori/singhiozzo-2.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "I singhiozzi di Sonia"
+  },
+  {
+   "car": 17189,
+   "car_fine": 17805,
+   "id": "D10",
+   "file": "rumori/foglio-3-lontano.mp4",
+   "db": -9.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Il biglietto da cento"
+  },
+  {
+   "car": 17872,
+   "car_fine": 18054,
+   "id": "D11",
+   "file": "rumori/folla_accorre-2.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Stupore"
+  },
+  {
+   "car": 18288,
+   "car_fine": 18322,
+   "id": "D12",
+   "file": "rumori/abito-4.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Caterina in ginocchio"
+  },
+  {
+   "car": 22871,
+   "car_fine": 24323,
+   "id": "D13",
+   "file": "rumori/carrozza_passa-3-lontano.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza, in strada"
+  },
+  {
+   "car": 25536,
+   "car_fine": 26357,
+   "id": "D14",
+   "file": "rumori/folla_grido-2-lontano.mp4",
+   "db": -15.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Accorrono dalle camere"
+  },
+  {
+   "car": 27623,
+   "car_fine": 27937,
+   "id": "D15",
+   "file": "rumori/vetro_rompe-4.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.3,
+   "durata_min_s": 0.91,
+   "nome": "Il bicchiere"
+  },
+  {
+   "car": 27806,
+   "car_fine": 27937,
+   "id": "D16",
+   "file": "rumori/caduta-3.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Rotola sotto la tavola"
+  },
+  {
+   "car": 28755,
+   "car_fine": 29039,
+   "id": "D17",
+   "file": "rumori/corsa_scale-1-parte.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Sonia corre via"
+  },
+  {
+   "car": 28922,
+   "car_fine": 29039,
+   "id": "D18",
+   "file": "rumori/piatto_rompe-3.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.44,
+   "durata_min_s": 1.01,
+   "nome": "I cocci"
+  },
+  {
+   "car": 29620,
+   "car_fine": 29961,
+   "id": "D19",
+   "file": "rumori/singhiozzo-3.mp4",
+   "db": -27.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Caterina singhiozza"
+  },
+  {
+   "car": 30441,
+   "car_fine": 30643,
+   "id": "D20",
+   "file": "rumori/piatto_rompe-2.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.2,
+   "durata_min_s": 0.84,
+   "nome": "La roba scagliata a terra"
+  }
+ ]
+}
