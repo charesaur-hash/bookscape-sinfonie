@@ -1,0 +1,540 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 9,
+ "titolo": "Parte seconda, capitolo II",
+ "caratteri": 21359,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1380,
+   "titolo": "Sette pezzi in tutto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1380,
+   "c1": 2941,
+   "titolo": "Lungo il canale",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2941,
+   "c1": 5112,
+   "titolo": "La pietra",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5112,
+   "c1": 5992,
+   "titolo": "La risata nella piazza",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5992,
+   "c1": 7605,
+   "titolo": "Nemmeno guardato",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 7605,
+   "c1": 8413,
+   "titolo": "Un odio sconfinato",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 8413,
+   "c1": 10679,
+   "titolo": "Da Rasumihin",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 10679,
+   "c1": 12812,
+   "titolo": "«La donna è una creatura umana?»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 12812,
+   "c1": 13657,
+   "titolo": "Senza una parola",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 13657,
+   "c1": 14336,
+   "titolo": "La frustata",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 14336,
+   "c1": 16669,
+   "titolo": "Il panorama",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 16669,
+   "c1": 17193,
+   "titolo": "Le forbici",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 17193,
+   "c1": 19466,
+   "titolo": "Un grido sulle scale",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19466,
+   "c1": 21359,
+   "titolo": "«È il sangue»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     764,
+     -23.5
+    ],
+    [
+     1380,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5112,
+     -22.1
+    ],
+    [
+     8600,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13657,
+     -22.1
+    ],
+    [
+     17000,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c9-M1-sette-pezzi",
+   "file": "anelli/c9-M1-sette-pezzi.mp4",
+   "battuta_s": 1.111111,
+   "db": -9
+  },
+  {
+   "car": 1380,
+   "anello": "c9-M2-lungo-il-canale",
+   "file": "anelli/c9-M2-lungo-il-canale.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 2941,
+   "anello": "c9-M3-la-pietra",
+   "file": "anelli/c9-M3-la-pietra.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 5112,
+   "anello": "c9-M4-la-risata-nella-piazza",
+   "file": "anelli/c9-M4-la-risata-nella-piazza.mp4",
+   "battuta_s": 0.909091,
+   "db": -9
+  },
+  {
+   "car": 5992,
+   "anello": "c9-M5-nemmeno-guardato",
+   "file": "anelli/c9-M5-nemmeno-guardato.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 7269,
+   "anello": "c9-M5-nemmeno-guardato",
+   "file": "anelli/c9-M5-nemmeno-guardato.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 7605,
+   "anello": "c9-M6-un-odio-sconfinato",
+   "file": "anelli/c9-M6-un-odio-sconfinato.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 8413,
+   "anello": "c9-M7-da-rasumihin",
+   "file": "anelli/c9-M7-da-rasumihin.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 9993,
+   "anello": "c9-M7-da-rasumihin",
+   "file": "anelli/c9-M7-da-rasumihin.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 10679,
+   "anello": "c9-M8-la-donna-creatura-umana",
+   "file": "anelli/c9-M8-la-donna-creatura-umana.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 12812,
+   "anello": "c9-M9-senza-una-parola",
+   "file": "anelli/c9-M9-senza-una-parola.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 13138,
+   "anello": "c9-M9-senza-una-parola",
+   "file": "anelli/c9-M9-senza-una-parola.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 13657,
+   "anello": "c9-M10-la-frustata",
+   "file": "anelli/c9-M10-la-frustata.mp4",
+   "battuta_s": 1.428571,
+   "db": -9
+  },
+  {
+   "car": 14336,
+   "anello": "c9-M11-il-panorama",
+   "file": "anelli/c9-M11-il-panorama.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 16669,
+   "anello": "c9-M12-le-forbici",
+   "file": "anelli/c9-M12-le-forbici.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 17193,
+   "anello": "c9-M13-un-grido-sulle-scale",
+   "file": "anelli/c9-M13-un-grido-sulle-scale.mp4",
+   "battuta_s": 2.272727,
+   "db": -9
+  },
+  {
+   "car": 19466,
+   "anello": "c9-M14-e-il-sangue",
+   "file": "anelli/c9-M14-e-il-sangue.mp4",
+   "battuta_s": 1.854902,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 19881,
+   "anello": "c9-M14-e-il-sangue",
+   "file": "anelli/c9-M14-e-il-sangue.mp4",
+   "battuta_s": 1.854902,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 21029,
+   "anello": "c9-M14-e-il-sangue",
+   "file": "anelli/c9-M14-e-il-sangue.mp4",
+   "battuta_s": 1.854902,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 462,
+   "car_fine": 554,
+   "id": "D1",
+   "file": "rumori/foglio-2.mp4",
+   "db": -0.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il pezzo di giornale"
+  },
+  {
+   "car": 738,
+   "car_fine": 793,
+   "id": "D2",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.89,
+   "durata_min_s": 0.62,
+   "nome": "La porta lasciata spalancata"
+  },
+  {
+   "car": 1593,
+   "car_fine": 2055,
+   "id": "D3",
+   "file": "rumori/acqua_lava-3-lontano.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Le lavandaie sul canale"
+  },
+  {
+   "car": 4685,
+   "car_fine": 5111,
+   "id": "D4",
+   "file": "rumori/pietra_muove-1.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La pietra si gira"
+  },
+  {
+   "car": 4913,
+   "car_fine": 5111,
+   "id": "D5",
+   "file": "rumori/pietra_muove-2.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La pietra torna al suo posto"
+  },
+  {
+   "car": 6033,
+   "car_fine": 6244,
+   "id": "D6",
+   "file": "rumori/carrozza_passa-3-lontano.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza"
+  },
+  {
+   "car": 9728,
+   "car_fine": 9992,
+   "id": "D7",
+   "file": "rumori/scale-1-lontano.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Cinque piani"
+  },
+  {
+   "car": 11356,
+   "car_fine": 12811,
+   "id": "D8",
+   "file": "rumori/foglio-1.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "I fogli del libraio"
+  },
+  {
+   "car": 12824,
+   "car_fine": 13137,
+   "id": "D9",
+   "file": "rumori/monete-4.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Tre rubli"
+  },
+  {
+   "car": 13412,
+   "car_fine": 13468,
+   "id": "D10",
+   "file": "rumori/scale_pietra-1-parte.mp4",
+   "db": -5.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Di nuovo giù"
+  },
+  {
+   "car": 13911,
+   "car_fine": 14147,
+   "id": "D11",
+   "file": "rumori/frusta-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.44,
+   "durata_min_s": 0.31,
+   "nome": "La frustata"
+  },
+  {
+   "car": 14439,
+   "car_fine": 14898,
+   "id": "D12",
+   "file": "rumori/carrozza_passa-4-parte.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza si allontana"
+  },
+  {
+   "car": 15058,
+   "car_fine": 16626,
+   "id": "D13",
+   "file": "rumori/campana-3-lontano.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana, dalla cattedrale"
+  },
+  {
+   "car": 17244,
+   "car_fine": 19465,
+   "id": "D14",
+   "file": "rumori/grido-3-fuori.mp4",
+   "db": -20.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.34,
+   "durata_min_s": 1.64,
+   "nome": "Il grido sulle scale"
+  },
+  {
+   "car": 18381,
+   "car_fine": 19465,
+   "id": "D15",
+   "file": "rumori/scale-2-fuori.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Gente sulle scale"
+  },
+  {
+   "car": 19191,
+   "car_fine": 19465,
+   "id": "D16",
+   "file": "rumori/porta_chiude-4-fuori.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "La padrona chiude"
+  },
+  {
+   "car": 19851,
+   "car_fine": 19880,
+   "id": "D17",
+   "file": "rumori/ciotola-1.mp4",
+   "db": -7.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "La minestra di Nastasia"
+  },
+  {
+   "car": 21196,
+   "car_fine": 21358,
+   "id": "D18",
+   "file": "rumori/acqua_spruzzo-3.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La brocca d’acqua"
+  }
+ ]
+}
