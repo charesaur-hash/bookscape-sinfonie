@@ -1,0 +1,406 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 22,
+ "titolo": "Parte quarta, capitolo II",
+ "caratteri": 23055,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1658,
+   "titolo": "Due amici per strada",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1658,
+   "c1": 3200,
+   "titolo": "Castelli di carta",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3200,
+   "c1": 5977,
+   "titolo": "Il fazzoletto di batista",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 5977,
+   "c1": 8097,
+   "titolo": "L’uomo più depravato",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8097,
+   "c1": 10195,
+   "titolo": "La ragazza sordomuta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10195,
+   "c1": 11930,
+   "titolo": "«È stato da me»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11930,
+   "c1": 15300,
+   "titolo": "«O l’uno o l’altro»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15300,
+   "c1": 17312,
+   "titolo": "La lezione sull’amore",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 17312,
+   "c1": 18900,
+   "titolo": "Il dito mignolo",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 18900,
+   "c1": 20180,
+   "titolo": "Parlate da padrone",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 20180,
+   "c1": 21375,
+   "titolo": "«Uscite, signor Lugin!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 21375,
+   "c1": 23055,
+   "titolo": "«Che spese?»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -17.5
+    ],
+    [
+     3200,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3250,
+     -20.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c22-M1-due-amici-per-strada",
+   "file": "anelli/c22-M1-due-amici-per-strada.mp4",
+   "battuta_s": 1.111111,
+   "db": -12
+  },
+  {
+   "car": 1658,
+   "anello": "c22-M2-castelli-di-carta",
+   "file": "anelli/c22-M2-castelli-di-carta.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 3200,
+   "anello": "c22-M3-il-fazzoletto-di-batista",
+   "file": "anelli/c22-M3-il-fazzoletto-di-batista.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 4621,
+   "anello": "c22-M3-il-fazzoletto-di-batista",
+   "file": "anelli/c22-M3-il-fazzoletto-di-batista.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 5472,
+   "anello": "c22-M3-il-fazzoletto-di-batista",
+   "file": "anelli/c22-M3-il-fazzoletto-di-batista.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 5977,
+   "anello": "c22-M4-l-uomo-piu-depravato",
+   "file": "anelli/c22-M4-l-uomo-piu-depravato.mp4",
+   "battuta_s": 5.0,
+   "db": -12
+  },
+  {
+   "car": 8097,
+   "anello": "c22-M5-la-ragazza-sordomuta",
+   "file": "anelli/c22-M5-la-ragazza-sordomuta.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 10195,
+   "anello": "c22-M6-e-stato-da-me",
+   "file": "anelli/c22-M6-e-stato-da-me.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 11930,
+   "anello": "c22-M7-o-l-uno-o-l-altro",
+   "file": "anelli/c22-M7-o-l-uno-o-l-altro.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 15300,
+   "anello": "c22-M8-la-lezione-sull-amore",
+   "file": "anelli/c22-M8-la-lezione-sull-amore.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 17312,
+   "anello": "c22-M9-il-dito-mignolo",
+   "file": "anelli/c22-M9-il-dito-mignolo.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 18900,
+   "anello": "c22-M10-parlate-da-padrone",
+   "file": "anelli/c22-M10-parlate-da-padrone.mp4",
+   "battuta_s": 3.75,
+   "db": -12
+  },
+  {
+   "car": 20180,
+   "anello": "c22-M11-uscite-signor-lugin",
+   "file": "anelli/c22-M11-uscite-signor-lugin.mp4",
+   "battuta_s": 1.111111,
+   "db": -11
+  },
+  {
+   "car": 21375,
+   "anello": "c22-M12-che-spese",
+   "file": "anelli/c22-M12-che-spese.mp4",
+   "battuta_s": 1.119333,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 22695,
+   "anello": "c22-M12-che-spese",
+   "file": "anelli/c22-M12-che-spese.mp4",
+   "battuta_s": 1.119333,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2447,
+   "car_fine": 2893,
+   "id": "D1",
+   "file": "rumori/passi_pietra-2.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Camminano in fretta"
+  },
+  {
+   "car": 3200,
+   "car_fine": 3576,
+   "id": "D2",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Nel corridoio"
+  },
+  {
+   "car": 3790,
+   "car_fine": 3958,
+   "id": "D3",
+   "file": "rumori/te_versa-2.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il tè"
+  },
+  {
+   "car": 5146,
+   "car_fine": 5359,
+   "id": "D4",
+   "file": "rumori/tazza-1.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza"
+  },
+  {
+   "car": 7804,
+   "car_fine": 7960,
+   "id": "D5",
+   "file": "rumori/cucchiaino-2.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il cucchiaino di Lugin"
+  },
+  {
+   "car": 11447,
+   "car_fine": 11484,
+   "id": "D6",
+   "file": "rumori/tazza-2.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "La madre posa la tazza"
+  },
+  {
+   "car": 12075,
+   "car_fine": 12247,
+   "id": "D7",
+   "file": "rumori/sedia-2.mp4",
+   "db": -22.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Lugin si alza, poi si risiede"
+  },
+  {
+   "car": 13206,
+   "car_fine": 13495,
+   "id": "D8",
+   "file": "rumori/cucchiaino-2.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un cucchiaino"
+  },
+  {
+   "car": 16093,
+   "car_fine": 16631,
+   "id": "D9",
+   "file": "rumori/tazza-3.mp4",
+   "db": -10.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.37,
+   "durata_min_s": 0.26,
+   "nome": "Una tazza sul piattino"
+  },
+  {
+   "car": 20738,
+   "car_fine": 20798,
+   "id": "D10",
+   "file": "rumori/sedia-5.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "Dunia si alza"
+  },
+  {
+   "car": 21564,
+   "car_fine": 21644,
+   "id": "D11",
+   "file": "rumori/risate-1.mp4",
+   "db": -19.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Rascolnicov ride"
+  },
+  {
+   "car": 22386,
+   "car_fine": 22441,
+   "id": "D12",
+   "file": "rumori/sedia-2.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Rasumihin balza in piedi"
+  },
+  {
+   "car": 22763,
+   "car_fine": 23054,
+   "id": "D13",
+   "file": "rumori/porta_sbatte-2.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "Lugin se ne va"
+  }
+ ]
+}
