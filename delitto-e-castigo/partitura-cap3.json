@@ -1,0 +1,451 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 3,
+ "titolo": "Parte prima, capitolo III",
+ "caratteri": 25594,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1919,
+   "titolo": "La gabbia",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1919,
+   "c1": 4280,
+   "titolo": "Nastasia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4280,
+   "c1": 5321,
+   "titolo": "Una lettera",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5321,
+   "c1": 7779,
+   "titolo": "«Caro Rodia mio»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 7779,
+   "c1": 9562,
+   "titolo": "In casa Svidrigailov",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9562,
+   "c1": 10587,
+   "titolo": "Diciassette verste sotto la pioggia",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10587,
+   "c1": 11585,
+   "titolo": "I pettegolezzi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11585,
+   "c1": 14443,
+   "titolo": "L’innocenza",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 14443,
+   "c1": 16046,
+   "titolo": "Pietro Petrovic Lugin",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 16046,
+   "c1": 18912,
+   "titolo": "Una moglie povera",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 18912,
+   "c1": 21372,
+   "titolo": "I progetti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 21372,
+   "c1": 23988,
+   "titolo": "«Vivrò per conto mio»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 23988,
+   "c1": 24867,
+   "titolo": "La benedizione",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 24867,
+   "c1": 25594,
+   "titolo": "Le lacrime e il ghigno",
+   "umore": "ira",
+   "colore": "#A8614F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -19.0
+    ],
+    [
+     5321,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     25365,
+     -23.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-la-gabbia",
+   "file": "anelli/c3-M1-la-gabbia.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 1919,
+   "anello": "c3-M2-nastasia",
+   "file": "anelli/c3-M2-nastasia.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 4280,
+   "anello": "c3-M3-una-lettera",
+   "file": "anelli/c3-M3-una-lettera.mp4",
+   "battuta_s": 4.285714,
+   "db": -9
+  },
+  {
+   "car": 5321,
+   "anello": "c3-M4-caro-rodia",
+   "file": "anelli/c3-M4-caro-rodia.mp4",
+   "battuta_s": 3.6,
+   "db": -12
+  },
+  {
+   "car": 7779,
+   "anello": "c3-M5-casa-svidrigailov",
+   "file": "anelli/c3-M5-casa-svidrigailov.mp4",
+   "battuta_s": 3.461538,
+   "db": -12
+  },
+  {
+   "car": 9562,
+   "anello": "c3-M6-diciassette-verste",
+   "file": "anelli/c3-M6-diciassette-verste.mp4",
+   "battuta_s": 1.8,
+   "db": -12
+  },
+  {
+   "car": 10587,
+   "anello": "c3-M7-i-pettegolezzi",
+   "file": "anelli/c3-M7-i-pettegolezzi.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 11585,
+   "anello": "c3-M8-l-innocenza",
+   "file": "anelli/c3-M8-l-innocenza.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 14443,
+   "anello": "c3-M9-pietro-petrovic-lugin",
+   "file": "anelli/c3-M9-pietro-petrovic-lugin.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 16046,
+   "anello": "c3-M10-una-moglie-povera",
+   "file": "anelli/c3-M10-una-moglie-povera.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 18912,
+   "anello": "c3-M11-i-progetti",
+   "file": "anelli/c3-M11-i-progetti.mp4",
+   "battuta_s": 3.333333,
+   "db": -12
+  },
+  {
+   "car": 21372,
+   "anello": "c3-M12-per-conto-mio",
+   "file": "anelli/c3-M12-per-conto-mio.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 23988,
+   "anello": "c3-M13-la-benedizione",
+   "file": "anelli/c3-M13-la-benedizione.mp4",
+   "battuta_s": 4.736842,
+   "db": -12
+  },
+  {
+   "car": 24867,
+   "anello": "c3-M14-le-lacrime-e-il-ghigno",
+   "file": "anelli/c3-M14-le-lacrime-e-il-ghigno.mp4",
+   "battuta_s": 1.344445,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 776,
+   "car_fine": 1074,
+   "id": "D1",
+   "file": "rumori/letto_sposta-5.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Il divano che fa da letto"
+  },
+  {
+   "car": 2250,
+   "car_fine": 2367,
+   "id": "D2",
+   "file": "rumori/ciotola-1.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "Il pentolino del tè"
+  },
+  {
+   "car": 2445,
+   "car_fine": 2558,
+   "id": "D3",
+   "file": "rumori/monete-2.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.68,
+   "durata_min_s": 1.18,
+   "nome": "Gli spiccioli per il panino"
+  },
+  {
+   "car": 2735,
+   "car_fine": 2883,
+   "id": "D4",
+   "file": "rumori/cucchiaino-5.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Mangia la minestra"
+  },
+  {
+   "car": 4905,
+   "car_fine": 5320,
+   "id": "D5",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "Nastasia chiude la porta"
+  },
+  {
+   "car": 5188,
+   "car_fine": 5320,
+   "id": "D6",
+   "file": "rumori/carta_strappa-2.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "Strappa la busta"
+  },
+  {
+   "car": 5339,
+   "car_fine": 18911,
+   "id": "D7",
+   "file": "rumori/foglio-2.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "I due fogli fitti"
+  },
+  {
+   "car": 7493,
+   "car_fine": 18911,
+   "id": "D8",
+   "file": "rumori/monete_conta-1-lontano.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "Sessanta rubli"
+  },
+  {
+   "car": 10007,
+   "car_fine": 18911,
+   "id": "D9",
+   "file": "rumori/carretto-2-lontano.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il carretto del contadino"
+  },
+  {
+   "car": 13406,
+   "car_fine": 18911,
+   "id": "D10",
+   "file": "rumori/foglio-2.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La lettera letta di casa in casa"
+  },
+  {
+   "car": 15166,
+   "car_fine": 18911,
+   "id": "D11",
+   "file": "rumori/tazza-1-lontano.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Il caffè offerto a Lugin"
+  },
+  {
+   "car": 18732,
+   "car_fine": 18911,
+   "id": "D12",
+   "file": "rumori/punta_piedi-5.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Dunia cammina tutta la notte"
+  },
+  {
+   "car": 21372,
+   "car_fine": 24822,
+   "id": "D13",
+   "file": "rumori/foglio-2.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un altro foglio"
+  },
+  {
+   "car": 23821,
+   "car_fine": 24822,
+   "id": "D14",
+   "file": "rumori/carrozza_parte-5-lontano.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il vetturino"
+  },
+  {
+   "car": 23998,
+   "car_fine": 24822,
+   "id": "D15",
+   "file": "rumori/foglio-3.mp4",
+   "db": -1.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "In fondo al foglio"
+  },
+  {
+   "car": 25231,
+   "car_fine": 25593,
+   "id": "D16",
+   "file": "rumori/corsa_scale-1.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Giù per le scale"
+  }
+ ]
+}
