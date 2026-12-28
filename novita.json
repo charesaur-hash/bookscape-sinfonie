@@ -43,7 +43,7 @@
    "versione": "1"
   },
   "frankenstein": {
-   "versione": "1"
+   "versione": "2"
   }
  },
  "libri": [
@@ -7100,25 +7100,113 @@
    ],
    "segments": [
     {
-     "title": "Introduzione",
+     "title": "Una domanda che torna spesso",
      "cue": "«Gli editori degli Standard Novels, nello scegliere Frankenstein per una delle loro collane, hanno espresso il…»",
      "kind": "scene",
      "theme": "u_calma",
      "amb": [],
      "c0": 0,
-     "c1": 13118,
+     "c1": 1632,
      "from": 1,
+     "to": 2
+    },
+    {
+     "title": "Il nido d’aquila",
+     "cue": "«Da ragazza vissi soprattutto in campagna, e trascorsi un periodo considerevole in Scozia. Facevo qualche…»",
+     "kind": "scene",
+     "theme": "u_nostalgica",
+     "amb": [],
+     "c0": 1632,
+     "c1": 3609,
+     "from": 2,
+     "to": 3
+    },
+    {
+     "title": "L’estate del 1816",
+     "cue": "«Nell'estate del 1816 visitammo la Svizzera e diventammo vicini di Lord Byron. All'inizio trascorrevamo le…»",
+     "kind": "scene",
+     "theme": "u_mistero",
+     "amb": [],
+     "c0": 3609,
+     "c1": 5437,
+     "from": 3,
+     "to": 4
+    },
+    {
+     "title": "«Una storia ciascuno»",
+     "cue": "««Scriveremo ciascuno una storia di fantasmi» disse Lord Byron; e la sua proposta fu accolta. Eravamo in…»",
+     "kind": "scene",
+     "theme": "u_malinconica",
+     "amb": [],
+     "c0": 5437,
+     "c1": 7200,
+     "from": 4,
+     "to": 5
+    },
+    {
+     "title": "Sedere in silenzio ad ascoltare",
+     "cue": "«Ogni cosa deve avere un inizio, per dirla con Sancio; e quell'inizio deve essere legato a qualcosa che è…»",
+     "kind": "scene",
+     "theme": "u_mistero",
+     "amb": [],
+     "c0": 7200,
+     "c1": 8878,
+     "from": 5,
+     "to": 7
+    },
+    {
+     "title": "A occhi chiusi",
+     "cue": "«La notte declinò su questi discorsi, ed era passata perfino l'ora delle streghe quando ci ritirammo a…»",
+     "kind": "scene",
+     "theme": "u_paura",
+     "amb": [],
+     "c0": 8878,
+     "c1": 10433,
+     "from": 7,
+     "to": 8
+    },
+    {
+     "title": "La luna sulle imposte",
+     "cue": "«Io aprii i miei in preda al terrore. L'idea si era impadronita della mia mente a tal punto che mi attraversò…»",
+     "kind": "scene",
+     "theme": "u_sogno",
+     "amb": [],
+     "c0": 10433,
+     "c1": 12081,
+     "from": 8,
+     "to": 9
+    },
+    {
+     "title": "Figlia di giorni felici",
+     "cue": "«E ora, ancora una volta, invito la mia orrenda progenie ad andare per il mondo e a prosperare. Le voglio…»",
+     "kind": "scene",
+     "theme": "u_nostalgica",
+     "amb": [],
+     "c0": 12081,
+     "c1": 13118,
+     "from": 9,
      "to": 10
     },
     {
-     "title": "Prefazione",
+     "title": "La regola del gioco",
      "cue": "«L'evento su cui si fonda questa finzione è stato ritenuto, dal dottor Darwin e da alcuni scrittori di…»",
      "kind": "scene",
      "theme": "u_calma",
      "amb": [],
      "c0": 13118,
-     "c1": 16574,
+     "c1": 15447,
      "from": 10,
+     "to": 11
+    },
+    {
+     "title": "Il fuoco di legna",
+     "cue": "«Per l'autore è anche motivo di ulteriore interesse che questa storia sia stata cominciata nella regione…»",
+     "kind": "scene",
+     "theme": "u_tenera",
+     "amb": [],
+     "c0": 15447,
+     "c1": 16574,
+     "from": 11,
      "to": 12
     },
     {
@@ -7177,25 +7265,80 @@
      "to": 17
     },
     {
-     "title": "Lettera II",
+     "title": "Non ho un amico",
      "cue": "«Alla signora Saville, Inghilterra. Arcangelo, 28 marzo 17--. Come passa lento il tempo qui, circondato come…»",
      "kind": "scene",
-     "theme": "u_calma",
+     "theme": "u_malinconica",
      "amb": [],
      "c0": 23626,
-     "c1": 31079,
+     "c1": 25732,
      "from": 17,
+     "to": 18
+    },
+    {
+     "title": "Gente di mare",
+     "cue": "«Be', sono lamentele inutili; non troverò certo un amico sull'immenso oceano, e neppure qui ad Arcangelo, tra…»",
+     "kind": "scene",
+     "theme": "u_serena",
+     "amb": [],
+     "c0": 25732,
+     "c1": 27237,
+     "from": 18,
+     "to": 19
+    },
+    {
+     "title": "La fattoria donata",
+     "cue": "«Ne sentii parlare la prima volta in modo piuttosto romantico, da una signora che gli deve la felicità della…»",
+     "kind": "scene",
+     "theme": "u_amore",
+     "amb": [],
+     "c0": 27237,
+     "c1": 28844,
+     "from": 19,
+     "to": 20
+    },
+    {
+     "title": "La terra della nebbia e della neve",
+     "cue": "«Tuttavia, non pensare, perché mi lamento un po', o perché riesco a immaginare per le mie fatiche una…»",
+     "kind": "scene",
+     "theme": "u_mistero",
+     "amb": [],
+     "c0": 28844,
+     "c1": 30540,
+     "from": 20,
      "to": 22
     },
     {
-     "title": "Lettera III",
+     "title": "Pensieri più cari",
+     "cue": "«Ma torniamo a pensieri più cari. Ti rivedrò, dopo aver attraversato mari immensi ed essere tornato doppiando…»",
+     "kind": "scene",
+     "theme": "u_tenera",
+     "amb": [],
+     "c0": 30540,
+     "c1": 31079,
+     "from": 22,
+     "to": 22
+    },
+    {
+     "title": "Molto avanti nel viaggio",
      "cue": "«Alla signora Saville, Inghilterra. MIA CARA SORELLA, 7 luglio 17--. Scrivo in fretta poche righe, per dirti…»",
      "kind": "scene",
-     "theme": "u_calma",
+     "theme": "u_mare",
      "amb": [],
      "c0": 31079,
-     "c1": 32811,
+     "c1": 32366,
      "from": 22,
+     "to": 23
+    },
+    {
+     "title": "Le stelle testimoni",
+     "cue": "«Ma il successo coronerà i miei sforzi. Perché no? Fin qui sono arrivato, tracciando una rotta sicura sui mari…»",
+     "kind": "scene",
+     "theme": "u_serena",
+     "amb": [],
+     "c0": 32366,
+     "c1": 32811,
+     "from": 23,
      "to": 23
     },
     {

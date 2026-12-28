@@ -1,0 +1,177 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 4,
+ "titolo": "Lettera II",
+ "caratteri": 7453,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2106,
+   "titolo": "Non ho un amico",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2106,
+   "c1": 3611,
+   "titolo": "Gente di mare",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3611,
+   "c1": 5218,
+   "titolo": "La fattoria donata",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5218,
+   "c1": 6914,
+   "titolo": "La terra della nebbia e della neve",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6914,
+   "c1": 7453,
+   "titolo": "Pensieri più cari",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -0.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-M1-non-ho-un-amico",
+   "file": "anelli/c4-M1-non-ho-un-amico.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 2106,
+   "anello": "c4-M2-gente-di-mare",
+   "file": "anelli/c4-M2-gente-di-mare.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 3611,
+   "anello": "c4-M3-la-fattoria-donata",
+   "file": "anelli/c4-M3-la-fattoria-donata.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 5218,
+   "anello": "c4-M4-la-terra-della-nebbia",
+   "file": "anelli/c4-M4-la-terra-della-nebbia.mp4",
+   "battuta_s": 2.8125,
+   "db": -9
+  },
+  {
+   "car": 6914,
+   "anello": "c4-M5-pensieri-piu-cari",
+   "file": "anelli/c4-M5-pensieri-piu-cari.mp4",
+   "battuta_s": 1.793333,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 61,
+   "car_fine": 363,
+   "id": "D1",
+   "file": "rumori/penna-3.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Scrive, ad Arcangelo"
+  },
+  {
+   "car": 2183,
+   "car_fine": 2833,
+   "id": "D2",
+   "file": "rumori/argano-1-lontano.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Un argano, giù al porto"
+  },
+  {
+   "car": 4023,
+   "car_fine": 5217,
+   "id": "D3",
+   "file": "rumori/singhiozzo-3-lontano.mp4",
+   "db": -25.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "La ragazza piange"
+  },
+  {
+   "car": 4498,
+   "car_fine": 5217,
+   "id": "D4",
+   "file": "rumori/monete-1.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "Il denaro donato"
+  },
+  {
+   "car": 5556,
+   "car_fine": 5877,
+   "id": "D5",
+   "file": "rumori/fischio_vento-1-fuori.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento dell’inverno che finisce"
+  },
+  {
+   "car": 7168,
+   "car_fine": 7408,
+   "id": "D6",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il foglio, quasi finito"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 2,
+ "titolo": "Prefazione",
+ "caratteri": 3456,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2329,
+   "titolo": "La regola del gioco",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 2329,
+   "c1": 3456,
+   "titolo": "Il fuoco di legna",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -20.5
+    ],
+    [
+     2329,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2632,
+     -0.8
+    ],
+    [
+     3128,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-la-regola",
+   "file": "anelli/c2-M1-la-regola.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 2329,
+   "anello": "c2-M2-il-fuoco-di-legna",
+   "file": "anelli/c2-M2-il-fuoco-di-legna.mp4",
+   "battuta_s": 2.085185,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 495,
+   "car_fine": 788,
+   "id": "D1",
+   "file": "rumori/penna-2.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "La penna, con prudenza"
+  },
+  {
+   "car": 1485,
+   "car_fine": 2328,
+   "id": "D2",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Fogli cominciati per gioco"
+  },
+  {
+   "car": 2640,
+   "car_fine": 3127,
+   "id": "D3",
+   "file": "rumori/fuoco_legna-2.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il fuoco di legna"
+  },
+  {
+   "car": 3332,
+   "car_fine": 3396,
+   "id": "D4",
+   "file": "rumori/foglio-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "L’ultima pagina"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 5,
+ "titolo": "Lettera III",
+ "caratteri": 1732,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1287,
+   "titolo": "Molto avanti nel viaggio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 1287,
+   "c1": 1732,
+   "titolo": "Le stelle testimoni",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_aperto-2.mp4",
+   "volume": [
+    [
+     0,
+     -21.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c5-M1-molto-avanti",
+   "file": "anelli/c5-M1-molto-avanti.mp4",
+   "battuta_s": 2.307692,
+   "db": -9
+  },
+  {
+   "car": 1287,
+   "anello": "c5-M2-le-stelle-testimoni",
+   "file": "anelli/c5-M2-le-stelle-testimoni.mp4",
+   "battuta_s": 2.96,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 68,
+   "car_fine": 857,
+   "id": "D1",
+   "file": "rumori/vele-1.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Le vele piene"
+  },
+  {
+   "car": 429,
+   "car_fine": 857,
+   "id": "D2",
+   "file": "rumori/ghiaccio_crac-2-lontano.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un lastrone di ghiaccio, accanto"
+  },
+  {
+   "car": 956,
+   "car_fine": 1131,
+   "id": "D3",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.54,
+   "durata_min_s": 1.78,
+   "nome": "Lo scafo che scricchiola"
+  },
+  {
+   "car": 1670,
+   "car_fine": 1725,
+   "id": "D4",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Chiude la lettera"
+  }
+ ]
+}

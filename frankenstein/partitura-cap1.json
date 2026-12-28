@@ -1,0 +1,363 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 1,
+ "titolo": "Introduzione",
+ "caratteri": 13118,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1632,
+   "titolo": "Una domanda che torna spesso",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1632,
+   "c1": 3609,
+   "titolo": "Il nido d’aquila",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 3609,
+   "c1": 5437,
+   "titolo": "L’estate del 1816",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5437,
+   "c1": 7200,
+   "titolo": "«Una storia ciascuno»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7200,
+   "c1": 8878,
+   "titolo": "Sedere in silenzio ad ascoltare",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8878,
+   "c1": 10433,
+   "titolo": "A occhi chiusi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 10433,
+   "c1": 12081,
+   "titolo": "La luna sulle imposte",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 12081,
+   "c1": 13118,
+   "titolo": "Figlia di giorni felici",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -20.9
+    ],
+    [
+     1632,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_prato_vento-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1632,
+     -19.9
+    ],
+    [
+     2736,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_lago-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3609,
+     -23.8
+    ],
+    [
+     4115,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_pioggia-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4115,
+     -17.0
+    ],
+    [
+     5437,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12081,
+     -21.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-una-domanda",
+   "file": "anelli/c1-M1-una-domanda.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 1632,
+   "anello": "c1-M2-il-nido-d-aquila",
+   "file": "anelli/c1-M2-il-nido-d-aquila.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 3609,
+   "anello": "c1-M3-l-estate-piovosa",
+   "file": "anelli/c1-M3-l-estate-piovosa.mp4",
+   "battuta_s": 2.8125,
+   "db": -9
+  },
+  {
+   "car": 5437,
+   "anello": "c1-M4-una-storia-ciascuno",
+   "file": "anelli/c1-M4-una-storia-ciascuno.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 6462,
+   "anello": "c1-M4-una-storia-ciascuno",
+   "file": "anelli/c1-M4-una-storia-ciascuno.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 7200,
+   "anello": "c1-M5-il-principio-vitale",
+   "file": "anelli/c1-M5-il-principio-vitale.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 8878,
+   "anello": "c1-M6-a-occhi-chiusi",
+   "file": "anelli/c1-M6-a-occhi-chiusi.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 10433,
+   "anello": "c1-M7-la-luna-sulle-imposte",
+   "file": "anelli/c1-M7-la-luna-sulle-imposte.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 12081,
+   "anello": "c1-M8-figlia-di-giorni-felici",
+   "file": "anelli/c1-M8-figlia-di-giorni-felici.mp4",
+   "battuta_s": 1.918519,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 794,
+   "car_fine": 1631,
+   "id": "D1",
+   "file": "rumori/penna-4.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Scarabocchi di bambina"
+  },
+  {
+   "car": 2143,
+   "car_fine": 2735,
+   "id": "D2",
+   "file": "rumori/ramo-1-lontano.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "Un ramo, sotto gli alberi"
+  },
+  {
+   "car": 3902,
+   "car_fine": 4114,
+   "id": "D3",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Fogli di poesia"
+  },
+  {
+   "car": 4160,
+   "car_fine": 5436,
+   "id": "D4",
+   "file": "rumori/pioggia_vetri-1.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "La pioggia contro i vetri"
+  },
+  {
+   "car": 4226,
+   "car_fine": 5436,
+   "id": "D5",
+   "file": "rumori/foglio-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Un libro di fantasmi"
+  },
+  {
+   "car": 5550,
+   "car_fine": 6461,
+   "id": "D6",
+   "file": "rumori/penna-5.mp4",
+   "db": -8.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Qualcuno scrive subito"
+  },
+  {
+   "car": 7106,
+   "car_fine": 7199,
+   "id": "D7",
+   "file": "rumori/tazza-1.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La colazione"
+  },
+  {
+   "car": 8077,
+   "car_fine": 8877,
+   "id": "D8",
+   "file": "rumori/sedia-4.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.96,
+   "durata_min_s": 1.37,
+   "nome": "Una sedia, nella sera"
+  },
+  {
+   "car": 8878,
+   "car_fine": 10432,
+   "id": "D9",
+   "file": "rumori/legno_scricchiola-4.mp4",
+   "db": -10.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "La casa di notte"
+  },
+  {
+   "car": 10433,
+   "car_fine": 11199,
+   "id": "D10",
+   "file": "rumori/letto_sposta-4.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Si sveglia di colpo"
+  },
+  {
+   "car": 11480,
+   "car_fine": 11628,
+   "id": "D11",
+   "file": "rumori/penna-1.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Le prime parole"
+  }
+ ]
+}
