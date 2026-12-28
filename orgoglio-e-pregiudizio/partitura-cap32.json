@@ -1,0 +1,343 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 32,
+ "titolo": "Volume secondo, capitolo XXXII",
+ "caratteri": 8716,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2413,
+   "titolo": "E soltanto il signor Darcy",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2413,
+   "c1": 4940,
+   "titolo": "Una distanza molto comoda",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 4940,
+   "c1": 6803,
+   "titolo": "«Dev’essere innamorato di te»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6803,
+   "c1": 8716,
+   "titolo": "Uno sguardo intenso e fermo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511758-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -25.1
+    ],
+    [
+     701,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     701,
+     -22.0
+    ],
+    [
+     4940,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511758-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4940,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c32-M1-soltanto-il-signor-darcy",
+   "file": "anelli/c32-M1-soltanto-il-signor-darcy.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 1063,
+   "anello": "c32-M1-soltanto-il-signor-darcy",
+   "file": "anelli/c32-M1-soltanto-il-signor-darcy.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 2413,
+   "anello": "c32-M2-una-distanza-comoda",
+   "file": "anelli/c32-M2-una-distanza-comoda.mp4",
+   "battuta_s": 2.608696,
+   "db": -12
+  },
+  {
+   "car": 4554,
+   "anello": "c32-M2-una-distanza-comoda",
+   "file": "anelli/c32-M2-una-distanza-comoda.mp4",
+   "battuta_s": 2.608696,
+   "db": -9
+  },
+  {
+   "car": 4940,
+   "anello": "c32-M3-dev-essere-innamorato",
+   "file": "anelli/c32-M3-dev-essere-innamorato.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 6803,
+   "anello": "c32-M4-uno-sguardo-intenso",
+   "file": "anelli/c32-M4-uno-sguardo-intenso.mp4",
+   "battuta_s": 1.517461,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 26,
+   "car_fine": 557,
+   "id": "D1",
+   "file": "rumori/penna-513472-20-f.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Elizabeth scrive a Jane"
+  },
+  {
+   "car": 165,
+   "car_fine": 557,
+   "id": "D2",
+   "file": "rumori/campanello_casa-767307-4.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.56,
+   "durata_min_s": 0.39,
+   "nome": "Una scampanellata"
+  },
+  {
+   "car": 346,
+   "car_fine": 557,
+   "id": "D3",
+   "file": "rumori/foglio-450043-100.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La lettera a metà"
+  },
+  {
+   "car": 494,
+   "car_fine": 557,
+   "id": "D4",
+   "file": "rumori/porta_apre-273466-49.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "Entra Darcy"
+  },
+  {
+   "car": 770,
+   "car_fine": 1062,
+   "id": "D5",
+   "file": "rumori/sedia-145708-0.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "Si siedono"
+  },
+  {
+   "car": 2238,
+   "car_fine": 2412,
+   "id": "D6",
+   "file": "rumori/abito-253746-94.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Elizabeth tace"
+  },
+  {
+   "car": 2711,
+   "car_fine": 2779,
+   "id": "D7",
+   "file": "rumori/legno_scricchiola-590156-0.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il pavimento scricchiola"
+  },
+  {
+   "car": 4570,
+   "car_fine": 4740,
+   "id": "D8",
+   "file": "rumori/sedia-145707-0.mp4",
+   "db": -19.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "La sedia si avvicina"
+  },
+  {
+   "car": 4815,
+   "car_fine": 4919,
+   "id": "D9",
+   "file": "rumori/sedia-145708-0.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "La sedia si allontana"
+  },
+  {
+   "car": 4871,
+   "car_fine": 4919,
+   "id": "D10",
+   "file": "rumori/giornale-543949-149-f.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il giornale"
+  },
+  {
+   "car": 5040,
+   "car_fine": 5334,
+   "id": "D11",
+   "file": "rumori/porta_apre-261091-1.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "Tornano Charlotte e Maria"
+  },
+  {
+   "car": 5336,
+   "car_fine": 5526,
+   "id": "D12",
+   "file": "rumori/porta_chiude-874905-274.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "La porta dietro di lui"
+  },
+  {
+   "car": 6148,
+   "car_fine": 6802,
+   "id": "D13",
+   "file": "rumori/passi_ghiaia-565717-243-fuori-f.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "I cugini, sul vialetto"
+  },
+  {
+   "car": 6935,
+   "car_fine": 7928,
+   "id": "D14",
+   "file": "rumori/merlo-652961-214-fuori.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un merlo, fuori"
+  },
+  {
+   "car": 7262,
+   "car_fine": 7928,
+   "id": "D15",
+   "file": "rumori/risate-440105-46-lontano-f.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il colonnello ride"
+  },
+  {
+   "car": 7929,
+   "car_fine": 8361,
+   "id": "D16",
+   "file": "rumori/cucchiaino-345181-2.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le due amiche e il tè"
+  }
+ ]
+}

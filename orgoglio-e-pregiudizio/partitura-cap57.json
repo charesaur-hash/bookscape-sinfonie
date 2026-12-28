@@ -1,0 +1,169 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 57,
+ "titolo": "Volume terzo, capitolo LVII",
+ "caratteri": 9492,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1247,
+   "titolo": "Una voce",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1247,
+   "c1": 3153,
+   "titolo": "Il suo lato più debole",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3153,
+   "c1": 4519,
+   "titolo": "Due figlie sul punto di sposarsi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4519,
+   "c1": 6602,
+   "titolo": "«È ammirevole!»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6602,
+   "c1": 8284,
+   "titolo": "Per far divertire i vicini",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8284,
+   "c1": 9492,
+   "titolo": "Ridere, invece di piangere",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c57-M1-una-voce",
+   "file": "anelli/c57-M1-una-voce.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 1247,
+   "anello": "c57-M2-il-suo-lato-piu-debole",
+   "file": "anelli/c57-M2-il-suo-lato-piu-debole.mp4",
+   "battuta_s": 1.578947,
+   "db": -8
+  },
+  {
+   "car": 2506,
+   "anello": "c57-M2-il-suo-lato-piu-debole",
+   "file": "anelli/c57-M2-il-suo-lato-piu-debole.mp4",
+   "battuta_s": 1.578947,
+   "db": -11
+  },
+  {
+   "car": 3153,
+   "anello": "c57-M3-sul-punto-di-sposarsi",
+   "file": "anelli/c57-M3-sul-punto-di-sposarsi.mp4",
+   "battuta_s": 1.111111,
+   "db": -9
+  },
+  {
+   "car": 4519,
+   "anello": "c57-M4-e-ammirevole",
+   "file": "anelli/c57-M4-e-ammirevole.mp4",
+   "battuta_s": 1.153846,
+   "db": -11
+  },
+  {
+   "car": 6602,
+   "anello": "c57-M5-per-far-divertire-i-vicini",
+   "file": "anelli/c57-M5-per-far-divertire-i-vicini.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 8284,
+   "anello": "c57-M6-ridere-invece-di-piangere",
+   "file": "anelli/c57-M6-ridere-invece-di-piangere.mp4",
+   "battuta_s": 1.547436,
+   "db": -10,
+   "ripeti": false
+  },
+  {
+   "car": 8913,
+   "anello": "c57-M6-ridere-invece-di-piangere",
+   "file": "anelli/c57-M6-ridere-invece-di-piangere.mp4",
+   "battuta_s": 1.547436,
+   "db": -7,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 3170,
+   "car_fine": 3267,
+   "id": "D1",
+   "file": "rumori/scale-209478-6.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Scende le scale"
+  },
+  {
+   "car": 3335,
+   "car_fine": 3644,
+   "id": "D2",
+   "file": "rumori/porta_chiude-696481-23-k3.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "Nella biblioteca"
+  },
+  {
+   "car": 3676,
+   "car_fine": 3718,
+   "id": "D3",
+   "file": "rumori/sedia-120175-0-k3.mp4",
+   "db": -9.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "Accanto al camino"
+  },
+  {
+   "car": 6662,
+   "car_fine": 8283,
+   "id": "D4",
+   "file": "rumori/foglio-450043-100-k3.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La lettera di Collins"
+  }
+ ]
+}

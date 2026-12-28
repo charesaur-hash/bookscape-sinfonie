@@ -1,0 +1,314 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 36,
+ "titolo": "Volume secondo, capitolo XXXVI",
+ "caratteri": 12538,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1299,
+   "titolo": "Tutto orgoglio e insolenza",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 1299,
+   "c1": 3904,
+   "titolo": "«Dev’essere falso!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3904,
+   "c1": 6103,
+   "titolo": "Nessun ricordo simile",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6103,
+   "c1": 8909,
+   "titolo": "Come appariva diverso adesso",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8909,
+   "c1": 9819,
+   "titolo": "«Non ho mai conosciuto me stessa»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9819,
+   "c1": 11081,
+   "titolo": "Una seconda lettura",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11081,
+   "c1": 12538,
+   "titolo": "Due ore sul viottolo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_viottolo-425315-0.mp4",
+   "volume": [
+    [
+     0,
+     -21.0
+    ],
+    [
+     11824,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino_fuori-511758-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11824,
+     -24.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c36-M1-tutto-orgoglio-e-insolenza",
+   "file": "anelli/c36-M1-tutto-orgoglio-e-insolenza.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 1299,
+   "anello": "c36-M2-dev-essere-falso",
+   "file": "anelli/c36-M2-dev-essere-falso.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 3904,
+   "anello": "c36-M3-nessun-ricordo-simile",
+   "file": "anelli/c36-M3-nessun-ricordo-simile.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 6103,
+   "anello": "c36-M4-come-appariva-diverso",
+   "file": "anelli/c36-M4-come-appariva-diverso.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 8909,
+   "anello": "c36-M5-non-ho-mai-conosciuto-me-stessa",
+   "file": "anelli/c36-M5-non-ho-mai-conosciuto-me-stessa.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 9819,
+   "anello": "c36-M6-una-seconda-lettura",
+   "file": "anelli/c36-M6-una-seconda-lettura.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 11081,
+   "anello": "c36-M7-due-ore-sul-viottolo",
+   "file": "anelli/c36-M7-due-ore-sul-viottolo.mp4",
+   "battuta_s": 3.733333,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 681,
+   "car_fine": 1298,
+   "id": "D1",
+   "file": "rumori/foglio-632220-36.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Legge in fretta"
+  },
+  {
+   "car": 2019,
+   "car_fine": 2122,
+   "id": "D2",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La lettera ripiegata"
+  },
+  {
+   "car": 2209,
+   "car_fine": 3903,
+   "id": "D3",
+   "file": "rumori/passi_viottolo-615081-315.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Cammina"
+  },
+  {
+   "car": 2265,
+   "car_fine": 3903,
+   "id": "D4",
+   "file": "rumori/lettera_apre-234886-213.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La riapre"
+  },
+  {
+   "car": 3595,
+   "car_fine": 3903,
+   "id": "D5",
+   "file": "rumori/foglio-450043-100.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Riprende a leggere"
+  },
+  {
+   "car": 4309,
+   "car_fine": 6102,
+   "id": "D6",
+   "file": "rumori/merlo-725025-207-lontano.mp4",
+   "db": -20.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un merlo"
+  },
+  {
+   "car": 6103,
+   "car_fine": 7198,
+   "id": "D7",
+   "file": "rumori/passi_viottolo-750797-81.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Ancora passi"
+  },
+  {
+   "car": 6766,
+   "car_fine": 7198,
+   "id": "D8",
+   "file": "rumori/ramo-367076-52-f.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Un ramo secco"
+  },
+  {
+   "car": 7754,
+   "car_fine": 8908,
+   "id": "D9",
+   "file": "rumori/passi_viottolo-534478-75.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I passi rallentano"
+  },
+  {
+   "car": 10017,
+   "car_fine": 10595,
+   "id": "D10",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Rilegge"
+  },
+  {
+   "car": 11081,
+   "car_fine": 11536,
+   "id": "D11",
+   "file": "rumori/cuculo-72699-37-lontano.mp4",
+   "db": -23.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un cuculo, lontano"
+  },
+  {
+   "car": 11824,
+   "car_fine": 12023,
+   "id": "D12",
+   "file": "rumori/cancello_legno-348962-0.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il cancelletto"
+  },
+  {
+   "car": 12024,
+   "car_fine": 12537,
+   "id": "D13",
+   "file": "rumori/porta_chiude-874905-274.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "La porta di casa"
+  }
+ ]
+}

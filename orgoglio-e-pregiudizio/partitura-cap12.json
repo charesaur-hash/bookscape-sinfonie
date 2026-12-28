@@ -1,0 +1,128 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 12,
+ "titolo": "Volume primo, capitolo XII",
+ "caratteri": 4141,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1539,
+   "titolo": "La carrozza prima di martedì",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1539,
+   "c1": 3091,
+   "titolo": "Dieci parole in tutto il sabato",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3091,
+   "c1": 4141,
+   "titolo": "Di nuovo a Longbourn",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -0.7
+    ],
+    [
+     2599,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3091,
+     -19.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c12-M1-la-carrozza-non-ce",
+   "file": "anelli/c12-M1-la-carrozza-non-ce.mp4",
+   "battuta_s": 1.730769,
+   "db": -9
+  },
+  {
+   "car": 1539,
+   "anello": "c12-M2-dieci-parole",
+   "file": "anelli/c12-M2-dieci-parole.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 3091,
+   "anello": "c12-M3-di-nuovo-a-casa",
+   "file": "anelli/c12-M3-di-nuovo-a-casa.mp4",
+   "battuta_s": 1.344872,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 40,
+   "car_fine": 1184,
+   "id": "D1",
+   "file": "rumori/penna-513472-20-f.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Elizabeth scrive a casa"
+  },
+  {
+   "car": 2507,
+   "car_fine": 2598,
+   "id": "D2",
+   "file": "rumori/album-391350-3-f.mp4",
+   "db": -0.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Darcy volta pagina"
+  },
+  {
+   "car": 3031,
+   "car_fine": 3132,
+   "id": "D3",
+   "file": "rumori/carrozza_parte-250286-185-f.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza lascia Netherfield"
+  }
+ ]
+}

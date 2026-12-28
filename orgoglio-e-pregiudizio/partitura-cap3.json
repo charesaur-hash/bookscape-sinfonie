@@ -1,0 +1,254 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 3,
+ "titolo": "Volume primo, capitolo III",
+ "caratteri": 10055,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1299,
+   "titolo": "Sei contro uno",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1299,
+   "c1": 2551,
+   "titolo": "Dodici signore e sette signori",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2551,
+   "c1": 3825,
+   "titolo": "Il ballo di Meryton",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3825,
+   "c1": 5100,
+   "titolo": "L’uomo più orgoglioso del mondo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5100,
+   "c1": 6444,
+   "titolo": "«È passabile»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6444,
+   "c1": 7855,
+   "titolo": "Con molto brio",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7855,
+   "c1": 10055,
+   "titolo": "Due volte con Jane",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     0
+    ],
+    [
+     2551,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_salotto-451596-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2551,
+     -26.6
+    ],
+    [
+     7387,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7499,
+     -1.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-sei-contro-uno",
+   "file": "anelli/c3-M1-sei-contro-uno.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 1299,
+   "anello": "c3-M2-dodici-signore",
+   "file": "anelli/c3-M2-dodici-signore.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 2551,
+   "anello": "c3-M3-meryton",
+   "file": "anelli/c3-M3-meryton.mp4",
+   "battuta_s": 1.935484,
+   "db": -9
+  },
+  {
+   "car": 3825,
+   "anello": "c3-M4-il-piu-orgoglioso",
+   "file": "anelli/c3-M4-il-piu-orgoglioso.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 5100,
+   "anello": "c3-M5-passabile",
+   "file": "anelli/c3-M5-passabile.mp4",
+   "battuta_s": 1.132076,
+   "db": -12
+  },
+  {
+   "car": 6444,
+   "anello": "c3-M6-con-molto-brio",
+   "file": "anelli/c3-M6-con-molto-brio.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 7855,
+   "anello": "c3-M7-due-volte-con-jane",
+   "file": "anelli/c3-M7-due-volte-con-jane.mp4",
+   "battuta_s": 3.490476,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1447,
+   "car_fine": 1514,
+   "id": "D1",
+   "file": "rumori/cavallo_trotto-204961-521-fuori-f.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "Il cavallo nero, visto dalla finestra"
+  },
+  {
+   "car": 1620,
+   "car_fine": 2736,
+   "id": "D2",
+   "file": "rumori/lettera_apre-698199-20-f.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La risposta di Bingley"
+  },
+  {
+   "car": 2551,
+   "car_fine": 2736,
+   "id": "D3",
+   "file": "rumori/carrozza_arriva-333680-0-fuori-f.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.61,
+   "durata_min_s": 3.93,
+   "nome": "La carrozza di Netherfield"
+  },
+  {
+   "car": 4805,
+   "car_fine": 5099,
+   "id": "D4",
+   "file": "rumori/abito-128233-40-f.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 1.55,
+   "nome": "Elizabeth seduta, senza cavaliere"
+  },
+  {
+   "car": 6593,
+   "car_fine": 6734,
+   "id": "D5",
+   "file": "rumori/risate-324894-0-lontano-f.mp4",
+   "db": -18.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Le amiche ridono"
+  },
+  {
+   "car": 7387,
+   "car_fine": 7854,
+   "id": "D6",
+   "file": "rumori/carrozza_passa-92656-108-f.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Verso casa"
+  },
+  {
+   "car": 8892,
+   "car_fine": 9067,
+   "id": "D7",
+   "file": "rumori/libro_tavolo-836521-12.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.53,
+   "durata_min_s": 0.37,
+   "nome": "Il libro si chiude"
+  }
+ ]
+}

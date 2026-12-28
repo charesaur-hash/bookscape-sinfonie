@@ -1,0 +1,155 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 5,
+ "titolo": "Volume primo, capitolo V",
+ "caratteri": 5683,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1270,
+   "titolo": "Lucas Lodge",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1270,
+   "c1": 2726,
+   "titolo": "Il giorno dopo il ballo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2726,
+   "c1": 4105,
+   "titolo": "Divorato dall’orgoglio",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 4105,
+   "c1": 5683,
+   "titolo": "Orgoglio e vanità",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_campagna-514550-992-f.mp4",
+   "volume": [
+    [
+     0,
+     -19.2
+    ],
+    [
+     1270,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1270,
+     -23.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c5-M1-sir-william",
+   "file": "anelli/c5-M1-sir-william.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 1270,
+   "anello": "c5-M2-il-giorno-dopo",
+   "file": "anelli/c5-M2-il-giorno-dopo.mp4",
+   "battuta_s": 2.4,
+   "db": -12
+  },
+  {
+   "car": 2726,
+   "anello": "c5-M3-divorato-dallorgoglio",
+   "file": "anelli/c5-M3-divorato-dallorgoglio.mp4",
+   "battuta_s": 1.607143,
+   "db": -12
+  },
+  {
+   "car": 4105,
+   "anello": "c5-M4-orgoglio-e-vanita",
+   "file": "anelli/c5-M4-orgoglio-e-vanita.mp4",
+   "battuta_s": 2.102667,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1388,
+   "car_fine": 1469,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-625684-101-f.mp4",
+   "db": -0.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Le Lucas arrivano a Longbourn"
+  },
+  {
+   "car": 2379,
+   "car_fine": 2499,
+   "id": "D2",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza sul piattino"
+  },
+  {
+   "car": 3487,
+   "car_fine": 3816,
+   "id": "D3",
+   "file": "rumori/sedia-145707-0.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "La signora Bennet si agita sulla sedia"
+  },
+  {
+   "car": 4398,
+   "car_fine": 4431,
+   "id": "D4",
+   "file": "rumori/risate-324894-0-lontano-f.mp4",
+   "db": -22.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Un sorriso generale"
+  }
+ ]
+}

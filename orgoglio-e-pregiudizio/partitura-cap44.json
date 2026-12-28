@@ -1,0 +1,262 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 44,
+ "titolo": "Volume terzo, capitolo XLIV",
+ "caratteri": 13704,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1766,
+   "titolo": "Il calessino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1766,
+   "c1": 3335,
+   "titolo": "Soltanto timida",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3335,
+   "c1": 5983,
+   "titolo": "Tutti che osservano tutti",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 5983,
+   "c1": 7355,
+   "titolo": "Così desideroso di piacere",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 7355,
+   "c1": 8917,
+   "titolo": "L’invito",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8917,
+   "c1": 10719,
+   "titolo": "La testimonianza di una domestica",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 10719,
+   "c1": 12949,
+   "titolo": "Due ore sveglia",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 12949,
+   "c1": 13704,
+   "titolo": "Dovevano andare",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada_fuori-271003-1618-k3.mp4",
+   "volume": [
+    [
+     0,
+     -16.8
+    ],
+    [
+     10719,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c44-M1-il-calessino",
+   "file": "anelli/c44-M1-il-calessino.mp4",
+   "battuta_s": 1.034483,
+   "db": -8
+  },
+  {
+   "car": 1766,
+   "anello": "c44-M2-soltanto-timida",
+   "file": "anelli/c44-M2-soltanto-timida.mp4",
+   "battuta_s": 1.578947,
+   "db": -8
+  },
+  {
+   "car": 3335,
+   "anello": "c44-M3-tutti-che-osservano-tutti",
+   "file": "anelli/c44-M3-tutti-che-osservano-tutti.mp4",
+   "battuta_s": 1.304348,
+   "db": -8
+  },
+  {
+   "car": 5983,
+   "anello": "c44-M4-cosi-desideroso-di-piacere",
+   "file": "anelli/c44-M4-cosi-desideroso-di-piacere.mp4",
+   "battuta_s": 1.428572,
+   "db": -8
+  },
+  {
+   "car": 7355,
+   "anello": "c44-M5-l-invito",
+   "file": "anelli/c44-M5-l-invito.mp4",
+   "battuta_s": 1.730769,
+   "db": -8
+  },
+  {
+   "car": 8917,
+   "anello": "c44-M6-la-testimonianza",
+   "file": "anelli/c44-M6-la-testimonianza.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 10719,
+   "anello": "c44-M7-due-ore-sveglia",
+   "file": "anelli/c44-M7-due-ore-sveglia.mp4",
+   "battuta_s": 1.818182,
+   "db": -7
+  },
+  {
+   "car": 12949,
+   "anello": "c44-M8-dovevano-andare",
+   "file": "anelli/c44-M8-dovevano-andare.mp4",
+   "battuta_s": 1.396297,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 496,
+   "car_fine": 1574,
+   "id": "D1",
+   "file": "rumori/carrozza_arriva-438190-381-fuori-k3.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza nella strada"
+  },
+  {
+   "car": 1629,
+   "car_fine": 1765,
+   "id": "D2",
+   "file": "rumori/passi_donna-778103-361.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Su e giù per la stanza"
+  },
+  {
+   "car": 1766,
+   "car_fine": 2202,
+   "id": "D3",
+   "file": "rumori/porta_apre-814857-38-k3.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "Entrano i Darcy"
+  },
+  {
+   "car": 2903,
+   "car_fine": 3334,
+   "id": "D4",
+   "file": "rumori/scale-209478-6.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il passo svelto di Bingley"
+  },
+  {
+   "car": 7405,
+   "car_fine": 8232,
+   "id": "D5",
+   "file": "rumori/sedia-145707-0-k3.mp4",
+   "db": -18.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Si alzano"
+  },
+  {
+   "car": 8559,
+   "car_fine": 8916,
+   "id": "D6",
+   "file": "rumori/porta_chiude-874905-274-k3.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.67,
+   "durata_min_s": 0.47,
+   "nome": "Se ne sono andati"
+  },
+  {
+   "car": 8893,
+   "car_fine": 8938,
+   "id": "D7",
+   "file": "rumori/passi_donna-778103-361.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Corre a vestirsi"
+  },
+  {
+   "car": 10959,
+   "car_fine": 12948,
+   "id": "D8",
+   "file": "rumori/orologio_batte-219051-0-lontano.mp4",
+   "db": -16.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.25,
+   "durata_min_s": 6.25,
+   "nome": "Un orologio, nella notte"
+  },
+  {
+   "car": 13526,
+   "car_fine": 13703,
+   "id": "D9",
+   "file": "rumori/tazza-460242-18-k3.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La colazione"
+  }
+ ]
+}

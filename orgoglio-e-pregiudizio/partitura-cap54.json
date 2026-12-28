@@ -1,0 +1,254 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 54,
+ "titolo": "Volume terzo, capitolo LIV",
+ "caratteri": 9118,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1397,
+   "titolo": "«Uomo irritante, irritante!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1397,
+   "c1": 2528,
+   "titolo": "Per caso, sorrise",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2528,
+   "c1": 3636,
+   "titolo": "Lontano quanto la tavola",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3636,
+   "c1": 4929,
+   "titolo": "«Se non viene da me»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4929,
+   "c1": 6618,
+   "titolo": "La tazza di caffè",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 6618,
+   "c1": 7985,
+   "titolo": "Le pernici",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7985,
+   "c1": 9118,
+   "titolo": "«Non mi lasci sorridere»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-511753-0-k3.mp4",
+   "volume": [
+    [
+     0,
+     -21.6
+    ],
+    [
+     1397,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_salotto-451596-0-k3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1612,
+     -24.8
+    ],
+    [
+     6609,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c54-M1-uomo-irritante",
+   "file": "anelli/c54-M1-uomo-irritante.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 1397,
+   "anello": "c54-M2-per-caso-sorrise",
+   "file": "anelli/c54-M2-per-caso-sorrise.mp4",
+   "battuta_s": 3.6,
+   "db": -7
+  },
+  {
+   "car": 2528,
+   "anello": "c54-M3-lontano-quanto-la-tavola",
+   "file": "anelli/c54-M3-lontano-quanto-la-tavola.mp4",
+   "battuta_s": 1.578947,
+   "db": -8
+  },
+  {
+   "car": 3636,
+   "anello": "c54-M4-se-non-viene-da-me",
+   "file": "anelli/c54-M4-se-non-viene-da-me.mp4",
+   "battuta_s": 1.153846,
+   "db": -8
+  },
+  {
+   "car": 4929,
+   "anello": "c54-M5-la-tazza-di-caffe",
+   "file": "anelli/c54-M5-la-tazza-di-caffe.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
+  },
+  {
+   "car": 5539,
+   "anello": "c54-M5-la-tazza-di-caffe",
+   "file": "anelli/c54-M5-la-tazza-di-caffe.mp4",
+   "battuta_s": 2.608696,
+   "db": -7
+  },
+  {
+   "car": 6618,
+   "anello": "c54-M6-le-pernici",
+   "file": "anelli/c54-M6-le-pernici.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 7617,
+   "anello": "c54-M6-le-pernici",
+   "file": "anelli/c54-M6-le-pernici.mp4",
+   "battuta_s": 2.857143,
+   "db": -8
+  },
+  {
+   "car": 7985,
+   "anello": "c54-M7-non-mi-lasci-sorridere",
+   "file": "anelli/c54-M7-non-mi-lasci-sorridere.mp4",
+   "battuta_s": 2.219608,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 723,
+   "car_fine": 836,
+   "id": "D1",
+   "file": "rumori/passi_donna-778103-361.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Jane la raggiunge"
+  },
+  {
+   "car": 2199,
+   "car_fine": 2224,
+   "id": "D2",
+   "file": "rumori/sedia-145707-0-k3.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Bingley si siede"
+  },
+  {
+   "car": 2566,
+   "car_fine": 3635,
+   "id": "D3",
+   "file": "rumori/posate-180690-0-k3.mp4",
+   "db": -15.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il pranzo"
+  },
+  {
+   "car": 4365,
+   "car_fine": 4607,
+   "id": "D4",
+   "file": "rumori/te_versa-186692-24.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il caffè"
+  },
+  {
+   "car": 5250,
+   "car_fine": 5321,
+   "id": "D5",
+   "file": "rumori/tazza-460242-18-k3.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La tazza di Darcy"
+  },
+  {
+   "car": 5842,
+   "car_fine": 6415,
+   "id": "D6",
+   "file": "rumori/carte_mescola-423767-0.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.6,
+   "durata_min_s": 1.82,
+   "nome": "Le carte"
+  },
+  {
+   "car": 6523,
+   "car_fine": 6624,
+   "id": "D7",
+   "file": "rumori/carrozza_arriva-438190-381-fuori-k3.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza di Netherfield"
+  }
+ ]
+}

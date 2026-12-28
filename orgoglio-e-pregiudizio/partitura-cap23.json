@@ -1,0 +1,306 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 23,
+ "titolo": "Volume primo, capitolo XXIII",
+ "caratteri": 9606,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1555,
+   "titolo": "Sir William in persona",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1555,
+   "c1": 2895,
+   "titolo": "Due conclusioni",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 2895,
+   "c1": 4152,
+   "titolo": "Un riserbo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4152,
+   "c1": 5789,
+   "titolo": "Dodici mesi di gratitudine",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5789,
+   "c1": 7302,
+   "titolo": "Non torna più",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7302,
+   "c1": 8511,
+   "titolo": "L’ora del possesso",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8511,
+   "c1": 9606,
+   "titolo": "Speriamo in cose migliori",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -20.1
+    ],
+    [
+     4152,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4152,
+     -0.5
+    ],
+    [
+     7302,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-708746-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7302,
+     -23.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c23-M1-sir-william-in-persona",
+   "file": "anelli/c23-M1-sir-william-in-persona.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 1555,
+   "anello": "c23-M2-due-conclusioni",
+   "file": "anelli/c23-M2-due-conclusioni.mp4",
+   "battuta_s": 2.093023,
+   "db": -9
+  },
+  {
+   "car": 2895,
+   "anello": "c23-M3-un-riserbo",
+   "file": "anelli/c23-M3-un-riserbo.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  },
+  {
+   "car": 4152,
+   "anello": "c23-M4-dodici-mesi-di-gratitudine",
+   "file": "anelli/c23-M4-dodici-mesi-di-gratitudine.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 5789,
+   "anello": "c23-M5-non-torna-piu",
+   "file": "anelli/c23-M5-non-torna-piu.mp4",
+   "battuta_s": 2.368421,
+   "db": -9
+  },
+  {
+   "car": 7302,
+   "anello": "c23-M6-l-ora-del-possesso",
+   "file": "anelli/c23-M6-l-ora-del-possesso.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 8511,
+   "anello": "c23-M7-speriamo-in-cose-migliori",
+   "file": "anelli/c23-M7-speriamo-in-cose-migliori.mp4",
+   "battuta_s": 1.402564,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 135,
+   "car_fine": 597,
+   "id": "D1",
+   "file": "rumori/porta_apre-261091-1-f.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "Entra sir William"
+  },
+  {
+   "car": 1118,
+   "car_fine": 1554,
+   "id": "D2",
+   "file": "rumori/sedia-120172-0.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "Elizabeth si alza"
+  },
+  {
+   "car": 1652,
+   "car_fine": 2571,
+   "id": "D3",
+   "file": "rumori/porta_chiude-402464-62-f.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.58,
+   "durata_min_s": 0.41,
+   "nome": "Sir William se ne va"
+  },
+  {
+   "car": 2572,
+   "car_fine": 2894,
+   "id": "D4",
+   "file": "rumori/giornale-543949-149.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il signor Bennet volta la pagina"
+  },
+  {
+   "car": 3823,
+   "car_fine": 4151,
+   "id": "D5",
+   "file": "rumori/abito-128233-40-f.mp4",
+   "db": -0.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 1.55,
+   "nome": "Elizabeth accanto a Jane"
+  },
+  {
+   "car": 4314,
+   "car_fine": 5229,
+   "id": "D6",
+   "file": "rumori/lettera_apre-698199-20-f.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La lettera del signor Collins"
+  },
+  {
+   "car": 5460,
+   "car_fine": 5788,
+   "id": "D7",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La signora Bennet posa la tazza"
+  },
+  {
+   "car": 6156,
+   "car_fine": 6697,
+   "id": "D8",
+   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Il fuoco nel camino"
+  },
+  {
+   "car": 7302,
+   "car_fine": 7808,
+   "id": "D9",
+   "file": "rumori/porta_apre-814857-38-f.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.64,
+   "durata_min_s": 1.15,
+   "nome": "Torna il signor Collins"
+  },
+  {
+   "car": 8019,
+   "car_fine": 8510,
+   "id": "D10",
+   "file": "rumori/legno_scricchiola-590159-1-f.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Un passo sul pavimento"
+  },
+  {
+   "car": 8940,
+   "car_fine": 8982,
+   "id": "D11",
+   "file": "rumori/sedia-120174-0.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "La signora Bennet si agita sulla sedia"
+  }
+ ]
+}

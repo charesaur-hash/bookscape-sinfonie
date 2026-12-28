@@ -1,0 +1,127 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 4,
+ "titolo": "Volume primo, capitolo IV",
+ "caratteri": 6187,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2073,
+   "titolo": "Quando rimasero sole",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2073,
+   "c1": 4345,
+   "titolo": "Ventimila sterline di patrimonio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4345,
+   "c1": 6187,
+   "titolo": "Due amici",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -3.2
+    ],
+    [
+     2073,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-M1-sole-in-camera",
+   "file": "anelli/c4-M1-sole-in-camera.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 2073,
+   "anello": "c4-M2-le-sorelle-bingley",
+   "file": "anelli/c4-M2-le-sorelle-bingley.mp4",
+   "battuta_s": 1.730769,
+   "db": -9
+  },
+  {
+   "car": 4345,
+   "anello": "c4-M3-due-amici",
+   "file": "anelli/c4-M3-due-amici.mp4",
+   "battuta_s": 1.461111,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 0,
+   "car_fine": 157,
+   "id": "D1",
+   "file": "rumori/porta_chiude-874905-274-f.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.68,
+   "durata_min_s": 0.48,
+   "nome": "La porta della camera"
+  },
+  {
+   "car": 1053,
+   "car_fine": 1080,
+   "id": "D2",
+   "file": "rumori/abito-253746-94-f.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.41,
+   "durata_min_s": 1.69,
+   "nome": "Jane si volta verso la sorella"
+  },
+  {
+   "car": 4093,
+   "car_fine": 4344,
+   "id": "D3",
+   "file": "rumori/passi_legno-855026-26-lontano-f.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Mezz’ora di visita a Netherfield"
+  },
+  {
+   "car": 5821,
+   "car_fine": 6186,
+   "id": "D4",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza sul piattino"
+  }
+ ]
+}

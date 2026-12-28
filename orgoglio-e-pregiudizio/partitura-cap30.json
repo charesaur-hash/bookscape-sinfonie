@@ -1,0 +1,290 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 30,
+ "titolo": "Volume secondo, capitolo XXX",
+ "caratteri": 7349,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1676,
+   "titolo": "Il merito di Charlotte",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1676,
+   "c1": 2935,
+   "titolo": "Un magistrato attivissimo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2935,
+   "c1": 4837,
+   "titolo": "Il sentiero riparato",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 4837,
+   "c1": 7349,
+   "titolo": "«Non vi è mai capitato di vederla?»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511753-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -20.6
+    ],
+    [
+     3550,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_parco-634814-1954.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3550,
+     -21.3
+    ],
+    [
+     3870,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511753-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3870,
+     -20.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c30-M1-il-merito-di-charlotte",
+   "file": "anelli/c30-M1-il-merito-di-charlotte.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 1676,
+   "anello": "c30-M2-il-magistrato",
+   "file": "anelli/c30-M2-il-magistrato.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 2935,
+   "anello": "c30-M3-il-sentiero-riparato",
+   "file": "anelli/c30-M3-il-sentiero-riparato.mp4",
+   "battuta_s": 4.285714,
+   "db": -9
+  },
+  {
+   "car": 4837,
+   "anello": "c30-M4-non-vi-e-mai-capitato",
+   "file": "anelli/c30-M4-non-vi-e-mai-capitato.mp4",
+   "battuta_s": 1.674,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 302,
+   "car_fine": 1224,
+   "id": "D1",
+   "file": "rumori/carretto-92656-58-fuori.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il calesse del signor Collins"
+  },
+  {
+   "car": 636,
+   "car_fine": 1224,
+   "id": "D2",
+   "file": "rumori/penna-856167-8-fuori-f.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Il signor Collins scrive"
+  },
+  {
+   "car": 1420,
+   "car_fine": 1675,
+   "id": "D3",
+   "file": "rumori/carrozza_passa-333679-52-fuori-f.mp4",
+   "db": -6.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Passa il phaeton"
+  },
+  {
+   "car": 2227,
+   "car_fine": 2480,
+   "id": "D4",
+   "file": "rumori/sedia-120172-0.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "Una sedia spostata"
+  },
+  {
+   "car": 2783,
+   "car_fine": 2934,
+   "id": "D5",
+   "file": "rumori/campana-736290-111-lontano-f.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La campana del villaggio"
+  },
+  {
+   "car": 3654,
+   "car_fine": 3869,
+   "id": "D6",
+   "file": "rumori/merlo-811988-426-lontano.mp4",
+   "db": -18.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un merlo nel boschetto"
+  },
+  {
+   "car": 3728,
+   "car_fine": 3869,
+   "id": "D7",
+   "file": "rumori/passi_viottolo-524857-370.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il sentiero"
+  },
+  {
+   "car": 4361,
+   "car_fine": 4836,
+   "id": "D8",
+   "file": "rumori/carte_gioco-733113-518-lontano.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le carte, a Rosings"
+  },
+  {
+   "car": 5054,
+   "car_fine": 5648,
+   "id": "D9",
+   "file": "rumori/carrozza_passa-437081-98-lontano-f.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza entra nel parco"
+  },
+  {
+   "car": 5556,
+   "car_fine": 5648,
+   "id": "D10",
+   "file": "rumori/corsa_scale-138339-1-f.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.52,
+   "durata_min_s": 2.46,
+   "nome": "Charlotte corre"
+  },
+  {
+   "car": 5862,
+   "car_fine": 6417,
+   "id": "D11",
+   "file": "rumori/campanello_casa-438229-103-f.mp4",
+   "db": -18.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.43,
+   "durata_min_s": 1.0,
+   "nome": "Il campanello"
+  },
+  {
+   "car": 6670,
+   "car_fine": 6907,
+   "id": "D12",
+   "file": "rumori/sedia-120171-0.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Una sedia, nel silenzio"
+  },
+  {
+   "car": 7313,
+   "car_fine": 7348,
+   "id": "D13",
+   "file": "rumori/porta_chiude-850566-5.mp4",
+   "db": -22.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "Se ne vanno"
+  }
+ ]
+}

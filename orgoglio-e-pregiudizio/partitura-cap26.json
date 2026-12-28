@@ -1,0 +1,395 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 26,
+ "titolo": "Volume secondo, capitolo XXVI",
+ "caratteri": 13071,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 3049,
+   "titolo": "Parlare sul serio",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3049,
+   "c1": 4322,
+   "titolo": "«Verrai a trovarmi?»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4322,
+   "c1": 5853,
+   "titolo": "Lettere da Hunsford",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 5853,
+   "c1": 7617,
+   "titolo": "Quattro settimane",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7617,
+   "c1": 10296,
+   "titolo": "La lettera di Jane",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10296,
+   "c1": 13071,
+   "titolo": "Non molto innamorata",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -3.3
+    ],
+    [
+     3049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3049,
+     -20.6
+    ],
+    [
+     4322,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-770252-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4322,
+     -23.8
+    ],
+    [
+     10296,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10296,
+     -1.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c26-M1-parlare-sul-serio",
+   "file": "anelli/c26-M1-parlare-sul-serio.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 3049,
+   "anello": "c26-M2-verrai-a-trovarmi",
+   "file": "anelli/c26-M2-verrai-a-trovarmi.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 3782,
+   "anello": "c26-M2-verrai-a-trovarmi",
+   "file": "anelli/c26-M2-verrai-a-trovarmi.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 4322,
+   "anello": "c26-M3-lettere-da-hunsford",
+   "file": "anelli/c26-M3-lettere-da-hunsford.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 5853,
+   "anello": "c26-M4-quattro-settimane",
+   "file": "anelli/c26-M4-quattro-settimane.mp4",
+   "battuta_s": 2.608696,
+   "db": -9
+  },
+  {
+   "car": 7617,
+   "anello": "c26-M5-la-lettera-di-jane",
+   "file": "anelli/c26-M5-la-lettera-di-jane.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 10296,
+   "anello": "c26-M6-non-molto-innamorata",
+   "file": "anelli/c26-M6-non-molto-innamorata.mp4",
+   "battuta_s": 1.40101,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 204,
+   "car_fine": 913,
+   "id": "D1",
+   "file": "rumori/sedia-145707-0.mp4",
+   "db": -22.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "La zia si siede accanto"
+  },
+  {
+   "car": 915,
+   "car_fine": 971,
+   "id": "D2",
+   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Il fuoco"
+  },
+  {
+   "car": 2430,
+   "car_fine": 2839,
+   "id": "D3",
+   "file": "rumori/abito-253746-94.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Elizabeth sorride"
+  },
+  {
+   "car": 3049,
+   "car_fine": 3781,
+   "id": "D4",
+   "file": "rumori/carretto-92656-58-lontano-f.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "Il signor Collins, di nuovo in strada"
+  },
+  {
+   "car": 3556,
+   "car_fine": 3781,
+   "id": "D5",
+   "file": "rumori/sedia-145707-0.mp4",
+   "db": -18.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Charlotte si alza"
+  },
+  {
+   "car": 3729,
+   "car_fine": 3785,
+   "id": "D6",
+   "file": "rumori/scale-209477-55-f.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Scendono le scale"
+  },
+  {
+   "car": 4348,
+   "car_fine": 5645,
+   "id": "D7",
+   "file": "rumori/campane_festa-736290-71-lontano-f.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 12.01,
+   "durata_min_s": 8.41,
+   "nome": "Le campane del matrimonio"
+  },
+  {
+   "car": 4875,
+   "car_fine": 5645,
+   "id": "D8",
+   "file": "rumori/lettera_apre-234886-213.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Una lettera da Hunsford"
+  },
+  {
+   "car": 5646,
+   "car_fine": 5852,
+   "id": "D9",
+   "file": "rumori/penna-513470-49-f.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Jane scrive"
+  },
+  {
+   "car": 6244,
+   "car_fine": 6345,
+   "id": "D10",
+   "file": "rumori/carrozza_passa-333680-61-lontano-f.mp4",
+   "db": -11.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza di città"
+  },
+  {
+   "car": 7371,
+   "car_fine": 7615,
+   "id": "D11",
+   "file": "rumori/campanello_casa-438229-103-f.mp4",
+   "db": -17.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.43,
+   "durata_min_s": 1.0,
+   "nome": "Il campanello, finalmente"
+  },
+  {
+   "car": 7617,
+   "car_fine": 10278,
+   "id": "D12",
+   "file": "rumori/lettera_apre-698199-20.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La lettera di Jane"
+  },
+  {
+   "car": 8262,
+   "car_fine": 10278,
+   "id": "D13",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Volta il foglio"
+  },
+  {
+   "car": 9748,
+   "car_fine": 10278,
+   "id": "D14",
+   "file": "rumori/fischio_vento-468209-70-fuori.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento alla finestra"
+  },
+  {
+   "car": 10279,
+   "car_fine": 10303,
+   "id": "D15",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il foglio ripiegato"
+  },
+  {
+   "car": 11014,
+   "car_fine": 11997,
+   "id": "D16",
+   "file": "rumori/penna-513472-20-f.mp4",
+   "db": -11.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Elizabeth risponde alla zia"
+  },
+  {
+   "car": 11998,
+   "car_fine": 13070,
+   "id": "D17",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Un altro foglio"
+  }
+ ]
+}

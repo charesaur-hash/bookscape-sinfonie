@@ -1,0 +1,235 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 50,
+ "titolo": "Volume terzo, capitolo L",
+ "caratteri": 13024,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1610,
+   "titolo": "Un figlio maschio",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 1610,
+   "c1": 3321,
+   "titolo": "Dieci sterline l’anno",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3321,
+   "c1": 4950,
+   "titolo": "A capotavola",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4950,
+   "c1": 6188,
+   "titolo": "Nemmeno una ghinea",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 6188,
+   "c1": 7847,
+   "titolo": "Un abisso invalicabile",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 7847,
+   "c1": 9232,
+   "titolo": "L’uomo adatto a lei",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 9232,
+   "c1": 11927,
+   "titolo": "Al nord",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 11927,
+   "c1": 13024,
+   "titolo": "Una figlia sposata",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c50-M1-un-figlio-maschio",
+   "file": "anelli/c50-M1-un-figlio-maschio.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 1610,
+   "anello": "c50-M2-dieci-sterline-l-anno",
+   "file": "anelli/c50-M2-dieci-sterline-l-anno.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 3321,
+   "anello": "c50-M3-a-capotavola",
+   "file": "anelli/c50-M3-a-capotavola.mp4",
+   "battuta_s": 2.857143,
+   "db": -8
+  },
+  {
+   "car": 4950,
+   "anello": "c50-M4-non-un-soldo-per-i-vestiti",
+   "file": "anelli/c50-M4-non-un-soldo-per-i-vestiti.mp4",
+   "battuta_s": 1.0,
+   "db": -8
+  },
+  {
+   "car": 6188,
+   "anello": "c50-M5-un-abisso-invalicabile",
+   "file": "anelli/c50-M5-un-abisso-invalicabile.mp4",
+   "battuta_s": 1.818182,
+   "db": -8
+  },
+  {
+   "car": 7847,
+   "anello": "c50-M6-l-uomo-adatto-a-lei",
+   "file": "anelli/c50-M6-l-uomo-adatto-a-lei.mp4",
+   "battuta_s": 1.666667,
+   "db": -8
+  },
+  {
+   "car": 9232,
+   "anello": "c50-M7-al-nord",
+   "file": "anelli/c50-M7-al-nord.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 9611,
+   "anello": "c50-M7-al-nord",
+   "file": "anelli/c50-M7-al-nord.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 11145,
+   "anello": "c50-M7-al-nord",
+   "file": "anelli/c50-M7-al-nord.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 11927,
+   "anello": "c50-M8-una-figlia-sposata",
+   "file": "anelli/c50-M8-una-figlia-sposata.mp4",
+   "battuta_s": 1.405128,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2104,
+   "car_fine": 2717,
+   "id": "D1",
+   "file": "rumori/penna_oca-856167-18.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il signor Bennet scrive"
+  },
+  {
+   "car": 3063,
+   "car_fine": 3320,
+   "id": "D2",
+   "file": "rumori/foglio-131572-54-k3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La lettera piegata"
+  },
+  {
+   "car": 4068,
+   "car_fine": 4692,
+   "id": "D3",
+   "file": "rumori/posate-571668-31.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "A capotavola"
+  },
+  {
+   "car": 5030,
+   "car_fine": 5326,
+   "id": "D4",
+   "file": "rumori/porta_chiude-850566-5-k3.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "I domestici escono"
+  },
+  {
+   "car": 9232,
+   "car_fine": 9610,
+   "id": "D5",
+   "file": "rumori/lettera_apre-234886-213-k3.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un’altra lettera da Londra"
+  },
+  {
+   "car": 10638,
+   "car_fine": 11129,
+   "id": "D6",
+   "file": "rumori/foglio-632220-36-k3.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "L’elenco dei creditori"
+  },
+  {
+   "car": 12640,
+   "car_fine": 13023,
+   "id": "D7",
+   "file": "rumori/penna_oca-518477-200.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il permesso"
+  }
+ ]
+}

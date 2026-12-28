@@ -1,0 +1,278 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 13,
+ "titolo": "Volume primo, capitolo XIII",
+ "caratteri": 9717,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1492,
+   "titolo": "Un signore, e un estraneo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1492,
+   "c1": 2756,
+   "titolo": "Quell’uomo odioso",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 2756,
+   "c1": 5136,
+   "titolo": "Il ramoscello d’ulivo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5136,
+   "c1": 7061,
+   "titolo": "Può essere un uomo assennato?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7061,
+   "c1": 8493,
+   "titolo": "Puntuale, alle quattro",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8493,
+   "c1": 9717,
+   "titolo": "Un quarto d’ora di scuse",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -23.1
+    ],
+    [
+     7061,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7061,
+     -1.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c13-M1-un-signore-e-un-estraneo",
+   "file": "anelli/c13-M1-un-signore-e-un-estraneo.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 510,
+   "anello": "c13-M1-un-signore-e-un-estraneo",
+   "file": "anelli/c13-M1-un-signore-e-un-estraneo.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 1492,
+   "anello": "c13-M2-quell-uomo-odioso",
+   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 1826,
+   "anello": "c13-M2-quell-uomo-odioso",
+   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 2187,
+   "anello": "c13-M2-quell-uomo-odioso",
+   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 2756,
+   "anello": "c13-M3-il-ramoscello-dulivo",
+   "file": "anelli/c13-M3-il-ramoscello-dulivo.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 5136,
+   "anello": "c13-M4-puo-essere-assennato",
+   "file": "anelli/c13-M4-puo-essere-assennato.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 6616,
+   "anello": "c13-M4-puo-essere-assennato",
+   "file": "anelli/c13-M4-puo-essere-assennato.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 7061,
+   "anello": "c13-M5-puntuale-alle-quattro",
+   "file": "anelli/c13-M5-puntuale-alle-quattro.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 7970,
+   "anello": "c13-M5-puntuale-alle-quattro",
+   "file": "anelli/c13-M5-puntuale-alle-quattro.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 8493,
+   "anello": "c13-M6-un-quarto-dora-di-scuse",
+   "file": "anelli/c13-M6-un-quarto-dora-di-scuse.mp4",
+   "battuta_s": 1.630667,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 8806,
+   "anello": "c13-M6-un-quarto-dora-di-scuse",
+   "file": "anelli/c13-M6-un-quarto-dora-di-scuse.mp4",
+   "battuta_s": 1.630667,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 221,
+   "car_fine": 454,
+   "id": "D1",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La colazione"
+  },
+  {
+   "car": 853,
+   "car_fine": 891,
+   "id": "D2",
+   "file": "rumori/campanello_casa-586567-109-f.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.52,
+   "durata_min_s": 1.76,
+   "nome": "Lydia suona il campanello"
+  },
+  {
+   "car": 2756,
+   "car_fine": 2802,
+   "id": "D3",
+   "file": "rumori/lettera_apre-830195-51-f.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La lettera del signor Collins"
+  },
+  {
+   "car": 5232,
+   "car_fine": 5467,
+   "id": "D4",
+   "file": "rumori/foglio-450043-100-f.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.43,
+   "durata_min_s": 1.0,
+   "nome": "La lettera ripiegata"
+  },
+  {
+   "car": 7061,
+   "car_fine": 7969,
+   "id": "D5",
+   "file": "rumori/carrozza_arriva-333680-0-fuori-f.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.61,
+   "durata_min_s": 3.93,
+   "nome": "Arriva il signor Collins"
+  },
+  {
+   "car": 7462,
+   "car_fine": 7969,
+   "id": "D6",
+   "file": "rumori/sedia-120173-0.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "Il signor Collins si siede"
+  },
+  {
+   "car": 8806,
+   "car_fine": 9716,
+   "id": "D7",
+   "file": "rumori/campanello_casa-438229-103-f.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.43,
+   "durata_min_s": 1.0,
+   "nome": "La campanella del pranzo"
+  },
+  {
+   "car": 9211,
+   "car_fine": 9716,
+   "id": "D8",
+   "file": "rumori/posate-450783-0-f.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "A tavola"
+  }
+ ]
+}

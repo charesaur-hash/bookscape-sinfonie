@@ -1,0 +1,336 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 7,
+ "titolo": "Volume primo, capitolo VII",
+ "caratteri": 11741,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1383,
+   "titolo": "Un miglio da Meryton",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1383,
+   "c1": 2718,
+   "titolo": "Le giubbe rosse",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2718,
+   "c1": 4101,
+   "titolo": "Sono tutte molto intelligenti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4101,
+   "c1": 5806,
+   "titolo": "Meglio a cavallo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5806,
+   "c1": 7034,
+   "titolo": "Bagnata fino alle ossa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7034,
+   "c1": 8610,
+   "titolo": "Solo tre miglia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8610,
+   "c1": 9818,
+   "titolo": "Le calze infangate",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 9818,
+   "c1": 11741,
+   "titolo": "Accanto a Jane",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2195,
+     -23.4
+    ],
+    [
+     5806,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_pioggia-869850-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6080,
+     -17.7
+    ],
+    [
+     6499,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_campagna-514550-992-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8610,
+     -19.0
+    ],
+    [
+     9036,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9036,
+     -0.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-un-miglio-da-meryton",
+   "file": "anelli/c7-M1-un-miglio-da-meryton.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 1383,
+   "anello": "c7-M2-le-giubbe-rosse",
+   "file": "anelli/c7-M2-le-giubbe-rosse.mp4",
+   "battuta_s": 1.034483,
+   "db": -9
+  },
+  {
+   "car": 2718,
+   "anello": "c7-M3-molto-intelligenti",
+   "file": "anelli/c7-M3-molto-intelligenti.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 4101,
+   "anello": "c7-M4-meglio-a-cavallo",
+   "file": "anelli/c7-M4-meglio-a-cavallo.mp4",
+   "battuta_s": 2.25,
+   "db": -12
+  },
+  {
+   "car": 5806,
+   "anello": "c7-M5-fino-alle-ossa",
+   "file": "anelli/c7-M5-fino-alle-ossa.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 6262,
+   "anello": "c7-M5-fino-alle-ossa",
+   "file": "anelli/c7-M5-fino-alle-ossa.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 7034,
+   "anello": "c7-M6-solo-tre-miglia",
+   "file": "anelli/c7-M6-solo-tre-miglia.mp4",
+   "battuta_s": 1.607143,
+   "db": -12
+  },
+  {
+   "car": 8610,
+   "anello": "c7-M7-le-calze-infangate",
+   "file": "anelli/c7-M7-le-calze-infangate.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 9818,
+   "anello": "c7-M8-accanto-a-jane",
+   "file": "anelli/c7-M8-accanto-a-jane.mp4",
+   "battuta_s": 2.562667,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1127,
+   "car_fine": 1574,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-565717-243-f.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "La passeggiata a Meryton"
+  },
+  {
+   "car": 2301,
+   "car_fine": 2479,
+   "id": "D2",
+   "file": "rumori/tavolo_colpo-695848-2-f.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.0,
+   "durata_min_s": 0.7,
+   "nome": "Il signor Bennet posa la tazza"
+  },
+  {
+   "car": 4139,
+   "car_fine": 4386,
+   "id": "D3",
+   "file": "rumori/porta_apre-261091-1-f.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "Entra il valletto"
+  },
+  {
+   "car": 4544,
+   "car_fine": 4577,
+   "id": "D4",
+   "file": "rumori/lettera_apre-698199-20-f.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il biglietto di Caroline"
+  },
+  {
+   "car": 5881,
+   "car_fine": 6261,
+   "id": "D5",
+   "file": "rumori/cavallo_trotto-369537-69-fuori-f.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "Jane parte a cavallo"
+  },
+  {
+   "car": 6073,
+   "car_fine": 6261,
+   "id": "D6",
+   "file": "rumori/pioggia_vetri-40806-53-f.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "La pioggia sui vetri"
+  },
+  {
+   "car": 6609,
+   "car_fine": 6642,
+   "id": "D7",
+   "file": "rumori/lettera_apre-234886-213-f.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il biglietto di Jane"
+  },
+  {
+   "car": 8762,
+   "car_fine": 9035,
+   "id": "D8",
+   "file": "rumori/fango-413841-577.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Nel fango"
+  },
+  {
+   "car": 8992,
+   "car_fine": 9035,
+   "id": "D9",
+   "file": "rumori/pozzanghera-506526-0.mp4",
+   "db": -1.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "L’ultima pozzanghera"
+  },
+  {
+   "car": 10814,
+   "car_fine": 11175,
+   "id": "D10",
+   "file": "rumori/letto_sposta-832998-7-f.mp4",
+   "db": -16.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.52,
+   "durata_min_s": 2.46,
+   "nome": "Jane torna a letto"
+  }
+ ]
+}

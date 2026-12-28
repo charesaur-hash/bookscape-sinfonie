@@ -1,0 +1,202 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 60,
+ "titolo": "Volume terzo, capitolo LX",
+ "caratteri": 9231,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1645,
+   "titolo": "«Come avete potuto cominciare?»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1645,
+   "c1": 3066,
+   "titolo": "«E anch’io»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3066,
+   "c1": 4503,
+   "titolo": "Di un’utilità infinita",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4503,
+   "c1": 5937,
+   "titolo": "«Lei sorride soltanto, io rido»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5937,
+   "c1": 7121,
+   "titolo": "«Consolate lady Catherine»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7121,
+   "c1": 8227,
+   "titolo": "Il gioiello della contea",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 8227,
+   "c1": 9231,
+   "titolo": "Verso Pemberley",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c60-M1-come-avete-cominciato",
+   "file": "anelli/c60-M1-come-avete-cominciato.mp4",
+   "battuta_s": 1.730769,
+   "db": -8
+  },
+  {
+   "car": 307,
+   "anello": "c60-M1-come-avete-cominciato",
+   "file": "anelli/c60-M1-come-avete-cominciato.mp4",
+   "battuta_s": 1.730769,
+   "db": -11
+  },
+  {
+   "car": 1645,
+   "anello": "c60-M2-cosi-timido-con-me",
+   "file": "anelli/c60-M2-cosi-timido-con-me.mp4",
+   "battuta_s": 1.304348,
+   "db": -11
+  },
+  {
+   "car": 3066,
+   "anello": "c60-M3-di-un-utilita-infinita",
+   "file": "anelli/c60-M3-di-un-utilita-infinita.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 4503,
+   "anello": "c60-M4-io-rido",
+   "file": "anelli/c60-M4-io-rido.mp4",
+   "battuta_s": 3.6,
+   "db": -7
+  },
+  {
+   "car": 4870,
+   "anello": "c60-M4-io-rido",
+   "file": "anelli/c60-M4-io-rido.mp4",
+   "battuta_s": 3.6,
+   "db": -10
+  },
+  {
+   "car": 5937,
+   "anello": "c60-M5-consolate-lady-catherine",
+   "file": "anelli/c60-M5-consolate-lady-catherine.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 6398,
+   "anello": "c60-M5-consolate-lady-catherine",
+   "file": "anelli/c60-M5-consolate-lady-catherine.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 7121,
+   "anello": "c60-M6-il-gioiello-della-contea",
+   "file": "anelli/c60-M6-il-gioiello-della-contea.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 8227,
+   "anello": "c60-M7-verso-pemberley",
+   "file": "anelli/c60-M7-verso-pemberley.mp4",
+   "battuta_s": 1.857408,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 4229,
+   "car_fine": 4267,
+   "id": "D1",
+   "file": "rumori/foglio-632220-36-k3.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un foglio per lady Catherine"
+  },
+  {
+   "car": 4839,
+   "car_fine": 4884,
+   "id": "D2",
+   "file": "rumori/penna_oca-397282-416.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La lettera alla zia"
+  },
+  {
+   "car": 5937,
+   "car_fine": 6121,
+   "id": "D3",
+   "file": "rumori/foglio-131572-54-k3.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La lettera di Darcy"
+  },
+  {
+   "car": 6898,
+   "car_fine": 7120,
+   "id": "D4",
+   "file": "rumori/lettera_apre-830195-51.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Georgiana legge"
+  },
+  {
+   "car": 7273,
+   "car_fine": 8226,
+   "id": "D5",
+   "file": "rumori/carrozza_arriva-333679-52-lontano.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "I Collins, in persona"
+  }
+ ]
+}

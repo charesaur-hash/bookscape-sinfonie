@@ -1,0 +1,288 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 27,
+ "titolo": "Volume secondo, capitolo XXVII",
+ "caratteri": 7489,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1439,
+   "titolo": "Gennaio e febbraio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1439,
+   "c1": 2800,
+   "titolo": "Un addio amichevole",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2800,
+   "c1": 4147,
+   "titolo": "Jane alla finestra",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4147,
+   "c1": 6406,
+   "titolo": "Venale o prudente?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6406,
+   "c1": 7489,
+   "titolo": "Rocce e montagne",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-708746-20.mp4",
+   "volume": [
+    [
+     0,
+     -22.3
+    ],
+    [
+     1439,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1439,
+     0
+    ],
+    [
+     2185,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_carrozza-250287-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2185,
+     -15.1
+    ],
+    [
+     2915,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_strada_fuori-271003-1618.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2915,
+     -17.7
+    ],
+    [
+     3551,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_salotto-451596-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3551,
+     -25.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c27-M1-gennaio-e-febbraio",
+   "file": "anelli/c27-M1-gennaio-e-febbraio.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 1439,
+   "anello": "c27-M2-un-addio-amichevole",
+   "file": "anelli/c27-M2-un-addio-amichevole.mp4",
+   "battuta_s": 4.090909,
+   "db": -9
+  },
+  {
+   "car": 2800,
+   "anello": "c27-M3-jane-alla-finestra",
+   "file": "anelli/c27-M3-jane-alla-finestra.mp4",
+   "battuta_s": 1.111111,
+   "db": -9
+  },
+  {
+   "car": 4147,
+   "anello": "c27-M4-venale-o-prudente",
+   "file": "anelli/c27-M4-venale-o-prudente.mp4",
+   "battuta_s": 1.607143,
+   "db": -12
+  },
+  {
+   "car": 6406,
+   "anello": "c27-M5-rocce-e-montagne",
+   "file": "anelli/c27-M5-rocce-e-montagne.mp4",
+   "battuta_s": 2.774359,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 124,
+   "car_fine": 1215,
+   "id": "D1",
+   "file": "rumori/passi_viottolo-750797-81.mp4",
+   "db": -0.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Passi sulla strada di Meryton"
+  },
+  {
+   "car": 1367,
+   "car_fine": 1438,
+   "id": "D2",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il padre e il suo giornale"
+  },
+  {
+   "car": 2064,
+   "car_fine": 2184,
+   "id": "D3",
+   "file": "rumori/porta_chiude-402464-62.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "La porta si chiude"
+  },
+  {
+   "car": 2462,
+   "car_fine": 2799,
+   "id": "D4",
+   "file": "rumori/frusta-93100-1-fuori.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.75,
+   "durata_min_s": 0.52,
+   "nome": "La frusta del cocchiere"
+  },
+  {
+   "car": 3185,
+   "car_fine": 3550,
+   "id": "D5",
+   "file": "rumori/passi_corsa_casa-444833-233.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "I bambini sulle scale"
+  },
+  {
+   "car": 3524,
+   "car_fine": 3609,
+   "id": "D6",
+   "file": "rumori/applausi-119029-0-lontano.mp4",
+   "db": -11.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.64,
+   "durata_min_s": 5.35,
+   "nome": "Gli applausi del teatro"
+  },
+  {
+   "car": 4147,
+   "car_fine": 4268,
+   "id": "D7",
+   "file": "rumori/abito-128233-40.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La zia si volta"
+  },
+  {
+   "car": 5382,
+   "car_fine": 5557,
+   "id": "D8",
+   "file": "rumori/risate-324894-0-lontano.mp4",
+   "db": -21.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La sala ride"
+  },
+  {
+   "car": 6406,
+   "car_fine": 6581,
+   "id": "D9",
+   "file": "rumori/applausi-119029-0-lontano.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.64,
+   "durata_min_s": 5.35,
+   "nome": "Cala il sipario"
+  }
+ ]
+}

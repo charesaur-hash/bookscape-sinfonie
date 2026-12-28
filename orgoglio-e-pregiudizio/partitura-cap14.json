@@ -1,0 +1,178 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 14,
+ "titolo": "Volume primo, capitolo XIV",
+ "caratteri": 6752,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1870,
+   "titolo": "Affabilità e degnazione",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1870,
+   "c1": 3937,
+   "titolo": "Un phaeton tirato da pony",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3937,
+   "c1": 5457,
+   "titolo": "Adulare con delicatezza",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5457,
+   "c1": 6752,
+   "titolo": "I Sermoni di Fordyce",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -1.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c14-M1-affabilita-e-degnazione",
+   "file": "anelli/c14-M1-affabilita-e-degnazione.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 1870,
+   "anello": "c14-M2-il-piccolo-phaeton",
+   "file": "anelli/c14-M2-il-piccolo-phaeton.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 3937,
+   "anello": "c14-M3-adulare-con-delicatezza",
+   "file": "anelli/c14-M3-adulare-con-delicatezza.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 4437,
+   "anello": "c14-M3-adulare-con-delicatezza",
+   "file": "anelli/c14-M3-adulare-con-delicatezza.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 5457,
+   "anello": "c14-M4-i-sermoni-di-fordyce",
+   "file": "anelli/c14-M4-i-sermoni-di-fordyce.mp4",
+   "battuta_s": 2.537255,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 6143,
+   "anello": "c14-M4-i-sermoni-di-fordyce",
+   "file": "anelli/c14-M4-i-sermoni-di-fordyce.mp4",
+   "battuta_s": 2.537255,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 67,
+   "car_fine": 1869,
+   "id": "D1",
+   "file": "rumori/posate-180690-0-f.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "La tavola sparecchiata"
+  },
+  {
+   "car": 2055,
+   "car_fine": 2084,
+   "id": "D2",
+   "file": "rumori/sedia-120174-0.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "La signora Bennet si avvicina con la sedia"
+  },
+  {
+   "car": 4776,
+   "car_fine": 5456,
+   "id": "D3",
+   "file": "rumori/te_versa-186693-42-f.mp4",
+   "db": -1.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Il tè"
+  },
+  {
+   "car": 5324,
+   "car_fine": 5456,
+   "id": "D4",
+   "file": "rumori/sbadiglio-422652-5.mp4",
+   "db": -15.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Lydia sbadiglia"
+  },
+  {
+   "car": 5820,
+   "car_fine": 5851,
+   "id": "D5",
+   "file": "rumori/libro_tavolo-836521-12.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.53,
+   "durata_min_s": 0.37,
+   "nome": "Il signor Collins mette da parte il libro"
+  },
+  {
+   "car": 6670,
+   "car_fine": 6751,
+   "id": "D6",
+   "file": "rumori/dadi-691376-61.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.26,
+   "nome": "I dadi del backgammon"
+  }
+ ]
+}

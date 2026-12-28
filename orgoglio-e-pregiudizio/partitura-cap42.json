@@ -1,0 +1,392 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 42,
+ "titolo": "Volume secondo, capitolo XLII",
+ "caratteri": 10935,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2082,
+   "titolo": "Il matrimonio del signor Bennet",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2082,
+   "c1": 3986,
+   "titolo": "Qualcosa da desiderare",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 3986,
+   "c1": 5546,
+   "titolo": "Eleganze estive",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 5546,
+   "c1": 7216,
+   "titolo": "Non più a nord del Derbyshire",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7216,
+   "c1": 9107,
+   "titolo": "In cerca di novità",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 9107,
+   "c1": 10935,
+   "titolo": "A Pemberley, quindi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -22.3
+    ],
+    [
+     4774,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4774,
+     -19.0
+    ],
+    [
+     5546,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5546,
+     -21.8
+    ],
+    [
+     7783,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_carrozza-250287-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7783,
+     -14.7
+    ],
+    [
+     8918,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_notte_giardino-475376-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8918,
+     -19.5
+    ],
+    [
+     10688,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10688,
+     -22.2
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c42-M1-il-matrimonio-del-padre",
+   "file": "anelli/c42-M1-il-matrimonio-del-padre.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 2082,
+   "anello": "c42-M2-qualcosa-da-desiderare",
+   "file": "anelli/c42-M2-qualcosa-da-desiderare.mp4",
+   "battuta_s": 4.285714,
+   "db": -9
+  },
+  {
+   "car": 3522,
+   "anello": "c42-M2-qualcosa-da-desiderare",
+   "file": "anelli/c42-M2-qualcosa-da-desiderare.mp4",
+   "battuta_s": 4.285714,
+   "db": -12
+  },
+  {
+   "car": 3986,
+   "anello": "c42-M3-eleganze-estive",
+   "file": "anelli/c42-M3-eleganze-estive.mp4",
+   "battuta_s": 1.111111,
+   "db": -9
+  },
+  {
+   "car": 5546,
+   "anello": "c42-M4-piu-a-nord-del-derbyshire",
+   "file": "anelli/c42-M4-piu-a-nord-del-derbyshire.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 7216,
+   "anello": "c42-M5-in-cerca-di-novita",
+   "file": "anelli/c42-M5-in-cerca-di-novita.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 9107,
+   "anello": "c42-M6-a-pemberley",
+   "file": "anelli/c42-M6-a-pemberley.mp4",
+   "battuta_s": 1.323913,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 827,
+   "car_fine": 1213,
+   "id": "D1",
+   "file": "rumori/album-391350-3.mp4",
+   "db": -0.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le pagine del signor Bennet"
+  },
+  {
+   "car": 1318,
+   "car_fine": 2081,
+   "id": "D2",
+   "file": "rumori/porta_chiude-850566-5.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "La porta dello studio"
+  },
+  {
+   "car": 2287,
+   "car_fine": 3521,
+   "id": "D3",
+   "file": "rumori/sedia-120174-0.mp4",
+   "db": -11.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Una sedia"
+  },
+  {
+   "car": 3523,
+   "car_fine": 3985,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-565717-243-fuori.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Elizabeth in giardino"
+  },
+  {
+   "car": 4087,
+   "car_fine": 4773,
+   "id": "D5",
+   "file": "rumori/lettera_apre-234886-213.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Una lettera di Lydia"
+  },
+  {
+   "car": 4905,
+   "car_fine": 5545,
+   "id": "D6",
+   "file": "rumori/passeri-628951-11.mp4",
+   "db": -11.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "L’estate a Longbourn"
+  },
+  {
+   "car": 5674,
+   "car_fine": 6700,
+   "id": "D7",
+   "file": "rumori/lettera_apre-698199-20.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La lettera della zia"
+  },
+  {
+   "car": 6939,
+   "car_fine": 7215,
+   "id": "D8",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Il foglio, ancora in mano"
+  },
+  {
+   "car": 7434,
+   "car_fine": 7782,
+   "id": "D9",
+   "file": "rumori/bimbi_giocano-398160-200-lontano-f.mp4",
+   "db": -14.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "I cuginetti"
+  },
+  {
+   "car": 7837,
+   "car_fine": 8202,
+   "id": "D10",
+   "file": "rumori/carrozza_parte-250286-185.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Si parte"
+  },
+  {
+   "car": 8349,
+   "car_fine": 9106,
+   "id": "D11",
+   "file": "rumori/cavallo_trotto-369537-69.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "La strada"
+  },
+  {
+   "car": 9108,
+   "car_fine": 9308,
+   "id": "D12",
+   "file": "rumori/sedia-145707-0.mp4",
+   "db": -19.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "La zia si volta"
+  },
+  {
+   "car": 9894,
+   "car_fine": 10322,
+   "id": "D13",
+   "file": "rumori/civetta-63220-394-lontano-f.mp4",
+   "db": -24.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Una civetta, nella sera"
+  },
+  {
+   "car": 10329,
+   "car_fine": 10895,
+   "id": "D14",
+   "file": "rumori/porta_chiude-402464-62.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "La camera della locanda"
+  }
+ ]
+}

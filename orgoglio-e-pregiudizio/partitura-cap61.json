@@ -1,0 +1,156 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 61,
+ "titolo": "Volume terzo, capitolo LXI",
+ "caratteri": 7346,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1377,
+   "titolo": "Le sue due figlie più meritevoli",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1377,
+   "c1": 2487,
+   "titolo": "Kitty, e Mary",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 2487,
+   "c1": 5190,
+   "titolo": "Un posto a corte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5190,
+   "c1": 6273,
+   "titolo": "Le due sorelle",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6273,
+   "c1": 7346,
+   "titolo": "Orgoglio e pregiudizio",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-511755-666.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5517,
+     -16.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c61-M1-due-figlie-meritevoli",
+   "file": "anelli/c61-M1-due-figlie-meritevoli.mp4",
+   "battuta_s": 3.0,
+   "db": -8
+  },
+  {
+   "car": 1377,
+   "anello": "c61-M2-kitty-e-mary",
+   "file": "anelli/c61-M2-kitty-e-mary.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 2487,
+   "anello": "c61-M3-un-posto-a-corte",
+   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 3097,
+   "anello": "c61-M3-un-posto-a-corte",
+   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 3646,
+   "anello": "c61-M3-un-posto-a-corte",
+   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 5190,
+   "anello": "c61-M4-le-due-sorelle",
+   "file": "anelli/c61-M4-le-due-sorelle.mp4",
+   "battuta_s": 2.142857,
+   "db": -8
+  },
+  {
+   "car": 6273,
+   "anello": "c61-M5-i-boschi-contaminati",
+   "file": "anelli/c61-M5-i-boschi-contaminati.mp4",
+   "battuta_s": 1.374359,
+   "db": -7,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 842,
+   "car_fine": 943,
+   "id": "D1",
+   "file": "rumori/carrozza_arriva-363016-71-fuori-k3.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il signor Bennet, a sorpresa"
+  },
+  {
+   "car": 2899,
+   "car_fine": 3096,
+   "id": "D2",
+   "file": "rumori/lettera_apre-830195-51.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La lettera di Lydia"
+  },
+  {
+   "car": 4415,
+   "car_fine": 5189,
+   "id": "D3",
+   "file": "rumori/carrozza_parte-333680-61-fuori-k3.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Da un posto all’altro"
+  }
+ ]
+}

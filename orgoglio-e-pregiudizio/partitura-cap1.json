@@ -1,0 +1,116 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 1,
+ "titolo": "Volume primo, capitolo I",
+ "caratteri": 4594,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1613,
+   "titolo": "Una verità universalmente riconosciuta",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1613,
+   "c1": 3107,
+   "titolo": "Due righe di consenso",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3107,
+   "c1": 4594,
+   "titolo": "Vent’anni di nervi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     402,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-una-verita",
+   "file": "anelli/c1-M1-una-verita.mp4",
+   "battuta_s": 1.22449,
+   "db": -9
+  },
+  {
+   "car": 402,
+   "anello": "c1-M1-una-verita",
+   "file": "anelli/c1-M1-una-verita.mp4",
+   "battuta_s": 1.22449,
+   "db": -12
+  },
+  {
+   "car": 1613,
+   "anello": "c1-M2-due-righe",
+   "file": "anelli/c1-M2-due-righe.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 3107,
+   "anello": "c1-M3-ventanni-di-nervi",
+   "file": "anelli/c1-M3-ventanni-di-nervi.mp4",
+   "battuta_s": 2.913725,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 4112,
+   "anello": "c1-M3-ventanni-di-nervi",
+   "file": "anelli/c1-M3-ventanni-di-nervi.mp4",
+   "battuta_s": 2.913725,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 648,
+   "car_fine": 681,
+   "id": "D1",
+   "file": "rumori/giornale-280252-23.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il signor Bennet volta pagina"
+  },
+  {
+   "car": 3781,
+   "car_fine": 3815,
+   "id": "D2",
+   "file": "rumori/sedia-120175-0.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "La signora Bennet si lascia cadere sulla sedia"
+  }
+ ]
+}

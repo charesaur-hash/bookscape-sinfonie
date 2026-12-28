@@ -1,0 +1,277 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 38,
+ "titolo": "Volume secondo, capitolo XXXVIII",
+ "caratteri": 6274,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 3069,
+   "titolo": "Fatti l’uno per l’altra",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3069,
+   "c1": 4756,
+   "titolo": "Povera Charlotte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4756,
+   "c1": 6274,
+   "titolo": "Quante ne avrò da nascondere",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -23.4
+    ],
+    [
+     3737,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3737,
+     -18.9
+    ],
+    [
+     4691,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_carrozza-250287-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4691,
+     -16.2
+    ],
+    [
+     5326,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_strada_fuori-271003-1618.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5326,
+     -18.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c38-M1-fatti-l-uno-per-l-altra",
+   "file": "anelli/c38-M1-fatti-l-uno-per-l-altra.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 949,
+   "anello": "c38-M1-fatti-l-uno-per-l-altra",
+   "file": "anelli/c38-M1-fatti-l-uno-per-l-altra.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 1279,
+   "anello": "c38-M1-fatti-l-uno-per-l-altra",
+   "file": "anelli/c38-M1-fatti-l-uno-per-l-altra.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 3069,
+   "anello": "c38-M2-povera-charlotte",
+   "file": "anelli/c38-M2-povera-charlotte.mp4",
+   "battuta_s": 2.608696,
+   "db": -9
+  },
+  {
+   "car": 4756,
+   "anello": "c38-M3-quante-ne-avro-da-nascondere",
+   "file": "anelli/c38-M3-quante-ne-avro-da-nascondere.mp4",
+   "battuta_s": 3.889744,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 5079,
+   "anello": "c38-M3-quante-ne-avro-da-nascondere",
+   "file": "anelli/c38-M3-quante-ne-avro-da-nascondere.mp4",
+   "battuta_s": 3.889744,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 48,
+   "car_fine": 212,
+   "id": "D1",
+   "file": "rumori/tazza-460242-18.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La colazione"
+  },
+  {
+   "car": 1235,
+   "car_fine": 1278,
+   "id": "D2",
+   "file": "rumori/sedia-120171-0.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Il signor Collins si raddrizza"
+  },
+  {
+   "car": 2213,
+   "car_fine": 2323,
+   "id": "D3",
+   "file": "rumori/passi_legno-855026-26.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Cammina, commosso"
+  },
+  {
+   "car": 3322,
+   "car_fine": 3736,
+   "id": "D4",
+   "file": "rumori/porta_apre-814857-38.mp4",
+   "db": -15.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "Entra Charlotte"
+  },
+  {
+   "car": 3768,
+   "car_fine": 4468,
+   "id": "D5",
+   "file": "rumori/baule-271378-19.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "I bauli"
+  },
+  {
+   "car": 3989,
+   "car_fine": 4468,
+   "id": "D6",
+   "file": "rumori/cavallo_sbuffa-619069-142.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.26,
+   "nome": "I cavalli aspettano"
+  },
+  {
+   "car": 4691,
+   "car_fine": 4755,
+   "id": "D7",
+   "file": "rumori/porta_chiude-850566-5.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "Lo sportello"
+  },
+  {
+   "car": 4786,
+   "car_fine": 4905,
+   "id": "D8",
+   "file": "rumori/frusta-615761-0-fuori.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.69,
+   "durata_min_s": 0.48,
+   "nome": "La frusta"
+  },
+  {
+   "car": 5288,
+   "car_fine": 5325,
+   "id": "D9",
+   "file": "rumori/campanello_casa-586567-109.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "In Gracechurch Street"
+  },
+  {
+   "car": 5588,
+   "car_fine": 6273,
+   "id": "D10",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "La lettera, in tasca"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 45,
+ "titolo": "Volume terzo, capitolo XLV",
+ "caratteri": 10546,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1792,
+   "titolo": "Il salone a nord",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1792,
+   "c1": 3206,
+   "titolo": "Osservata",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3206,
+   "c1": 4826,
+   "titolo": "Desiderare o temere",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4826,
+   "c1": 6580,
+   "titolo": "«La milizia non ha lasciato Meryton?»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6580,
+   "c1": 7802,
+   "titolo": "Sempre più lietamente",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 7802,
+   "c1": 9630,
+   "titolo": "«Che brutta cera ha stamattina»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 9630,
+   "c1": 10546,
+   "titolo": "«Una delle donne più belle che conosca»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-511755-666.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     306,
+     -17.8
+    ],
+    [
+     9907,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_viaggio-547971-10.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9963,
+     -16.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c45-M1-il-salone-a-nord",
+   "file": "anelli/c45-M1-il-salone-a-nord.mp4",
+   "battuta_s": 2.045455,
+   "db": -8
+  },
+  {
+   "car": 1792,
+   "anello": "c45-M2-osservata",
+   "file": "anelli/c45-M2-osservata.mp4",
+   "battuta_s": 1.607143,
+   "db": -9
+  },
+  {
+   "car": 3206,
+   "anello": "c45-M3-desiderare-o-temere",
+   "file": "anelli/c45-M3-desiderare-o-temere.mp4",
+   "battuta_s": 1.304348,
+   "db": -8
+  },
+  {
+   "car": 4826,
+   "anello": "c45-M4-la-milizia",
+   "file": "anelli/c45-M4-la-milizia.mp4",
+   "battuta_s": 1.5,
+   "db": -8
+  },
+  {
+   "car": 6580,
+   "anello": "c45-M5-sempre-piu-lietamente",
+   "file": "anelli/c45-M5-sempre-piu-lietamente.mp4",
+   "battuta_s": 4.090909,
+   "db": -8
+  },
+  {
+   "car": 7802,
+   "anello": "c45-M6-che-brutta-cera",
+   "file": "anelli/c45-M6-che-brutta-cera.mp4",
+   "battuta_s": 1.0,
+   "db": -11
+  },
+  {
+   "car": 8889,
+   "anello": "c45-M6-che-brutta-cera",
+   "file": "anelli/c45-M6-che-brutta-cera.mp4",
+   "battuta_s": 1.0,
+   "db": -8
+  },
+  {
+   "car": 9222,
+   "anello": "c45-M6-che-brutta-cera",
+   "file": "anelli/c45-M6-che-brutta-cera.mp4",
+   "battuta_s": 1.0,
+   "db": -11
+  },
+  {
+   "car": 9630,
+   "anello": "c45-M7-una-delle-donne-piu-belle",
+   "file": "anelli/c45-M7-una-delle-donne-piu-belle.mp4",
+   "battuta_s": 1.694444,
+   "db": -7,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 326,
+   "car_fine": 626,
+   "id": "D1",
+   "file": "rumori/porta_apre-814857-38-k3.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "L’atrio"
+  },
+  {
+   "car": 1192,
+   "car_fine": 1791,
+   "id": "D2",
+   "file": "rumori/sedia-120171-0-k3.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Si siedono"
+  },
+  {
+   "car": 2775,
+   "car_fine": 3205,
+   "id": "D3",
+   "file": "rumori/vassoio-472741-15.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "I vassoi"
+  },
+  {
+   "car": 3090,
+   "car_fine": 3205,
+   "id": "D4",
+   "file": "rumori/posate-571668-31.mp4",
+   "db": -3.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Intorno alla tavola"
+  },
+  {
+   "car": 4121,
+   "car_fine": 4825,
+   "id": "D5",
+   "file": "rumori/porta_apre-261091-1-k3.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "La porta"
+  },
+  {
+   "car": 7219,
+   "car_fine": 7801,
+   "id": "D6",
+   "file": "rumori/carrozza_parte-547971-320-fuori.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza, là fuori"
+  },
+  {
+   "car": 7668,
+   "car_fine": 7801,
+   "id": "D7",
+   "file": "rumori/passi_legno-855026-26-k3.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Darcy rientra"
+  },
+  {
+   "car": 9806,
+   "car_fine": 9962,
+   "id": "D8",
+   "file": "rumori/porta_chiude-696481-23-k3.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "Esce"
+  }
+ ]
+}

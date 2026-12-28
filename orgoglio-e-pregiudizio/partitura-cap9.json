@@ -1,0 +1,212 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 9,
+ "titolo": "Volume primo, capitolo IX",
+ "caratteri": 10018,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1456,
+   "titolo": "Una notte accanto a lei",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1456,
+   "c1": 2809,
+   "titolo": "Non si può spostarla",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2809,
+   "c1": 4213,
+   "titolo": "I caratteri complicati",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4213,
+   "c1": 6947,
+   "titolo": "Ventiquattro famiglie",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 6947,
+   "c1": 8392,
+   "titolo": "Il cibo dell’amore",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8392,
+   "c1": 10018,
+   "titolo": "La promessa di un ballo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -3.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c9-M1-un-biglietto-a-longbourn",
+   "file": "anelli/c9-M1-un-biglietto-a-longbourn.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 1456,
+   "anello": "c9-M2-non-si-puo-spostare",
+   "file": "anelli/c9-M2-non-si-puo-spostare.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 2809,
+   "anello": "c9-M3-caratteri-complicati",
+   "file": "anelli/c9-M3-caratteri-complicati.mp4",
+   "battuta_s": 1.22449,
+   "db": -12
+  },
+  {
+   "car": 4213,
+   "anello": "c9-M4-ventiquattro-famiglie",
+   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
+   "battuta_s": 2.195122,
+   "db": -12
+  },
+  {
+   "car": 5163,
+   "anello": "c9-M4-ventiquattro-famiglie",
+   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
+   "battuta_s": 2.195122,
+   "db": -9
+  },
+  {
+   "car": 5493,
+   "anello": "c9-M4-ventiquattro-famiglie",
+   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
+   "battuta_s": 2.195122,
+   "db": -12
+  },
+  {
+   "car": 6947,
+   "anello": "c9-M5-il-cibo-dellamore",
+   "file": "anelli/c9-M5-il-cibo-dellamore.mp4",
+   "battuta_s": 1.875,
+   "db": -12
+  },
+  {
+   "car": 7437,
+   "anello": "c9-M5-il-cibo-dellamore",
+   "file": "anelli/c9-M5-il-cibo-dellamore.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 8392,
+   "anello": "c9-M6-la-promessa-di-un-ballo",
+   "file": "anelli/c9-M6-la-promessa-di-un-ballo.mp4",
+   "battuta_s": 2.579365,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 631,
+   "car_fine": 732,
+   "id": "D1",
+   "file": "rumori/carrozza_arriva-438190-381-fuori-f.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Arriva la carrozza di Longbourn"
+  },
+  {
+   "car": 1942,
+   "car_fine": 1989,
+   "id": "D2",
+   "file": "rumori/abito-128233-40-f.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 1.55,
+   "nome": "La signora Bennet si inchina"
+  },
+  {
+   "car": 4214,
+   "car_fine": 4390,
+   "id": "D3",
+   "file": "rumori/sedia-120172-0.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "La signora Bennet si sporge sulla sedia"
+  },
+  {
+   "car": 5853,
+   "car_fine": 6283,
+   "id": "D4",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza sul piattino"
+  },
+  {
+   "car": 8066,
+   "car_fine": 8391,
+   "id": "D5",
+   "file": "rumori/campanello_casa-586567-109-f.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.52,
+   "durata_min_s": 1.76,
+   "nome": "Si chiama la carrozza"
+  },
+  {
+   "car": 9662,
+   "car_fine": 10017,
+   "id": "D6",
+   "file": "rumori/carrozza_parte-250287-39-fuori-f.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza riparte"
+  }
+ ]
+}

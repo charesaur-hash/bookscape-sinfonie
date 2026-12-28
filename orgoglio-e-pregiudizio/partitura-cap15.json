@@ -1,0 +1,303 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 15,
+ "titolo": "Volume primo, capitolo XV",
+ "caratteri": 10418,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1595,
+   "titolo": "Un miscuglio di orgoglio e di ossequiosità",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1595,
+   "c1": 3005,
+   "titolo": "Da Jane a Elizabeth",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3005,
+   "c1": 4503,
+   "titolo": "A piedi a Meryton",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 4503,
+   "c1": 5928,
+   "titolo": "Lo sconosciuto",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5928,
+   "c1": 7393,
+   "titolo": "Uno impallidì, l’altro arrossì",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7393,
+   "c1": 9241,
+   "titolo": "Dalla zia Philips",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9241,
+   "c1": 10418,
+   "titolo": "Ripensandoci, tornando a casa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -20.6
+    ],
+    [
+     4116,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-514550-992-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4116,
+     -19.1
+    ],
+    [
+     4503,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada-212033-0-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4503,
+     -21.9
+    ],
+    [
+     7393,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7393,
+     -0.6
+    ],
+    [
+     9625,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_campagna-514550-992-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9625,
+     -19.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-M1-orgoglio-e-umilta",
+   "file": "anelli/c15-M1-orgoglio-e-umilta.mp4",
+   "battuta_s": 2.045455,
+   "db": -9
+  },
+  {
+   "car": 1595,
+   "anello": "c15-M2-da-jane-a-elizabeth",
+   "file": "anelli/c15-M2-da-jane-a-elizabeth.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 3005,
+   "anello": "c15-M3-verso-meryton",
+   "file": "anelli/c15-M3-verso-meryton.mp4",
+   "battuta_s": 1.111111,
+   "db": -9
+  },
+  {
+   "car": 4503,
+   "anello": "c15-M4-lo-sconosciuto",
+   "file": "anelli/c15-M4-lo-sconosciuto.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 5928,
+   "anello": "c15-M5-uno-impallidi",
+   "file": "anelli/c15-M5-uno-impallidi.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 7393,
+   "anello": "c15-M6-dalla-zia-philips",
+   "file": "anelli/c15-M6-dalla-zia-philips.mp4",
+   "battuta_s": 2.117647,
+   "db": -9
+  },
+  {
+   "car": 9241,
+   "anello": "c15-M7-ripensandoci",
+   "file": "anelli/c15-M7-ripensandoci.mp4",
+   "battuta_s": 1.152941,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1595,
+   "car_fine": 2573,
+   "id": "D1",
+   "file": "rumori/sedia-120175-0.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "Il signor Collins si siede fra le cugine"
+  },
+  {
+   "car": 2672,
+   "car_fine": 2817,
+   "id": "D2",
+   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "La signora Bennet attizza il fuoco"
+  },
+  {
+   "car": 4071,
+   "car_fine": 4115,
+   "id": "D3",
+   "file": "rumori/libro_tavolo-836521-12.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.53,
+   "durata_min_s": 0.37,
+   "nome": "Il grosso libro si chiude"
+  },
+  {
+   "car": 4190,
+   "car_fine": 4502,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-625684-101-f.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Sulla strada per Meryton"
+  },
+  {
+   "car": 5921,
+   "car_fine": 6914,
+   "id": "D5",
+   "file": "rumori/cavallo_trotto-182504-175-f.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "Arrivano due cavalli"
+  },
+  {
+   "car": 7315,
+   "car_fine": 7392,
+   "id": "D6",
+   "file": "rumori/finestra-708683-26-f.mp4",
+   "db": -0.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "La zia apre la finestra"
+  },
+  {
+   "car": 8297,
+   "car_fine": 9624,
+   "id": "D7",
+   "file": "rumori/tazza-460242-18-f.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza dalla zia"
+  },
+  {
+   "car": 9625,
+   "car_fine": 9878,
+   "id": "D8",
+   "file": "rumori/passi_ghiaia-565717-243-f.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Tornando a casa"
+  }
+ ]
+}

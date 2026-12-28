@@ -1,0 +1,262 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 48,
+ "titolo": "Volume terzo, capitolo XLVIII",
+ "caratteri": 12855,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1426,
+   "titolo": "Senza una riga",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 1426,
+   "c1": 2867,
+   "titolo": "Quasi un angelo di luce",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 2867,
+   "c1": 4303,
+   "titolo": "Notizie da Londra",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4303,
+   "c1": 7221,
+   "titolo": "«Partecipiamo sinceramente»",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 7221,
+   "c1": 9141,
+   "titolo": "«Un giocatore!»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 9141,
+   "c1": 10335,
+   "titolo": "Una notte su due",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 10335,
+   "c1": 11690,
+   "titolo": "«È stata opera mia»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11690,
+   "c1": 12855,
+   "titolo": "Kitty e gli ufficiali",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c48-M1-senza-una-riga",
+   "file": "anelli/c48-M1-senza-una-riga.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 1426,
+   "anello": "c48-M2-quasi-un-angelo-di-luce",
+   "file": "anelli/c48-M2-quasi-un-angelo-di-luce.mp4",
+   "battuta_s": 2.727273,
+   "db": -9
+  },
+  {
+   "car": 2867,
+   "anello": "c48-M3-notizie-da-londra",
+   "file": "anelli/c48-M3-notizie-da-londra.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 3197,
+   "anello": "c48-M3-notizie-da-londra",
+   "file": "anelli/c48-M3-notizie-da-londra.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 3819,
+   "anello": "c48-M3-notizie-da-londra",
+   "file": "anelli/c48-M3-notizie-da-londra.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 4303,
+   "anello": "c48-M4-partecipiamo-sinceramente",
+   "file": "anelli/c48-M4-partecipiamo-sinceramente.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 5074,
+   "anello": "c48-M4-partecipiamo-sinceramente",
+   "file": "anelli/c48-M4-partecipiamo-sinceramente.mp4",
+   "battuta_s": 1.875,
+   "db": -12
+  },
+  {
+   "car": 7221,
+   "anello": "c48-M5-un-giocatore",
+   "file": "anelli/c48-M5-un-giocatore.mp4",
+   "battuta_s": 3.214286,
+   "db": -8
+  },
+  {
+   "car": 9141,
+   "anello": "c48-M6-una-notte-su-due",
+   "file": "anelli/c48-M6-una-notte-su-due.mp4",
+   "battuta_s": 1.73913,
+   "db": -8
+  },
+  {
+   "car": 10335,
+   "anello": "c48-M7-e-stata-opera-mia",
+   "file": "anelli/c48-M7-e-stata-opera-mia.mp4",
+   "battuta_s": 1.578947,
+   "db": -7
+  },
+  {
+   "car": 10902,
+   "anello": "c48-M7-e-stata-opera-mia",
+   "file": "anelli/c48-M7-e-stata-opera-mia.mp4",
+   "battuta_s": 1.578947,
+   "db": -10
+  },
+  {
+   "car": 11690,
+   "anello": "c48-M8-kitty-e-gli-ufficiali",
+   "file": "anelli/c48-M8-kitty-e-gli-ufficiali.mp4",
+   "battuta_s": 1.15098,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 506,
+   "car_fine": 830,
+   "id": "D1",
+   "file": "rumori/cavalli_passo-479687-122-fuori.mp4",
+   "db": -13.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Lo zio parte"
+  },
+  {
+   "car": 2365,
+   "car_fine": 3196,
+   "id": "D2",
+   "file": "rumori/lettera_apre-830195-51.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La lettera da Londra"
+  },
+  {
+   "car": 4930,
+   "car_fine": 5073,
+   "id": "D3",
+   "file": "rumori/lettera_apre-698199-20-k3.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La lettera di Collins"
+  },
+  {
+   "car": 8404,
+   "car_fine": 8952,
+   "id": "D4",
+   "file": "rumori/foglio-450043-100-k3.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Un altro foglio"
+  },
+  {
+   "car": 9340,
+   "car_fine": 9441,
+   "id": "D5",
+   "file": "rumori/carrozza_parte-363016-71.mp4",
+   "db": -0.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La zia e i bambini partono"
+  },
+  {
+   "car": 10622,
+   "car_fine": 10901,
+   "id": "D6",
+   "file": "rumori/tazza-460242-18-k3.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Il tè"
+  },
+  {
+   "car": 11732,
+   "car_fine": 11772,
+   "id": "D7",
+   "file": "rumori/vassoio-472741-64.mp4",
+   "db": -13.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Il tè per la madre"
+  },
+  {
+   "car": 12702,
+   "car_fine": 12747,
+   "id": "D8",
+   "file": "rumori/singhiozzo-127005-53.mp4",
+   "db": -18.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Kitty piange"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 25,
+ "titolo": "Volume secondo, capitolo XXV",
+ "caratteri": 8914,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1378,
+   "titolo": "Natale a Longbourn",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1378,
+   "c1": 2970,
+   "titolo": "Le lagnanze",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2970,
+   "c1": 5350,
+   "titolo": "«Violentemente innamorato»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5350,
+   "c1": 6815,
+   "titolo": "Gracechurch Street",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6815,
+   "c1": 8914,
+   "titolo": "Ricordi di Pemberley",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -0.9
+    ],
+    [
+     6815,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_salotto-453905-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6815,
+     -23.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c25-M1-natale-a-longbourn",
+   "file": "anelli/c25-M1-natale-a-longbourn.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 1378,
+   "anello": "c25-M2-le-lagnanze",
+   "file": "anelli/c25-M2-le-lagnanze.mp4",
+   "battuta_s": 1.034483,
+   "db": -9
+  },
+  {
+   "car": 1825,
+   "anello": "c25-M2-le-lagnanze",
+   "file": "anelli/c25-M2-le-lagnanze.mp4",
+   "battuta_s": 1.034483,
+   "db": -12
+  },
+  {
+   "car": 2970,
+   "anello": "c25-M3-violentemente-innamorato",
+   "file": "anelli/c25-M3-violentemente-innamorato.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  },
+  {
+   "car": 3425,
+   "anello": "c25-M3-violentemente-innamorato",
+   "file": "anelli/c25-M3-violentemente-innamorato.mp4",
+   "battuta_s": 2.25,
+   "db": -12
+  },
+  {
+   "car": 5350,
+   "anello": "c25-M4-gracechurch-street",
+   "file": "anelli/c25-M4-gracechurch-street.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 6019,
+   "anello": "c25-M4-gracechurch-street",
+   "file": "anelli/c25-M4-gracechurch-street.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 6815,
+   "anello": "c25-M5-ricordi-di-pemberley",
+   "file": "anelli/c25-M5-ricordi-di-pemberley.mp4",
+   "battuta_s": 2.411494,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 447,
+   "car_fine": 629,
+   "id": "D1",
+   "file": "rumori/cavallo_trotto-182504-175-parte-f.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "Il cavallo del signor Collins"
+  },
+  {
+   "car": 724,
+   "car_fine": 1377,
+   "id": "D2",
+   "file": "rumori/carrozza_arriva-333679-52-fuori.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Arriva la carrozza dei Gardiner"
+  },
+  {
+   "car": 1437,
+   "car_fine": 1824,
+   "id": "D3",
+   "file": "rumori/foglio-450043-100.mp4",
+   "db": -5.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La carta dei regali"
+  },
+  {
+   "car": 1825,
+   "car_fine": 2728,
+   "id": "D4",
+   "file": "rumori/tazza-460242-18.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza posata con dispetto"
+  },
+  {
+   "car": 2277,
+   "car_fine": 2728,
+   "id": "D5",
+   "file": "rumori/cucchiaino-352872-116-f.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il cucchiaino gira"
+  },
+  {
+   "car": 2970,
+   "car_fine": 3424,
+   "id": "D6",
+   "file": "rumori/porta_chiude-696481-23.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "La porta dietro di loro"
+  },
+  {
+   "car": 4031,
+   "car_fine": 4467,
+   "id": "D7",
+   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Il fuoco"
+  },
+  {
+   "car": 4908,
+   "car_fine": 5025,
+   "id": "D8",
+   "file": "rumori/abito-128233-40.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Elizabeth si alza contenta"
+  },
+  {
+   "car": 5980,
+   "car_fine": 6018,
+   "id": "D9",
+   "file": "rumori/legno_scricchiola-590148-0-f.mp4",
+   "db": -16.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "La casa scricchiola"
+  },
+  {
+   "car": 7139,
+   "car_fine": 7677,
+   "id": "D10",
+   "file": "rumori/brindisi-771254-6-f.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.81,
+   "durata_min_s": 1.27,
+   "nome": "Un brindisi"
+  },
+  {
+   "car": 7858,
+   "car_fine": 8210,
+   "id": "D11",
+   "file": "rumori/posate-180690-0-lontano-f.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "A tavola"
+  },
+  {
+   "car": 8211,
+   "car_fine": 8913,
+   "id": "D12",
+   "file": "rumori/bicchiere-471914-40-f.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "Un bicchiere posato"
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 35,
+ "titolo": "Volume secondo, capitolo XXXV",
+ "caratteri": 17539,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2229,
+   "titolo": "Al cancello del parco",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 2229,
+   "c1": 4251,
+   "titolo": "«Non allarmatevi, signora»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4251,
+   "c1": 6213,
+   "titolo": "Quella sera a Netherfield",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6213,
+   "c1": 7840,
+   "titolo": "Perdonatemi: mi addolora offendervi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7840,
+   "c1": 9844,
+   "titolo": "Forse era indegno di me",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 9844,
+   "c1": 11568,
+   "titolo": "Il figlioccio di mio padre",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 11568,
+   "c1": 14211,
+   "titolo": "Tremila sterline",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14211,
+   "c1": 16158,
+   "titolo": "Georgiana",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 16158,
+   "c1": 17539,
+   "titolo": "«Che Dio vi benedica»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_viottolo-425315-0.mp4",
+   "volume": [
+    [
+     0,
+     -24.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c35-M1-al-cancello-del-parco",
+   "file": "anelli/c35-M1-al-cancello-del-parco.mp4",
+   "battuta_s": 4.736842,
+   "db": -9
+  },
+  {
+   "car": 2229,
+   "anello": "c35-M2-non-allarmatevi-signora",
+   "file": "anelli/c35-M2-non-allarmatevi-signora.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 4251,
+   "anello": "c35-M3-quella-sera-a-netherfield",
+   "file": "anelli/c35-M3-quella-sera-a-netherfield.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 6213,
+   "anello": "c35-M4-perdonatemi",
+   "file": "anelli/c35-M4-perdonatemi.mp4",
+   "battuta_s": 1.73913,
+   "db": -12
+  },
+  {
+   "car": 7840,
+   "anello": "c35-M5-indegno-di-me",
+   "file": "anelli/c35-M5-indegno-di-me.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 9844,
+   "anello": "c35-M6-il-figlioccio-di-mio-padre",
+   "file": "anelli/c35-M6-il-figlioccio-di-mio-padre.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 11568,
+   "anello": "c35-M7-tremila-sterline",
+   "file": "anelli/c35-M7-tremila-sterline.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 14211,
+   "anello": "c35-M8-georgiana",
+   "file": "anelli/c35-M8-georgiana.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 16158,
+   "anello": "c35-M9-dio-vi-benedica",
+   "file": "anelli/c35-M9-dio-vi-benedica.mp4",
+   "battuta_s": 1.769231,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 510,
+   "car_fine": 708,
+   "id": "D1",
+   "file": "rumori/passi_viottolo-524857-370.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il viottolo"
+  },
+  {
+   "car": 1063,
+   "car_fine": 1826,
+   "id": "D2",
+   "file": "rumori/ramo-367076-52-lontano-f.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Qualcuno nel boschetto"
+  },
+  {
+   "car": 1762,
+   "car_fine": 1826,
+   "id": "D3",
+   "file": "rumori/passi_erba-176538-41-parte-f.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Darcy si allontana"
+  },
+  {
+   "car": 1890,
+   "car_fine": 2228,
+   "id": "D4",
+   "file": "rumori/lettera_apre-698199-20.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La busta si apre"
+  },
+  {
+   "car": 2945,
+   "car_fine": 4250,
+   "id": "D5",
+   "file": "rumori/merlo-811988-426-lontano.mp4",
+   "db": -22.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un merlo nella siepe"
+  },
+  {
+   "car": 5054,
+   "car_fine": 6212,
+   "id": "D6",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Volta il foglio"
+  },
+  {
+   "car": 6214,
+   "car_fine": 7839,
+   "id": "D7",
+   "file": "rumori/passi_viottolo-750797-81-lontano.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Legge camminando"
+  },
+  {
+   "car": 7841,
+   "car_fine": 8980,
+   "id": "D8",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il foglio nel vento"
+  },
+  {
+   "car": 9845,
+   "car_fine": 10924,
+   "id": "D9",
+   "file": "rumori/cuculo-776138-1-lontano.mp4",
+   "db": -20.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un cuculo, lontano"
+  },
+  {
+   "car": 11569,
+   "car_fine": 12878,
+   "id": "D10",
+   "file": "rumori/foglio-450043-100.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il secondo foglio"
+  },
+  {
+   "car": 13211,
+   "car_fine": 14210,
+   "id": "D11",
+   "file": "rumori/passi_viottolo-534478-75-lontano.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Ancora qualche passo"
+  },
+  {
+   "car": 14510,
+   "car_fine": 15406,
+   "id": "D12",
+   "file": "rumori/foglio-484953-7.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Volta la pagina"
+  },
+  {
+   "car": 16159,
+   "car_fine": 16672,
+   "id": "D13",
+   "file": "rumori/merlo-652961-214-lontano.mp4",
+   "db": -22.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il merlo, di nuovo"
+  },
+  {
+   "car": 17497,
+   "car_fine": 17521,
+   "id": "D14",
+   "file": "rumori/foglio-131572-54.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "L’ultima riga"
+  }
+ ]
+}

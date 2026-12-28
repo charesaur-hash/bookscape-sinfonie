@@ -1,0 +1,289 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 37,
+ "titolo": "Volume secondo, capitolo XXXVII",
+ "caratteri": 8131,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1593,
+   "titolo": "La perdita degli amici",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1593,
+   "c1": 4311,
+   "titolo": "«Fate il mio nome al Bell»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4311,
+   "c1": 6544,
+   "titolo": "Quasi a memoria",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6544,
+   "c1": 8131,
+   "titolo": "Di che cosa Jane fu privata",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511755-666.mp4",
+   "volume": [
+    [
+     0,
+     -21.0
+    ],
+    [
+     589,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     589,
+     -20.8
+    ],
+    [
+     4311,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_viottolo-425315-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4603,
+     -21.4
+    ],
+    [
+     7419,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7419,
+     -0.2
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c37-M1-la-perdita-degli-amici",
+   "file": "anelli/c37-M1-la-perdita-degli-amici.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 1593,
+   "anello": "c37-M2-fate-il-mio-nome-al-bell",
+   "file": "anelli/c37-M2-fate-il-mio-nome-al-bell.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 3084,
+   "anello": "c37-M2-fate-il-mio-nome-al-bell",
+   "file": "anelli/c37-M2-fate-il-mio-nome-al-bell.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 4311,
+   "anello": "c37-M3-a-memoria",
+   "file": "anelli/c37-M3-a-memoria.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 6544,
+   "anello": "c37-M4-di-che-cosa-jane-fu-privata",
+   "file": "anelli/c37-M4-di-che-cosa-jane-fu-privata.mp4",
+   "battuta_s": 2.51746,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 0,
+   "car_fine": 588,
+   "id": "D1",
+   "file": "rumori/carrozza_parte-250286-185-fuori.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La carrozza dei due cugini"
+  },
+  {
+   "car": 340,
+   "car_fine": 588,
+   "id": "D2",
+   "file": "rumori/passi_ghiaia-565717-243.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il signor Collins si affretta"
+  },
+  {
+   "car": 925,
+   "car_fine": 1477,
+   "id": "D3",
+   "file": "rumori/posate-798366-3.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "A tavola, a Rosings"
+  },
+  {
+   "car": 1593,
+   "car_fine": 1783,
+   "id": "D4",
+   "file": "rumori/tazza-460242-18.mp4",
+   "db": -6.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Le tazze del caffè"
+  },
+  {
+   "car": 3136,
+   "car_fine": 4059,
+   "id": "D5",
+   "file": "rumori/tavolo_colpo-718357-2-f.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "La mano sul tavolo"
+  },
+  {
+   "car": 4209,
+   "car_fine": 4310,
+   "id": "D6",
+   "file": "rumori/cucchiaino-345181-2.mp4",
+   "db": -3.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un cucchiaino"
+  },
+  {
+   "car": 4858,
+   "car_fine": 6543,
+   "id": "D7",
+   "file": "rumori/foglio-450043-100.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La lettera, ancora"
+  },
+  {
+   "car": 5530,
+   "car_fine": 6543,
+   "id": "D8",
+   "file": "rumori/passi_viottolo-750797-81.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La passeggiata solitaria"
+  },
+  {
+   "car": 6544,
+   "car_fine": 7174,
+   "id": "D9",
+   "file": "rumori/merlo-652961-214-lontano.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un merlo"
+  },
+  {
+   "car": 7822,
+   "car_fine": 7890,
+   "id": "D10",
+   "file": "rumori/baule-271378-19.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Maria rifà il baule"
+  },
+  {
+   "car": 8079,
+   "car_fine": 8130,
+   "id": "D11",
+   "file": "rumori/abito-128233-40.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Una riverenza"
+  }
+ ]
+}

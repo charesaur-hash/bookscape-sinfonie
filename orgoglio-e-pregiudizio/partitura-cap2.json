@@ -1,0 +1,117 @@
+{
+ "libro": "orgoglio-e-pregiudizio",
+ "capitolo": 2,
+ "titolo": "Volume primo, capitolo II",
+ "caratteri": 4412,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1499,
+   "titolo": "Un cappello da guarnire",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1499,
+   "c1": 3029,
+   "titolo": "Una conoscenza di due settimane",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3029,
+   "c1": 4412,
+   "titolo": "La visita ormai l’ho fatta",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-120644-20-f.mp4",
+   "volume": [
+    [
+     0,
+     -3.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-un-cappello",
+   "file": "anelli/c2-M1-un-cappello.mp4",
+   "battuta_s": 1.730769,
+   "db": -9
+  },
+  {
+   "car": 377,
+   "anello": "c2-M1-un-cappello",
+   "file": "anelli/c2-M1-un-cappello.mp4",
+   "battuta_s": 1.730769,
+   "db": -12
+  },
+  {
+   "car": 1499,
+   "anello": "c2-M2-due-settimane",
+   "file": "anelli/c2-M2-due-settimane.mp4",
+   "battuta_s": 1.395349,
+   "db": -12
+  },
+  {
+   "car": 3029,
+   "anello": "c2-M3-la-visita",
+   "file": "anelli/c2-M3-la-visita.mp4",
+   "battuta_s": 2.709804,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 315,
+   "car_fine": 376,
+   "id": "D1",
+   "file": "rumori/forbici-672381-376.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Lizzy guarnisce il cappello"
+  },
+  {
+   "car": 1015,
+   "car_fine": 1052,
+   "id": "D2",
+   "file": "rumori/tosse-758007-0-f.mp4",
+   "db": -13.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Kitty tossisce"
+  },
+  {
+   "car": 3694,
+   "car_fine": 3749,
+   "id": "D3",
+   "file": "rumori/porta_chiude-850566-5-f.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.92,
+   "durata_min_s": 0.64,
+   "nome": "La porta della biblioteca"
+  }
+ ]
+}
