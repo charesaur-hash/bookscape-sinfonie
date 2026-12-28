@@ -1,0 +1,177 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 3,
+ "titolo": "Lettera I",
+ "caratteri": 7052,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1534,
+   "titolo": "La brezza del nord",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 1534,
+   "c1": 2964,
+   "titolo": "Il paese della luce eterna",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2964,
+   "c1": 4238,
+   "titolo": "La biblioteca dello zio Thomas",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4238,
+   "c1": 5748,
+   "titolo": "Le baleniere",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 5748,
+   "c1": 7052,
+   "titolo": "«E quando tornerò?»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -0.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-la-brezza-del-nord",
+   "file": "anelli/c3-M1-la-brezza-del-nord.mp4",
+   "battuta_s": 2.727273,
+   "db": -9
+  },
+  {
+   "car": 1534,
+   "anello": "c3-M2-la-luce-eterna",
+   "file": "anelli/c3-M2-la-luce-eterna.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 2964,
+   "anello": "c3-M3-la-biblioteca-dello-zio",
+   "file": "anelli/c3-M3-la-biblioteca-dello-zio.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 4238,
+   "anello": "c3-M4-le-baleniere",
+   "file": "anelli/c3-M4-le-baleniere.mp4",
+   "battuta_s": 2.25,
+   "db": -9
+  },
+  {
+   "car": 5748,
+   "anello": "c3-M5-quando-tornero",
+   "file": "anelli/c3-M5-quando-tornero.mp4",
+   "battuta_s": 2.554902,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 70,
+   "car_fine": 349,
+   "id": "D1",
+   "file": "rumori/penna-5.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "La penna corre sul foglio"
+  },
+  {
+   "car": 385,
+   "car_fine": 2661,
+   "id": "D2",
+   "file": "rumori/passi_neve-3.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I suoi passi sulla neve, a Pietroburgo"
+  },
+  {
+   "car": 3220,
+   "car_fine": 3693,
+   "id": "D3",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Le pagine dei libri di viaggi"
+  },
+  {
+   "car": 4435,
+   "car_fine": 5149,
+   "id": "D4",
+   "file": "rumori/vele-1-lontano.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Le vele di una baleniera"
+  },
+  {
+   "car": 5808,
+   "car_fine": 6308,
+   "id": "D5",
+   "file": "rumori/cavallo_trotto-5-lontano.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Una slitta sulla neve"
+  },
+  {
+   "car": 7012,
+   "car_fine": 7045,
+   "id": "D6",
+   "file": "rumori/lettera_apre-2.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Piega la lettera"
+  }
+ ]
+}
