@@ -1,0 +1,539 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 33,
+ "titolo": "Parte sesta, capitolo II",
+ "caratteri": 30773,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1700,
+   "titolo": "«Maledette sigarette!»",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1700,
+   "c1": 3900,
+   "titolo": "Sul serio",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3900,
+   "c1": 5850,
+   "titolo": "«Mi crede innocente?»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 5850,
+   "c1": 7150,
+   "titolo": "Cento conigli non fanno un cavallo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7150,
+   "c1": 8850,
+   "titolo": "Un articolo cupo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8850,
+   "c1": 10250,
+   "titolo": "La perquisizione",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10250,
+   "c1": 12650,
+   "titolo": "La pietra, il campanello",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12650,
+   "c1": 13950,
+   "titolo": "Il ragazzo che racconta fiabe",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 13950,
+   "c1": 15850,
+   "titolo": "Il martirio",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 15850,
+   "c1": 17630,
+   "titolo": "Un cuore esasperato",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 17630,
+   "c1": 18887,
+   "titolo": "«Siete stato voi»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 18887,
+   "c1": 20500,
+   "titolo": "Dieci minuti di silenzio",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 20500,
+   "c1": 22900,
+   "titolo": "Col cuore in mano",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 22900,
+   "c1": 24430,
+   "titolo": "Un sorriso triste",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 24430,
+   "c1": 26480,
+   "titolo": "La riva",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 26480,
+   "c1": 27800,
+   "titolo": "Diventate un sole",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 27800,
+   "c1": 29150,
+   "titolo": "«Voi non fuggirete»",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 29150,
+   "c1": 30773,
+   "titolo": "Due passi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -20.7
+    ],
+    [
+     17630,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17630,
+     -22.3
+    ],
+    [
+     20500,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20500,
+     -20.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c33-M1-maledette-sigarette",
+   "file": "anelli/c33-M1-maledette-sigarette.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 1700,
+   "anello": "c33-M2-sul-serio",
+   "file": "anelli/c33-M2-sul-serio.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 3900,
+   "anello": "c33-M3-mi-crede-innocente",
+   "file": "anelli/c33-M3-mi-crede-innocente.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 5850,
+   "anello": "c33-M4-cento-conigli",
+   "file": "anelli/c33-M4-cento-conigli.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 7150,
+   "anello": "c33-M5-un-articolo-cupo",
+   "file": "anelli/c33-M5-un-articolo-cupo.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 8850,
+   "anello": "c33-M6-la-perquisizione",
+   "file": "anelli/c33-M6-la-perquisizione.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 10250,
+   "anello": "c33-M7-la-storia-del-campanello",
+   "file": "anelli/c33-M7-la-storia-del-campanello.mp4",
+   "battuta_s": 1.5,
+   "db": -11
+  },
+  {
+   "car": 12204,
+   "anello": "c33-M7-la-storia-del-campanello",
+   "file": "anelli/c33-M7-la-storia-del-campanello.mp4",
+   "battuta_s": 1.5,
+   "db": -8
+  },
+  {
+   "car": 12650,
+   "anello": "c33-M8-il-ragazzo-che-racconta-fiabe",
+   "file": "anelli/c33-M8-il-ragazzo-che-racconta-fiabe.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 13950,
+   "anello": "c33-M9-il-martirio",
+   "file": "anelli/c33-M9-il-martirio.mp4",
+   "battuta_s": 2.068966,
+   "db": -11
+  },
+  {
+   "car": 15850,
+   "anello": "c33-M10-un-cuore-esasperato",
+   "file": "anelli/c33-M10-un-cuore-esasperato.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 17630,
+   "anello": "c33-M11-siete-stato-voi",
+   "file": "anelli/c33-M11-siete-stato-voi.mp4",
+   "battuta_s": 2.4,
+   "db": -7
+  },
+  {
+   "car": 18061,
+   "anello": "c33-M11-siete-stato-voi",
+   "file": "anelli/c33-M11-siete-stato-voi.mp4",
+   "battuta_s": 2.4,
+   "db": -10
+  },
+  {
+   "car": 18887,
+   "anello": "c33-M12-dieci-minuti-di-silenzio",
+   "file": "anelli/c33-M12-dieci-minuti-di-silenzio.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 20500,
+   "anello": "c33-M13-col-cuore-in-mano",
+   "file": "anelli/c33-M13-col-cuore-in-mano.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 22900,
+   "anello": "c33-M14-un-sorriso-triste",
+   "file": "anelli/c33-M14-un-sorriso-triste.mp4",
+   "battuta_s": 1.73913,
+   "db": -12
+  },
+  {
+   "car": 24430,
+   "anello": "c33-M15-la-riva",
+   "file": "anelli/c33-M15-la-riva.mp4",
+   "battuta_s": 2.25,
+   "db": -10
+  },
+  {
+   "car": 26480,
+   "anello": "c33-M16-diventate-un-sole",
+   "file": "anelli/c33-M16-diventate-un-sole.mp4",
+   "battuta_s": 1.666667,
+   "db": -11
+  },
+  {
+   "car": 27800,
+   "anello": "c33-M17-voi-non-fuggirete",
+   "file": "anelli/c33-M17-voi-non-fuggirete.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 29150,
+   "anello": "c33-M18-due-passi",
+   "file": "anelli/c33-M18-due-passi.mp4",
+   "battuta_s": 1.590196,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 137,
+   "car_fine": 673,
+   "id": "D1",
+   "file": "rumori/tosse-5.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La tosse di Porfirio"
+  },
+  {
+   "car": 3445,
+   "car_fine": 4293,
+   "id": "D2",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -6.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La sedia scricchiola"
+  },
+  {
+   "car": 7171,
+   "car_fine": 12051,
+   "id": "D3",
+   "file": "rumori/foglio-4-lontano.mp4",
+   "db": -16.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il giornale"
+  },
+  {
+   "car": 10021,
+   "car_fine": 12051,
+   "id": "D4",
+   "file": "rumori/cuore-2.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il cuore"
+  },
+  {
+   "car": 11006,
+   "car_fine": 12051,
+   "id": "D5",
+   "file": "rumori/campanello_latta-4-lontano.mp4",
+   "db": -17.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Quel campanello"
+  },
+  {
+   "car": 13338,
+   "car_fine": 17710,
+   "id": "D6",
+   "file": "rumori/risate-1-lontano.mp4",
+   "db": -21.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Ridono, al paese"
+  },
+  {
+   "car": 14014,
+   "car_fine": 17710,
+   "id": "D7",
+   "file": "rumori/campana-5-lontano.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana di campagna"
+  },
+  {
+   "car": 16700,
+   "car_fine": 17710,
+   "id": "D8",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La sedia"
+  },
+  {
+   "car": 17346,
+   "car_fine": 17710,
+   "id": "D9",
+   "file": "rumori/campanello_latta-2-lontano.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Ancora il campanello"
+  },
+  {
+   "car": 18284,
+   "car_fine": 18445,
+   "id": "D10",
+   "file": "rumori/sedia-2.mp4",
+   "db": -20.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Balza in piedi, ricade"
+  },
+  {
+   "car": 21309,
+   "car_fine": 21399,
+   "id": "D11",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "La sedia di Porfirio"
+  },
+  {
+   "car": 24371,
+   "car_fine": 24429,
+   "id": "D12",
+   "file": "rumori/sedia-3.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Si alza e ricade"
+  },
+  {
+   "car": 26473,
+   "car_fine": 26497,
+   "id": "D13",
+   "file": "rumori/abito-2.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un brivido"
+  },
+  {
+   "car": 29244,
+   "car_fine": 29277,
+   "id": "D14",
+   "file": "rumori/stivali-5.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Si alzano"
+  },
+  {
+   "car": 30462,
+   "car_fine": 30540,
+   "id": "D15",
+   "file": "rumori/porta_chiude-4.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.18,
+   "durata_min_s": 1.53,
+   "nome": "Porfirio esce"
+  },
+  {
+   "car": 30610,
+   "car_fine": 30772,
+   "id": "D16",
+   "file": "rumori/finestra-4.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.21,
+   "durata_min_s": 0.85,
+   "nome": "La finestra"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 40,
+ "titolo": "Epilogo, capitolo I",
+ "caratteri": 15326,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1700,
+   "titolo": "La fortezza sul fiume",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1700,
+   "c1": 3529,
+   "titolo": "Il processo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3529,
+   "c1": 5606,
+   "titolo": "Una sentenza mite",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 5606,
+   "c1": 8620,
+   "titolo": "La storia inventata dalla madre",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8620,
+   "c1": 9957,
+   "titolo": "La partenza",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9957,
+   "c1": 12097,
+   "titolo": "La camera pronta per Rodia",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 12097,
+   "c1": 13500,
+   "titolo": "Le lettere di Sonia",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 13500,
+   "c1": 15326,
+   "titolo": "Il tavolaccio",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_fiume-1.mp4",
+   "volume": [
+    [
+     0,
+     -16.6
+    ],
+    [
+     1700,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1700,
+     -17.6
+    ],
+    [
+     12097,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_steppa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12097,
+     -17.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c40-M1-la-fortezza-sul-fiume",
+   "file": "anelli/c40-M1-la-fortezza-sul-fiume.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 1700,
+   "anello": "c40-M2-il-processo",
+   "file": "anelli/c40-M2-il-processo.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 3529,
+   "anello": "c40-M3-una-sentenza-mite",
+   "file": "anelli/c40-M3-una-sentenza-mite.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 5606,
+   "anello": "c40-M4-la-storia-della-madre",
+   "file": "anelli/c40-M4-la-storia-della-madre.mp4",
+   "battuta_s": 4.736842,
+   "db": -9
+  },
+  {
+   "car": 8620,
+   "anello": "c40-M5-la-partenza",
+   "file": "anelli/c40-M5-la-partenza.mp4",
+   "battuta_s": 1.666667,
+   "db": -8
+  },
+  {
+   "car": 9957,
+   "anello": "c40-M6-la-camera-pronta",
+   "file": "anelli/c40-M6-la-camera-pronta.mp4",
+   "battuta_s": 5.454545,
+   "db": -7
+  },
+  {
+   "car": 12097,
+   "anello": "c40-M7-le-lettere-di-sonia",
+   "file": "anelli/c40-M7-le-lettere-di-sonia.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 13500,
+   "anello": "c40-M8-il-tavolaccio",
+   "file": "anelli/c40-M8-il-tavolaccio.mp4",
+   "battuta_s": 2.339743,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 187,
+   "car_fine": 290,
+   "id": "D1",
+   "file": "rumori/catene-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le catene"
+  },
+  {
+   "car": 1192,
+   "car_fine": 3528,
+   "id": "D2",
+   "file": "rumori/pietra_muove-1-lontano.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La pietra"
+  },
+  {
+   "car": 1741,
+   "car_fine": 3528,
+   "id": "D3",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -1.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "Le monete contate"
+  },
+  {
+   "car": 3177,
+   "car_fine": 3528,
+   "id": "D4",
+   "file": "rumori/penna-1-lontano.mp4",
+   "db": -15.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna del cancelliere"
+  },
+  {
+   "car": 5305,
+   "car_fine": 5605,
+   "id": "D5",
+   "file": "rumori/foglio-4.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Le carte del processo"
+  },
+  {
+   "car": 6924,
+   "car_fine": 7554,
+   "id": "D6",
+   "file": "rumori/foglio-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "L’articolo, ancora"
+  },
+  {
+   "car": 7981,
+   "car_fine": 8619,
+   "id": "D7",
+   "file": "rumori/singhiozzo-1-lontano.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La madre piange"
+  },
+  {
+   "car": 9935,
+   "car_fine": 10036,
+   "id": "D8",
+   "file": "rumori/carrozza_parte-1.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La partenza"
+  },
+  {
+   "car": 11626,
+   "car_fine": 12096,
+   "id": "D9",
+   "file": "rumori/scopa-1.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Riordina la camera"
+  },
+  {
+   "car": 12226,
+   "car_fine": 12739,
+   "id": "D10",
+   "file": "rumori/penna-2.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Sonia scrive"
+  },
+  {
+   "car": 13791,
+   "car_fine": 15325,
+   "id": "D11",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "Il tavolaccio"
+  },
+  {
+   "car": 14352,
+   "car_fine": 15325,
+   "id": "D12",
+   "file": "rumori/catene-2-lontano.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "I ferri"
+  }
+ ]
+}

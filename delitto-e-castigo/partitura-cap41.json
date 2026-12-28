@@ -1,0 +1,428 @@
+{
+ "libro": "delitto-e-castigo",
+ "capitolo": 41,
+ "titolo": "Epilogo, capitolo II",
+ "caratteri": 16608,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1430,
+   "titolo": "La testa rasata",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1430,
+   "c1": 2713,
+   "titolo": "Vivere per esistere?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2713,
+   "c1": 4138,
+   "titolo": "«La mia idea»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4138,
+   "c1": 5900,
+   "titolo": "Popoli diversi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5900,
+   "c1": 7117,
+   "titolo": "«Ammazzalo!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 7117,
+   "c1": 8526,
+   "titolo": "La nostra mammina",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8526,
+   "c1": 10436,
+   "titolo": "Il flagello",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 10436,
+   "c1": 11738,
+   "titolo": "La seconda settimana di Pasqua",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11738,
+   "c1": 12674,
+   "titolo": "Al di là dell’Irtisc",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 12674,
+   "c1": 13738,
+   "titolo": "Le mani unite",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 13738,
+   "c1": 14369,
+   "titolo": "L’alba di una risurrezione",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 14369,
+   "c1": 15650,
+   "titolo": "Il Vangelo sotto il cuscino",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 15650,
+   "c1": 16608,
+   "titolo": "Sette anni, come sette giorni",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -7.6
+    ],
+    [
+     7117,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_steppa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7117,
+     -16.6
+    ],
+    [
+     11738,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_fiume-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11738,
+     -14.3
+    ],
+    [
+     14369,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_vento_steppa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14369,
+     -15.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c41-M1-la-testa-rasata",
+   "file": "anelli/c41-M1-la-testa-rasata.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 1430,
+   "anello": "c41-M2-vivere-per-esistere",
+   "file": "anelli/c41-M2-vivere-per-esistere.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 2713,
+   "anello": "c41-M3-la-mia-idea",
+   "file": "anelli/c41-M3-la-mia-idea.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 3738,
+   "anello": "c41-M3-la-mia-idea",
+   "file": "anelli/c41-M3-la-mia-idea.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 4138,
+   "anello": "c41-M4-popoli-diversi",
+   "file": "anelli/c41-M4-popoli-diversi.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 5900,
+   "anello": "c41-M5-ammazzalo",
+   "file": "anelli/c41-M5-ammazzalo.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 7117,
+   "anello": "c41-M6-la-nostra-mammina",
+   "file": "anelli/c41-M6-la-nostra-mammina.mp4",
+   "battuta_s": 1.578947,
+   "db": -8
+  },
+  {
+   "car": 8526,
+   "anello": "c41-M7-il-flagello",
+   "file": "anelli/c41-M7-il-flagello.mp4",
+   "battuta_s": 5.25,
+   "db": -7
+  },
+  {
+   "car": 10436,
+   "anello": "c41-M8-la-seconda-settimana-di-pasqua",
+   "file": "anelli/c41-M8-la-seconda-settimana-di-pasqua.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 11738,
+   "anello": "c41-M9-al-di-la-dell-irtisc",
+   "file": "anelli/c41-M9-al-di-la-dell-irtisc.mp4",
+   "battuta_s": 2.142857,
+   "db": -7
+  },
+  {
+   "car": 12674,
+   "anello": "c41-M10-le-mani-unite",
+   "file": "anelli/c41-M10-le-mani-unite.mp4",
+   "battuta_s": 2.0,
+   "db": -7
+  },
+  {
+   "car": 13738,
+   "anello": "c41-M11-l-alba-di-una-risurrezione",
+   "file": "anelli/c41-M11-l-alba-di-una-risurrezione.mp4",
+   "battuta_s": 2.068966,
+   "db": -6
+  },
+  {
+   "car": 14369,
+   "anello": "c41-M12-il-vangelo-sotto-il-cuscino",
+   "file": "anelli/c41-M12-il-vangelo-sotto-il-cuscino.mp4",
+   "battuta_s": 1.904762,
+   "db": -8
+  },
+  {
+   "car": 15650,
+   "anello": "c41-M13-sette-anni",
+   "file": "anelli/c41-M13-sette-anni.mp4",
+   "battuta_s": 1.772222,
+   "db": -6,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1124,
+   "car_fine": 1429,
+   "id": "D1",
+   "file": "rumori/catene-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "I ferri"
+  },
+  {
+   "car": 2180,
+   "car_fine": 2425,
+   "id": "D2",
+   "file": "rumori/legno_scricchiola-4.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.42,
+   "durata_min_s": 1.69,
+   "nome": "Il tavolaccio"
+  },
+  {
+   "car": 3599,
+   "car_fine": 3737,
+   "id": "D3",
+   "file": "rumori/catene-2-lontano.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "I ferri, più in là"
+  },
+  {
+   "car": 4982,
+   "car_fine": 5132,
+   "id": "D4",
+   "file": "rumori/passeri-4-lontano.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Un uccello"
+  },
+  {
+   "car": 6762,
+   "car_fine": 6829,
+   "id": "D5",
+   "file": "rumori/folla_grido-2.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Gli gridano addosso"
+  },
+  {
+   "car": 7765,
+   "car_fine": 8525,
+   "id": "D6",
+   "file": "rumori/penna-4.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Sonia scrive per i detenuti"
+  },
+  {
+   "car": 9832,
+   "car_fine": 10435,
+   "id": "D7",
+   "file": "rumori/campane_allarme-2-lontano.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Le campane a martello"
+  },
+  {
+   "car": 10575,
+   "car_fine": 11408,
+   "id": "D8",
+   "file": "rumori/finestra-4.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.21,
+   "durata_min_s": 0.85,
+   "nome": "Si aprono le finestre"
+  },
+  {
+   "car": 11647,
+   "car_fine": 11737,
+   "id": "D9",
+   "file": "rumori/foglio-4.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il biglietto a matita"
+  },
+  {
+   "car": 11796,
+   "car_fine": 12673,
+   "id": "D10",
+   "file": "rumori/passeri-2.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Uccelli del mattino"
+  },
+  {
+   "car": 12889,
+   "car_fine": 13003,
+   "id": "D11",
+   "file": "rumori/abito-6.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Sonia si siede accanto"
+  },
+  {
+   "car": 15370,
+   "car_fine": 15714,
+   "id": "D12",
+   "file": "rumori/foglio-4.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il libro"
+  }
+ ]
+}
