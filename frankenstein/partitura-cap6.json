@@ -1,0 +1,424 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 6,
+ "titolo": "Lettera IV",
+ "caratteri": 15575,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 968,
+   "titolo": "Chiusi nei ghiacci",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 968,
+   "c1": 1680,
+   "titolo": "Una forma lontana",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1680,
+   "c1": 3209,
+   "titolo": "Un uomo sul ghiaccio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 3209,
+   "c1": 4704,
+   "titolo": "Vicino alla stufa",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4704,
+   "c1": 6266,
+   "titolo": "«Uno che è fuggito da me»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6266,
+   "c1": 7674,
+   "titolo": "Come un fratello",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 7674,
+   "c1": 9123,
+   "titolo": "Il prezzo della conoscenza",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9123,
+   "c1": 10491,
+   "titolo": "La coppa",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10491,
+   "c1": 12464,
+   "titolo": "«Un tempo ho avuto un amico»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 12464,
+   "c1": 14141,
+   "titolo": "«Preparatevi a sentire»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 14141,
+   "c1": 15575,
+   "titolo": "La nave e il relitto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_ghiaccio-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.7
+    ],
+    [
+     1680,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1680,
+     -25.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c6-M1-chiusi-nei-ghiacci",
+   "file": "anelli/c6-M1-chiusi-nei-ghiacci.mp4",
+   "battuta_s": 3.103448,
+   "db": -9
+  },
+  {
+   "car": 968,
+   "anello": "c6-M2-una-forma-lontana",
+   "file": "anelli/c6-M2-una-forma-lontana.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 1680,
+   "anello": "c6-M3-un-uomo-sul-ghiaccio",
+   "file": "anelli/c6-M3-un-uomo-sul-ghiaccio.mp4",
+   "battuta_s": 2.608696,
+   "db": -9
+  },
+  {
+   "car": 3209,
+   "anello": "c6-M4-vicino-alla-stufa",
+   "file": "anelli/c6-M4-vicino-alla-stufa.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 4704,
+   "anello": "c6-M5-fuggito-da-me",
+   "file": "anelli/c6-M5-fuggito-da-me.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 6266,
+   "anello": "c6-M6-come-un-fratello",
+   "file": "anelli/c6-M6-come-un-fratello.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 7674,
+   "anello": "c6-M7-il-prezzo-della-conoscenza",
+   "file": "anelli/c6-M7-il-prezzo-della-conoscenza.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 9123,
+   "anello": "c6-M8-la-coppa",
+   "file": "anelli/c6-M8-la-coppa.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 10491,
+   "anello": "c6-M9-un-tempo",
+   "file": "anelli/c6-M9-un-tempo.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 11022,
+   "anello": "c6-M9-un-tempo",
+   "file": "anelli/c6-M9-un-tempo.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 12464,
+   "anello": "c6-M10-preparatevi",
+   "file": "anelli/c6-M10-preparatevi.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 14141,
+   "anello": "c6-M11-la-tempesta-e-il-relitto",
+   "file": "anelli/c6-M11-la-tempesta-e-il-relitto.mp4",
+   "battuta_s": 1.837179,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 14541,
+   "anello": "c6-M11-la-tempesta-e-il-relitto",
+   "file": "anelli/c6-M11-la-tempesta-e-il-relitto.mp4",
+   "battuta_s": 1.837179,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 248,
+   "car_fine": 587,
+   "id": "D1",
+   "file": "rumori/ghiaccio_crac-1.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il ghiaccio contro lo scafo"
+  },
+  {
+   "car": 968,
+   "car_fine": 1326,
+   "id": "D2",
+   "file": "rumori/cani_slitta-1.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I cani di una slitta, lontani"
+  },
+  {
+   "car": 1718,
+   "car_fine": 2015,
+   "id": "D3",
+   "file": "rumori/ghiaccio_rombo-1-lontano.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il mare di fondo rompe il ghiaccio"
+  },
+  {
+   "car": 1772,
+   "car_fine": 2015,
+   "id": "D4",
+   "file": "rumori/ghiaccio_spacca-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Il ghiaccio si spacca"
+  },
+  {
+   "car": 2052,
+   "car_fine": 2708,
+   "id": "D5",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Sul ponte, all’alba"
+  },
+  {
+   "car": 3772,
+   "car_fine": 3956,
+   "id": "D6",
+   "file": "rumori/abito-6.mp4",
+   "db": -13.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Le coperte"
+  },
+  {
+   "car": 3883,
+   "car_fine": 3956,
+   "id": "D7",
+   "file": "rumori/cucchiaino-2.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Un po’ di minestra"
+  },
+  {
+   "car": 5007,
+   "car_fine": 5106,
+   "id": "D8",
+   "file": "rumori/legno_scricchiola-3.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.41,
+   "durata_min_s": 1.69,
+   "nome": "La cabina scricchiola"
+  },
+  {
+   "car": 6347,
+   "car_fine": 6696,
+   "id": "D9",
+   "file": "rumori/passi_legno-3-parte.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Va verso il ponte"
+  },
+  {
+   "car": 7581,
+   "car_fine": 7673,
+   "id": "D10",
+   "file": "rumori/penna_oca-1.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il diario"
+  },
+  {
+   "car": 8142,
+   "car_fine": 9672,
+   "id": "D11",
+   "file": "rumori/vele-1.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Una vela, sul ponte"
+  },
+  {
+   "car": 9346,
+   "car_fine": 9672,
+   "id": "D12",
+   "file": "rumori/singhiozzo-2-lontano.mp4",
+   "db": -17.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Piange tra le dita"
+  },
+  {
+   "car": 11155,
+   "car_fine": 11182,
+   "id": "D13",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "La porta della cabina"
+  },
+  {
+   "car": 11291,
+   "car_fine": 11710,
+   "id": "D14",
+   "file": "rumori/onda_barca-2.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "L’acqua contro la nave"
+  },
+  {
+   "car": 13256,
+   "car_fine": 13745,
+   "id": "D15",
+   "file": "rumori/sedia-5.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Si siede ad ascoltare"
+  },
+  {
+   "car": 14697,
+   "car_fine": 15574,
+   "id": "D16",
+   "file": "rumori/foglio-4.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La carta è pronta"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 7,
+ "titolo": "Capitolo I",
+ "caratteri": 10594,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1565,
+   "titolo": "La casa del padre",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1565,
+   "c1": 3463,
+   "titolo": "Caroline",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3463,
+   "c1": 5032,
+   "titolo": "Il giardiniere",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5032,
+   "c1": 6347,
+   "titolo": "Un filo di seta",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6347,
+   "c1": 7935,
+   "titolo": "La capanna sul lago di Como",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 7935,
+   "c1": 9786,
+   "titolo": "Una rosa tra i rovi",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 9786,
+   "c1": 10594,
+   "titolo": "«Un bel regalo per il mio Victor»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5032,
+     -19.6
+    ],
+    [
+     6208,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_lago-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6430,
+     -23.8
+    ],
+    [
+     7935,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8926,
+     -20.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-la-casa-del-padre",
+   "file": "anelli/c7-M1-la-casa-del-padre.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 1565,
+   "anello": "c7-M2-caroline",
+   "file": "anelli/c7-M2-caroline.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 3463,
+   "anello": "c7-M3-il-giardiniere",
+   "file": "anelli/c7-M3-il-giardiniere.mp4",
+   "battuta_s": 1.956522,
+   "db": -9
+  },
+  {
+   "car": 5032,
+   "anello": "c7-M4-un-filo-di-seta",
+   "file": "anelli/c7-M4-un-filo-di-seta.mp4",
+   "battuta_s": 2.045455,
+   "db": -9
+  },
+  {
+   "car": 6347,
+   "anello": "c7-M5-la-capanna-sul-lago",
+   "file": "anelli/c7-M5-la-capanna-sul-lago.mp4",
+   "battuta_s": 2.608696,
+   "db": -9
+  },
+  {
+   "car": 7935,
+   "anello": "c7-M6-una-rosa-tra-i-rovi",
+   "file": "anelli/c7-M6-una-rosa-tra-i-rovi.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 9786,
+   "anello": "c7-M7-un-bel-regalo",
+   "file": "anelli/c7-M7-un-bel-regalo.mp4",
+   "battuta_s": 2.069231,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 135,
+   "car_fine": 588,
+   "id": "D1",
+   "file": "rumori/penna_oca-1.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le carte del padre"
+  },
+  {
+   "car": 1718,
+   "car_fine": 2385,
+   "id": "D2",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "La porta di una casa povera"
+  },
+  {
+   "car": 2695,
+   "car_fine": 2833,
+   "id": "D3",
+   "file": "rumori/abito-6.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "La stoffa da cucire"
+  },
+  {
+   "car": 3176,
+   "car_fine": 3462,
+   "id": "D4",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Qualcuno entra"
+  },
+  {
+   "car": 4823,
+   "car_fine": 5031,
+   "id": "D5",
+   "file": "rumori/carrozza_parte-2-lontano.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.98,
+   "durata_min_s": 6.29,
+   "nome": "In viaggio per l’Italia"
+  },
+  {
+   "car": 5372,
+   "car_fine": 6207,
+   "id": "D6",
+   "file": "rumori/passeri-2-lontano.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Uccelli, a Napoli"
+  },
+  {
+   "car": 7051,
+   "car_fine": 7934,
+   "id": "D7",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "La porta della capanna"
+  },
+  {
+   "car": 7211,
+   "car_fine": 7934,
+   "id": "D8",
+   "file": "rumori/ciotola-1.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.34,
+   "durata_min_s": 0.24,
+   "nome": "Un pasto scarso"
+  },
+  {
+   "car": 8960,
+   "car_fine": 9785,
+   "id": "D9",
+   "file": "rumori/passi_corsa_casa-1-lontano.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Due bambini corrono nell’atrio"
+  },
+  {
+   "car": 9957,
+   "car_fine": 10593,
+   "id": "D10",
+   "file": "rumori/tordo-2-lontano.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Un tordo, la sera"
+  }
+ ]
+}
