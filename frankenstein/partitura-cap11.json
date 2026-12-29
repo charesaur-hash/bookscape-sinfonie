@@ -1,0 +1,447 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 11,
+ "titolo": "Capitolo V",
+ "caratteri": 13136,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1179,
+   "titolo": "Una notte di novembre",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1179,
+   "c1": 2458,
+   "titolo": "La bellezza del sogno",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2458,
+   "c1": 3769,
+   "titolo": "La mano tesa",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 3769,
+   "c1": 5377,
+   "titolo": "Le sei del mattino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5377,
+   "c1": 7863,
+   "titolo": "La diligenza svizzera",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7863,
+   "c1": 8931,
+   "titolo": "Dietro la porta",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 8931,
+   "c1": 9970,
+   "titolo": "Una risata senz’anima",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 9970,
+   "c1": 11368,
+   "titolo": "L’inverno di Henry",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11368,
+   "c1": 13136,
+   "titolo": "Le gemme",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_pioggia-2.mp4",
+   "volume": [
+    [
+     0,
+     -17.9
+    ],
+    [
+     5377,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5377,
+     -22.9
+    ],
+    [
+     7863,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11368,
+     -21.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c11-M1-una-notte-di-novembre",
+   "file": "anelli/c11-M1-una-notte-di-novembre.mp4",
+   "battuta_s": 3.571429,
+   "db": -9
+  },
+  {
+   "car": 1179,
+   "anello": "c11-M2-la-bellezza-del-sogno",
+   "file": "anelli/c11-M2-la-bellezza-del-sogno.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 2458,
+   "anello": "c11-M3-la-mano-tesa",
+   "file": "anelli/c11-M3-la-mano-tesa.mp4",
+   "battuta_s": 2.884615,
+   "db": -9
+  },
+  {
+   "car": 3769,
+   "anello": "c11-M4-le-sei-del-mattino",
+   "file": "anelli/c11-M4-le-sei-del-mattino.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 5377,
+   "anello": "c11-M5-la-diligenza-svizzera",
+   "file": "anelli/c11-M5-la-diligenza-svizzera.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 7110,
+   "anello": "c11-M5-la-diligenza-svizzera",
+   "file": "anelli/c11-M5-la-diligenza-svizzera.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 7863,
+   "anello": "c11-M6-dietro-la-porta",
+   "file": "anelli/c11-M6-dietro-la-porta.mp4",
+   "battuta_s": 3.26087,
+   "db": -9
+  },
+  {
+   "car": 8931,
+   "anello": "c11-M7-una-risata-senz-anima",
+   "file": "anelli/c11-M7-una-risata-senz-anima.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 9553,
+   "anello": "c11-M7-una-risata-senz-anima",
+   "file": "anelli/c11-M7-una-risata-senz-anima.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 9970,
+   "anello": "c11-M8-l-inverno-di-henry",
+   "file": "anelli/c11-M8-l-inverno-di-henry.mp4",
+   "battuta_s": 3.62069,
+   "db": -9
+  },
+  {
+   "car": 11368,
+   "anello": "c11-M9-le-gemme",
+   "file": "anelli/c11-M9-le-gemme.mp4",
+   "battuta_s": 1.732353,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 11953,
+   "anello": "c11-M9-le-gemme",
+   "file": "anelli/c11-M9-le-gemme.mp4",
+   "battuta_s": 1.732353,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 273,
+   "car_fine": 503,
+   "id": "D1",
+   "file": "rumori/pioggia_vetri-1.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "La pioggia contro i vetri"
+  },
+  {
+   "car": 447,
+   "car_fine": 503,
+   "id": "D2",
+   "file": "rumori/respiro_malato-4.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Un respiro"
+  },
+  {
+   "car": 1721,
+   "car_fine": 3423,
+   "id": "D3",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Su e giù per la camera"
+  },
+  {
+   "car": 1885,
+   "car_fine": 3423,
+   "id": "D4",
+   "file": "rumori/letto_sposta-4.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Si getta sul letto"
+  },
+  {
+   "car": 2755,
+   "car_fine": 3423,
+   "id": "D5",
+   "file": "rumori/tenda-2.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "La cortina del letto"
+  },
+  {
+   "car": 3069,
+   "car_fine": 3423,
+   "id": "D6",
+   "file": "rumori/corsa_scale-1.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Giù per le scale"
+  },
+  {
+   "car": 3805,
+   "car_fine": 4221,
+   "id": "D7",
+   "file": "rumori/cuore-1.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Il polso"
+  },
+  {
+   "car": 4372,
+   "car_fine": 4794,
+   "id": "D8",
+   "file": "rumori/orologio_batte-5-lontano.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 16.64,
+   "durata_min_s": 16.64,
+   "nome": "Le sei"
+  },
+  {
+   "car": 4795,
+   "car_fine": 5118,
+   "id": "D9",
+   "file": "rumori/passi_pietra-4.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Passi veloci sulle pietre"
+  },
+  {
+   "car": 5572,
+   "car_fine": 5947,
+   "id": "D10",
+   "file": "rumori/carrozza_arriva-4.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.98,
+   "durata_min_s": 6.29,
+   "nome": "La diligenza"
+  },
+  {
+   "car": 6290,
+   "car_fine": 7109,
+   "id": "D11",
+   "file": "rumori/passi_pietra-3-lontano.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Due che camminano"
+  },
+  {
+   "car": 8347,
+   "car_fine": 8930,
+   "id": "D12",
+   "file": "rumori/scale-1.mp4",
+   "db": -1.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Su per le scale"
+  },
+  {
+   "car": 8499,
+   "car_fine": 8930,
+   "id": "D13",
+   "file": "rumori/porta_sbatte-2.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "Spalanca la porta"
+  },
+  {
+   "car": 9251,
+   "car_fine": 9552,
+   "id": "D14",
+   "file": "rumori/mani_battute-1.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Batte le mani"
+  },
+  {
+   "car": 9931,
+   "car_fine": 9969,
+   "id": "D15",
+   "file": "rumori/tonfo-4.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.41,
+   "durata_min_s": 0.29,
+   "nome": "Cade"
+  },
+  {
+   "car": 11041,
+   "car_fine": 11367,
+   "id": "D16",
+   "file": "rumori/respiro_malato-2-lontano.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Il respiro della febbre"
+  },
+  {
+   "car": 11619,
+   "car_fine": 11952,
+   "id": "D17",
+   "file": "rumori/passeri-2-fuori.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Uccelli alla finestra"
+  },
+  {
+   "car": 13027,
+   "car_fine": 13135,
+   "id": "D18",
+   "file": "rumori/lettera_apre-2.mp4",
+   "db": -6.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Una lettera"
+  }
+ ]
+}

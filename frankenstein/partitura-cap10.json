@@ -1,0 +1,359 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 10,
+ "titolo": "Capitolo IV",
+ "caratteri": 14971,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2649,
+   "titolo": "Le stelle del mattino",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2649,
+   "c1": 4482,
+   "titolo": "Le cripte",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4482,
+   "c1": 6430,
+   "titolo": "Una luce improvvisa",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 6430,
+   "c1": 8768,
+   "titolo": "«Imparate da me»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8768,
+   "c1": 10099,
+   "titolo": "Una nuova specie",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 10099,
+   "c1": 11290,
+   "titolo": "La cella in cima alla casa",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 11290,
+   "c1": 13664,
+   "titolo": "La vendemmia non vista",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 13664,
+   "c1": 14971,
+   "titolo": "La caduta di una foglia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -20.3
+    ],
+    [
+     1083,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4109,
+     -25.0
+    ],
+    [
+     5010,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_pioggia-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13664,
+     -19.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c10-M1-le-stelle-del-mattino",
+   "file": "anelli/c10-M1-le-stelle-del-mattino.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 2649,
+   "anello": "c10-M2-le-cripte",
+   "file": "anelli/c10-M2-le-cripte.mp4",
+   "battuta_s": 1.875,
+   "db": -9
+  },
+  {
+   "car": 4482,
+   "anello": "c10-M3-una-luce-improvvisa",
+   "file": "anelli/c10-M3-una-luce-improvvisa.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 6430,
+   "anello": "c10-M4-imparate-da-me",
+   "file": "anelli/c10-M4-imparate-da-me.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 8768,
+   "anello": "c10-M5-una-nuova-specie",
+   "file": "anelli/c10-M5-una-nuova-specie.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 10099,
+   "anello": "c10-M6-la-cella-in-cima-alla-casa",
+   "file": "anelli/c10-M6-la-cella-in-cima-alla-casa.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 11290,
+   "anello": "c10-M7-la-vendemmia-non-vista",
+   "file": "anelli/c10-M7-la-vendemmia-non-vista.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 13664,
+   "anello": "c10-M8-la-caduta-di-una-foglia",
+   "file": "anelli/c10-M8-la-caduta-di-una-foglia.mp4",
+   "battuta_s": 1.674359,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1031,
+   "car_fine": 1082,
+   "id": "D1",
+   "file": "rumori/fiala-1.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "Vetri, prima dell’alba"
+  },
+  {
+   "car": 1318,
+   "car_fine": 2648,
+   "id": "D2",
+   "file": "rumori/risate-1-lontano.mp4",
+   "db": -18.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Una risatina"
+  },
+  {
+   "car": 2208,
+   "car_fine": 2648,
+   "id": "D3",
+   "file": "rumori/fiala-1-lontano.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "Strumenti di vetro"
+  },
+  {
+   "car": 3493,
+   "car_fine": 5009,
+   "id": "D4",
+   "file": "rumori/scavo-3-lontano.mp4",
+   "db": -8.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Una vanga, nel buio"
+  },
+  {
+   "car": 4167,
+   "car_fine": 5009,
+   "id": "D5",
+   "file": "rumori/goccia-1.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Una goccia"
+  },
+  {
+   "car": 6371,
+   "car_fine": 6429,
+   "id": "D6",
+   "file": "rumori/cerino-1.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Una luce fioca"
+  },
+  {
+   "car": 6430,
+   "car_fine": 7112,
+   "id": "D7",
+   "file": "rumori/sedia-3.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Chi ascolta si sporge"
+  },
+  {
+   "car": 7834,
+   "car_fine": 8767,
+   "id": "D8",
+   "file": "rumori/penna_oca-1.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I calcoli"
+  },
+  {
+   "car": 8669,
+   "car_fine": 8767,
+   "id": "D9",
+   "file": "rumori/fiala-1.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "Il tavolo si riempie"
+  },
+  {
+   "car": 9958,
+   "car_fine": 11289,
+   "id": "D10",
+   "file": "rumori/orologio_batte-10-lontano.mp4",
+   "db": -18.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 32.04,
+   "durata_min_s": 32.04,
+   "nome": "Mezzanotte"
+  },
+  {
+   "car": 10835,
+   "car_fine": 11289,
+   "id": "D11",
+   "file": "rumori/scale-1.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "La scala della cella"
+  },
+  {
+   "car": 11783,
+   "car_fine": 12068,
+   "id": "D12",
+   "file": "rumori/lettera_apre-3.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Una lettera del padre"
+  },
+  {
+   "car": 13535,
+   "car_fine": 13663,
+   "id": "D13",
+   "file": "rumori/sedia-3.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Torna al racconto"
+  },
+  {
+   "car": 14531,
+   "car_fine": 14970,
+   "id": "D14",
+   "file": "rumori/ramo-3.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.49,
+   "nome": "Una foglia"
+  }
+ ]
+}

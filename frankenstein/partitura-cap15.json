@@ -1,0 +1,371 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 15,
+ "titolo": "Capitolo IX",
+ "caratteri": 13006,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1446,
+   "titolo": "La calma dopo",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 1446,
+   "c1": 2625,
+   "titolo": "Una coscienza serena",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2625,
+   "c1": 3978,
+   "titolo": "Il lago, di notte",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 3978,
+   "c1": 5173,
+   "titolo": "Una sete",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 5173,
+   "c1": 7478,
+   "titolo": "La casa del lutto",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7478,
+   "c1": 9019,
+   "titolo": "«Finché ci amiamo»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 9019,
+   "c1": 11049,
+   "titolo": "La gola dell’Arve",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 11049,
+   "c1": 12488,
+   "titolo": "Il Monte Bianco",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 12488,
+   "c1": 13006,
+   "titolo": "Una ninna nanna",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_barca-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2625,
+     -5.3
+    ],
+    [
+     3978,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_cascata-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9750,
+     -25.0
+    ],
+    [
+     11049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_cascata-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12488,
+     -25.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-M1-la-calma-dopo",
+   "file": "anelli/c15-M1-la-calma-dopo.mp4",
+   "battuta_s": 1.935484,
+   "db": -9
+  },
+  {
+   "car": 1446,
+   "anello": "c15-M2-una-coscienza-serena",
+   "file": "anelli/c15-M2-una-coscienza-serena.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 2625,
+   "anello": "c15-M3-il-lago-di-notte",
+   "file": "anelli/c15-M3-il-lago-di-notte.mp4",
+   "battuta_s": 3.050847,
+   "db": -9
+  },
+  {
+   "car": 3978,
+   "anello": "c15-M4-una-sete",
+   "file": "anelli/c15-M4-una-sete.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 5173,
+   "anello": "c15-M5-la-casa-del-lutto",
+   "file": "anelli/c15-M5-la-casa-del-lutto.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 5867,
+   "anello": "c15-M5-la-casa-del-lutto",
+   "file": "anelli/c15-M5-la-casa-del-lutto.mp4",
+   "battuta_s": 1.621622,
+   "db": -12
+  },
+  {
+   "car": 7478,
+   "anello": "c15-M6-finche-ci-amiamo",
+   "file": "anelli/c15-M6-finche-ci-amiamo.mp4",
+   "battuta_s": 2.045455,
+   "db": -9
+  },
+  {
+   "car": 9019,
+   "anello": "c15-M7-la-gola-dell-arve",
+   "file": "anelli/c15-M7-la-gola-dell-arve.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 11049,
+   "anello": "c15-M8-il-monte-bianco",
+   "file": "anelli/c15-M8-il-monte-bianco.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 12488,
+   "anello": "c15-M9-una-ninna-nanna",
+   "file": "anelli/c15-M9-una-ninna-nanna.mp4",
+   "battuta_s": 1.914815,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 418,
+   "car_fine": 1134,
+   "id": "D1",
+   "file": "rumori/letto_sposta-1.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Non dorme"
+  },
+  {
+   "car": 2021,
+   "car_fine": 2253,
+   "id": "D2",
+   "file": "rumori/sedia-4.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.96,
+   "durata_min_s": 1.37,
+   "nome": "Il padre si siede vicino"
+  },
+  {
+   "car": 3107,
+   "car_fine": 3977,
+   "id": "D3",
+   "file": "rumori/remi-3.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Rema fino al centro del lago"
+  },
+  {
+   "car": 3436,
+   "car_fine": 3977,
+   "id": "D4",
+   "file": "rumori/rane-2-lontano.mp4",
+   "db": -18.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Le rane, verso riva"
+  },
+  {
+   "car": 4913,
+   "car_fine": 5172,
+   "id": "D5",
+   "file": "rumori/raffica-2-fuori.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento"
+  },
+  {
+   "car": 5173,
+   "car_fine": 5866,
+   "id": "D6",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "La casa"
+  },
+  {
+   "car": 7111,
+   "car_fine": 7477,
+   "id": "D7",
+   "file": "rumori/abito-2.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Un gesto"
+  },
+  {
+   "car": 8070,
+   "car_fine": 8281,
+   "id": "D8",
+   "file": "rumori/singhiozzo-4-lontano.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Trattiene le lacrime"
+  },
+  {
+   "car": 8847,
+   "car_fine": 9018,
+   "id": "D9",
+   "file": "rumori/ramo-1-lontano.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "Un ramo, nella macchia"
+  },
+  {
+   "car": 9795,
+   "car_fine": 11048,
+   "id": "D10",
+   "file": "rumori/zoccoli_lenti-4.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il mulo sulla strada aspra"
+  },
+  {
+   "car": 11509,
+   "car_fine": 11738,
+   "id": "D11",
+   "file": "rumori/ghiaccio_boato-1.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Una valanga"
+  },
+  {
+   "car": 12262,
+   "car_fine": 12487,
+   "id": "D12",
+   "file": "rumori/cavallo_trotto-1-lontano.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Sprona"
+  },
+  {
+   "car": 12618,
+   "car_fine": 13005,
+   "id": "D13",
+   "file": "rumori/finestra-3.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "La finestra"
+  }
+ ]
+}
