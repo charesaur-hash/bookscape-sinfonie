@@ -1,0 +1,581 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 29,
+ "titolo": "Capitolo XXIII",
+ "caratteri": 14564,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1744,
+   "titolo": "Le otto di sera",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1744,
+   "c1": 2490,
+   "titolo": "I corridoi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 2490,
+   "c1": 4016,
+   "titolo": "Come se dormisse",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 4016,
+   "c1": 5136,
+   "titolo": "La luce gialla della luna",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 5136,
+   "c1": 6479,
+   "titolo": "Qualcosa che ho perduto",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 6479,
+   "c1": 7845,
+   "titolo": "I remi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7845,
+   "c1": 9540,
+   "titolo": "Uno a uno",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9540,
+   "c1": 11370,
+   "titolo": "Svegliarsi alla vendetta",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 11370,
+   "c1": 13445,
+   "titolo": "Mezza fede",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13445,
+   "c1": 14564,
+   "titolo": "Una sola risorsa",
+   "umore": "ira",
+   "colore": "#A8614F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_lago-2.mp4",
+   "volume": [
+    [
+     0,
+     -23.9
+    ],
+    [
+     276,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_pioggia-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     701,
+     -17.2
+    ],
+    [
+     4016,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_barca-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6479,
+     -5.9
+    ],
+    [
+     7845,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9008,
+     -8.8
+    ],
+    [
+     9540,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c29-M1-le-otto-di-sera",
+   "file": "anelli/c29-M1-le-otto-di-sera.mp4",
+   "battuta_s": 3.461538,
+   "db": -9
+  },
+  {
+   "car": 1744,
+   "anello": "c29-M2-i-corridoi",
+   "file": "anelli/c29-M2-i-corridoi.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 2490,
+   "anello": "c29-M3-come-se-dormisse",
+   "file": "anelli/c29-M3-come-se-dormisse.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 4016,
+   "anello": "c29-M4-la-luce-gialla",
+   "file": "anelli/c29-M4-la-luce-gialla.mp4",
+   "battuta_s": 2.586207,
+   "db": -9
+  },
+  {
+   "car": 5136,
+   "anello": "c29-M5-le-barche-e-i-boschi",
+   "file": "anelli/c29-M5-le-barche-e-i-boschi.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 6479,
+   "anello": "c29-M6-i-remi",
+   "file": "anelli/c29-M6-i-remi.mp4",
+   "battuta_s": 3.214286,
+   "db": -9
+  },
+  {
+   "car": 7845,
+   "anello": "c29-M7-uno-a-uno",
+   "file": "anelli/c29-M7-uno-a-uno.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 9540,
+   "anello": "c29-M8-svegliarsi",
+   "file": "anelli/c29-M8-svegliarsi.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 10645,
+   "anello": "c29-M8-svegliarsi",
+   "file": "anelli/c29-M8-svegliarsi.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 11370,
+   "anello": "c29-M9-mezza-fede",
+   "file": "anelli/c29-M9-mezza-fede.mp4",
+   "battuta_s": 1.463415,
+   "db": -9
+  },
+  {
+   "car": 12721,
+   "anello": "c29-M9-mezza-fede",
+   "file": "anelli/c29-M9-mezza-fede.mp4",
+   "battuta_s": 1.463415,
+   "db": -12
+  },
+  {
+   "car": 13024,
+   "anello": "c29-M9-mezza-fede",
+   "file": "anelli/c29-M9-mezza-fede.mp4",
+   "battuta_s": 1.463415,
+   "db": -9
+  },
+  {
+   "car": 13445,
+   "anello": "c29-M10-una-sola-risorsa",
+   "file": "anelli/c29-M10-una-sola-risorsa.mp4",
+   "battuta_s": 1.433334,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 13874,
+   "anello": "c29-M10-una-sola-risorsa",
+   "file": "anelli/c29-M10-una-sola-risorsa.mp4",
+   "battuta_s": 1.433334,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 32,
+   "car_fine": 275,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-3-lontano.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Due che camminano sulla riva"
+  },
+  {
+   "car": 312,
+   "car_fine": 700,
+   "id": "D2",
+   "file": "rumori/vento_raffica-4.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento da ovest"
+  },
+  {
+   "car": 671,
+   "car_fine": 738,
+   "id": "D3",
+   "file": "rumori/pioggia_vetri-1.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "La pioggia"
+  },
+  {
+   "car": 1435,
+   "car_fine": 1743,
+   "id": "D4",
+   "file": "rumori/legno_scricchiola-4.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "La locanda scricchiola"
+  },
+  {
+   "car": 1806,
+   "car_fine": 2489,
+   "id": "D5",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Nei corridoi"
+  },
+  {
+   "car": 2086,
+   "car_fine": 2489,
+   "id": "D6",
+   "file": "rumori/grido_donna-1-fuori.mp4",
+   "db": -17.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un grido"
+  },
+  {
+   "car": 2440,
+   "car_fine": 2489,
+   "id": "D7",
+   "file": "rumori/grido_donna-2-fuori.mp4",
+   "db": -20.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.2,
+   "durata_min_s": 2.24,
+   "nome": "Un altro grido"
+  },
+  {
+   "car": 2460,
+   "car_fine": 2489,
+   "id": "D8",
+   "file": "rumori/porta_sbatte-2.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "La porta"
+  },
+  {
+   "car": 3065,
+   "car_fine": 3096,
+   "id": "D9",
+   "file": "rumori/tonfo-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "Cade"
+  },
+  {
+   "car": 3684,
+   "car_fine": 4015,
+   "id": "D10",
+   "file": "rumori/singhiozzo-4-lontano.mp4",
+   "db": -18.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Piange"
+  },
+  {
+   "car": 4535,
+   "car_fine": 4707,
+   "id": "D11",
+   "file": "rumori/finestra-4.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.19,
+   "durata_min_s": 0.83,
+   "nome": "Alla finestra"
+  },
+  {
+   "car": 4570,
+   "car_fine": 4707,
+   "id": "D12",
+   "file": "rumori/pistola-1.mp4",
+   "db": -14.9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.26,
+   "durata_min_s": 0.88,
+   "nome": "Uno sparo"
+  },
+  {
+   "car": 4689,
+   "car_fine": 4717,
+   "id": "D13",
+   "file": "rumori/tuffo-3.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Un tuffo"
+  },
+  {
+   "car": 4731,
+   "car_fine": 5135,
+   "id": "D14",
+   "file": "rumori/folla_accorre-1.mp4",
+   "db": -18.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Accorrono tutti"
+  },
+  {
+   "car": 5681,
+   "car_fine": 6478,
+   "id": "D15",
+   "file": "rumori/singhiozzo-2-lontano.mp4",
+   "db": -15.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Le donne piangono"
+  },
+  {
+   "car": 6691,
+   "car_fine": 7844,
+   "id": "D16",
+   "file": "rumori/remi-4.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "I remi"
+  },
+  {
+   "car": 7352,
+   "car_fine": 7844,
+   "id": "D17",
+   "file": "rumori/onda_barca-1-lontano.mp4",
+   "db": -16.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "L’acqua"
+  },
+  {
+   "car": 8965,
+   "car_fine": 9066,
+   "id": "D18",
+   "file": "rumori/campana-5-lontano.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.98,
+   "durata_min_s": 6.29,
+   "nome": "Una campana"
+  },
+  {
+   "car": 9069,
+   "car_fine": 9539,
+   "id": "D19",
+   "file": "rumori/catene-1-lontano.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Catene"
+  },
+  {
+   "car": 9387,
+   "car_fine": 9539,
+   "id": "D20",
+   "file": "rumori/porta_ferro-2.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "La cella si apre"
+  },
+  {
+   "car": 10530,
+   "car_fine": 10644,
+   "id": "D21",
+   "file": "rumori/sedia-4.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.96,
+   "durata_min_s": 1.37,
+   "nome": "Il giudice si siede meglio"
+  },
+  {
+   "car": 11288,
+   "car_fine": 11369,
+   "id": "D22",
+   "file": "rumori/penna_oca-3-lontano.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il giudice annota"
+  },
+  {
+   "car": 11924,
+   "car_fine": 12720,
+   "id": "D23",
+   "file": "rumori/sedia-2.mp4",
+   "db": -19.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.49,
+   "durata_min_s": 1.04,
+   "nome": "Si appoggia indietro"
+  },
+  {
+   "car": 13446,
+   "car_fine": 13873,
+   "id": "D24",
+   "file": "rumori/tavolo_colpo-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "Un colpo sul tavolo"
+  },
+  {
+   "car": 14473,
+   "car_fine": 14563,
+   "id": "D25",
+   "file": "rumori/porta_sbatte-3.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "Esce"
+  }
+ ]
+}
