@@ -1,0 +1,541 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 17,
+ "titolo": "Capitolo XI",
+ "caratteri": 16149,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1382,
+   "titolo": "Luce",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1382,
+   "c1": 2562,
+   "titolo": "Una forma radiosa",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2562,
+   "c1": 3950,
+   "titolo": "Il passero e il tordo",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 3950,
+   "c1": 5802,
+   "titolo": "Il fuoco",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5802,
+   "c1": 8420,
+   "titolo": "Neve",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8420,
+   "c1": 9337,
+   "titolo": "Sassi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9337,
+   "c1": 10625,
+   "titolo": "Un riparo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 10625,
+   "c1": 12031,
+   "titolo": "La ragazza con il secchio",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 12031,
+   "c1": 13719,
+   "titolo": "Da una fessura",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 13719,
+   "c1": 15280,
+   "titolo": "Il pasto",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 15280,
+   "c1": 16149,
+   "titolo": "Le candele",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_ruscello-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1072,
+     -21.0
+    ],
+    [
+     1382,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_bosco_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1382,
+     -29.8
+    ],
+    [
+     2562,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_bosco-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2562,
+     -22.8
+    ],
+    [
+     5802,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_ghiaccio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6513,
+     -27.8
+    ],
+    [
+     6695,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_vento_interno-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9337,
+     -26.3
+    ],
+    [
+     10625,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10625,
+     -22.2
+    ],
+    [
+     15280,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c17-M1-luce",
+   "file": "anelli/c17-M1-luce.mp4",
+   "battuta_s": 3.571429,
+   "db": -12
+  },
+  {
+   "car": 1382,
+   "anello": "c17-M2-una-forma-radiosa",
+   "file": "anelli/c17-M2-una-forma-radiosa.mp4",
+   "battuta_s": 3.409091,
+   "db": -12
+  },
+  {
+   "car": 2562,
+   "anello": "c17-M3-il-passero-e-il-tordo",
+   "file": "anelli/c17-M3-il-passero-e-il-tordo.mp4",
+   "battuta_s": 3.125,
+   "db": -12
+  },
+  {
+   "car": 3950,
+   "anello": "c17-M4-il-fuoco",
+   "file": "anelli/c17-M4-il-fuoco.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 5802,
+   "anello": "c17-M5-neve",
+   "file": "anelli/c17-M5-neve.mp4",
+   "battuta_s": 3.333333,
+   "db": -12
+  },
+  {
+   "car": 8420,
+   "anello": "c17-M6-sassi",
+   "file": "anelli/c17-M6-sassi.mp4",
+   "battuta_s": 2.380952,
+   "db": -12
+  },
+  {
+   "car": 9337,
+   "anello": "c17-M7-un-riparo",
+   "file": "anelli/c17-M7-un-riparo.mp4",
+   "battuta_s": 3.409091,
+   "db": -12
+  },
+  {
+   "car": 10625,
+   "anello": "c17-M8-la-ragazza-con-il-secchio",
+   "file": "anelli/c17-M8-la-ragazza-con-il-secchio.mp4",
+   "battuta_s": 3.26087,
+   "db": -12
+  },
+  {
+   "car": 12031,
+   "anello": "c17-M9-da-una-fessura",
+   "file": "anelli/c17-M9-da-una-fessura.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 13719,
+   "anello": "c17-M10-il-pasto",
+   "file": "anelli/c17-M10-il-pasto.mp4",
+   "battuta_s": 3.125,
+   "db": -12
+  },
+  {
+   "car": 15280,
+   "anello": "c17-M11-le-candele",
+   "file": "anelli/c17-M11-le-candele.mp4",
+   "battuta_s": 3.214815,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 616,
+   "car_fine": 1381,
+   "id": "D1",
+   "file": "rumori/passi_erba-4.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "I primi passi"
+  },
+  {
+   "car": 1246,
+   "car_fine": 1381,
+   "id": "D2",
+   "file": "rumori/ramo-3.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.49,
+   "nome": "Bacche, tra i rami"
+  },
+  {
+   "car": 2350,
+   "car_fine": 2542,
+   "id": "D3",
+   "file": "rumori/civetta-2-lontano.mp4",
+   "db": -21.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Un suono nella notte"
+  },
+  {
+   "car": 2910,
+   "car_fine": 3454,
+   "id": "D4",
+   "file": "rumori/passeri-4.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Un canto"
+  },
+  {
+   "car": 3889,
+   "car_fine": 3967,
+   "id": "D5",
+   "file": "rumori/tordo-4.mp4",
+   "db": -14.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il tordo"
+  },
+  {
+   "car": 3994,
+   "car_fine": 5031,
+   "id": "D6",
+   "file": "rumori/fuoco_legna-4.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il fuoco"
+  },
+  {
+   "car": 5110,
+   "car_fine": 5801,
+   "id": "D7",
+   "file": "rumori/fuoco_legna-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il fuoco si ravviva"
+  },
+  {
+   "car": 6616,
+   "car_fine": 6694,
+   "id": "D8",
+   "file": "rumori/passi_neve-2.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Passi nella neve"
+  },
+  {
+   "car": 6967,
+   "car_fine": 7851,
+   "id": "D9",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -18.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "La porta della capanna"
+  },
+  {
+   "car": 8130,
+   "car_fine": 9336,
+   "id": "D10",
+   "file": "rumori/mucca-2-lontano.mp4",
+   "db": -21.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Una mucca, al villaggio"
+  },
+  {
+   "car": 8549,
+   "car_fine": 9336,
+   "id": "D11",
+   "file": "rumori/folla_grido-2-lontano.mp4",
+   "db": -20.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Il villaggio grida"
+  },
+  {
+   "car": 8637,
+   "car_fine": 9336,
+   "id": "D12",
+   "file": "rumori/sassi-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "Sassi"
+  },
+  {
+   "car": 9732,
+   "car_fine": 10028,
+   "id": "D13",
+   "file": "rumori/maiale-1.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il porcile, accanto"
+  },
+  {
+   "car": 9833,
+   "car_fine": 10028,
+   "id": "D14",
+   "file": "rumori/pietra_muove-2.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Chiude le fessure"
+  },
+  {
+   "car": 11071,
+   "car_fine": 12030,
+   "id": "D15",
+   "file": "rumori/secchio-1.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.3,
+   "durata_min_s": 0.91,
+   "nome": "Il secchio"
+  },
+  {
+   "car": 13245,
+   "car_fine": 13718,
+   "id": "D16",
+   "file": "rumori/singhiozzo-2-lontano.mp4",
+   "db": -19.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "La ragazza singhiozza"
+  },
+  {
+   "car": 14220,
+   "car_fine": 14390,
+   "id": "D17",
+   "file": "rumori/scavo-4-lontano.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "Zappa nell’orto"
+  },
+  {
+   "car": 14508,
+   "car_fine": 15279,
+   "id": "D18",
+   "file": "rumori/posate-2-fuori.mp4",
+   "db": -15.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "A tavola"
+  },
+  {
+   "car": 15385,
+   "car_fine": 16035,
+   "id": "D19",
+   "file": "rumori/acciarino-2.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.58,
+   "durata_min_s": 1.11,
+   "nome": "Una candela si accende"
+  },
+  {
+   "car": 15759,
+   "car_fine": 16035,
+   "id": "D20",
+   "file": "rumori/foglio-4-fuori.mp4",
+   "db": -16.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Una pagina"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 19,
+ "titolo": "Capitolo XIII",
+ "caratteri": 11989,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 926,
+   "titolo": "Un giorno di riposo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 926,
+   "c1": 2491,
+   "titolo": "La signora a cavallo",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 2491,
+   "c1": 4043,
+   "titolo": "Venti parole",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4043,
+   "c1": 5741,
+   "titolo": "Come un usignolo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 5741,
+   "c1": 8012,
+   "titolo": "Le rovine degli imperi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8012,
+   "c1": 9393,
+   "titolo": "«E che cosa ero io?»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9393,
+   "c1": 11080,
+   "titolo": "Come un lichene",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11080,
+   "c1": 11989,
+   "titolo": "Nessun padre",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino-4.mp4",
+   "volume": [
+    [
+     0,
+     -23.6
+    ],
+    [
+     926,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     926,
+     -21.6
+    ],
+    [
+     2491,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_bosco_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5162,
+     -29.7
+    ],
+    [
+     5741,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5741,
+     -22.9
+    ],
+    [
+     8012,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c19-M1-un-giorno-di-riposo",
+   "file": "anelli/c19-M1-un-giorno-di-riposo.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 926,
+   "anello": "c19-M2-la-signora-a-cavallo",
+   "file": "anelli/c19-M2-la-signora-a-cavallo.mp4",
+   "battuta_s": 2.769231,
+   "db": -12
+  },
+  {
+   "car": 2491,
+   "anello": "c19-M3-venti-parole",
+   "file": "anelli/c19-M3-venti-parole.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 4043,
+   "anello": "c19-M4-l-usignolo",
+   "file": "anelli/c19-M4-l-usignolo.mp4",
+   "battuta_s": 2.95082,
+   "db": -12
+  },
+  {
+   "car": 5741,
+   "anello": "c19-M5-le-rovine-degli-imperi",
+   "file": "anelli/c19-M5-le-rovine-degli-imperi.mp4",
+   "battuta_s": 1.538461,
+   "db": -12
+  },
+  {
+   "car": 8012,
+   "anello": "c19-M6-e-che-cosa-ero-io",
+   "file": "anelli/c19-M6-e-che-cosa-ero-io.mp4",
+   "battuta_s": 3.488372,
+   "db": -12
+  },
+  {
+   "car": 9393,
+   "anello": "c19-M7-come-un-lichene",
+   "file": "anelli/c19-M7-come-un-lichene.mp4",
+   "battuta_s": 3.409091,
+   "db": -12
+  },
+  {
+   "car": 11080,
+   "anello": "c19-M8-nessun-padre",
+   "file": "anelli/c19-M8-nessun-padre.mp4",
+   "battuta_s": 3.362963,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 173,
+   "car_fine": 456,
+   "id": "D1",
+   "file": "rumori/passeri-2-lontano.mp4",
+   "db": -18.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "La primavera"
+  },
+  {
+   "car": 892,
+   "car_fine": 925,
+   "id": "D2",
+   "file": "rumori/bussa-2-fuori.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.42,
+   "durata_min_s": 0.99,
+   "nome": "Qualcuno bussa"
+  },
+  {
+   "car": 927,
+   "car_fine": 1674,
+   "id": "D3",
+   "file": "rumori/cavallo_sbuffa-2.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.49,
+   "nome": "Il cavallo"
+  },
+  {
+   "car": 2376,
+   "car_fine": 2490,
+   "id": "D4",
+   "file": "rumori/abito-4-fuori.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Si inginocchia"
+  },
+  {
+   "car": 2862,
+   "car_fine": 3586,
+   "id": "D5",
+   "file": "rumori/risate-3-lontano.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Ridono"
+  },
+  {
+   "car": 3611,
+   "car_fine": 4042,
+   "id": "D6",
+   "file": "rumori/porta_chiude-2-fuori.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.55,
+   "durata_min_s": 0.39,
+   "nome": "Una porta, di sera"
+  },
+  {
+   "car": 4396,
+   "car_fine": 4486,
+   "id": "D7",
+   "file": "rumori/usignolo-1-lontano.mp4",
+   "db": -20.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "Un usignolo"
+  },
+  {
+   "car": 5427,
+   "car_fine": 5740,
+   "id": "D8",
+   "file": "rumori/passi_erba-2.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Cammina, di notte"
+  },
+  {
+   "car": 6199,
+   "car_fine": 7130,
+   "id": "D9",
+   "file": "rumori/foglio-2-fuori.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Le pagine del libro"
+  },
+  {
+   "car": 7721,
+   "car_fine": 8011,
+   "id": "D10",
+   "file": "rumori/sedia-2-fuori.mp4",
+   "db": -24.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.49,
+   "durata_min_s": 1.04,
+   "nome": "Una sedia, di là"
+  },
+  {
+   "car": 8201,
+   "car_fine": 8328,
+   "id": "D11",
+   "file": "rumori/monete-2-lontano.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.66,
+   "durata_min_s": 1.16,
+   "nome": "Denaro"
+  },
+  {
+   "car": 9778,
+   "car_fine": 10551,
+   "id": "D12",
+   "file": "rumori/sassi-2-lontano.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "Una pietra"
+  },
+  {
+   "car": 10653,
+   "car_fine": 11079,
+   "id": "D13",
+   "file": "rumori/bimbi_giocano-1-lontano.mp4",
+   "db": -21.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Bambini, lontano"
+  },
+  {
+   "car": 11573,
+   "car_fine": 11621,
+   "id": "D14",
+   "file": "rumori/respiro_malato-3-lontano.mp4",
+   "db": -17.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.35,
+   "durata_min_s": 3.04,
+   "nome": "Un respiro"
+  }
+ ]
+}
