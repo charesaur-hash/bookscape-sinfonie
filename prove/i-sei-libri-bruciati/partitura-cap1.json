@@ -1,0 +1,771 @@
+{
+ "libro": "i-sei-libri-bruciati",
+ "capitolo": 1,
+ "titolo": "Ventitré monete",
+ "caratteri": 19760,
+ "versione": 21,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1407,
+   "titolo": "Le scarpe buone",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 1407,
+   "c1": 2640,
+   "titolo": "La migliore dei suoi allievi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2640,
+   "c1": 3157,
+   "titolo": "Chi scende",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3157,
+   "c1": 4411,
+   "titolo": "La mano di bronzo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4411,
+   "c1": 5291,
+   "titolo": "La cena del notaio",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5291,
+   "c1": 6275,
+   "titolo": "Portati via di notte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6275,
+   "c1": 6829,
+   "titolo": "L’ora che preferisco",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6829,
+   "c1": 7780,
+   "titolo": "Tre chiamate",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7780,
+   "c1": 8576,
+   "titolo": "Undici gatti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8576,
+   "c1": 9487,
+   "titolo": "«Eccoti»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9487,
+   "c1": 11293,
+   "titolo": "Ventitré denari",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11293,
+   "c1": 12873,
+   "titolo": "La parola che manca",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12873,
+   "c1": 13727,
+   "titolo": "Quarantadue giorni",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 13727,
+   "c1": 14756,
+   "titolo": "Cento lire",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 14756,
+   "c1": 15665,
+   "titolo": "Gommalacca e incenso",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 15665,
+   "c1": 16820,
+   "titolo": "Senza rumore",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 16820,
+   "c1": 18338,
+   "titolo": "Una voce rotta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 18338,
+   "c1": 19064,
+   "titolo": "La moneta di Marco",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 19064,
+   "c1": 19760,
+   "titolo": "Sette lettere",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_pioggia_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -14.7
+    ],
+    [
+     3157,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_alba-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6543,
+     -24.6
+    ],
+    [
+     7780,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_traffico_roma-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7780,
+     -21.8
+    ],
+    [
+     12873,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_traffico_roma-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13449,
+     -22.1
+    ],
+    [
+     14756,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_furgone-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14756,
+     -20.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-le-scarpe-buone",
+   "file": "anelli/c1-M1-le-scarpe-buone.mp4",
+   "battuta_s": 2.195122,
+   "db": -9
+  },
+  {
+   "car": 1407,
+   "anello": "c1-M2-la-migliore",
+   "file": "anelli/c1-M2-la-migliore.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 2640,
+   "anello": "c1-M3-chi-scende",
+   "file": "anelli/c1-M3-chi-scende.mp4",
+   "battuta_s": 1.935484,
+   "db": -8.5
+  },
+  {
+   "car": 3157,
+   "anello": "c1-M4-la-mano-di-bronzo",
+   "file": "anelli/c1-M4-la-mano-di-bronzo.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 4411,
+   "anello": "c1-M5-la-cena-del-notaio",
+   "file": "anelli/c1-M5-la-cena-del-notaio.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 5291,
+   "anello": "c1-M6-portati-via-di-notte",
+   "file": "anelli/c1-M6-portati-via-di-notte.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 6275,
+   "anello": "c1-M7-l-ora-che-preferisco",
+   "file": "anelli/c1-M7-l-ora-che-preferisco.mp4",
+   "battuta_s": 1.25,
+   "db": -8.5
+  },
+  {
+   "car": 6829,
+   "anello": "c1-M8-tre-chiamate",
+   "file": "anelli/c1-M8-tre-chiamate.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 7780,
+   "anello": "c1-M9-undici-gatti",
+   "file": "anelli/c1-M9-undici-gatti.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 8576,
+   "anello": "c1-M10-eccoti",
+   "file": "anelli/c1-M10-eccoti.mp4",
+   "battuta_s": 2.142857,
+   "db": -8
+  },
+  {
+   "car": 9487,
+   "anello": "c1-M11-ventitre-denari",
+   "file": "anelli/c1-M11-ventitre-denari.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 9948,
+   "anello": "c1-M11-ventitre-denari",
+   "file": "anelli/c1-M11-ventitre-denari.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 10715,
+   "anello": "c1-M11-ventitre-denari",
+   "file": "anelli/c1-M11-ventitre-denari.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 11293,
+   "anello": "c1-M12-la-parola-che-manca",
+   "file": "anelli/c1-M12-la-parola-che-manca.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 12873,
+   "anello": "c1-M13-il-nome",
+   "file": "anelli/c1-M13-il-nome.mp4",
+   "battuta_s": 1.875,
+   "db": -8
+  },
+  {
+   "car": 13727,
+   "anello": "c1-M14-cento-lire",
+   "file": "anelli/c1-M14-cento-lire.mp4",
+   "battuta_s": 3.191489,
+   "db": -9
+  },
+  {
+   "car": 14756,
+   "anello": "c1-M15-gommalacca-e-incenso",
+   "file": "anelli/c1-M15-gommalacca-e-incenso.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 15665,
+   "anello": "c1-M16-senza-rumore",
+   "file": "anelli/c1-M16-senza-rumore.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.5
+  },
+  {
+   "car": 16007,
+   "anello": "c1-M16-senza-rumore",
+   "file": "anelli/c1-M16-senza-rumore.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
+  },
+  {
+   "car": 16820,
+   "anello": "c1-M17-una-voce-rotta",
+   "file": "anelli/c1-M17-una-voce-rotta.mp4",
+   "battuta_s": 3.0,
+   "db": -8.5
+  },
+  {
+   "car": 17636,
+   "anello": "c1-M17-una-voce-rotta",
+   "file": "anelli/c1-M17-una-voce-rotta.mp4",
+   "battuta_s": 3.0,
+   "db": -11.5
+  },
+  {
+   "car": 18338,
+   "anello": "c1-M18-la-moneta-di-marco",
+   "file": "anelli/c1-M18-la-moneta-di-marco.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 19064,
+   "anello": "c1-M19-sette-lettere",
+   "file": "anelli/c1-M19-sette-lettere.mp4",
+   "battuta_s": 1.544444,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 27,
+   "car_fine": 133,
+   "id": "D1",
+   "file": "rumori/passi_pietra_lungo-1.mp4",
+   "db": -8.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.1,
+   "durata_min_s": 6.39,
+   "nome": "le scarpe buone sulla pietra"
+  },
+  {
+   "car": 837,
+   "car_fine": 989,
+   "id": "D2",
+   "file": "rumori/autobus_passa-1.mp4",
+   "db": -13.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 10.0,
+   "durata_min_s": 9.0,
+   "nome": "l’autobus notturno, lassù"
+  },
+  {
+   "car": 2640,
+   "car_fine": 2739,
+   "id": "D3",
+   "file": "rumori/passi_ferro_lungo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.6,
+   "durata_min_s": 5.94,
+   "nome": "passi sulla scala di ferro"
+  },
+  {
+   "car": 3055,
+   "car_fine": 3152,
+   "id": "D4",
+   "file": "rumori/passi_ferro_lungo-2-lontano.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.5,
+   "durata_min_s": 5.85,
+   "nome": "il secondo paio di passi"
+  },
+  {
+   "car": 5720,
+   "car_fine": 5753,
+   "id": "D5",
+   "file": "rumori/vetrina-1.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.48,
+   "durata_min_s": 0.34,
+   "nome": "la vetrina che si chiude"
+  },
+  {
+   "car": 6228,
+   "car_fine": 6333,
+   "id": "D6",
+   "file": "rumori/russare-1-fuori.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 6.3,
+   "nome": "il notaio che russa in fondo al corridoio"
+  },
+  {
+   "car": 6377,
+   "car_fine": 6440,
+   "id": "D7",
+   "file": "rumori/serratura_piano-2.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.17,
+   "durata_min_s": 0.82,
+   "nome": "la serratura"
+  },
+  {
+   "car": 7258,
+   "car_fine": 7319,
+   "id": "D8",
+   "file": "rumori/telefono_vibra-1.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "il telefono che vibra"
+  },
+  {
+   "car": 8085,
+   "car_fine": 8205,
+   "id": "D9",
+   "file": "rumori/tram_oggi-1.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 7.2,
+   "nome": "i tram, sopra le rovine"
+  },
+  {
+   "car": 11774,
+   "car_fine": 11829,
+   "id": "D10",
+   "file": "rumori/penna-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "la penna sul taccuino"
+  },
+  {
+   "car": 12873,
+   "car_fine": 12993,
+   "id": "S1",
+   "file": "rumori/c1-S1-il-traffico-tace.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "durata_max_s": 8.01,
+   "durata_min_s": 8.01,
+   "nome": "il traffico si spegne"
+  },
+  {
+   "car": 14437,
+   "car_fine": 14478,
+   "id": "D11",
+   "file": "rumori/moneta-1.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.99,
+   "durata_min_s": 0.69,
+   "nome": "la moneta presa dal vassoio"
+  },
+  {
+   "car": 16484,
+   "car_fine": 16525,
+   "id": "D12",
+   "file": "rumori/chiavi_mazzo-1.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.13,
+   "durata_min_s": 1.49,
+   "nome": "le chiavi dello studio"
+  },
+  {
+   "car": 16820,
+   "car_fine": 16885,
+   "id": "D13",
+   "file": "rumori/telefono_squilla-1.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "il telefono squilla"
+  },
+  {
+   "car": 19274,
+   "car_fine": 19398,
+   "id": "S2",
+   "file": "rumori/c1-S2-sette-note.mp4",
+   "db": -20.5,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -3,
+   "durata_max_s": 8.29,
+   "durata_min_s": 8.29,
+   "nome": "sette note per sette lettere"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 2640,
+   "car_fine": 3022,
+   "scena": "C1",
+   "titolo": "Chi scende",
+   "file": "cinema/scende_a.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 3022,
+   "car_fine": 3151,
+   "scena": "C1",
+   "titolo": "Chi scende",
+   "file": "cinema/scende_b.mp4",
+   "db": -8.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": true
+  },
+  {
+   "car": 6829,
+   "car_fine": 7519,
+   "scena": "C2",
+   "titolo": "Tre chiamate",
+   "file": "cinema/chiama_a.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 7519,
+   "car_fine": 7727,
+   "scena": "C2",
+   "titolo": "Tre chiamate",
+   "file": "cinema/chiama_b.mp4",
+   "db": -11.5,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -7
+  },
+  {
+   "car": 7727,
+   "car_fine": 7774,
+   "scena": "C2",
+   "titolo": "Tre chiamate",
+   "file": "cinema/chiama_c.mp4",
+   "db": -9,
+   "entra_s": 0.12,
+   "ripeti": false,
+   "stacco_s": 1.0,
+   "tace_ambiente": true,
+   "ambiente_db": -7
+  },
+  {
+   "car": 11293,
+   "car_fine": 11440,
+   "scena": "C3",
+   "titolo": "La parola che manca",
+   "file": "cinema/manca_a.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 11440,
+   "car_fine": 11687,
+   "scena": "C3",
+   "titolo": "La parola che manca",
+   "file": "cinema/manca_b.mp4",
+   "db": -13,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -11
+  },
+  {
+   "car": 11687,
+   "car_fine": 11885,
+   "scena": "C3",
+   "titolo": "La parola che manca",
+   "file": "cinema/manca_c.mp4",
+   "db": -9,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 0.8,
+   "tace_ambiente": false
+  },
+  {
+   "car": 12618,
+   "car_fine": 12873,
+   "scena": "C4",
+   "titolo": "Il nome nella pietra",
+   "file": "cinema/nome_a.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 12873,
+   "car_fine": 13209,
+   "scena": "C4",
+   "titolo": "Il nome nella pietra",
+   "file": "cinema/nome_b.mp4",
+   "db": -8,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 13209,
+   "car_fine": 13449,
+   "scena": "C4",
+   "titolo": "Il nome nella pietra",
+   "file": "cinema/nome_c.mp4",
+   "db": -9,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 0.7,
+   "tace_ambiente": true
+  },
+  {
+   "car": 14346,
+   "car_fine": 14480,
+   "scena": "C5",
+   "titolo": "Un respiro",
+   "file": "cinema/respiro_a.mp4",
+   "db": -10,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 14480,
+   "car_fine": 14750,
+   "scena": "C5",
+   "titolo": "Un respiro",
+   "file": "cinema/respiro_b.mp4",
+   "db": -9,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": true
+  },
+  {
+   "car": 19283,
+   "car_fine": 19549,
+   "scena": "C6",
+   "titolo": "Sette lettere",
+   "file": "cinema/lettere_a.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 19549,
+   "car_fine": 19682,
+   "scena": "C6",
+   "titolo": "Sette lettere",
+   "file": "cinema/lettere_b.mp4",
+   "db": -11.5,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 19682,
+   "car_fine": 19759,
+   "scena": "C6",
+   "titolo": "Sette lettere",
+   "file": "cinema/lettere_c.mp4",
+   "db": -8,
+   "entra_s": 0.12,
+   "ripeti": false
+  }
+ ]
+}
