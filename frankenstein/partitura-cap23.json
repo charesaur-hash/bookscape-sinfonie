@@ -1,0 +1,307 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 23,
+ "titolo": "Capitolo XVII",
+ "caratteri": 10521,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2283,
+   "titolo": "La richiesta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2283,
+   "c1": 3631,
+   "titolo": "«Rendimi felice»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3631,
+   "c1": 4915,
+   "titolo": "Un letto di foglie",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 4915,
+   "c1": 6689,
+   "titolo": "Lo compativo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 6689,
+   "c1": 8237,
+   "titolo": "Per il sole e per l’azzurro del cielo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8237,
+   "c1": 9587,
+   "titolo": "Stelle e nuvole",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 9587,
+   "c1": 10521,
+   "titolo": "Il peso di una montagna",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -4.2
+    ],
+    [
+     8002,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_ghiaccio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8237,
+     -25.5
+    ],
+    [
+     9587,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c23-M1-la-richiesta",
+   "file": "anelli/c23-M1-la-richiesta.mp4",
+   "battuta_s": 3.26087,
+   "db": -12
+  },
+  {
+   "car": 2283,
+   "anello": "c23-M2-rendimi-felice",
+   "file": "anelli/c23-M2-rendimi-felice.mp4",
+   "battuta_s": 3.571429,
+   "db": -12
+  },
+  {
+   "car": 3229,
+   "anello": "c23-M2-rendimi-felice",
+   "file": "anelli/c23-M2-rendimi-felice.mp4",
+   "battuta_s": 3.571429,
+   "db": -9
+  },
+  {
+   "car": 3631,
+   "anello": "c23-M3-un-letto-di-foglie",
+   "file": "anelli/c23-M3-un-letto-di-foglie.mp4",
+   "battuta_s": 3.26087,
+   "db": -12
+  },
+  {
+   "car": 4915,
+   "anello": "c23-M4-lo-compativo",
+   "file": "anelli/c23-M4-lo-compativo.mp4",
+   "battuta_s": 3.658537,
+   "db": -12
+  },
+  {
+   "car": 5399,
+   "anello": "c23-M4-lo-compativo",
+   "file": "anelli/c23-M4-lo-compativo.mp4",
+   "battuta_s": 3.658537,
+   "db": -9
+  },
+  {
+   "car": 5879,
+   "anello": "c23-M4-lo-compativo",
+   "file": "anelli/c23-M4-lo-compativo.mp4",
+   "battuta_s": 3.658537,
+   "db": -12
+  },
+  {
+   "car": 6689,
+   "anello": "c23-M5-per-il-sole",
+   "file": "anelli/c23-M5-per-il-sole.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 7473,
+   "anello": "c23-M5-per-il-sole",
+   "file": "anelli/c23-M5-per-il-sole.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 8237,
+   "anello": "c23-M6-stelle-e-nuvole",
+   "file": "anelli/c23-M6-stelle-e-nuvole.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 9587,
+   "anello": "c23-M7-il-compito-piu-odioso",
+   "file": "anelli/c23-M7-il-compito-piu-odioso.mp4",
+   "battuta_s": 1.727778,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 28,
+   "car_fine": 221,
+   "id": "D1",
+   "file": "rumori/fuoco_legna-2.mp4",
+   "db": -7.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il fuoco, tra loro"
+  },
+  {
+   "car": 980,
+   "car_fine": 2104,
+   "id": "D2",
+   "file": "rumori/tavolo_colpo-2-lontano.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.98,
+   "durata_min_s": 0.69,
+   "nome": "Una mano sul legno"
+  },
+  {
+   "car": 2284,
+   "car_fine": 3228,
+   "id": "D3",
+   "file": "rumori/fuoco_legna-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il fuoco crepita"
+  },
+  {
+   "car": 3989,
+   "car_fine": 4412,
+   "id": "D4",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "La capanna scricchiola"
+  },
+  {
+   "car": 5399,
+   "car_fine": 5878,
+   "id": "D5",
+   "file": "rumori/raffica-2-fuori.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento contro la capanna"
+  },
+  {
+   "car": 6689,
+   "car_fine": 7472,
+   "id": "D6",
+   "file": "rumori/fuoco_legna-4.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Un lungo silenzio, e il fuoco"
+  },
+  {
+   "car": 8100,
+   "car_fine": 8236,
+   "id": "D7",
+   "file": "rumori/passi_neve-2-parte.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Scende sul ghiaccio"
+  },
+  {
+   "car": 8561,
+   "car_fine": 9360,
+   "id": "D8",
+   "file": "rumori/sassi-2-lontano.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.45,
+   "durata_min_s": 0.32,
+   "nome": "Sassi sul sentiero"
+  },
+  {
+   "car": 9480,
+   "car_fine": 9586,
+   "id": "D9",
+   "file": "rumori/fischio_vento-1.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Ogni raffica"
+  },
+  {
+   "car": 9875,
+   "car_fine": 10520,
+   "id": "D10",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "A casa"
+  }
+ ]
+}

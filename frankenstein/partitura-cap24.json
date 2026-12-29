@@ -1,0 +1,408 @@
+{
+ "libro": "frankenstein",
+ "capitolo": 24,
+ "titolo": "Capitolo XVIII",
+ "caratteri": 16739,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1653,
+   "titolo": "Solo in una barchetta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1653,
+   "c1": 4302,
+   "titolo": "Una domanda del padre",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4302,
+   "c1": 6364,
+   "titolo": "Un peso al collo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6364,
+   "c1": 8329,
+   "titolo": "Un anno al massimo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8329,
+   "c1": 10218,
+   "titolo": "Un addio senza parole",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10218,
+   "c1": 12092,
+   "titolo": "«Questo è vivere»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12092,
+   "c1": 14095,
+   "titolo": "La vendemmia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 14095,
+   "c1": 15796,
+   "titolo": "Un piccolo tributo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 15796,
+   "c1": 16739,
+   "titolo": "Le scogliere bianche",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_barchetta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1355,
+     -12.7
+    ],
+    [
+     1653,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9723,
+     -18.1
+    ],
+    [
+     10218,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_fiume-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11172,
+     -16.6
+    ],
+    [
+     14095,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15994,
+     -23.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c24-M1-solo-in-una-barchetta",
+   "file": "anelli/c24-M1-solo-in-una-barchetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 1653,
+   "anello": "c24-M2-una-domanda-del-padre",
+   "file": "anelli/c24-M2-una-domanda-del-padre.mp4",
+   "battuta_s": 1.538461,
+   "db": -12
+  },
+  {
+   "car": 4302,
+   "anello": "c24-M3-un-peso-al-collo",
+   "file": "anelli/c24-M3-un-peso-al-collo.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 6364,
+   "anello": "c24-M4-un-anno-al-massimo",
+   "file": "anelli/c24-M4-un-anno-al-massimo.mp4",
+   "battuta_s": 1.538461,
+   "db": -9
+  },
+  {
+   "car": 8329,
+   "anello": "c24-M5-un-addio-senza-parole",
+   "file": "anelli/c24-M5-un-addio-senza-parole.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 10218,
+   "anello": "c24-M6-questo-e-vivere",
+   "file": "anelli/c24-M6-questo-e-vivere.mp4",
+   "battuta_s": 2.465753,
+   "db": -9
+  },
+  {
+   "car": 12092,
+   "anello": "c24-M7-la-vendemmia",
+   "file": "anelli/c24-M7-la-vendemmia.mp4",
+   "battuta_s": 2.4,
+   "db": -9
+  },
+  {
+   "car": 14095,
+   "anello": "c24-M8-un-tributo",
+   "file": "anelli/c24-M8-un-tributo.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 15796,
+   "anello": "c24-M9-le-scogliere-bianche",
+   "file": "anelli/c24-M9-le-scogliere-bianche.mp4",
+   "battuta_s": 3.488889,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 281,
+   "car_fine": 1652,
+   "id": "D1",
+   "file": "rumori/sedia-3.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Si alza, si risiede"
+  },
+  {
+   "car": 1398,
+   "car_fine": 1652,
+   "id": "D2",
+   "file": "rumori/onda_barca-1.mp4",
+   "db": -13.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Le onde contro la barca"
+  },
+  {
+   "car": 2190,
+   "car_fine": 2249,
+   "id": "D3",
+   "file": "rumori/passi_legno-1-lontano.mp4",
+   "db": -9.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Il padre si avvicina"
+  },
+  {
+   "car": 4084,
+   "car_fine": 4301,
+   "id": "D4",
+   "file": "rumori/sedia-2.mp4",
+   "db": -21.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.49,
+   "durata_min_s": 1.04,
+   "nome": "Si china verso di lui"
+  },
+  {
+   "car": 5084,
+   "car_fine": 6363,
+   "id": "D5",
+   "file": "rumori/legno_scricchiola-3.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.41,
+   "durata_min_s": 1.69,
+   "nome": "La casa, di notte"
+  },
+  {
+   "car": 6420,
+   "car_fine": 7001,
+   "id": "D6",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Una carta geografica"
+  },
+  {
+   "car": 8036,
+   "car_fine": 8328,
+   "id": "D7",
+   "file": "rumori/sedia-4.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.96,
+   "durata_min_s": 1.37,
+   "nome": "Un movimento"
+  },
+  {
+   "car": 9683,
+   "car_fine": 9727,
+   "id": "D8",
+   "file": "rumori/singhiozzo-3-lontano.mp4",
+   "db": -21.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.99,
+   "durata_min_s": 2.79,
+   "nome": "Lacrime"
+  },
+  {
+   "car": 9723,
+   "car_fine": 10217,
+   "id": "D9",
+   "file": "rumori/carrozza_parte-2.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.98,
+   "durata_min_s": 6.29,
+   "nome": "La carrozza parte"
+  },
+  {
+   "car": 11172,
+   "car_fine": 12091,
+   "id": "D10",
+   "file": "rumori/remi-1-lontano.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "In barca sul Reno"
+  },
+  {
+   "car": 12130,
+   "car_fine": 14094,
+   "id": "D11",
+   "file": "rumori/risate-2-lontano.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "Voci dalle vigne"
+  },
+  {
+   "car": 13623,
+   "car_fine": 14094,
+   "id": "D12",
+   "file": "rumori/passeri-1-lontano.mp4",
+   "db": -15.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.99,
+   "durata_min_s": 3.49,
+   "nome": "Uccelli, sulla riva"
+  },
+  {
+   "car": 14733,
+   "car_fine": 14757,
+   "id": "D13",
+   "file": "rumori/foglio-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Una poesia"
+  },
+  {
+   "car": 15888,
+   "car_fine": 15993,
+   "id": "D14",
+   "file": "rumori/cavallo_trotto-2-lontano.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.99,
+   "durata_min_s": 4.19,
+   "nome": "I cavalli di posta"
+  },
+  {
+   "car": 16591,
+   "car_fine": 16738,
+   "id": "D15",
+   "file": "rumori/campane_festa-1-lontano.mp4",
+   "db": -14.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 11.99,
+   "durata_min_s": 8.39,
+   "nome": "Le campane di Londra"
+  }
+ ]
+}
