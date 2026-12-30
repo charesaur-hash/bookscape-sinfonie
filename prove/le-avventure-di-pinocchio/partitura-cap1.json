@@ -1,0 +1,165 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 1,
+ "titolo": "Capitolo I",
+ "caratteri": 3819,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1212,
+   "titolo": "C’era una volta un pezzo di legno",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1212,
+   "c1": 2726,
+   "titolo": "Chi ha parlato?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2726,
+   "c1": 3819,
+   "titolo": "Il pizzicorino",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     106,
+     -21.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-un-pezzo-di-legno",
+   "file": "anelli/c1-M1-un-pezzo-di-legno.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 1212,
+   "anello": "c1-M2-chi-ha-parlato",
+   "file": "anelli/c1-M2-chi-ha-parlato.mp4",
+   "battuta_s": 1.428572,
+   "db": -10
+  },
+  {
+   "car": 2243,
+   "anello": "c1-M2-chi-ha-parlato",
+   "file": "anelli/c1-M2-chi-ha-parlato.mp4",
+   "battuta_s": 1.428572,
+   "db": -13
+  },
+  {
+   "car": 2726,
+   "anello": "c1-M3-il-pizzicorino",
+   "file": "anelli/c1-M3-il-pizzicorino.mp4",
+   "battuta_s": 1.070588,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1843,
+   "car_fine": 1893,
+   "id": "D1",
+   "file": "rumori/ascia-f445782.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.4,
+   "durata_min_s": 0.98,
+   "nome": "Il colpo d’ascia"
+  },
+  {
+   "car": 2804,
+   "car_fine": 2871,
+   "id": "D2",
+   "file": "rumori/legno_muro-f616858.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il legno contro le pareti"
+  },
+  {
+   "car": 3366,
+   "car_fine": 3510,
+   "id": "D3",
+   "file": "rumori/pialla-1.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La pialla"
+  },
+  {
+   "car": 3599,
+   "car_fine": 3676,
+   "id": "D4",
+   "file": "rumori/tonfo-4.mp4",
+   "db": -5.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.41,
+   "durata_min_s": 0.29,
+   "nome": "Maestro Ciliegia per terra"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 1108,
+   "car_fine": 1307,
+   "scena": "C1",
+   "titolo": "La vocina",
+   "file": "cinema/c1-braccio.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 1307,
+   "car_fine": 1676,
+   "scena": "C1",
+   "titolo": "La vocina",
+   "file": "cinema/c1-cerca.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 0.9,
+   "tace_ambiente": false,
+   "spazio_db": -5
+  }
+ ]
+}
