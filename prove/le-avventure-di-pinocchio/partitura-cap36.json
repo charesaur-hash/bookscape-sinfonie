@@ -1,0 +1,544 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 36,
+ "titolo": "Capitolo XXXVI",
+ "caratteri": 17008,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1314,
+   "titolo": "La spiaggia, sempre lontana",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 1314,
+   "c1": 3104,
+   "titolo": "«Chi è che muore?»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3104,
+   "c1": 5005,
+   "titolo": "«Addio, mascherine!»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5005,
+   "c1": 7229,
+   "titolo": "Una capanna di paglia",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 7229,
+   "c1": 8904,
+   "titolo": "Cento secchie d’acqua",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 8904,
+   "c1": 10059,
+   "titolo": "«Sono Lu… ci… gno… lo…»",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 10059,
+   "c1": 11328,
+   "titolo": "Più di cinque mesi",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11328,
+   "c1": 13386,
+   "titolo": "Quaranta soldi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 13386,
+   "c1": 14274,
+   "titolo": "Sedici canestri",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 14274,
+   "c1": 15736,
+   "titolo": "Un ragazzo come tutti gli altri",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 15736,
+   "c1": 16485,
+   "titolo": "«E il mio babbo dov’è?»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 16485,
+   "c1": 17008,
+   "titolo": "«Com’ero buffo, quand’ero un burattino!»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     71,
+     -26.6
+    ],
+    [
+     3104,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3104,
+     -27.8
+    ],
+    [
+     5592,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5592,
+     -28.5
+    ],
+    [
+     7594,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_aia-f680462.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7594,
+     -15.4
+    ],
+    [
+     10059,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10059,
+     -26.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c36-M1-la-spiaggia-sempre-lontana",
+   "file": "anelli/c36-M1-la-spiaggia-sempre-lontana.mp4",
+   "battuta_s": 3.913043,
+   "db": -11.5
+  },
+  {
+   "car": 492,
+   "anello": "c36-M1-la-spiaggia-sempre-lontana",
+   "file": "anelli/c36-M1-la-spiaggia-sempre-lontana.mp4",
+   "battuta_s": 3.913043,
+   "db": -14.5
+  },
+  {
+   "car": 938,
+   "anello": "c36-M1-la-spiaggia-sempre-lontana",
+   "file": "anelli/c36-M1-la-spiaggia-sempre-lontana.mp4",
+   "battuta_s": 3.913043,
+   "db": -11.5
+  },
+  {
+   "car": 1314,
+   "anello": "c36-M2-chi-e-che-muore",
+   "file": "anelli/c36-M2-chi-e-che-muore.mp4",
+   "battuta_s": 1.428572,
+   "db": -17.5
+  },
+  {
+   "car": 2755,
+   "anello": "c36-M2-chi-e-che-muore",
+   "file": "anelli/c36-M2-chi-e-che-muore.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.5
+  },
+  {
+   "car": 3104,
+   "anello": "c36-M3-addio-mascherine",
+   "file": "anelli/c36-M3-addio-mascherine.mp4",
+   "battuta_s": 3.0,
+   "db": -20
+  },
+  {
+   "car": 3576,
+   "anello": "c36-M3-addio-mascherine",
+   "file": "anelli/c36-M3-addio-mascherine.mp4",
+   "battuta_s": 3.0,
+   "db": -17
+  },
+  {
+   "car": 4204,
+   "anello": "c36-M3-addio-mascherine",
+   "file": "anelli/c36-M3-addio-mascherine.mp4",
+   "battuta_s": 3.0,
+   "db": -20
+  },
+  {
+   "car": 5005,
+   "anello": "c36-M4-una-capanna-di-paglia",
+   "file": "anelli/c36-M4-una-capanna-di-paglia.mp4",
+   "battuta_s": 1.578947,
+   "db": -18
+  },
+  {
+   "car": 5592,
+   "anello": "c36-M4-una-capanna-di-paglia",
+   "file": "anelli/c36-M4-una-capanna-di-paglia.mp4",
+   "battuta_s": 1.578947,
+   "db": -15
+  },
+  {
+   "car": 5912,
+   "anello": "c36-M4-una-capanna-di-paglia",
+   "file": "anelli/c36-M4-una-capanna-di-paglia.mp4",
+   "battuta_s": 1.578947,
+   "db": -18
+  },
+  {
+   "car": 7229,
+   "anello": "c36-M5-cento-secchie-d-acqua",
+   "file": "anelli/c36-M5-cento-secchie-d-acqua.mp4",
+   "battuta_s": 1.363636,
+   "db": -16
+  },
+  {
+   "car": 8428,
+   "anello": "c36-M5-cento-secchie-d-acqua",
+   "file": "anelli/c36-M5-cento-secchie-d-acqua.mp4",
+   "battuta_s": 1.363636,
+   "db": -13
+  },
+  {
+   "car": 8904,
+   "anello": "c36-M6-sono-lu-ci-gno-lo",
+   "file": "anelli/c36-M6-sono-lu-ci-gno-lo.mp4",
+   "battuta_s": 2.068966,
+   "db": -17.5
+  },
+  {
+   "car": 9400,
+   "anello": "c36-M6-sono-lu-ci-gno-lo",
+   "file": "anelli/c36-M6-sono-lu-ci-gno-lo.mp4",
+   "battuta_s": 2.068966,
+   "db": -20.5
+  },
+  {
+   "car": 10059,
+   "anello": "c36-M7-piu-di-cinque-mesi",
+   "file": "anelli/c36-M7-piu-di-cinque-mesi.mp4",
+   "battuta_s": 1.2,
+   "db": -13
+  },
+  {
+   "car": 11328,
+   "anello": "c36-M8-quaranta-soldi",
+   "file": "anelli/c36-M8-quaranta-soldi.mp4",
+   "battuta_s": 1.666667,
+   "db": -13.5
+  },
+  {
+   "car": 13386,
+   "anello": "c36-M9-sedici-canestri",
+   "file": "anelli/c36-M9-sedici-canestri.mp4",
+   "battuta_s": 5.0,
+   "db": -15.5
+  },
+  {
+   "car": 13892,
+   "anello": "c36-M9-sedici-canestri",
+   "file": "anelli/c36-M9-sedici-canestri.mp4",
+   "battuta_s": 5.0,
+   "db": -18.5
+  },
+  {
+   "car": 14274,
+   "anello": "c36-M10-un-ragazzo-come-tutti-gli-altri",
+   "file": "anelli/c36-M10-un-ragazzo-come-tutti-gli-altri.mp4",
+   "battuta_s": 1.304348,
+   "db": -7.5
+  },
+  {
+   "car": 15736,
+   "anello": "c36-M11-e-il-mio-babbo-dov-e",
+   "file": "anelli/c36-M11-e-il-mio-babbo-dov-e.mp4",
+   "battuta_s": 1.666667,
+   "db": -11.5
+  },
+  {
+   "car": 16485,
+   "anello": "c36-M12-com-ero-buffo",
+   "file": "anelli/c36-M12-com-ero-buffo.mp4",
+   "battuta_s": 1.581818,
+   "db": -19.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1173,
+   "car_fine": 1266,
+   "id": "D1",
+   "file": "rumori/nuoto-f637957.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le ultime bracciate"
+  },
+  {
+   "car": 3067,
+   "car_fine": 3103,
+   "id": "D2",
+   "file": "rumori/tuffo-1.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.58,
+   "durata_min_s": 0.41,
+   "nome": "Il Tonno sparisce"
+  },
+  {
+   "car": 3306,
+   "car_fine": 3402,
+   "id": "D3",
+   "file": "rumori/passi_ghiaia-4.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Pian pianino"
+  },
+  {
+   "car": 5347,
+   "car_fine": 5388,
+   "id": "D4",
+   "file": "rumori/bussa-3.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.51,
+   "durata_min_s": 0.36,
+   "nome": "Bussano alla capanna"
+  },
+  {
+   "car": 5865,
+   "car_fine": 5911,
+   "id": "D5",
+   "file": "rumori/grillo-f32244.mp4",
+   "db": -24.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.8,
+   "durata_min_s": 1.96,
+   "nome": "Il Grillo, sul travicello"
+  },
+  {
+   "car": 7594,
+   "car_fine": 7672,
+   "id": "D6",
+   "file": "rumori/mucca-f163727-lontano.mp4",
+   "db": -26.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le mucche di Giangio"
+  },
+  {
+   "car": 8514,
+   "car_fine": 8701,
+   "id": "D7",
+   "file": "rumori/bindolo-m394222-1.5.mp4",
+   "db": -15.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il bindolo"
+  },
+  {
+   "car": 9986,
+   "car_fine": 10058,
+   "id": "D8",
+   "file": "rumori/secchia_acqua-1.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il bicchiere di latte"
+  },
+  {
+   "car": 10876,
+   "car_fine": 11055,
+   "id": "D9",
+   "file": "rumori/penna-f513470.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Un fuscello temperato"
+  },
+  {
+   "car": 11581,
+   "car_fine": 11737,
+   "id": "D10",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -7.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Corre al mercato"
+  },
+  {
+   "car": 12761,
+   "car_fine": 12879,
+   "id": "D11",
+   "file": "rumori/monete-1.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "Quaranta soldi"
+  },
+  {
+   "car": 13632,
+   "car_fine": 13969,
+   "id": "D12",
+   "file": "rumori/orologio_batte-22-lontano.mp4",
+   "db": -25.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 22.4,
+   "durata_min_s": 22.4,
+   "nome": "Mezzanotte"
+  },
+  {
+   "car": 15211,
+   "car_fine": 15271,
+   "id": "D13",
+   "file": "rumori/monete_conta-3.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "Quaranta zecchini d’oro"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 9165,
+   "car_fine": 9365,
+   "scena": "C1",
+   "titolo": "Lucignolo",
+   "file": "cinema/c36-chi_sei.mp4",
+   "db": -14.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 9365,
+   "car_fine": 9543,
+   "scena": "C1",
+   "titolo": "Lucignolo",
+   "file": "cinema/c36-spiro.mp4",
+   "db": -13.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false,
+   "ambiente_db": -9
+  }
+ ]
+}

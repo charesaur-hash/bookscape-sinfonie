@@ -1,0 +1,351 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 34,
+ "titolo": "Capitolo XXXIV",
+ "caratteri": 11479,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1727,
+   "titolo": "Un burattino vivo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1727,
+   "c1": 3476,
+   "titolo": "La vera storia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3476,
+   "c1": 5544,
+   "titolo": "«È la mia mamma»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5544,
+   "c1": 6812,
+   "titolo": "La caprettina turchina",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 6812,
+   "c1": 7687,
+   "titolo": "Tre filari di zanne",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7687,
+   "c1": 8359,
+   "titolo": "«Affrettati, Pinocchio, per carità!»",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 8359,
+   "c1": 9606,
+   "titolo": "Nel calamaio",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9606,
+   "c1": 10887,
+   "titolo": "Un Tonno abbastanza filosofo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10887,
+   "c1": 11479,
+   "titolo": "Lontano lontano",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-5.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     161,
+     -26.1
+    ],
+    [
+     8359,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_ventre-f870748.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8359,
+     -20.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c34-M1-un-burattino-vivo",
+   "file": "anelli/c34-M1-un-burattino-vivo.mp4",
+   "battuta_s": 1.111111,
+   "db": -14
+  },
+  {
+   "car": 872,
+   "anello": "c34-M1-un-burattino-vivo",
+   "file": "anelli/c34-M1-un-burattino-vivo.mp4",
+   "battuta_s": 1.111111,
+   "db": -17
+  },
+  {
+   "car": 1727,
+   "anello": "c34-M2-la-vera-storia",
+   "file": "anelli/c34-M2-la-vera-storia.mp4",
+   "battuta_s": 1.0,
+   "db": -15.5
+  },
+  {
+   "car": 3476,
+   "anello": "c34-M3-la-mia-mamma",
+   "file": "anelli/c34-M3-la-mia-mamma.mp4",
+   "battuta_s": 3.913043,
+   "db": -18.5
+  },
+  {
+   "car": 5544,
+   "anello": "c34-M4-la-caprettina-turchina",
+   "file": "anelli/c34-M4-la-caprettina-turchina.mp4",
+   "battuta_s": 3.103448,
+   "db": -13
+  },
+  {
+   "car": 6049,
+   "anello": "c34-M4-la-caprettina-turchina",
+   "file": "anelli/c34-M4-la-caprettina-turchina.mp4",
+   "battuta_s": 3.103448,
+   "db": -10
+  },
+  {
+   "car": 6812,
+   "anello": "c34-M5-tre-filari-di-zanne",
+   "file": "anelli/c34-M5-tre-filari-di-zanne.mp4",
+   "battuta_s": 0.952381,
+   "db": -11.5
+  },
+  {
+   "car": 7687,
+   "anello": "c34-M6-affrettati-pinocchio",
+   "file": "anelli/c34-M6-affrettati-pinocchio.mp4",
+   "battuta_s": 0.869565,
+   "db": -6.5
+  },
+  {
+   "car": 8359,
+   "anello": "c34-M7-nel-calamaio",
+   "file": "anelli/c34-M7-nel-calamaio.mp4",
+   "battuta_s": 2.068966,
+   "db": -16.5
+  },
+  {
+   "car": 9606,
+   "anello": "c34-M8-un-tonno-abbastanza-filosofo",
+   "file": "anelli/c34-M8-un-tonno-abbastanza-filosofo.mp4",
+   "battuta_s": 1.428572,
+   "db": -18.5
+  },
+  {
+   "car": 10887,
+   "anello": "c34-M9-lontano-lontano",
+   "file": "anelli/c34-M9-lontano-lontano.mp4",
+   "battuta_s": 2.188889,
+   "db": -20.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 405,
+   "car_fine": 662,
+   "id": "D1",
+   "file": "rumori/corda_ramo-m394222-3.mp4",
+   "db": -15.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Tira la fune"
+  },
+  {
+   "car": 1580,
+   "car_fine": 1726,
+   "id": "D2",
+   "file": "rumori/corda_ramo-m500143-4.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il nodo si scioglie"
+  },
+  {
+   "car": 3028,
+   "car_fine": 3475,
+   "id": "D3",
+   "file": "rumori/onda_grossa-3-lontano.mp4",
+   "db": -20.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Un’onda, sulla riva"
+  },
+  {
+   "car": 5617,
+   "car_fine": 5747,
+   "id": "D4",
+   "file": "rumori/tuffo-2.mp4",
+   "db": -16.0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.95,
+   "durata_min_s": 1.36,
+   "nome": "Si tuffa"
+  },
+  {
+   "car": 6466,
+   "car_fine": 6546,
+   "id": "D5",
+   "file": "rumori/capra-f200333-lontano.mp4",
+   "db": -16.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "La caprettina"
+  },
+  {
+   "car": 6931,
+   "car_fine": 7206,
+   "id": "D6",
+   "file": "rumori/nuoto-f637958.mp4",
+   "db": -0.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Nuota verso lo scoglio"
+  },
+  {
+   "car": 8380,
+   "car_fine": 8695,
+   "id": "D7",
+   "file": "rumori/onda_grossa-2.mp4",
+   "db": -16.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il mostro lo beve"
+  },
+  {
+   "car": 9067,
+   "car_fine": 9331,
+   "id": "D8",
+   "file": "rumori/fischio_vento-4.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il respiro del Pesce-cane"
+  },
+  {
+   "car": 10143,
+   "car_fine": 10219,
+   "id": "D9",
+   "file": "rumori/goccia-1.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "Gocce, nel buio"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 7687,
+   "car_fine": 8097,
+   "scena": "C1",
+   "titolo": "Eccolo!",
+   "file": "cinema/c34-corri.mp4",
+   "db": -8.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 8097,
+   "car_fine": 8359,
+   "scena": "C1",
+   "titolo": "Eccolo!",
+   "file": "cinema/c34-zampine.mp4",
+   "db": -8.0,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 8359,
+   "car_fine": 8696,
+   "scena": "C1",
+   "titolo": "Eccolo!",
+   "file": "cinema/c34-inghiottito.mp4",
+   "db": -7.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false,
+   "ambiente_db": -4,
+   "spazio_db": -4
+  }
+ ]
+}

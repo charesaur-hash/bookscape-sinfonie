@@ -1,0 +1,323 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 32,
+ "titolo": "Capitolo XXXII",
+ "caratteri": 8472,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1287,
+   "titolo": "Due spazzole di padule",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1287,
+   "c1": 3034,
+   "titolo": "La febbre del somaro",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3034,
+   "c1": 4499,
+   "titolo": "«È tutta colpa di Lucignolo!»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4499,
+   "c1": 6657,
+   "titolo": "Due berretti di cotone",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6657,
+   "c1": 7358,
+   "titolo": "Uno! Due! Tre!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7358,
+   "c1": 7871,
+   "titolo": "«Non mi riesce più di star ritto»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 7871,
+   "c1": 8472,
+   "titolo": "J-a, j-a",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     100,
+     -26.1
+    ],
+    [
+     4286,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_carnevale-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4286,
+     -25.5
+    ],
+    [
+     4669,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4669,
+     -26.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c32-M1-due-spazzole-di-padule",
+   "file": "anelli/c32-M1-due-spazzole-di-padule.mp4",
+   "battuta_s": 1.363636,
+   "db": -14
+  },
+  {
+   "car": 1287,
+   "anello": "c32-M2-la-febbre-del-somaro",
+   "file": "anelli/c32-M2-la-febbre-del-somaro.mp4",
+   "battuta_s": 4.5,
+   "db": -18
+  },
+  {
+   "car": 3034,
+   "anello": "c32-M3-tutta-colpa-di-lucignolo",
+   "file": "anelli/c32-M3-tutta-colpa-di-lucignolo.mp4",
+   "battuta_s": 1.25,
+   "db": -13.5
+  },
+  {
+   "car": 4030,
+   "anello": "c32-M3-tutta-colpa-di-lucignolo",
+   "file": "anelli/c32-M3-tutta-colpa-di-lucignolo.mp4",
+   "battuta_s": 1.25,
+   "db": -10.5
+  },
+  {
+   "car": 4499,
+   "anello": "c32-M4-due-berretti-di-cotone",
+   "file": "anelli/c32-M4-due-berretti-di-cotone.mp4",
+   "battuta_s": 1.304348,
+   "db": -14.5
+  },
+  {
+   "car": 4963,
+   "anello": "c32-M4-due-berretti-di-cotone",
+   "file": "anelli/c32-M4-due-berretti-di-cotone.mp4",
+   "battuta_s": 1.304348,
+   "db": -17.5
+  },
+  {
+   "car": 6657,
+   "anello": "c32-M5-uno-due-tre",
+   "file": "anelli/c32-M5-uno-due-tre.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 7358,
+   "anello": "c32-M6-non-mi-riesce-piu",
+   "file": "anelli/c32-M6-non-mi-riesce-piu.mp4",
+   "battuta_s": 1.5,
+   "db": -16.5
+  },
+  {
+   "car": 7871,
+   "anello": "c32-M7-j-a-j-a",
+   "file": "anelli/c32-M7-j-a-j-a.mp4",
+   "battuta_s": 1.538461,
+   "db": -6.5,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 829,
+   "car_fine": 1103,
+   "id": "D1",
+   "file": "rumori/acqua_lava-5.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "La catinella per specchio"
+  },
+  {
+   "car": 1325,
+   "car_fine": 1478,
+   "id": "D2",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "Entra la Marmottina"
+  },
+  {
+   "car": 4190,
+   "car_fine": 4285,
+   "id": "D3",
+   "file": "rumori/abito-6.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.52,
+   "durata_min_s": 1.76,
+   "nome": "Il berretto di cotone"
+  },
+  {
+   "car": 4532,
+   "car_fine": 4559,
+   "id": "D4",
+   "file": "rumori/bussa-1.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "Bussa da Lucignolo"
+  },
+  {
+   "car": 7555,
+   "car_fine": 7870,
+   "id": "D5",
+   "file": "rumori/caduta-1.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.32,
+   "durata_min_s": 0.22,
+   "nome": "Carponi a terra"
+  },
+  {
+   "car": 8188,
+   "car_fine": 8291,
+   "id": "D6",
+   "file": "rumori/asino-f157763.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "Il raglio"
+  },
+  {
+   "car": 8292,
+   "car_fine": 8359,
+   "id": "D7",
+   "file": "rumori/bussa_forte-2.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Bussano"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 7175,
+   "car_fine": 7531,
+   "scena": "C1",
+   "titolo": "E risero, risero",
+   "file": "cinema/c32-risero.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 7531,
+   "car_fine": 7871,
+   "scena": "C1",
+   "titolo": "E risero, risero",
+   "file": "cinema/c32-carponi.mp4",
+   "db": -12.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 7871,
+   "car_fine": 8131,
+   "scena": "C1",
+   "titolo": "E risero, risero",
+   "file": "cinema/c32-coda.mp4",
+   "db": -8.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -8
+  },
+  {
+   "car": 8131,
+   "car_fine": 8471,
+   "scena": "C1",
+   "titolo": "E risero, risero",
+   "file": "cinema/c32-ragli.mp4",
+   "db": -8.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -7
+  }
+ ]
+}

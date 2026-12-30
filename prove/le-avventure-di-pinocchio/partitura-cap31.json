@@ -1,0 +1,323 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 31,
+ "titolo": "Capitolo XXXI",
+ "caratteri": 10106,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1255,
+   "titolo": "Ruote fasciate di stoppa",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1255,
+   "c1": 2553,
+   "titolo": "«Non c’è più posto»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2553,
+   "c1": 3424,
+   "titolo": "«Vieni con noi e staremo allegri!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3424,
+   "c1": 4890,
+   "titolo": "Un bacio all’orecchio",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 4890,
+   "c1": 6908,
+   "titolo": "Tutti la notte dormono",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6908,
+   "c1": 8724,
+   "titolo": "Il Paese dei balocchi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 8724,
+   "c1": 10106,
+   "titolo": "«Oh! che bella vita!»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     156,
+     -23.2
+    ],
+    [
+     6828,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_alba-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6828,
+     -36.5
+    ],
+    [
+     6908,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_carnevale-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6908,
+     -25.4
+    ],
+    [
+     9809,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9809,
+     -29.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c31-M1-ruote-fasciate-di-stoppa",
+   "file": "anelli/c31-M1-ruote-fasciate-di-stoppa.mp4",
+   "battuta_s": 4.090909,
+   "db": -15.5
+  },
+  {
+   "car": 1255,
+   "anello": "c31-M2-piu-posto-non-c-e",
+   "file": "anelli/c31-M2-piu-posto-non-c-e.mp4",
+   "battuta_s": 3.75,
+   "db": -14
+  },
+  {
+   "car": 1890,
+   "anello": "c31-M2-piu-posto-non-c-e",
+   "file": "anelli/c31-M2-piu-posto-non-c-e.mp4",
+   "battuta_s": 3.75,
+   "db": -17
+  },
+  {
+   "car": 2553,
+   "anello": "c31-M3-vieni-con-noi",
+   "file": "anelli/c31-M3-vieni-con-noi.mp4",
+   "battuta_s": 1.363636,
+   "db": -12.5
+  },
+  {
+   "car": 3424,
+   "anello": "c31-M4-un-bacio-all-orecchio",
+   "file": "anelli/c31-M4-un-bacio-all-orecchio.mp4",
+   "battuta_s": 3.461538,
+   "db": -12.5
+  },
+  {
+   "car": 4890,
+   "anello": "c31-M5-tutti-la-notte-dormono",
+   "file": "anelli/c31-M5-tutti-la-notte-dormono.mp4",
+   "battuta_s": 4.285714,
+   "db": -16
+  },
+  {
+   "car": 5606,
+   "anello": "c31-M5-tutti-la-notte-dormono",
+   "file": "anelli/c31-M5-tutti-la-notte-dormono.mp4",
+   "battuta_s": 4.285714,
+   "db": -19
+  },
+  {
+   "car": 6908,
+   "anello": "c31-M6-il-paese-dei-balocchi",
+   "file": "anelli/c31-M6-il-paese-dei-balocchi.mp4",
+   "battuta_s": 1.071429,
+   "db": -7.5
+  },
+  {
+   "car": 8724,
+   "anello": "c31-M7-oh-che-bella-vita",
+   "file": "anelli/c31-M7-oh-che-bella-vita.mp4",
+   "battuta_s": 1.394949,
+   "db": -17,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 572,
+   "car_fine": 735,
+   "id": "D1",
+   "file": "rumori/asino_sbuffa-2.mp4",
+   "db": -16.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "I ciuchini sbuffano"
+  },
+  {
+   "car": 2779,
+   "car_fine": 2857,
+   "id": "D2",
+   "file": "rumori/bimbi_giocano-1-lontano.mp4",
+   "db": -20.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "Cento voci"
+  },
+  {
+   "car": 3733,
+   "car_fine": 3759,
+   "id": "D3",
+   "file": "rumori/caduta-3.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "A gambe all’aria"
+  },
+  {
+   "car": 4239,
+   "car_fine": 4325,
+   "id": "D4",
+   "file": "rumori/applausi-2-lontano.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.66,
+   "durata_min_s": 5.36,
+   "nome": "Applausi dal carro"
+  },
+  {
+   "car": 5315,
+   "car_fine": 5480,
+   "id": "D5",
+   "file": "rumori/ruote_carro-2-lontano.mp4",
+   "db": -22.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il carro corre"
+  },
+  {
+   "car": 7157,
+   "car_fine": 8300,
+   "id": "D6",
+   "file": "rumori/bimbi_giocano-1-lontano.mp4",
+   "db": -16.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "Branchi di monelli"
+  },
+  {
+   "car": 7704,
+   "car_fine": 8300,
+   "id": "D7",
+   "file": "rumori/mani_battute-4.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Chi batte le mani"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 5526,
+   "car_fine": 5962,
+   "scena": "C1",
+   "titolo": "Il ciuchino piange",
+   "file": "cinema/c31-vocina.mp4",
+   "db": -14.0,
+   "entra_s": 1.2,
+   "ripeti": true,
+   "ambiente_db": -4
+  },
+  {
+   "car": 5962,
+   "car_fine": 6244,
+   "scena": "C1",
+   "titolo": "Il ciuchino piange",
+   "file": "cinema/c31-piange.mp4",
+   "db": -13.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.1,
+   "tace_ambiente": false,
+   "ambiente_db": -8,
+   "spazio_db": -5
+  }
+ ]
+}
