@@ -1,0 +1,313 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 27,
+ "titolo": "Capitolo XXVII",
+ "caratteri": 10032,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2155,
+   "titolo": "Una brutta celia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2155,
+   "c1": 4744,
+   "titolo": "«Cucù!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 4744,
+   "c1": 5613,
+   "titolo": "Il Trattato di Aritmetica",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 5613,
+   "c1": 7038,
+   "titolo": "«Eugenio!… povero Eugenio mio!»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7038,
+   "c1": 8973,
+   "titolo": "«Via con noi!»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 8973,
+   "c1": 10032,
+   "titolo": "Come una palla di fucile",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     133,
+     -18.9
+    ],
+    [
+     8332,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8332,
+     -18.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c27-M1-una-brutta-celia",
+   "file": "anelli/c27-M1-una-brutta-celia.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 770,
+   "anello": "c27-M1-una-brutta-celia",
+   "file": "anelli/c27-M1-una-brutta-celia.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 2155,
+   "anello": "c27-M2-sette-peccati-mortali",
+   "file": "anelli/c27-M2-sette-peccati-mortali.mp4",
+   "battuta_s": 0.869565,
+   "db": -11
+  },
+  {
+   "car": 2675,
+   "anello": "c27-M2-sette-peccati-mortali",
+   "file": "anelli/c27-M2-sette-peccati-mortali.mp4",
+   "battuta_s": 0.869565,
+   "db": -8
+  },
+  {
+   "car": 4744,
+   "anello": "c27-M3-il-trattato-di-aritmetica",
+   "file": "anelli/c27-M3-il-trattato-di-aritmetica.mp4",
+   "battuta_s": 1.0,
+   "db": -9
+  },
+  {
+   "car": 5613,
+   "anello": "c27-M4-eugenio",
+   "file": "anelli/c27-M4-eugenio.mp4",
+   "battuta_s": 1.935484,
+   "db": -9
+  },
+  {
+   "car": 5934,
+   "anello": "c27-M4-eugenio",
+   "file": "anelli/c27-M4-eugenio.mp4",
+   "battuta_s": 1.935484,
+   "db": -12
+  },
+  {
+   "car": 7038,
+   "anello": "c27-M5-via-con-noi",
+   "file": "anelli/c27-M5-via-con-noi.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 7889,
+   "anello": "c27-M5-via-con-noi",
+   "file": "anelli/c27-M5-via-con-noi.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 8973,
+   "anello": "c27-M6-come-una-palla-di-fucile",
+   "file": "anelli/c27-M6-come-una-palla-di-fucile.mp4",
+   "battuta_s": 0.839682,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 568,
+   "car_fine": 769,
+   "id": "D1",
+   "file": "rumori/bimbi_giocano-1-lontano.mp4",
+   "db": -17.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "Risatacce"
+  },
+  {
+   "car": 2691,
+   "car_fine": 2723,
+   "id": "D2",
+   "file": "rumori/schiaffo-m396345-0.05.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "Il primo pugno"
+  },
+  {
+   "car": 3667,
+   "car_fine": 3701,
+   "id": "D3",
+   "file": "rumori/sassi_acqua-1.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "I libri in mare"
+  },
+  {
+   "car": 5145,
+   "car_fine": 5407,
+   "id": "D4",
+   "file": "rumori/libri-f346632.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "Il Trattato di Aritmetica"
+  },
+  {
+   "car": 5545,
+   "car_fine": 5612,
+   "id": "D5",
+   "file": "rumori/passi_corsa-2.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Scappano tutti"
+  },
+  {
+   "car": 5726,
+   "car_fine": 5933,
+   "id": "D6",
+   "file": "rumori/acqua_lava-3.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Il fazzoletto bagnato"
+  },
+  {
+   "car": 6992,
+   "car_fine": 7048,
+   "id": "D7",
+   "file": "rumori/passi_ghiaia-2-arriva.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Passi che si avvicinano"
+  },
+  {
+   "car": 8281,
+   "car_fine": 8331,
+   "id": "D8",
+   "file": "rumori/stivali-2.mp4",
+   "db": -16.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "In mezzo ai carabinieri"
+  },
+  {
+   "car": 9558,
+   "car_fine": 10031,
+   "id": "D9",
+   "file": "rumori/cane-5.mp4",
+   "db": -11.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.48,
+   "durata_min_s": 2.44,
+   "nome": "Il mastino"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 4940,
+   "car_fine": 5253,
+   "scena": "C1",
+   "titolo": "Un colpo solo",
+   "file": "cinema/c27-lancio.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 5253,
+   "car_fine": 5613,
+   "scena": "C1",
+   "titolo": "Un colpo solo",
+   "file": "cinema/c27-colpo.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false,
+   "ambiente_db": -6,
+   "spazio_db": -4
+  }
+ ]
+}

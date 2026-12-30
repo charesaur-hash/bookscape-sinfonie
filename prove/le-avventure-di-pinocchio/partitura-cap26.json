@@ -1,0 +1,180 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 26,
+ "titolo": "Capitolo XXVI",
+ "caratteri": 4263,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1653,
+   "titolo": "Un burattino a scuola",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1653,
+   "c1": 2457,
+   "titolo": "Sempre il primo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2457,
+   "c1": 4263,
+   "titolo": "Grosso come una montagna",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     146,
+     -23.3
+    ],
+    [
+     2457,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2457,
+     -20.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c26-M1-un-burattino-a-scuola",
+   "file": "anelli/c26-M1-un-burattino-a-scuola.mp4",
+   "battuta_s": 1.016949,
+   "db": -9
+  },
+  {
+   "car": 746,
+   "anello": "c26-M1-un-burattino-a-scuola",
+   "file": "anelli/c26-M1-un-burattino-a-scuola.mp4",
+   "battuta_s": 1.016949,
+   "db": -12
+  },
+  {
+   "car": 1653,
+   "anello": "c26-M2-sempre-il-primo",
+   "file": "anelli/c26-M2-sempre-il-primo.mp4",
+   "battuta_s": 1.25,
+   "db": -10
+  },
+  {
+   "car": 2114,
+   "anello": "c26-M2-sempre-il-primo",
+   "file": "anelli/c26-M2-sempre-il-primo.mp4",
+   "battuta_s": 1.25,
+   "db": -13
+  },
+  {
+   "car": 2457,
+   "anello": "c26-M3-grosso-come-una-montagna",
+   "file": "anelli/c26-M3-grosso-come-una-montagna.mp4",
+   "battuta_s": 1.037357,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 3734,
+   "anello": "c26-M3-grosso-come-una-montagna",
+   "file": "anelli/c26-M3-grosso-come-una-montagna.mp4",
+   "battuta_s": 1.037357,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 236,
+   "car_fine": 549,
+   "id": "D1",
+   "file": "rumori/bimbi_giocano-1-lontano.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 4.91,
+   "nome": "La scolaresca ride"
+  },
+  {
+   "car": 1171,
+   "car_fine": 1209,
+   "id": "D2",
+   "file": "rumori/sedia-2.mp4",
+   "db": -22.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.06,
+   "nome": "Una pedata sotto la tavola"
+  },
+  {
+   "car": 1703,
+   "car_fine": 1829,
+   "id": "D3",
+   "file": "rumori/penna-f513470.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Attento, studioso"
+  },
+  {
+   "car": 2488,
+   "car_fine": 2600,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-4.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Verso la scuola"
+  },
+  {
+   "car": 3844,
+   "car_fine": 3958,
+   "id": "D5",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -3.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Corrono al mare"
+  }
+ ]
+}

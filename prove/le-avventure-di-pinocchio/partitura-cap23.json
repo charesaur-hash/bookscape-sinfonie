@@ -1,0 +1,421 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 23,
+ "titolo": "Capitolo XXIII",
+ "caratteri": 8370,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1223,
+   "titolo": "Dove c’era la casina",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1223,
+   "c1": 2838,
+   "titolo": "Qui giace",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2838,
+   "c1": 4320,
+   "titolo": "Un grosso Colombo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4320,
+   "c1": 5931,
+   "titolo": "A cavallo del Colombo",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 5931,
+   "c1": 7456,
+   "titolo": "Un guscio di noce",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7456,
+   "c1": 8370,
+   "titolo": "«Voglio salvare il mio babbo!»",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     193,
+     -19.0
+    ],
+    [
+     883,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_notte-m553733-5.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     883,
+     -21.4
+    ],
+    [
+     2838,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2838,
+     -21.7
+    ],
+    [
+     4320,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_vento_steppa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4320,
+     -18.1
+    ],
+    [
+     5879,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5879,
+     -17.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c23-M1-dove-c-era-la-casina",
+   "file": "anelli/c23-M1-dove-c-era-la-casina.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 1223,
+   "anello": "c23-M2-qui-giace",
+   "file": "anelli/c23-M2-qui-giace.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 1811,
+   "anello": "c23-M2-qui-giace",
+   "file": "anelli/c23-M2-qui-giace.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 2838,
+   "anello": "c23-M3-un-grosso-colombo",
+   "file": "anelli/c23-M3-un-grosso-colombo.mp4",
+   "battuta_s": 4.090909,
+   "db": -12
+  },
+  {
+   "car": 4320,
+   "anello": "c23-M4-a-cavallo-del-colombo",
+   "file": "anelli/c23-M4-a-cavallo-del-colombo.mp4",
+   "battuta_s": 2.903226,
+   "db": -8
+  },
+  {
+   "car": 5554,
+   "anello": "c23-M4-a-cavallo-del-colombo",
+   "file": "anelli/c23-M4-a-cavallo-del-colombo.mp4",
+   "battuta_s": 2.903226,
+   "db": -11
+  },
+  {
+   "car": 5931,
+   "anello": "c23-M5-un-guscio-di-noce",
+   "file": "anelli/c23-M5-un-guscio-di-noce.mp4",
+   "battuta_s": 3.6,
+   "db": -11
+  },
+  {
+   "car": 6647,
+   "anello": "c23-M5-un-guscio-di-noce",
+   "file": "anelli/c23-M5-un-guscio-di-noce.mp4",
+   "battuta_s": 3.6,
+   "db": -8
+  },
+  {
+   "car": 7456,
+   "anello": "c23-M6-voglio-salvare-il-mio-babbo",
+   "file": "anelli/c23-M6-voglio-salvare-il-mio-babbo.mp4",
+   "battuta_s": 5.533333,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 7758,
+   "anello": "c23-M6-voglio-salvare-il-mio-babbo",
+   "file": "anelli/c23-M6-voglio-salvare-il-mio-babbo.mp4",
+   "battuta_s": 5.533333,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 288,
+   "car_fine": 448,
+   "id": "D1",
+   "file": "rumori/passi_erba-3.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Corre per i campi"
+  },
+  {
+   "car": 1442,
+   "car_fine": 1790,
+   "id": "D2",
+   "file": "rumori/caduta-3.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Cade sulla pietra"
+  },
+  {
+   "car": 3386,
+   "car_fine": 3463,
+   "id": "D3",
+   "file": "rumori/ali-f616623.mp4",
+   "db": -3.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il Colombo si posa"
+  },
+  {
+   "car": 4549,
+   "car_fine": 4931,
+   "id": "D4",
+   "file": "rumori/ali-f616623.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Prendono il volo"
+  },
+  {
+   "car": 5254,
+   "car_fine": 5312,
+   "id": "D5",
+   "file": "rumori/ciotola-1.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "La colombaia"
+  },
+  {
+   "car": 6090,
+   "car_fine": 6171,
+   "id": "D6",
+   "file": "rumori/folla_grido-2-lontano.mp4",
+   "db": -18.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "La gente sulla spiaggia"
+  },
+  {
+   "car": 6829,
+   "car_fine": 7134,
+   "id": "D7",
+   "file": "rumori/onda_grossa-5.mp4",
+   "db": -6.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "I cavalloni"
+  },
+  {
+   "car": 7479,
+   "car_fine": 7598,
+   "id": "D8",
+   "file": "rumori/onda_grossa-1.mp4",
+   "db": -13.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "L’ondata"
+  },
+  {
+   "car": 7849,
+   "car_fine": 7900,
+   "id": "D9",
+   "file": "rumori/tuffo-3.mp4",
+   "db": -4.4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.52,
+   "durata_min_s": 1.76,
+   "nome": "Si getta in mare"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 883,
+   "car_fine": 1070,
+   "scena": "C1",
+   "titolo": "La pietra",
+   "file": "cinema/c23-presentimento.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 1070,
+   "car_fine": 1340,
+   "scena": "C1",
+   "titolo": "La pietra",
+   "file": "cinema/c23-pietra.mp4",
+   "db": -10.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -8
+  },
+  {
+   "car": 1340,
+   "car_fine": 1791,
+   "scena": "C1",
+   "titolo": "La pietra",
+   "file": "cinema/c23-pianto.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.1,
+   "tace_ambiente": false,
+   "spazio_db": -5
+  },
+  {
+   "car": 7456,
+   "car_fine": 7599,
+   "scena": "C2",
+   "titolo": "L’ondata",
+   "file": "cinema/c23-ondata.mp4",
+   "db": -7.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 7599,
+   "car_fine": 7758,
+   "scena": "C2",
+   "titolo": "L’ondata",
+   "file": "cinema/c23-preghiera.mp4",
+   "db": -10.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -5
+  },
+  {
+   "car": 7758,
+   "car_fine": 8222,
+   "scena": "C2",
+   "titolo": "L’ondata",
+   "file": "cinema/c23-salto.mp4",
+   "db": -8.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 8222,
+   "car_fine": 8369,
+   "scena": "C2",
+   "titolo": "L’ondata",
+   "file": "cinema/c23-preghiera2.mp4",
+   "db": -11.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -4
+  }
+ ]
+}

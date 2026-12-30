@@ -1,0 +1,291 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 24,
+ "titolo": "Capitolo XXIV",
+ "caratteri": 9312,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 929,
+   "titolo": "Tutta quanta la notte",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 929,
+   "c1": 2038,
+   "titolo": "Buono come un olio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 2038,
+   "c1": 4148,
+   "titolo": "Un Delfino così garbato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4148,
+   "c1": 6935,
+   "titolo": "Le Api industriose",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6935,
+   "c1": 8397,
+   "titolo": "Due brocche d’acqua",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8397,
+   "c1": 9312,
+   "titolo": "«Anche voi avete i capelli turchini!»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_temporale-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     70,
+     -10.7
+    ],
+    [
+     304,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_costa-5.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     304,
+     -21.8
+    ],
+    [
+     4148,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4148,
+     -16.7
+    ],
+    [
+     8127,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8127,
+     -20.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c24-M1-tutta-quanta-la-notte",
+   "file": "anelli/c24-M1-tutta-quanta-la-notte.mp4",
+   "battuta_s": 3.103448,
+   "db": -8
+  },
+  {
+   "car": 929,
+   "anello": "c24-M2-buono-come-un-olio",
+   "file": "anelli/c24-M2-buono-come-un-olio.mp4",
+   "battuta_s": 4.285714,
+   "db": -10
+  },
+  {
+   "car": 2038,
+   "anello": "c24-M3-un-delfino-cosi-garbato",
+   "file": "anelli/c24-M3-un-delfino-cosi-garbato.mp4",
+   "battuta_s": 1.730769,
+   "db": -12
+  },
+  {
+   "car": 3799,
+   "anello": "c24-M3-un-delfino-cosi-garbato",
+   "file": "anelli/c24-M3-un-delfino-cosi-garbato.mp4",
+   "battuta_s": 1.730769,
+   "db": -9
+  },
+  {
+   "car": 4148,
+   "anello": "c24-M4-le-api-industriose",
+   "file": "anelli/c24-M4-le-api-industriose.mp4",
+   "battuta_s": 1.034483,
+   "db": -9
+  },
+  {
+   "car": 5657,
+   "anello": "c24-M4-le-api-industriose",
+   "file": "anelli/c24-M4-le-api-industriose.mp4",
+   "battuta_s": 1.034483,
+   "db": -12
+  },
+  {
+   "car": 6935,
+   "anello": "c24-M5-due-brocche-d-acqua",
+   "file": "anelli/c24-M5-due-brocche-d-acqua.mp4",
+   "battuta_s": 3.913043,
+   "db": -12
+  },
+  {
+   "car": 7705,
+   "anello": "c24-M5-due-brocche-d-acqua",
+   "file": "anelli/c24-M5-due-brocche-d-acqua.mp4",
+   "battuta_s": 3.913043,
+   "db": -9
+  },
+  {
+   "car": 8397,
+   "anello": "c24-M6-i-capelli-turchini",
+   "file": "anelli/c24-M6-i-capelli-turchini.mp4",
+   "battuta_s": 6.093333,
+   "db": -8,
+   "ripeti": false
+  },
+  {
+   "car": 8723,
+   "anello": "c24-M6-i-capelli-turchini",
+   "file": "anelli/c24-M6-i-capelli-turchini.mp4",
+   "battuta_s": 6.093333,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 241,
+   "car_fine": 331,
+   "id": "D1",
+   "file": "rumori/tuono-3.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "Il tuono sul mare"
+  },
+  {
+   "car": 652,
+   "car_fine": 744,
+   "id": "D2",
+   "file": "rumori/onda_grossa-3.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "L’ondata che lo salva"
+  },
+  {
+   "car": 2005,
+   "car_fine": 2061,
+   "id": "D3",
+   "file": "rumori/nuoto-f637957.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il Delfino"
+  },
+  {
+   "car": 3836,
+   "car_fine": 4147,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La viottola"
+  },
+  {
+   "car": 4337,
+   "car_fine": 4463,
+   "id": "D5",
+   "file": "rumori/martello-m337813-0.6-lontano.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.85,
+   "nome": "Tutti lavorano"
+  },
+  {
+   "car": 7223,
+   "car_fine": 7314,
+   "id": "D6",
+   "file": "rumori/acqua_spruzzo-5.mp4",
+   "db": -11.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.84,
+   "durata_min_s": 1.99,
+   "nome": "Beve alla brocca"
+  },
+  {
+   "car": 8285,
+   "car_fine": 8396,
+   "id": "D7",
+   "file": "rumori/posate-3.mp4",
+   "db": -14.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Mangia tutto"
+  }
+ ]
+}

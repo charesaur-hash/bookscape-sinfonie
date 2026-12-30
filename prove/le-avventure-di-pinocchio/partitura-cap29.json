@@ -1,0 +1,371 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 29,
+ "titolo": "Capitolo XXIX",
+ "caratteri": 11281,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1572,
+   "titolo": "«Salvami, Alidoro!»",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 1572,
+   "c1": 2555,
+   "titolo": "«Quel che è fatto è reso»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2555,
+   "c1": 4987,
+   "titolo": "«Conosco benissimo Pinocchio»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4987,
+   "c1": 6220,
+   "titolo": "Un passo avanti e uno indietro",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6220,
+   "c1": 8520,
+   "titolo": "«Le Lumache non hanno mai fretta»",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 8520,
+   "c1": 10052,
+   "titolo": "Nove ore per quattro piani",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10052,
+   "c1": 11281,
+   "titolo": "«Domani»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     195,
+     -24.5
+    ],
+    [
+     1572,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1572,
+     -22.0
+    ],
+    [
+     5707,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_pioggia-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5707,
+     -17.1
+    ],
+    [
+     8520,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8520,
+     -22.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c29-M1-salvami-alidoro",
+   "file": "anelli/c29-M1-salvami-alidoro.mp4",
+   "battuta_s": 0.909091,
+   "db": -9
+  },
+  {
+   "car": 367,
+   "anello": "c29-M1-salvami-alidoro",
+   "file": "anelli/c29-M1-salvami-alidoro.mp4",
+   "battuta_s": 0.909091,
+   "db": -12
+  },
+  {
+   "car": 713,
+   "anello": "c29-M1-salvami-alidoro",
+   "file": "anelli/c29-M1-salvami-alidoro.mp4",
+   "battuta_s": 0.909091,
+   "db": -9
+  },
+  {
+   "car": 1572,
+   "anello": "c29-M2-quel-che-e-fatto-e-reso",
+   "file": "anelli/c29-M2-quel-che-e-fatto-e-reso.mp4",
+   "battuta_s": 1.5,
+   "db": -13
+  },
+  {
+   "car": 2555,
+   "anello": "c29-M3-conosco-benissimo-pinocchio",
+   "file": "anelli/c29-M3-conosco-benissimo-pinocchio.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 4987,
+   "anello": "c29-M4-un-passo-avanti-e-uno-indietro",
+   "file": "anelli/c29-M4-un-passo-avanti-e-uno-indietro.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 5403,
+   "anello": "c29-M4-un-passo-avanti-e-uno-indietro",
+   "file": "anelli/c29-M4-un-passo-avanti-e-uno-indietro.mp4",
+   "battuta_s": 1.578947,
+   "db": -12
+  },
+  {
+   "car": 5707,
+   "anello": "c29-M4-un-passo-avanti-e-uno-indietro",
+   "file": "anelli/c29-M4-un-passo-avanti-e-uno-indietro.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 6220,
+   "anello": "c29-M5-le-lumache-non-hanno-mai-fretta",
+   "file": "anelli/c29-M5-le-lumache-non-hanno-mai-fretta.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 6883,
+   "anello": "c29-M5-le-lumache-non-hanno-mai-fretta",
+   "file": "anelli/c29-M5-le-lumache-non-hanno-mai-fretta.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 7188,
+   "anello": "c29-M5-le-lumache-non-hanno-mai-fretta",
+   "file": "anelli/c29-M5-le-lumache-non-hanno-mai-fretta.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 7543,
+   "anello": "c29-M5-le-lumache-non-hanno-mai-fretta",
+   "file": "anelli/c29-M5-le-lumache-non-hanno-mai-fretta.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 8520,
+   "anello": "c29-M6-nove-ore-per-quattro-piani",
+   "file": "anelli/c29-M6-nove-ore-per-quattro-piani.mp4",
+   "battuta_s": 1.666667,
+   "db": -13
+  },
+  {
+   "car": 9350,
+   "anello": "c29-M6-nove-ore-per-quattro-piani",
+   "file": "anelli/c29-M6-nove-ore-per-quattro-piani.mp4",
+   "battuta_s": 1.666667,
+   "db": -10
+  },
+  {
+   "car": 10052,
+   "anello": "c29-M7-domani",
+   "file": "anelli/c29-M7-domani.mp4",
+   "battuta_s": 3.148718,
+   "db": -8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 811,
+   "car_fine": 882,
+   "id": "D1",
+   "file": "rumori/cane_ringhia-2.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Alidoro ringhia"
+  },
+  {
+   "car": 1305,
+   "car_fine": 1361,
+   "id": "D2",
+   "file": "rumori/passi_erba-4.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 3.51,
+   "nome": "Via come un baleno"
+  },
+  {
+   "car": 1517,
+   "car_fine": 1571,
+   "id": "D3",
+   "file": "rumori/tosse-5-lontano.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il pescatore tossisce"
+  },
+  {
+   "car": 5228,
+   "car_fine": 5402,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -4.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Verso il paese"
+  },
+  {
+   "car": 6191,
+   "car_fine": 6219,
+   "id": "D5",
+   "file": "rumori/bussa-4.mp4",
+   "db": -6.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "Un colpettino"
+  },
+  {
+   "car": 6263,
+   "car_fine": 6435,
+   "id": "D6",
+   "file": "rumori/finestra-4-lontano.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "Una finestra, lassù"
+  },
+  {
+   "car": 7543,
+   "car_fine": 7904,
+   "id": "D7",
+   "file": "rumori/orologio_batte-23-lontano.mp4",
+   "db": -19.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 24.0,
+   "durata_min_s": 24.0,
+   "nome": "La mezzanotte"
+  },
+  {
+   "car": 8133,
+   "car_fine": 8397,
+   "id": "D8",
+   "file": "rumori/calcio_porta-f403676.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una pedata nell’uscio"
+  },
+  {
+   "car": 8552,
+   "car_fine": 8756,
+   "id": "D9",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -5.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.63,
+   "nome": "La porta si apre"
+  },
+  {
+   "car": 9406,
+   "car_fine": 9516,
+   "id": "D10",
+   "file": "rumori/vassoio-1.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Il vassoio d’argento"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 25,
+ "titolo": "Capitolo XXV",
+ "caratteri": 4336,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2119,
+   "titolo": "«Mi lasciasti bambina, e ora mi ritrovi donna»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2119,
+   "c1": 3124,
+   "titolo": "«Dunque non è vero che tu sia morta?»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 3124,
+   "c1": 4336,
+   "titolo": "«Mi pare un po’ tardi…»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     130,
+     -23.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c25-M1-mi-lasciasti-bambina",
+   "file": "anelli/c25-M1-mi-lasciasti-bambina.mp4",
+   "battuta_s": 3.913043,
+   "db": -9
+  },
+  {
+   "car": 365,
+   "anello": "c25-M1-mi-lasciasti-bambina",
+   "file": "anelli/c25-M1-mi-lasciasti-bambina.mp4",
+   "battuta_s": 3.913043,
+   "db": -12
+  },
+  {
+   "car": 2119,
+   "anello": "c25-M2-dunque-non-e-vero",
+   "file": "anelli/c25-M2-dunque-non-e-vero.mp4",
+   "battuta_s": 4.736842,
+   "db": -12
+  },
+  {
+   "car": 3124,
+   "anello": "c25-M3-mi-pare-un-po-tardi",
+   "file": "anelli/c25-M3-mi-pare-un-po-tardi.mp4",
+   "battuta_s": 1.187255,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2927,
+   "car_fine": 2952,
+   "id": "D1",
+   "file": "rumori/sedia-6.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.47,
+   "durata_min_s": 1.03,
+   "nome": "Salta dall’allegrezza"
+  }
+ ]
+}
