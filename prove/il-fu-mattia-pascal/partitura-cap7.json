@@ -1,0 +1,666 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 7,
+ "titolo": "Cambio treno",
+ "caratteri": 22957,
+ "versione": 22,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1401,
+   "titolo": "Farò il mugnaio",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1401,
+   "c1": 2907,
+   "titolo": "«To’, qua di nuovo?»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2907,
+   "c1": 4731,
+   "titolo": "Là, là, là e là",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4731,
+   "c1": 6334,
+   "titolo": "I doni del Lama",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 6334,
+   "c1": 7764,
+   "titolo": "Ci telegrafano da Miragno",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7764,
+   "c1": 9134,
+   "titolo": "«Possibile?»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9134,
+   "c1": 10325,
+   "titolo": "Nell’acqua verdastra",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 10325,
+   "c1": 11122,
+   "titolo": "Libero! libero! libero!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11122,
+   "c1": 12612,
+   "titolo": "Il binario deserto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12612,
+   "c1": 14084,
+   "titolo": "Il pezzo forte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14084,
+   "c1": 15482,
+   "titolo": "«Come mi chiamo?»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 15482,
+   "c1": 16805,
+   "titolo": "«Il Foglietto? Non lo conosco»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 16805,
+   "c1": 18755,
+   "titolo": "Mattia Pascal",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 18755,
+   "c1": 20165,
+   "titolo": "«Vale, diletto amico, vale!»",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 20165,
+   "c1": 21595,
+   "titolo": "Un altro, un forestiere",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 21595,
+   "c1": 22957,
+   "titolo": "Una croce, e non se ne parli più!",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_treno-1.mp4",
+   "volume": [
+    [
+     0,
+     -27.1
+    ],
+    [
+     10123,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11630,
+     -18.3
+    ],
+    [
+     13552,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_viaggio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13552,
+     -21.2
+    ],
+    [
+     15482,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16631,
+     -24.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-faro-il-mugnaio",
+   "file": "anelli/c7-M1-faro-il-mugnaio.mp4",
+   "battuta_s": 3.103448,
+   "db": -16.1
+  },
+  {
+   "car": 1401,
+   "anello": "c7-M2-non-t-eri-rotto-il-collo",
+   "file": "anelli/c7-M2-non-t-eri-rotto-il-collo.mp4",
+   "battuta_s": 1.25,
+   "db": -11.8
+  },
+  {
+   "car": 2907,
+   "anello": "c7-M3-ottantuno-mila",
+   "file": "anelli/c7-M3-ottantuno-mila.mp4",
+   "battuta_s": 1.071428,
+   "db": -11.8
+  },
+  {
+   "car": 4397,
+   "anello": "c7-M3-ottantuno-mila",
+   "file": "anelli/c7-M3-ottantuno-mila.mp4",
+   "battuta_s": 1.071428,
+   "db": -14.8
+  },
+  {
+   "car": 4731,
+   "anello": "c7-M4-i-doni-del-lama",
+   "file": "anelli/c7-M4-i-doni-del-lama.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.4
+  },
+  {
+   "car": 6334,
+   "anello": "c7-M5-suicidio",
+   "file": "anelli/c7-M5-suicidio.mp4",
+   "battuta_s": 1.818182,
+   "db": -14.6
+  },
+  {
+   "car": 7080,
+   "anello": "c7-M5-suicidio",
+   "file": "anelli/c7-M5-suicidio.mp4",
+   "battuta_s": 1.818182,
+   "db": -17.6
+  },
+  {
+   "car": 7764,
+   "anello": "c7-M6-possibile",
+   "file": "anelli/c7-M6-possibile.mp4",
+   "battuta_s": 1.111111,
+   "db": -9.3
+  },
+  {
+   "car": 9134,
+   "anello": "c7-M7-nell-acqua-verdastra",
+   "file": "anelli/c7-M7-nell-acqua-verdastra.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.1
+  },
+  {
+   "car": 10325,
+   "anello": "c7-M8-libero",
+   "file": "anelli/c7-M8-libero.mp4",
+   "battuta_s": 1.153846,
+   "db": -6.5
+  },
+  {
+   "car": 11122,
+   "anello": "c7-M9-il-binario-deserto",
+   "file": "anelli/c7-M9-il-binario-deserto.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.4
+  },
+  {
+   "car": 12612,
+   "anello": "c7-M10-il-pezzo-forte",
+   "file": "anelli/c7-M10-il-pezzo-forte.mp4",
+   "battuta_s": 1.304348,
+   "db": -10.5
+  },
+  {
+   "car": 12958,
+   "anello": "c7-M10-il-pezzo-forte",
+   "file": "anelli/c7-M10-il-pezzo-forte.mp4",
+   "battuta_s": 1.304348,
+   "db": -13.5
+  },
+  {
+   "car": 13302,
+   "anello": "c7-M10-il-pezzo-forte",
+   "file": "anelli/c7-M10-il-pezzo-forte.mp4",
+   "battuta_s": 1.304348,
+   "db": -10.5
+  },
+  {
+   "car": 14084,
+   "anello": "c7-M11-come-mi-chiamo",
+   "file": "anelli/c7-M11-come-mi-chiamo.mp4",
+   "battuta_s": 1.363636,
+   "db": -14.6
+  },
+  {
+   "car": 14608,
+   "anello": "c7-M11-come-mi-chiamo",
+   "file": "anelli/c7-M11-come-mi-chiamo.mp4",
+   "battuta_s": 1.363636,
+   "db": -17.6
+  },
+  {
+   "car": 14918,
+   "anello": "c7-M11-come-mi-chiamo",
+   "file": "anelli/c7-M11-come-mi-chiamo.mp4",
+   "battuta_s": 1.363636,
+   "db": -14.6
+  },
+  {
+   "car": 15482,
+   "anello": "c7-M12-il-foglietto-non-lo-conosco",
+   "file": "anelli/c7-M12-il-foglietto-non-lo-conosco.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 16037,
+   "anello": "c7-M12-il-foglietto-non-lo-conosco",
+   "file": "anelli/c7-M12-il-foglietto-non-lo-conosco.mp4",
+   "battuta_s": 1.428572,
+   "db": -17.6
+  },
+  {
+   "car": 16409,
+   "anello": "c7-M12-il-foglietto-non-lo-conosco",
+   "file": "anelli/c7-M12-il-foglietto-non-lo-conosco.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 16805,
+   "anello": "c7-M13-necrologia",
+   "file": "anelli/c7-M13-necrologia.mp4",
+   "battuta_s": 1.904762,
+   "db": -11.8
+  },
+  {
+   "car": 18755,
+   "anello": "c7-M14-vale-diletto-amico",
+   "file": "anelli/c7-M14-vale-diletto-amico.mp4",
+   "battuta_s": 1.666667,
+   "db": -13.1
+  },
+  {
+   "car": 20165,
+   "anello": "c7-M15-un-altro-s-era-ucciso",
+   "file": "anelli/c7-M15-un-altro-s-era-ucciso.mp4",
+   "battuta_s": 1.818182,
+   "db": -16.4
+  },
+  {
+   "car": 21595,
+   "anello": "c7-M16-una-croce-e-non-se-ne-parli-piu",
+   "file": "anelli/c7-M16-una-croce-e-non-se-ne-parli-piu.mp4",
+   "battuta_s": 1.334313,
+   "db": -11.8,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 237,
+   "car_fine": 347,
+   "id": "D1",
+   "file": "rumori/mulino_ruota-1-lontano.mp4",
+   "db": -18.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "Le macine e l’acqua"
+  },
+  {
+   "car": 1401,
+   "car_fine": 1874,
+   "id": "D2",
+   "file": "rumori/treno_fischio-2-lontano.mp4",
+   "db": -23.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il fischio del treno"
+  },
+  {
+   "car": 2234,
+   "car_fine": 2641,
+   "id": "D3",
+   "file": "rumori/serratura-2.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.24,
+   "durata_min_s": 0.87,
+   "nome": "La chiave della biblioteca"
+  },
+  {
+   "car": 3126,
+   "car_fine": 3209,
+   "id": "D4",
+   "file": "rumori/banconote-4.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "I biglietti da mille"
+  },
+  {
+   "car": 4378,
+   "car_fine": 4417,
+   "id": "D5",
+   "file": "rumori/banconote-4.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "I conti dei creditori"
+  },
+  {
+   "car": 5178,
+   "car_fine": 5541,
+   "id": "D6",
+   "file": "rumori/giornale-2.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il giornale spiegato"
+  },
+  {
+   "car": 6193,
+   "car_fine": 6294,
+   "id": "D7",
+   "file": "rumori/treno_ferma-1.mp4",
+   "db": -13.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una stazione"
+  },
+  {
+   "car": 6369,
+   "car_fine": 6478,
+   "id": "D8",
+   "file": "rumori/giornale-2.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Volta la pagina"
+  },
+  {
+   "car": 8915,
+   "car_fine": 9030,
+   "id": "D9",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il giornale spiegazzato"
+  },
+  {
+   "car": 10132,
+   "car_fine": 10324,
+   "id": "D10",
+   "file": "rumori/treno_ferma-2.mp4",
+   "db": -27.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il treno si ferma"
+  },
+  {
+   "car": 11009,
+   "car_fine": 11110,
+   "id": "D11",
+   "file": "rumori/treno_parte-2.mp4",
+   "db": -21.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il treno riparte"
+  },
+  {
+   "car": 11548,
+   "car_fine": 11771,
+   "id": "D12",
+   "file": "rumori/civetta-2-lontano.mp4",
+   "db": -20.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La notte ad Alenga"
+  },
+  {
+   "car": 13552,
+   "car_fine": 13653,
+   "id": "D13",
+   "file": "rumori/carrozza_parte-2.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il calessino"
+  },
+  {
+   "car": 14386,
+   "car_fine": 14565,
+   "id": "D14",
+   "file": "rumori/cavallo_sbuffa-2.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "La vecchia rozza"
+  },
+  {
+   "car": 14460,
+   "car_fine": 14565,
+   "id": "D15",
+   "file": "rumori/cerino-1.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La pipa del vetturino"
+  },
+  {
+   "car": 15544,
+   "car_fine": 15855,
+   "id": "D16",
+   "file": "rumori/campanello_latta-2-lontano.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La porta della farmacia"
+  },
+  {
+   "car": 16524,
+   "car_fine": 16630,
+   "id": "D17",
+   "file": "rumori/penna-2.mp4",
+   "db": -16.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il vaglia"
+  },
+  {
+   "car": 16917,
+   "car_fine": 17136,
+   "id": "D18",
+   "file": "rumori/giornale-3.mp4",
+   "db": -0.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.97,
+   "durata_min_s": 2.08,
+   "nome": "Il Foglietto"
+  },
+  {
+   "car": 19792,
+   "car_fine": 19925,
+   "id": "D19",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -21.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana a morto"
+  },
+  {
+   "car": 20488,
+   "car_fine": 21001,
+   "id": "D20",
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Il giornale abbassato"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 6508,
+   "car_fine": 7384,
+   "scena": "C1",
+   "titolo": "Ci telegrafano da Miragno",
+   "file": "cinema/rigo_a.mp4",
+   "db": -13.4,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 7384,
+   "car_fine": 7598,
+   "scena": "C1",
+   "titolo": "Ci telegrafano da Miragno",
+   "file": "cinema/rigo_b.mp4",
+   "db": -12.4,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -5
+  },
+  {
+   "car": 7598,
+   "car_fine": 7819,
+   "scena": "C1",
+   "titolo": "Ci telegrafano da Miragno",
+   "file": "cinema/rigo_c.mp4",
+   "db": -13.4,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": false,
+   "ambiente_db": -8
+  }
+ ]
+}

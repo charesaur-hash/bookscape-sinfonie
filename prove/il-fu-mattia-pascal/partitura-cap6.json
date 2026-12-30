@@ -1,0 +1,907 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 6,
+ "titolo": "Tac tac tac...",
+ "caratteri": 32099,
+ "versione": 22,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 646,
+   "titolo": "Tac tac tac",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 646,
+   "c1": 2273,
+   "titolo": "A piedi, con cinquecento lire",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2273,
+   "c1": 4573,
+   "titolo": "Roulettes de précision",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4573,
+   "c1": 6049,
+   "titolo": "Un tempio alla Fortuna",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 6049,
+   "c1": 7915,
+   "titolo": "«M’ha parlato!»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7915,
+   "c1": 9585,
+   "titolo": "«Rien ne va plus»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9585,
+   "c1": 11051,
+   "titolo": "«Vingt-cinq!»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11051,
+   "c1": 13365,
+   "titolo": "Intorno al tavolo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 13365,
+   "c1": 14598,
+   "titolo": "La febbre",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14598,
+   "c1": 15596,
+   "titolo": "Un’eternità",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 15596,
+   "c1": 17049,
+   "titolo": "«À toi, mon chéri!»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 17049,
+   "c1": 18688,
+   "titolo": "Un signore bassotto, bruno, barbuto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 18688,
+   "c1": 19910,
+   "titolo": "Una forza quasi diabolica",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 19910,
+   "c1": 21370,
+   "titolo": "«Basta! Non ne posso più»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 21370,
+   "c1": 23239,
+   "titolo": "«Agradecio Dio»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 23239,
+   "c1": 24913,
+   "titolo": "Un sospetto",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 24913,
+   "c1": 26453,
+   "titolo": "Undicimila lire",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 26453,
+   "c1": 28958,
+   "titolo": "Un gattaccio ispido e nero",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 28958,
+   "c1": 29762,
+   "titolo": "Dodici giorni di fila",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 29762,
+   "c1": 30877,
+   "titolo": "Uno spettacolo orrendo",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 30877,
+   "c1": 32099,
+   "titolo": "Piccolo, in mezzo al viale",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casino-1.mp4",
+   "volume": [
+    [
+     0,
+     -30.0
+    ],
+    [
+     2273,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2273,
+     -18.0
+    ],
+    [
+     4027,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_casino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4941,
+     -28.2
+    ],
+    [
+     15017,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15596,
+     -23.3
+    ],
+    [
+     17049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_casino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17049,
+     -26.8
+    ],
+    [
+     20681,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_locanda-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21370,
+     -27.6
+    ],
+    [
+     24879,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_notte_citta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24913,
+     -28.4
+    ],
+    [
+     28958,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A8",
+   "file": "rumori/L_casino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     28958,
+     -23.5
+    ],
+    [
+     29762,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A9",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     30612,
+     -23.2
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c6-M1-la-nostra-dea-crudele",
+   "file": "anelli/c6-M1-la-nostra-dea-crudele.mp4",
+   "battuta_s": 2.5,
+   "db": -14.6
+  },
+  {
+   "car": 646,
+   "anello": "c6-M2-a-piedi",
+   "file": "anelli/c6-M2-a-piedi.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 2273,
+   "anello": "c6-M3-una-bottega-a-nizza",
+   "file": "anelli/c6-M3-una-bottega-a-nizza.mp4",
+   "battuta_s": 1.2,
+   "db": -13.1
+  },
+  {
+   "car": 4573,
+   "anello": "c6-M4-il-tempio",
+   "file": "anelli/c6-M4-il-tempio.mp4",
+   "battuta_s": 1.666667,
+   "db": -13.1
+  },
+  {
+   "car": 6049,
+   "anello": "c6-M5-il-dodici",
+   "file": "anelli/c6-M5-il-dodici.mp4",
+   "battuta_s": 2.560976,
+   "db": -13.5
+  },
+  {
+   "car": 6411,
+   "anello": "c6-M5-il-dodici",
+   "file": "anelli/c6-M5-il-dodici.mp4",
+   "battuta_s": 2.560976,
+   "db": -10.5
+  },
+  {
+   "car": 7915,
+   "anello": "c6-M6-rien-ne-va-plus",
+   "file": "anelli/c6-M6-rien-ne-va-plus.mp4",
+   "battuta_s": 3.0,
+   "db": -11.8
+  },
+  {
+   "car": 9585,
+   "anello": "c6-M7-vingt-cinq",
+   "file": "anelli/c6-M7-vingt-cinq.mp4",
+   "battuta_s": 1.034483,
+   "db": -9.3
+  },
+  {
+   "car": 11051,
+   "anello": "c6-M8-intorno-al-tavolo",
+   "file": "anelli/c6-M8-intorno-al-tavolo.mp4",
+   "battuta_s": 1.666667,
+   "db": -14.6
+  },
+  {
+   "car": 13365,
+   "anello": "c6-M9-la-febbre",
+   "file": "anelli/c6-M9-la-febbre.mp4",
+   "battuta_s": 2.386364,
+   "db": -8.0
+  },
+  {
+   "car": 14598,
+   "anello": "c6-M10-un-eternita",
+   "file": "anelli/c6-M10-un-eternita.mp4",
+   "battuta_s": 3.62069,
+   "db": -16.4
+  },
+  {
+   "car": 15596,
+   "anello": "c6-M11-a-toi-mon-cheri",
+   "file": "anelli/c6-M11-a-toi-mon-cheri.mp4",
+   "battuta_s": 1.875,
+   "db": -13.1
+  },
+  {
+   "car": 17049,
+   "anello": "c6-M12-un-signore-bassotto",
+   "file": "anelli/c6-M12-un-signore-bassotto.mp4",
+   "battuta_s": 1.363636,
+   "db": -14.6
+  },
+  {
+   "car": 18688,
+   "anello": "c6-M13-quasi-diabolica",
+   "file": "anelli/c6-M13-quasi-diabolica.mp4",
+   "battuta_s": 2.282609,
+   "db": -6.5
+  },
+  {
+   "car": 19910,
+   "anello": "c6-M14-basta-non-ne-posso-piu",
+   "file": "anelli/c6-M14-basta-non-ne-posso-piu.mp4",
+   "battuta_s": 1.153846,
+   "db": -11.8
+  },
+  {
+   "car": 21370,
+   "anello": "c6-M15-a-cena-con-lo-spagnolo",
+   "file": "anelli/c6-M15-a-cena-con-lo-spagnolo.mp4",
+   "battuta_s": 1.25,
+   "db": -11.8
+  },
+  {
+   "car": 22923,
+   "anello": "c6-M15-a-cena-con-lo-spagnolo",
+   "file": "anelli/c6-M15-a-cena-con-lo-spagnolo.mp4",
+   "battuta_s": 1.25,
+   "db": -14.8
+  },
+  {
+   "car": 23239,
+   "anello": "c6-M16-un-sospetto-ingiurioso",
+   "file": "anelli/c6-M16-un-sospetto-ingiurioso.mp4",
+   "battuta_s": 1.153846,
+   "db": -13.5
+  },
+  {
+   "car": 24105,
+   "anello": "c6-M16-un-sospetto-ingiurioso",
+   "file": "anelli/c6-M16-un-sospetto-ingiurioso.mp4",
+   "battuta_s": 1.153846,
+   "db": -10.5
+  },
+  {
+   "car": 24913,
+   "anello": "c6-M17-undici-mila-lire",
+   "file": "anelli/c6-M17-undici-mila-lire.mp4",
+   "battuta_s": 1.5,
+   "db": -14.6
+  },
+  {
+   "car": 26453,
+   "anello": "c6-M18-un-gattaccio-nero",
+   "file": "anelli/c6-M18-un-gattaccio-nero.mp4",
+   "battuta_s": 1.666667,
+   "db": -17.9
+  },
+  {
+   "car": 26900,
+   "anello": "c6-M18-un-gattaccio-nero",
+   "file": "anelli/c6-M18-un-gattaccio-nero.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.4
+  },
+  {
+   "car": 28958,
+   "anello": "c6-M19-dodici-giorni-di-fila",
+   "file": "anelli/c6-M19-dodici-giorni-di-fila.mp4",
+   "battuta_s": 2.234043,
+   "db": -8.0
+  },
+  {
+   "car": 29762,
+   "anello": "c6-M20-nel-giardino",
+   "file": "anelli/c6-M20-nel-giardino.mp4",
+   "battuta_s": 1.25,
+   "db": -10.5
+  },
+  {
+   "car": 30877,
+   "anello": "c6-M21-piccolo-in-mezzo-al-viale",
+   "file": "anelli/c6-M21-piccolo-in-mezzo-al-viale.mp4",
+   "battuta_s": 2.261111,
+   "db": -16.4,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 134,
+   "car_fine": 212,
+   "id": "D1",
+   "file": "rumori/pallina_roulette-3.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "La pallina d’avorio"
+  },
+  {
+   "car": 1206,
+   "car_fine": 1280,
+   "id": "D2",
+   "file": "rumori/passi_ghiaia-4.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La fuga a piedi"
+  },
+  {
+   "car": 2523,
+   "car_fine": 2660,
+   "id": "D3",
+   "file": "rumori/foglio-3.mp4",
+   "db": -2.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "L’opuscolo"
+  },
+  {
+   "car": 4061,
+   "car_fine": 4272,
+   "id": "D4",
+   "file": "rumori/treno_fischio-4-lontano.mp4",
+   "db": -22.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il treno per Montecarlo"
+  },
+  {
+   "car": 4923,
+   "car_fine": 4941,
+   "id": "D5",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.63,
+   "durata_min_s": 1.14,
+   "nome": "Il portone"
+  },
+  {
+   "car": 6732,
+   "car_fine": 6765,
+   "id": "D6",
+   "file": "rumori/fiches-2.mp4",
+   "db": -7.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le monete sul tavolo"
+  },
+  {
+   "car": 7740,
+   "car_fine": 7773,
+   "id": "D7",
+   "file": "rumori/risata_uomo-3-lontano.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La risata che fa male"
+  },
+  {
+   "car": 8350,
+   "car_fine": 8883,
+   "id": "D8",
+   "file": "rumori/fiches-2.mp4",
+   "db": -9.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le poste"
+  },
+  {
+   "car": 9040,
+   "car_fine": 9118,
+   "id": "D9",
+   "file": "rumori/pallina_roulette-2.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "La pallina"
+  },
+  {
+   "car": 9939,
+   "car_fine": 10310,
+   "id": "D10",
+   "file": "rumori/fiches-2.mp4",
+   "db": -6.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il mucchietto"
+  },
+  {
+   "car": 12176,
+   "car_fine": 12410,
+   "id": "D11",
+   "file": "rumori/monete-3.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.29,
+   "durata_min_s": 0.9,
+   "nome": "I luigi del ragazzo"
+  },
+  {
+   "car": 13060,
+   "car_fine": 13364,
+   "id": "D12",
+   "file": "rumori/respiro_malato-4-lontano.mp4",
+   "db": -21.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il signore che ansima"
+  },
+  {
+   "car": 14765,
+   "car_fine": 14886,
+   "id": "D13",
+   "file": "rumori/pallina_roulette-3.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "La pallina gira"
+  },
+  {
+   "car": 15074,
+   "car_fine": 15589,
+   "id": "D14",
+   "file": "rumori/sedia-5.mp4",
+   "db": -17.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.66,
+   "durata_min_s": 1.86,
+   "nome": "Cade a sedere"
+  },
+  {
+   "car": 16086,
+   "car_fine": 16245,
+   "id": "D15",
+   "file": "rumori/risate-1-lontano.mp4",
+   "db": -22.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le risa nell’atrio"
+  },
+  {
+   "car": 17920,
+   "car_fine": 17964,
+   "id": "D16",
+   "file": "rumori/fiches-4.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Altre poste"
+  },
+  {
+   "car": 19478,
+   "car_fine": 19909,
+   "id": "D17",
+   "file": "rumori/fiches-2.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Oro sul tavolo"
+  },
+  {
+   "car": 20721,
+   "car_fine": 20853,
+   "id": "D18",
+   "file": "rumori/treno_parte-3-lontano.mp4",
+   "db": -22.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il treno di Nizza"
+  },
+  {
+   "car": 20765,
+   "car_fine": 20853,
+   "id": "D19",
+   "file": "rumori/posate-4.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "A cena"
+  },
+  {
+   "car": 24439,
+   "car_fine": 24505,
+   "id": "D20",
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -1.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "La mano sulla tavola"
+  },
+  {
+   "car": 26047,
+   "car_fine": 26141,
+   "id": "D21",
+   "file": "rumori/orologio_batte-2.mp4",
+   "db": -20.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.25,
+   "durata_min_s": 6.25,
+   "nome": "Le due di notte"
+  },
+  {
+   "car": 26091,
+   "car_fine": 26192,
+   "id": "D22",
+   "file": "rumori/carrozza_passa-4.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una vettura nella notte"
+  },
+  {
+   "car": 26920,
+   "car_fine": 28957,
+   "id": "D23",
+   "file": "rumori/cassetto-4.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.87,
+   "durata_min_s": 0.61,
+   "nome": "Il cassetto"
+  },
+  {
+   "car": 29380,
+   "car_fine": 29761,
+   "id": "D24",
+   "file": "rumori/fiches-2.mp4",
+   "db": -5.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Alla disperata"
+  },
+  {
+   "car": 30628,
+   "car_fine": 30876,
+   "id": "D25",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -3.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Accorre"
+  },
+  {
+   "car": 31553,
+   "car_fine": 31873,
+   "id": "D26",
+   "file": "rumori/api-4.mp4",
+   "db": -16.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Le vespe"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 14183,
+   "car_fine": 14598,
+   "scena": "C1",
+   "titolo": "Il trentacinque",
+   "file": "cinema/punta_a.mp4",
+   "db": -8.4,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 14598,
+   "car_fine": 14887,
+   "scena": "C1",
+   "titolo": "Il trentacinque",
+   "file": "cinema/gira_b.mp4",
+   "db": -15.4,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -9,
+   "spazio_db": -4
+  },
+  {
+   "car": 14887,
+   "car_fine": 15017,
+   "scena": "C1",
+   "titolo": "Il trentacinque",
+   "file": "cinema/cade_c.mp4",
+   "db": -12.4,
+   "entra_s": 0.12,
+   "ripeti": false,
+   "stacco_s": 1.2,
+   "tace_ambiente": false,
+   "ambiente_db": -6
+  },
+  {
+   "car": 30877,
+   "car_fine": 31553,
+   "scena": "C2",
+   "titolo": "Piccolo, in mezzo al viale",
+   "file": "cinema/viale_a.mp4",
+   "db": -14.4,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 31553,
+   "car_fine": 31718,
+   "scena": "C2",
+   "titolo": "Piccolo, in mezzo al viale",
+   "file": "cinema/viale_b.mp4",
+   "db": -15.4,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 31718,
+   "car_fine": 32098,
+   "scena": "C2",
+   "titolo": "Piccolo, in mezzo al viale",
+   "file": "cinema/viale_c.mp4",
+   "db": -13.9,
+   "entra_s": 1.8,
+   "ripeti": true
+  }
+ ]
+}
