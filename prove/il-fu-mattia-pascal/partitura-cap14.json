@@ -1,0 +1,594 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 14,
+ "titolo": "Le prodezze di Max",
+ "caratteri": 18594,
+ "versione": 22,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1260,
+   "titolo": "Stiamo a vedere",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1260,
+   "c1": 2676,
+   "titolo": "«La catena va mutata»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2676,
+   "c1": 4463,
+   "titolo": "«Un pugno! E come si spiega?»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4463,
+   "c1": 5741,
+   "titolo": "Uno spirito di poco spirito",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5741,
+   "c1": 7126,
+   "titolo": "La mano di Adriana",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 7126,
+   "c1": 8519,
+   "titolo": "«Bravo, Max!»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8519,
+   "c1": 9957,
+   "titolo": "Un lungo discorso",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 9957,
+   "c1": 10790,
+   "titolo": "«Ma è Minerva! è Minerva!»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 10790,
+   "c1": 11929,
+   "titolo": "Le prodezze di Max",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11929,
+   "c1": 13161,
+   "titolo": "Come un ragazzetto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 13161,
+   "c1": 14368,
+   "titolo": "Una gioia, al buio",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 14368,
+   "c1": 14886,
+   "titolo": "Il primo bacio",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 14886,
+   "c1": 15892,
+   "titolo": "Un colpo formidabile",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 15892,
+   "c1": 16773,
+   "titolo": "«Se fosse lui!»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16773,
+   "c1": 17902,
+   "titolo": "«Pàffete, acchiappato!»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 17902,
+   "c1": 18594,
+   "titolo": "Quasi fino all’alba",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.7
+    ],
+    [
+     14368,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     15892,
+     -26.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c14-M1-una-farsa-sacrilega",
+   "file": "anelli/c14-M1-una-farsa-sacrilega.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 302,
+   "anello": "c14-M1-una-farsa-sacrilega",
+   "file": "anelli/c14-M1-una-farsa-sacrilega.mp4",
+   "battuta_s": 1.428572,
+   "db": -17.6
+  },
+  {
+   "car": 1260,
+   "anello": "c14-M2-la-catena-va-mutata",
+   "file": "anelli/c14-M2-la-catena-va-mutata.mp4",
+   "battuta_s": 1.5,
+   "db": -17.6
+  },
+  {
+   "car": 2170,
+   "anello": "c14-M2-la-catena-va-mutata",
+   "file": "anelli/c14-M2-la-catena-va-mutata.mp4",
+   "battuta_s": 1.5,
+   "db": -14.6
+  },
+  {
+   "car": 2676,
+   "anello": "c14-M3-un-pugno",
+   "file": "anelli/c14-M3-un-pugno.mp4",
+   "battuta_s": 0.952381,
+   "db": -8.0
+  },
+  {
+   "car": 3704,
+   "anello": "c14-M3-un-pugno",
+   "file": "anelli/c14-M3-un-pugno.mp4",
+   "battuta_s": 0.952381,
+   "db": -9.5
+  },
+  {
+   "car": 4463,
+   "anello": "c14-M4-di-poco-spirito",
+   "file": "anelli/c14-M4-di-poco-spirito.mp4",
+   "battuta_s": 1.153846,
+   "db": -16.1
+  },
+  {
+   "car": 5741,
+   "anello": "c14-M5-la-mano-di-adriana",
+   "file": "anelli/c14-M5-la-mano-di-adriana.mp4",
+   "battuta_s": 1.904762,
+   "db": -16.4
+  },
+  {
+   "car": 6592,
+   "anello": "c14-M5-la-mano-di-adriana",
+   "file": "anelli/c14-M5-la-mano-di-adriana.mp4",
+   "battuta_s": 1.904762,
+   "db": -17.9
+  },
+  {
+   "car": 7126,
+   "anello": "c14-M6-bravo-max",
+   "file": "anelli/c14-M6-bravo-max.mp4",
+   "battuta_s": 1.363636,
+   "db": -13.1
+  },
+  {
+   "car": 7866,
+   "anello": "c14-M6-bravo-max",
+   "file": "anelli/c14-M6-bravo-max.mp4",
+   "battuta_s": 1.363636,
+   "db": -16.1
+  },
+  {
+   "car": 8519,
+   "anello": "c14-M7-un-lungo-discorso",
+   "file": "anelli/c14-M7-un-lungo-discorso.mp4",
+   "battuta_s": 1.818182,
+   "db": -11.8
+  },
+  {
+   "car": 9957,
+   "anello": "c14-M8-minerva",
+   "file": "anelli/c14-M8-minerva.mp4",
+   "battuta_s": 1.5,
+   "db": -13.5
+  },
+  {
+   "car": 10790,
+   "anello": "c14-M9-le-prodezze",
+   "file": "anelli/c14-M9-le-prodezze.mp4",
+   "battuta_s": 1.111111,
+   "db": -10.5
+  },
+  {
+   "car": 11929,
+   "anello": "c14-M10-come-un-ragazzetto",
+   "file": "anelli/c14-M10-come-un-ragazzetto.mp4",
+   "battuta_s": 1.428572,
+   "db": -13.1
+  },
+  {
+   "car": 13161,
+   "anello": "c14-M11-una-gioia-al-buio",
+   "file": "anelli/c14-M11-una-gioia-al-buio.mp4",
+   "battuta_s": 1.666667,
+   "db": -11.8
+  },
+  {
+   "car": 13644,
+   "anello": "c14-M11-una-gioia-al-buio",
+   "file": "anelli/c14-M11-una-gioia-al-buio.mp4",
+   "battuta_s": 1.666667,
+   "db": -14.8
+  },
+  {
+   "car": 14368,
+   "anello": "c14-M12-il-primo-bacio",
+   "file": "anelli/c14-M12-il-primo-bacio.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.3
+  },
+  {
+   "car": 14886,
+   "anello": "c14-M13-un-colpo-formidabile",
+   "file": "anelli/c14-M13-un-colpo-formidabile.mp4",
+   "battuta_s": 1.111111,
+   "db": -6.5
+  },
+  {
+   "car": 15892,
+   "anello": "c14-M14-se-fosse-lui",
+   "file": "anelli/c14-M14-se-fosse-lui.mp4",
+   "battuta_s": 1.818182,
+   "db": -14.6
+  },
+  {
+   "car": 16773,
+   "anello": "c14-M15-paffete-acchiappato",
+   "file": "anelli/c14-M15-paffete-acchiappato.mp4",
+   "battuta_s": 3.26087,
+   "db": -13.1
+  },
+  {
+   "car": 17249,
+   "anello": "c14-M15-paffete-acchiappato",
+   "file": "anelli/c14-M15-paffete-acchiappato.mp4",
+   "battuta_s": 3.26087,
+   "db": -16.1
+  },
+  {
+   "car": 17902,
+   "anello": "c14-M16-fino-all-alba",
+   "file": "anelli/c14-M16-fino-all-alba.mp4",
+   "battuta_s": 2.303333,
+   "db": -16.4,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1660,
+   "car_fine": 1888,
+   "id": "D1",
+   "file": "rumori/sedia-1.mp4",
+   "db": -19.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "Si scambiano il posto"
+  },
+  {
+   "car": 2585,
+   "car_fine": 2646,
+   "id": "D2",
+   "file": "rumori/colpi_tavolo-637353-28.mp4",
+   "db": -13.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Colpi sul tavolino"
+  },
+  {
+   "car": 3194,
+   "car_fine": 3340,
+   "id": "D3",
+   "file": "rumori/cerino-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.63,
+   "nome": "Un fiammifero"
+  },
+  {
+   "car": 5532,
+   "car_fine": 5740,
+   "id": "D4",
+   "file": "rumori/sedia-2.mp4",
+   "db": -25.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Di nuovo a sedere"
+  },
+  {
+   "car": 6768,
+   "car_fine": 6926,
+   "id": "D5",
+   "file": "rumori/colpi_tavolo-319213-21.mp4",
+   "db": -17.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Colpi secchi"
+  },
+  {
+   "car": 8088,
+   "car_fine": 8136,
+   "id": "D6",
+   "file": "rumori/colpi_tavolo-637353-28.mp4",
+   "db": -15.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Altri colpi"
+  },
+  {
+   "car": 9123,
+   "car_fine": 9818,
+   "id": "D7",
+   "file": "rumori/zampette-850705-1.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Uno strofinìo sotto la sedia"
+  },
+  {
+   "car": 10513,
+   "car_fine": 10651,
+   "id": "D8",
+   "file": "rumori/cagnetta-3.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Minerva"
+  },
+  {
+   "car": 10987,
+   "car_fine": 11928,
+   "id": "D9",
+   "file": "rumori/tavolino_scricchiola-683415-0.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.03,
+   "durata_min_s": 2.12,
+   "nome": "Il tavolino si muove"
+  },
+  {
+   "car": 11700,
+   "car_fine": 11928,
+   "id": "D10",
+   "file": "rumori/sonagli-2.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "I sonagli"
+  },
+  {
+   "car": 12278,
+   "car_fine": 13160,
+   "id": "D11",
+   "file": "rumori/sedia-3-lontano.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "Qualcuno, nel buio"
+  },
+  {
+   "car": 12773,
+   "car_fine": 13160,
+   "id": "D12",
+   "file": "rumori/campana-1-lontano.mp4",
+   "db": -17.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana"
+  },
+  {
+   "car": 14886,
+   "car_fine": 15081,
+   "id": "D13",
+   "file": "rumori/tavolo_colpo-2.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.0,
+   "durata_min_s": 0.7,
+   "nome": "Il colpo"
+  },
+  {
+   "car": 15555,
+   "car_fine": 15663,
+   "id": "D14",
+   "file": "rumori/passi_corsa_casa-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Scappano via"
+  },
+  {
+   "car": 16376,
+   "car_fine": 16432,
+   "id": "D15",
+   "file": "rumori/respiro_malato-3-lontano.mp4",
+   "db": -20.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.36,
+   "durata_min_s": 3.05,
+   "nome": "Un rantolo"
+  },
+  {
+   "car": 17251,
+   "car_fine": 17868,
+   "id": "D16",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -23.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Un’ora di notte"
+  },
+  {
+   "car": 18432,
+   "car_fine": 18545,
+   "id": "D17",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un mobile scricchiola"
+  },
+  {
+   "car": 18546,
+   "car_fine": 18593,
+   "id": "D18",
+   "file": "rumori/finestra-3.mp4",
+   "db": -19.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.54,
+   "nome": "La finestra si apre"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 14886,
+   "car_fine": 15123,
+   "scena": "C1",
+   "titolo": "Un colpo formidabile",
+   "file": "cinema/colpo_a.mp4",
+   "db": -7.5,
+   "entra_s": 0.12,
+   "ripeti": false
+  },
+  {
+   "car": 15123,
+   "car_fine": 15469,
+   "scena": "C1",
+   "titolo": "Un colpo formidabile",
+   "file": "cinema/colpo_b.mp4",
+   "db": -8.5,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 15469,
+   "car_fine": 15892,
+   "scena": "C1",
+   "titolo": "Un colpo formidabile",
+   "file": "cinema/colpo_c.mp4",
+   "db": -7.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false
+  }
+ ]
+}

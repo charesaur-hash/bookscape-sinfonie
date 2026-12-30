@@ -1,0 +1,689 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 15,
+ "titolo": "Io e l'ombra mia",
+ "caratteri": 26238,
+ "versione": 22,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1136,
+   "titolo": "Altro il giorno, altro la notte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1136,
+   "c1": 2844,
+   "titolo": "«Imbecille, che hai fatto?»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2844,
+   "c1": 4596,
+   "titolo": "Mia sposa, è vero?",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4596,
+   "c1": 5944,
+   "titolo": "Con le labbra d’un morto",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5944,
+   "c1": 7824,
+   "titolo": "«Non siamo contenti?»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 7824,
+   "c1": 10096,
+   "titolo": "L’avessi fatto!",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10096,
+   "c1": 11846,
+   "titolo": "«Sì… Pare un altro…»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 11846,
+   "c1": 13173,
+   "titolo": "Lo stipetto",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 13173,
+   "c1": 14394,
+   "titolo": "Come sotto una mazzata",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 14394,
+   "c1": 15417,
+   "titolo": "«Ladro… anche ladro!»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 15417,
+   "c1": 16526,
+   "titolo": "Fuori d’ogni legge",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 16526,
+   "c1": 18275,
+   "titolo": "«Voglio che lei lo denunzii»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 18275,
+   "c1": 19298,
+   "titolo": "«Me lo giura?»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 19298,
+   "c1": 21168,
+   "titolo": "Peggio che morto",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 21168,
+   "c1": 22751,
+   "titolo": "Il ladro, più conseguente",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 22751,
+   "c1": 24170,
+   "titolo": "Escluso per sempre",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 24170,
+   "c1": 25434,
+   "titolo": "L’ombra mia",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 25434,
+   "c1": 26238,
+   "titolo": "Aveva un cuore, quell’ombra",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -26.6
+    ],
+    [
+     1136,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1136,
+     -24.3
+    ],
+    [
+     11846,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13173,
+     -23.2
+    ],
+    [
+     24170,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24170,
+     -19.3
+    ],
+    [
+     26210,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-M1-altro-il-giorno-altro-la-notte",
+   "file": "anelli/c15-M1-altro-il-giorno-altro-la-notte.mp4",
+   "battuta_s": 1.666667,
+   "db": -14.6
+  },
+  {
+   "car": 1136,
+   "anello": "c15-M2-che-hai-fatto",
+   "file": "anelli/c15-M2-che-hai-fatto.mp4",
+   "battuta_s": 1.304348,
+   "db": -11.8
+  },
+  {
+   "car": 2844,
+   "anello": "c15-M3-festa-per-tutti",
+   "file": "anelli/c15-M3-festa-per-tutti.mp4",
+   "battuta_s": 1.904762,
+   "db": -13.1
+  },
+  {
+   "car": 4596,
+   "anello": "c15-M4-con-le-labbra-d-un-morto",
+   "file": "anelli/c15-M4-con-le-labbra-d-un-morto.mp4",
+   "battuta_s": 2.0,
+   "db": -10.5
+  },
+  {
+   "car": 5944,
+   "anello": "c15-M5-povera-adriana",
+   "file": "anelli/c15-M5-povera-adriana.mp4",
+   "battuta_s": 1.818182,
+   "db": -13.1
+  },
+  {
+   "car": 6403,
+   "anello": "c15-M5-povera-adriana",
+   "file": "anelli/c15-M5-povera-adriana.mp4",
+   "battuta_s": 1.818182,
+   "db": -16.1
+  },
+  {
+   "car": 7350,
+   "anello": "c15-M5-povera-adriana",
+   "file": "anelli/c15-M5-povera-adriana.mp4",
+   "battuta_s": 1.818182,
+   "db": -13.1
+  },
+  {
+   "car": 7824,
+   "anello": "c15-M6-l-avessi-fatto",
+   "file": "anelli/c15-M6-l-avessi-fatto.mp4",
+   "battuta_s": 1.578947,
+   "db": -13.1
+  },
+  {
+   "car": 10096,
+   "anello": "c15-M7-pare-un-altro",
+   "file": "anelli/c15-M7-pare-un-altro.mp4",
+   "battuta_s": 2.045455,
+   "db": -17.6
+  },
+  {
+   "car": 11527,
+   "anello": "c15-M7-pare-un-altro",
+   "file": "anelli/c15-M7-pare-un-altro.mp4",
+   "battuta_s": 2.045455,
+   "db": -14.6
+  },
+  {
+   "car": 11846,
+   "anello": "c15-M8-lo-stipetto",
+   "file": "anelli/c15-M8-lo-stipetto.mp4",
+   "battuta_s": 1.111111,
+   "db": -8.0
+  },
+  {
+   "car": 13173,
+   "anello": "c15-M9-come-sotto-una-mazzata",
+   "file": "anelli/c15-M9-come-sotto-una-mazzata.mp4",
+   "battuta_s": 3.75,
+   "db": -7.2
+  },
+  {
+   "car": 13480,
+   "anello": "c15-M9-come-sotto-una-mazzata",
+   "file": "anelli/c15-M9-come-sotto-una-mazzata.mp4",
+   "battuta_s": 3.75,
+   "db": -8.7
+  },
+  {
+   "car": 13848,
+   "anello": "c15-M9-come-sotto-una-mazzata",
+   "file": "anelli/c15-M9-come-sotto-una-mazzata.mp4",
+   "battuta_s": 3.75,
+   "db": -7.2
+  },
+  {
+   "car": 14394,
+   "anello": "c15-M10-anche-ladro",
+   "file": "anelli/c15-M10-anche-ladro.mp4",
+   "battuta_s": 1.904762,
+   "db": -14.6
+  },
+  {
+   "car": 15417,
+   "anello": "c15-M11-fuori-d-ogni-legge",
+   "file": "anelli/c15-M11-fuori-d-ogni-legge.mp4",
+   "battuta_s": 1.73913,
+   "db": -14.6
+  },
+  {
+   "car": 16526,
+   "anello": "c15-M12-lei-lo-denunzii",
+   "file": "anelli/c15-M12-lei-lo-denunzii.mp4",
+   "battuta_s": 1.2,
+   "db": -8.0
+  },
+  {
+   "car": 17438,
+   "anello": "c15-M12-lei-lo-denunzii",
+   "file": "anelli/c15-M12-lei-lo-denunzii.mp4",
+   "battuta_s": 1.2,
+   "db": -9.5
+  },
+  {
+   "car": 18275,
+   "anello": "c15-M13-me-lo-giura",
+   "file": "anelli/c15-M13-me-lo-giura.mp4",
+   "battuta_s": 2.068966,
+   "db": -11.8
+  },
+  {
+   "car": 19298,
+   "anello": "c15-M14-peggio-che-morto",
+   "file": "anelli/c15-M14-peggio-che-morto.mp4",
+   "battuta_s": 1.818182,
+   "db": -13.1
+  },
+  {
+   "car": 20235,
+   "anello": "c15-M14-peggio-che-morto",
+   "file": "anelli/c15-M14-peggio-che-morto.mp4",
+   "battuta_s": 1.818182,
+   "db": -16.1
+  },
+  {
+   "car": 21168,
+   "anello": "c15-M15-men-crudele",
+   "file": "anelli/c15-M15-men-crudele.mp4",
+   "battuta_s": 1.428572,
+   "db": -13.1
+  },
+  {
+   "car": 22751,
+   "anello": "c15-M16-escluso-per-sempre",
+   "file": "anelli/c15-M16-escluso-per-sempre.mp4",
+   "battuta_s": 1.904762,
+   "db": -16.4
+  },
+  {
+   "car": 24170,
+   "anello": "c15-M17-l-ombra-mia",
+   "file": "anelli/c15-M17-l-ombra-mia.mp4",
+   "battuta_s": 1.363636,
+   "db": -6.5
+  },
+  {
+   "car": 25434,
+   "anello": "c15-M18-aveva-un-cuore",
+   "file": "anelli/c15-M18-aveva-un-cuore.mp4",
+   "battuta_s": 1.487037,
+   "db": -14.6,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 506,
+   "car_fine": 1135,
+   "id": "D1",
+   "file": "rumori/orologio_batte-3-lontano.mp4",
+   "db": -24.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.85,
+   "durata_min_s": 8.85,
+   "nome": "Un’ora di notte"
+  },
+  {
+   "car": 1136,
+   "car_fine": 2089,
+   "id": "D2",
+   "file": "rumori/persiana-450380-6.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le finestre si aprono"
+  },
+  {
+   "car": 2850,
+   "car_fine": 3084,
+   "id": "D3",
+   "file": "rumori/sedia-3.mp4",
+   "db": -14.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "La poltrona"
+  },
+  {
+   "car": 3944,
+   "car_fine": 5943,
+   "id": "D4",
+   "file": "rumori/campana-1-lontano.mp4",
+   "db": -19.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana, lontano"
+  },
+  {
+   "car": 5944,
+   "car_fine": 6014,
+   "id": "D5",
+   "file": "rumori/bussa-2.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.42,
+   "durata_min_s": 0.99,
+   "nome": "Due colpi all’uscio"
+  },
+  {
+   "car": 7144,
+   "car_fine": 7233,
+   "id": "D6",
+   "file": "rumori/abito-2.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Una mano sui capelli"
+  },
+  {
+   "car": 9620,
+   "car_fine": 10095,
+   "id": "D7",
+   "file": "rumori/orologio_batte-1-lontano.mp4",
+   "db": -18.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.75,
+   "durata_min_s": 3.75,
+   "nome": "L’orologio di casa"
+  },
+  {
+   "car": 10514,
+   "car_fine": 10893,
+   "id": "D8",
+   "file": "rumori/carta_strappa-2.mp4",
+   "db": -13.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "La busta"
+  },
+  {
+   "car": 11878,
+   "car_fine": 11996,
+   "id": "D9",
+   "file": "rumori/chiavi-450359-34.mp4",
+   "db": -0.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La chiave dello stipetto"
+  },
+  {
+   "car": 12804,
+   "car_fine": 12969,
+   "id": "D10",
+   "file": "rumori/banconote-4.mp4",
+   "db": -1.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "I biglietti"
+  },
+  {
+   "car": 13988,
+   "car_fine": 14393,
+   "id": "D11",
+   "file": "rumori/cassetto-1.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.09,
+   "durata_min_s": 0.76,
+   "nome": "Rovista da per tutto"
+  },
+  {
+   "car": 15332,
+   "car_fine": 15399,
+   "id": "D12",
+   "file": "rumori/singhiozzo-2-lontano.mp4",
+   "db": -20.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Adriana piange"
+  },
+  {
+   "car": 16565,
+   "car_fine": 16658,
+   "id": "D13",
+   "file": "rumori/sedia-2.mp4",
+   "db": -18.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Adriana si leva in piedi"
+  },
+  {
+   "car": 19298,
+   "car_fine": 19743,
+   "id": "D14",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.57,
+   "durata_min_s": 0.4,
+   "nome": "Lei esce"
+  },
+  {
+   "car": 21201,
+   "car_fine": 21231,
+   "id": "D15",
+   "file": "rumori/sedia-4.mp4",
+   "db": -13.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.98,
+   "durata_min_s": 1.39,
+   "nome": "Ricade sulla poltrona"
+  },
+  {
+   "car": 22374,
+   "car_fine": 22750,
+   "id": "D16",
+   "file": "rumori/piedi_strascicati-2-lontano.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Passi, di là"
+  },
+  {
+   "car": 24170,
+   "car_fine": 24499,
+   "id": "D17",
+   "file": "rumori/scale_pietra-480653-0.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Giù per le scale"
+  },
+  {
+   "car": 24720,
+   "car_fine": 24826,
+   "id": "D18",
+   "file": "rumori/carretto-1.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Un carro"
+  },
+  {
+   "car": 24932,
+   "car_fine": 25384,
+   "id": "D19",
+   "file": "rumori/cucciolo-1.mp4",
+   "db": -11.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il cagnolino"
+  },
+  {
+   "car": 26188,
+   "car_fine": 26362,
+   "id": "D20",
+   "file": "rumori/tram_passa-1-lontano.mp4",
+   "db": -18.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 15.5,
+   "durata_min_s": 10.85,
+   "nome": "Il tram"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 11846,
+   "car_fine": 12217,
+   "scena": "C1",
+   "titolo": "Lo stipetto",
+   "file": "cinema/chiave_a.mp4",
+   "db": -9.4,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 12217,
+   "car_fine": 12735,
+   "scena": "C1",
+   "titolo": "Lo stipetto",
+   "file": "cinema/conta_b.mp4",
+   "db": -8.4,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 12735,
+   "car_fine": 13173,
+   "scena": "C1",
+   "titolo": "Lo stipetto",
+   "file": "cinema/conta_c.mp4",
+   "db": -8.4,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": false
+  }
+ ]
+}
