@@ -1,0 +1,705 @@
+{
+ "libro": "dracula",
+ "capitolo": 4,
+ "titolo": "Capitolo III",
+ "caratteri": 31910,
+ "versione": 21,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1326,
+   "titolo": "Un topo in trappola",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1326,
+   "c1": 3197,
+   "titolo": "Era lui il cocchiere",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3197,
+   "c1": 4263,
+   "titolo": "Dice sempre «noi»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4263,
+   "c1": 6252,
+   "titolo": "Il sangue di Attila",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 6252,
+   "c1": 7956,
+   "titolo": "I giorni della guerra sono finiti",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 7956,
+   "c1": 9393,
+   "titolo": "Domande da avvocato",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 9393,
+   "c1": 11568,
+   "titolo": "Newcastle, Durham, Harwich, Dover",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11568,
+   "c1": 13444,
+   "titolo": "«Scrivete ora»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 13444,
+   "c1": 15015,
+   "titolo": "Le buste sul tavolo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15015,
+   "c1": 16081,
+   "titolo": "Non dormite altrove",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16081,
+   "c1": 17636,
+   "titolo": "La finestra a sud",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 17636,
+   "c1": 19049,
+   "titolo": "A faccia in giù",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19049,
+   "c1": 21736,
+   "titolo": "La porta che cede un poco",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21736,
+   "c1": 23100,
+   "titolo": "Il tavolino di quercia",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 23100,
+   "c1": 24417,
+   "titolo": "Le mie tavolette",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 24417,
+   "c1": 25525,
+   "titolo": "Il piacere di disobbedire",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 25525,
+   "c1": 27870,
+   "titolo": "Tre donne nella luna",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 27870,
+   "c1": 28982,
+   "titolo": "Sotto le ciglia",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 28982,
+   "c1": 30519,
+   "titolo": "«Quest’uomo appartiene a me»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 30519,
+   "c1": 31910,
+   "titolo": "«Sì, anch’io posso amare»",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.9
+    ],
+    [
+     1326,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3197,
+     -2.1
+    ],
+    [
+     9100,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11568,
+     -27.8
+    ],
+    [
+     15015,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_vento_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16081,
+     -24.3
+    ],
+    [
+     19049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_prigione-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     19550,
+     -13.5
+    ],
+    [
+     21736,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_vento_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21736,
+     -25.0
+    ],
+    [
+     25525,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-M1-topo-in-trappola",
+   "file": "anelli/c4-M1-topo-in-trappola.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 1326,
+   "anello": "c4-M2-era-lui-il-cocchiere",
+   "file": "anelli/c4-M2-era-lui-il-cocchiere.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 3197,
+   "anello": "c4-M3-dice-sempre-noi",
+   "file": "anelli/c4-M3-dice-sempre-noi.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 4263,
+   "anello": "c4-M4-gli-szekely",
+   "file": "anelli/c4-M4-gli-szekely.mp4",
+   "battuta_s": 1.153846,
+   "db": -11
+  },
+  {
+   "car": 6252,
+   "anello": "c4-M5-un-dracula-tradito",
+   "file": "anelli/c4-M5-un-dracula-tradito.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 7956,
+   "anello": "c4-M6-domande-legali",
+   "file": "anelli/c4-M6-domande-legali.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 9393,
+   "anello": "c4-M7-quattro-porti",
+   "file": "anelli/c4-M7-quattro-porti.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 11568,
+   "anello": "c4-M8-scrivete-ora",
+   "file": "anelli/c4-M8-scrivete-ora.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 12342,
+   "anello": "c4-M8-scrivete-ora",
+   "file": "anelli/c4-M8-scrivete-ora.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 12847,
+   "anello": "c4-M8-scrivete-ora",
+   "file": "anelli/c4-M8-scrivete-ora.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 13444,
+   "anello": "c4-M9-buste-sul-tavolo",
+   "file": "anelli/c4-M9-buste-sul-tavolo.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 14204,
+   "anello": "c4-M9-buste-sul-tavolo",
+   "file": "anelli/c4-M9-buste-sul-tavolo.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 15015,
+   "anello": "c4-M10-non-dormite-altrove",
+   "file": "anelli/c4-M10-non-dormite-altrove.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 16081,
+   "anello": "c4-M11-la-luna-a-sud",
+   "file": "anelli/c4-M11-la-luna-a-sud.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 17636,
+   "anello": "c4-M12-a-faccia-in-giu",
+   "file": "anelli/c4-M12-a-faccia-in-giu.mp4",
+   "battuta_s": 3.214286,
+   "db": -9
+  },
+  {
+   "car": 19049,
+   "anello": "c4-M13-la-porta-che-cede",
+   "file": "anelli/c4-M13-la-porta-che-cede.mp4",
+   "battuta_s": 1.578947,
+   "db": -9
+  },
+  {
+   "car": 21736,
+   "anello": "c4-M14-stanza-delle-dame",
+   "file": "anelli/c4-M14-stanza-delle-dame.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 23100,
+   "anello": "c4-M15-le-mie-tavolette",
+   "file": "anelli/c4-M15-le-mie-tavolette.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 24417,
+   "anello": "c4-M16-disobbedire",
+   "file": "anelli/c4-M16-disobbedire.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 25525,
+   "anello": "c4-M17-tre-donne",
+   "file": "anelli/c4-M17-tre-donne.mp4",
+   "battuta_s": 2.368421,
+   "db": -9
+  },
+  {
+   "car": 27331,
+   "anello": "c4-M17-tre-donne",
+   "file": "anelli/c4-M17-tre-donne.mp4",
+   "battuta_s": 2.368421,
+   "db": -12
+  },
+  {
+   "car": 27870,
+   "anello": "c4-M18-sotto-le-ciglia",
+   "file": "anelli/c4-M18-sotto-le-ciglia.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 28982,
+   "anello": "c4-M19-quest-uomo-appartiene-a-me",
+   "file": "anelli/c4-M19-quest-uomo-appartiene-a-me.mp4",
+   "battuta_s": 1.071428,
+   "db": -8
+  },
+  {
+   "car": 30204,
+   "anello": "c4-M19-quest-uomo-appartiene-a-me",
+   "file": "anelli/c4-M19-quest-uomo-appartiene-a-me.mp4",
+   "battuta_s": 1.071428,
+   "db": -11
+  },
+  {
+   "car": 30519,
+   "anello": "c4-M20-anch-io-posso-amare",
+   "file": "anelli/c4-M20-anch-io-posso-amare.mp4",
+   "battuta_s": 2.10606,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 119,
+   "car_fine": 1325,
+   "id": "D1",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Su e giù per le scale"
+  },
+  {
+   "car": 1374,
+   "car_fine": 3190,
+   "id": "D2",
+   "file": "rumori/porta_ferro-3-lontano.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.01,
+   "durata_min_s": 0.71,
+   "nome": "La grande porta"
+  },
+  {
+   "car": 3987,
+   "car_fine": 4262,
+   "id": "D3",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il conte va su e giù"
+  },
+  {
+   "car": 7759,
+   "car_fine": 7949,
+   "id": "D4",
+   "file": "rumori/gallo-1-lontano.mp4",
+   "db": -23.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.78,
+   "durata_min_s": 1.25,
+   "nome": "Il canto del gallo"
+  },
+  {
+   "car": 11067,
+   "car_fine": 11567,
+   "id": "D5",
+   "file": "rumori/foglio-1.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Carte e formalità"
+  },
+  {
+   "car": 13100,
+   "car_fine": 14203,
+   "id": "D6",
+   "file": "rumori/foglio-2.mp4",
+   "db": -2.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "Tre fogli e tre buste"
+  },
+  {
+   "car": 13449,
+   "car_fine": 14203,
+   "id": "D7",
+   "file": "rumori/penna-1.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna"
+  },
+  {
+   "car": 14480,
+   "car_fine": 14835,
+   "id": "D8",
+   "file": "rumori/maniglia-3.mp4",
+   "db": -7.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La maniglia"
+  },
+  {
+   "car": 16188,
+   "car_fine": 17635,
+   "id": "D9",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La scala di pietra"
+  },
+  {
+   "car": 19621,
+   "car_fine": 23093,
+   "id": "D10",
+   "file": "rumori/catenaccio-3.mp4",
+   "db": -1.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.35,
+   "durata_min_s": 0.94,
+   "nome": "Porte chiuse"
+  },
+  {
+   "car": 20499,
+   "car_fine": 23093,
+   "id": "D11",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -13.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 1.79,
+   "nome": "La porta che cede"
+  },
+  {
+   "car": 22804,
+   "car_fine": 23093,
+   "id": "D12",
+   "file": "rumori/penna-2.mp4",
+   "db": -9.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il diario, in stenografia"
+  },
+  {
+   "car": 25070,
+   "car_fine": 25524,
+   "id": "D13",
+   "file": "rumori/mobile_pesante-1.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il divano vicino alla finestra"
+  },
+  {
+   "car": 28947,
+   "car_fine": 29014,
+   "id": "D14",
+   "file": "rumori/cuore-1.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il cuore"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 17636,
+   "car_fine": 18049,
+   "scena": "C1",
+   "titolo": "A faccia in giù",
+   "file": "cinema/c4_testa.mp4",
+   "db": -11,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 18049,
+   "car_fine": 18804,
+   "scena": "C1",
+   "titolo": "A faccia in giù",
+   "file": "cinema/c4_striscia.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -4
+  },
+  {
+   "car": 18804,
+   "car_fine": 19049,
+   "scena": "C1",
+   "titolo": "A faccia in giù",
+   "file": "cinema/c4_creatura.mp4",
+   "db": -10.5,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false
+  },
+  {
+   "car": 26953,
+   "car_fine": 27870,
+   "scena": "C2",
+   "titolo": "Tre donne nella luna",
+   "file": "cinema/c4_bicchieri.mp4",
+   "db": -10.5,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 27870,
+   "car_fine": 28982,
+   "scena": "C2",
+   "titolo": "Tre donne nella luna",
+   "file": "cinema/c4_respiro.mp4",
+   "db": -11,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -5
+  },
+  {
+   "car": 28982,
+   "car_fine": 29013,
+   "scena": "C2",
+   "titolo": "Tre donne nella luna",
+   "file": "cinema/c4_braccio.mp4",
+   "db": -8,
+   "entra_s": 0.12,
+   "ripeti": false
+  },
+  {
+   "car": 29013,
+   "car_fine": 30519,
+   "scena": "C2",
+   "titolo": "Tre donne nella luna",
+   "file": "cinema/c4_furia.mp4",
+   "db": -8,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": false,
+   "ambiente_db": -4
+  }
+ ]
+}

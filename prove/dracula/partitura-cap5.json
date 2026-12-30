@@ -1,0 +1,917 @@
+{
+ "libro": "dracula",
+ "capitolo": 5,
+ "titolo": "Capitolo IV",
+ "caratteri": 33303,
+ "versione": 21,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1261,
+   "titolo": "Nel mio letto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1261,
+   "c1": 3326,
+   "titolo": "12, 19, 29 giugno",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 3326,
+   "c1": 5059,
+   "titolo": "Una moneta d’oro",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5059,
+   "c1": 6251,
+   "titolo": "Nella fiamma della lampada",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6251,
+   "c1": 7579,
+   "titolo": "Ogni pezzetto di carta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7579,
+   "c1": 9350,
+   "titolo": "Nessuno si volta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 9350,
+   "c1": 10838,
+   "titolo": "Con i miei vestiti",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 10838,
+   "c1": 12523,
+   "titolo": "Polvere nella luna",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 12523,
+   "c1": 14459,
+   "titolo": "«Dammi il mio bambino»",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 14459,
+   "c1": 16143,
+   "titolo": "La paura cade come una veste",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16143,
+   "c1": 18115,
+   "titolo": "Sulla cornice di pietra",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 18115,
+   "c1": 19683,
+   "titolo": "Odore di terra smossa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 19683,
+   "c1": 20824,
+   "titolo": "Né morto né vivo",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 20824,
+   "c1": 22843,
+   "titolo": "Domani dobbiamo separarci",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 22843,
+   "c1": 24969,
+   "titolo": "La porta si apre sui lupi",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 24969,
+   "c1": 26020,
+   "titolo": "«Domani notte è vostra»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 26020,
+   "c1": 27651,
+   "titolo": "Il gallo, e di nuovo il muro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 27651,
+   "c1": 29123,
+   "titolo": "Come una sanguisuga",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 29123,
+   "c1": 30365,
+   "titolo": "La pala",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 30365,
+   "c1": 32187,
+   "titolo": "Un canto che si avvicina",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 32187,
+   "c1": 33303,
+   "titolo": "Addio, Mina",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-2.mp4",
+   "volume": [
+    [
+     0,
+     -23.3
+    ],
+    [
+     2500,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10838,
+     -24.1
+    ],
+    [
+     14459,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18400,
+     -8.5
+    ],
+    [
+     20824,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     20824,
+     -2.7
+    ],
+    [
+     22843,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     27400,
+     -8.1
+    ],
+    [
+     31000,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c5-M1-nel-mio-letto",
+   "file": "anelli/c5-M1-nel-mio-letto.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 1261,
+   "anello": "c5-M2-dodici-diciannove-ventinove",
+   "file": "anelli/c5-M2-dodici-diciannove-ventinove.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 3326,
+   "anello": "c5-M3-szgany-nel-cortile",
+   "file": "anelli/c5-M3-szgany-nel-cortile.mp4",
+   "battuta_s": 3.181818,
+   "db": -9
+  },
+  {
+   "car": 5059,
+   "anello": "c5-M4-nella-fiamma",
+   "file": "anelli/c5-M4-nella-fiamma.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 6251,
+   "anello": "c5-M5-ogni-pezzetto-di-carta",
+   "file": "anelli/c5-M5-ogni-pezzetto-di-carta.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 6793,
+   "anello": "c5-M5-ogni-pezzetto-di-carta",
+   "file": "anelli/c5-M5-ogni-pezzetto-di-carta.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 7579,
+   "anello": "c5-M6-nessuno-guarda",
+   "file": "anelli/c5-M6-nessuno-guarda.mp4",
+   "battuta_s": 3.333333,
+   "db": -9
+  },
+  {
+   "car": 9350,
+   "anello": "c5-M7-con-i-miei-vestiti",
+   "file": "anelli/c5-M7-con-i-miei-vestiti.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 10838,
+   "anello": "c5-M8-polvere-di-luna",
+   "file": "anelli/c5-M8-polvere-di-luna.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 12523,
+   "anello": "c5-M9-dammi-il-mio-bambino",
+   "file": "anelli/c5-M9-dammi-il-mio-bambino.mp4",
+   "battuta_s": 2.222222,
+   "db": -9
+  },
+  {
+   "car": 14459,
+   "anello": "c5-M10-la-paura-cade",
+   "file": "anelli/c5-M10-la-paura-cade.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 16143,
+   "anello": "c5-M11-sulla-cornice",
+   "file": "anelli/c5-M11-sulla-cornice.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 18115,
+   "anello": "c5-M12-odore-di-terra",
+   "file": "anelli/c5-M12-odore-di-terra.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 19683,
+   "anello": "c5-M13-ne-morto-ne-vivo",
+   "file": "anelli/c5-M13-ne-morto-ne-vivo.mp4",
+   "battuta_s": 2.068966,
+   "db": -9
+  },
+  {
+   "car": 20824,
+   "anello": "c5-M14-domani-dobbiamo-separarci",
+   "file": "anelli/c5-M14-domani-dobbiamo-separarci.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 21531,
+   "anello": "c5-M14-domani-dobbiamo-separarci",
+   "file": "anelli/c5-M14-domani-dobbiamo-separarci.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 22843,
+   "anello": "c5-M15-la-porta-si-apre",
+   "file": "anelli/c5-M15-la-porta-si-apre.mp4",
+   "battuta_s": 1.304348,
+   "db": -11
+  },
+  {
+   "car": 23361,
+   "anello": "c5-M15-la-porta-si-apre",
+   "file": "anelli/c5-M15-la-porta-si-apre.mp4",
+   "battuta_s": 1.304348,
+   "db": -8
+  },
+  {
+   "car": 24663,
+   "anello": "c5-M15-la-porta-si-apre",
+   "file": "anelli/c5-M15-la-porta-si-apre.mp4",
+   "battuta_s": 1.304348,
+   "db": -11
+  },
+  {
+   "car": 24969,
+   "anello": "c5-M16-domani-notte-e-vostra",
+   "file": "anelli/c5-M16-domani-notte-e-vostra.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 25478,
+   "anello": "c5-M16-domani-notte-e-vostra",
+   "file": "anelli/c5-M16-domani-notte-e-vostra.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 26020,
+   "anello": "c5-M17-di-nuovo-il-muro",
+   "file": "anelli/c5-M17-di-nuovo-il-muro.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 27651,
+   "anello": "c5-M18-sazio",
+   "file": "anelli/c5-M18-sazio.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 29123,
+   "anello": "c5-M19-la-pala",
+   "file": "anelli/c5-M19-la-pala.mp4",
+   "battuta_s": 1.111111,
+   "db": -8
+  },
+  {
+   "car": 30365,
+   "anello": "c5-M20-canto-zingaro",
+   "file": "anelli/c5-M20-canto-zingaro.mp4",
+   "battuta_s": 3.043478,
+   "db": -9
+  },
+  {
+   "car": 32187,
+   "anello": "c5-M21-addio-mina",
+   "file": "anelli/c5-M21-addio-mina.mp4",
+   "battuta_s": 2.064815,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1371,
+   "car_fine": 1701,
+   "id": "D1",
+   "file": "rumori/maniglia-3.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La porta scheggiata"
+  },
+  {
+   "car": 1900,
+   "car_fine": 3186,
+   "id": "D2",
+   "file": "rumori/lettera_apre-4.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Tre lettere da scrivere"
+  },
+  {
+   "car": 3480,
+   "car_fine": 3957,
+   "id": "D3",
+   "file": "rumori/cavallo_sbuffa-4-fuori.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.26,
+   "nome": "Gli zingari nel cortile"
+  },
+  {
+   "car": 3958,
+   "car_fine": 4236,
+   "id": "D4",
+   "file": "rumori/penna-4.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Lettere a casa"
+  },
+  {
+   "car": 4696,
+   "car_fine": 5052,
+   "id": "D5",
+   "file": "rumori/monete-4.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Una moneta d’oro"
+  },
+  {
+   "car": 5678,
+   "car_fine": 5753,
+   "id": "D6",
+   "file": "rumori/carta_brucia-1.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La lettera nella fiamma"
+  },
+  {
+   "car": 6145,
+   "car_fine": 6250,
+   "id": "D7",
+   "file": "rumori/serratura-1.mp4",
+   "db": -7.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La chiave gira piano"
+  },
+  {
+   "car": 7675,
+   "car_fine": 8379,
+   "id": "D8",
+   "file": "rumori/frusta-4-fuori.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.44,
+   "durata_min_s": 0.31,
+   "nome": "Le fruste"
+  },
+  {
+   "car": 8865,
+   "car_fine": 9343,
+   "id": "D9",
+   "file": "rumori/colpo_sordo-4-fuori.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.2,
+   "durata_min_s": 0.84,
+   "nome": "Le casse vuote"
+  },
+  {
+   "car": 9808,
+   "car_fine": 9911,
+   "id": "D10",
+   "file": "rumori/scavo-4-lontano.mp4",
+   "db": -3.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Zappe e vanghe"
+  },
+  {
+   "car": 11410,
+   "car_fine": 12522,
+   "id": "D11",
+   "file": "rumori/cane_ulula-1-lontano.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "I cani, giù nella valle"
+  },
+  {
+   "car": 13657,
+   "car_fine": 13709,
+   "id": "D12",
+   "file": "rumori/bussa_forte-1-lontano.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.53,
+   "durata_min_s": 1.77,
+   "nome": "Le mani contro la porta"
+  },
+  {
+   "car": 13908,
+   "car_fine": 14079,
+   "id": "D13",
+   "file": "rumori/lupi-4.mp4",
+   "db": -18.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "Il branco"
+  },
+  {
+   "car": 16611,
+   "car_fine": 18114,
+   "id": "D14",
+   "file": "rumori/stivali-1.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Gli stivali"
+  },
+  {
+   "car": 17795,
+   "car_fine": 18114,
+   "id": "D15",
+   "file": "rumori/monete-1.mp4",
+   "db": -9.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "L’oro"
+  },
+  {
+   "car": 18451,
+   "car_fine": 19682,
+   "id": "D16",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La scala a chiocciola"
+  },
+  {
+   "car": 21382,
+   "car_fine": 21428,
+   "id": "D17",
+   "file": "rumori/album-1.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un libro in biblioteca"
+  },
+  {
+   "car": 23709,
+   "car_fine": 23768,
+   "id": "D18",
+   "file": "rumori/catene-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le catene"
+  },
+  {
+   "car": 23986,
+   "car_fine": 24662,
+   "id": "D19",
+   "file": "rumori/lupi-1.mp4",
+   "db": -14.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "I lupi sulla soglia"
+  },
+  {
+   "car": 24843,
+   "car_fine": 24968,
+   "id": "D20",
+   "file": "rumori/porta_ferro-1.mp4",
+   "db": -6.7,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.94,
+   "durata_min_s": 2.06,
+   "nome": "La porta richiusa"
+  },
+  {
+   "car": 25681,
+   "car_fine": 25860,
+   "id": "D21",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -2.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.89,
+   "durata_min_s": 0.62,
+   "nome": "Dietro la porta"
+  },
+  {
+   "car": 26300,
+   "car_fine": 26706,
+   "id": "D22",
+   "file": "rumori/gallo-4-lontano.mp4",
+   "db": -14.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.37,
+   "durata_min_s": 1.66,
+   "nome": "Il gallo"
+  },
+  {
+   "car": 27869,
+   "car_fine": 30364,
+   "id": "D23",
+   "file": "rumori/baule-4.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il coperchio"
+  },
+  {
+   "car": 30005,
+   "car_fine": 30364,
+   "id": "D24",
+   "file": "rumori/pala-1.mp4",
+   "db": -19.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La pala"
+  },
+  {
+   "car": 30668,
+   "car_fine": 31842,
+   "id": "D25",
+   "file": "rumori/carro_corre-1-lontano.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "I carri"
+  },
+  {
+   "car": 31594,
+   "car_fine": 31842,
+   "id": "D26",
+   "file": "rumori/porta_sbatte-1.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.68,
+   "durata_min_s": 0.48,
+   "nome": "La porta si chiude con un urto"
+  },
+  {
+   "car": 32015,
+   "car_fine": 32186,
+   "id": "D27",
+   "file": "rumori/chiodi-1-lontano.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Le martellate"
+  },
+  {
+   "car": 32208,
+   "car_fine": 32404,
+   "id": "D28",
+   "file": "rumori/catene-2-lontano.mp4",
+   "db": -6.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Di nuovo le catene"
+  },
+  {
+   "car": 32405,
+   "car_fine": 32570,
+   "id": "D29",
+   "file": "rumori/carretto-2-lontano.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Ruote giù per la strada"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 12880,
+   "car_fine": 13710,
+   "scena": "C1",
+   "titolo": "La madre",
+   "file": "cinema/c5_madre.mp4",
+   "db": -9,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 13710,
+   "car_fine": 14080,
+   "scena": "C1",
+   "titolo": "La madre",
+   "file": "cinema/c5_richiamo.mp4",
+   "db": -8.5,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -4
+  },
+  {
+   "car": 14080,
+   "car_fine": 14453,
+   "scena": "C1",
+   "titolo": "La madre",
+   "file": "cinema/c5_era_meglio.mp4",
+   "db": -11.5,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "stacco_s": 1.6,
+   "tace_ambiente": true
+  },
+  {
+   "car": 23348,
+   "car_fine": 23922,
+   "scena": "C2",
+   "titolo": "La porta e i lupi",
+   "file": "cinema/c5_ascoltate.mp4",
+   "db": -10.5,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 23922,
+   "car_fine": 24664,
+   "scena": "C2",
+   "titolo": "La porta e i lupi",
+   "file": "cinema/c5_varco.mp4",
+   "db": -8.5,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 24664,
+   "car_fine": 24969,
+   "scena": "C2",
+   "titolo": "La porta e i lupi",
+   "file": "cinema/c5_richiusa.mp4",
+   "db": -10,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.2,
+   "tace_ambiente": false
+  },
+  {
+   "car": 29050,
+   "car_fine": 29504,
+   "scena": "C3",
+   "titolo": "La pala",
+   "file": "cinema/c5_ghigno.mp4",
+   "db": -10,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": -4
+  },
+  {
+   "car": 29504,
+   "car_fine": 29716,
+   "scena": "C3",
+   "titolo": "La pala",
+   "file": "cinema/c5_alza.mp4",
+   "db": -8.5,
+   "entra_s": 1.8,
+   "ripeti": true
+  },
+  {
+   "car": 29716,
+   "car_fine": 30365,
+   "scena": "C3",
+   "titolo": "La pala",
+   "file": "cinema/c5_occhi.mp4",
+   "db": -10,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.3,
+   "tace_ambiente": true
+  }
+ ]
+}

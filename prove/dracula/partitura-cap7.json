@@ -1,0 +1,625 @@
+{
+ "libro": "dracula",
+ "capitolo": 7,
+ "titolo": "Capitolo VI",
+ "caratteri": 30802,
+ "versione": 21,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2128,
+   "titolo": "La pagina più bella di Whitby",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2128,
+   "c1": 3510,
+   "titolo": "La boa con la campana",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3510,
+   "c1": 5184,
+   "titolo": "Il vecchio Swales",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5184,
+   "c1": 7717,
+   "titolo": "Le lapidi bugiarde",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7717,
+   "c1": 10391,
+   "titolo": "I letti di terra vuoti",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 10391,
+   "c1": 12674,
+   "titolo": "Sacro alla memoria di George Canon",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12674,
+   "c1": 14606,
+   "titolo": "Un valzer stonato sul molo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 14606,
+   "c1": 16966,
+   "titolo": "Mosche e ragni",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16966,
+   "c1": 18603,
+   "titolo": "Un bel gattino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 18603,
+   "c1": 20521,
+   "titolo": "Qualche piuma sul cuscino",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 20521,
+   "c1": 21973,
+   "titolo": "Il saldo di una vita",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21973,
+   "c1": 22940,
+   "titolo": "Oh, Lucy, Lucy",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 22940,
+   "c1": 24912,
+   "titolo": "Lucy cammina nel sonno",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 24912,
+   "c1": 26271,
+   "titolo": "Un’altra settimana",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 26271,
+   "c1": 27829,
+   "titolo": "Tutto è grigio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 27829,
+   "c1": 30211,
+   "titolo": "Io non ho paura di morire",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 30211,
+   "c1": 30802,
+   "titolo": "Una nave strana",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     200,
+     -18.9
+    ],
+    [
+     5178,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_steppa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5184,
+     -20.2
+    ],
+    [
+     13709,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_mare_costa-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13730,
+     -18.8
+    ],
+    [
+     14606,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14606,
+     -8.8
+    ],
+    [
+     20521,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_mare_costa-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     26271,
+     -20.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-whitby",
+   "file": "anelli/c7-M1-whitby.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 2128,
+   "anello": "c7-M2-la-boa",
+   "file": "anelli/c7-M2-la-boa.mp4",
+   "battuta_s": 3.461538,
+   "db": -9
+  },
+  {
+   "car": 3510,
+   "anello": "c7-M3-il-vecchio-swales",
+   "file": "anelli/c7-M3-il-vecchio-swales.mp4",
+   "battuta_s": 1.551724,
+   "db": -12
+  },
+  {
+   "car": 4627,
+   "anello": "c7-M3-il-vecchio-swales",
+   "file": "anelli/c7-M3-il-vecchio-swales.mp4",
+   "battuta_s": 1.551724,
+   "db": -9
+  },
+  {
+   "car": 5184,
+   "anello": "c7-M4-lapidi-bugiarde",
+   "file": "anelli/c7-M4-lapidi-bugiarde.mp4",
+   "battuta_s": 1.428571,
+   "db": -9
+  },
+  {
+   "car": 6182,
+   "anello": "c7-M4-lapidi-bugiarde",
+   "file": "anelli/c7-M4-lapidi-bugiarde.mp4",
+   "battuta_s": 1.428571,
+   "db": -12
+  },
+  {
+   "car": 7717,
+   "anello": "c7-M5-letti-di-terra-vuoti",
+   "file": "anelli/c7-M5-letti-di-terra-vuoti.mp4",
+   "battuta_s": 3.333333,
+   "db": -12
+  },
+  {
+   "car": 10391,
+   "anello": "c7-M6-george-canon",
+   "file": "anelli/c7-M6-george-canon.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 12674,
+   "anello": "c7-M7-valzer-stonato",
+   "file": "anelli/c7-M7-valzer-stonato.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 13428,
+   "anello": "c7-M7-valzer-stonato",
+   "file": "anelli/c7-M7-valzer-stonato.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 14606,
+   "anello": "c7-M8-mosche-e-ragni",
+   "file": "anelli/c7-M8-mosche-e-ragni.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 16966,
+   "anello": "c7-M9-un-gattino",
+   "file": "anelli/c7-M9-un-gattino.mp4",
+   "battuta_s": 2.763158,
+   "db": -9
+  },
+  {
+   "car": 18058,
+   "anello": "c7-M9-un-gattino",
+   "file": "anelli/c7-M9-un-gattino.mp4",
+   "battuta_s": 2.763158,
+   "db": -12
+  },
+  {
+   "car": 18603,
+   "anello": "c7-M10-qualche-piuma",
+   "file": "anelli/c7-M10-qualche-piuma.mp4",
+   "battuta_s": 3.043478,
+   "db": -12
+  },
+  {
+   "car": 19178,
+   "anello": "c7-M10-qualche-piuma",
+   "file": "anelli/c7-M10-qualche-piuma.mp4",
+   "battuta_s": 3.043478,
+   "db": -9
+  },
+  {
+   "car": 20521,
+   "anello": "c7-M11-maniaco-zoofago",
+   "file": "anelli/c7-M11-maniaco-zoofago.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 21973,
+   "anello": "c7-M12-oh-lucy",
+   "file": "anelli/c7-M12-oh-lucy.mp4",
+   "battuta_s": 2.0,
+   "db": -9
+  },
+  {
+   "car": 22940,
+   "anello": "c7-M13-lucy-cammina-nel-sonno",
+   "file": "anelli/c7-M13-lucy-cammina-nel-sonno.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 24912,
+   "anello": "c7-M14-nessuna-notizia",
+   "file": "anelli/c7-M14-nessuna-notizia.mp4",
+   "battuta_s": 1.818182,
+   "db": -9
+  },
+  {
+   "car": 26271,
+   "anello": "c7-M15-tutto-grigio",
+   "file": "anelli/c7-M15-tutto-grigio.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 27829,
+   "anello": "c7-M16-non-ho-paura-di-morire",
+   "file": "anelli/c7-M16-non-ho-paura-di-morire.mp4",
+   "battuta_s": 2.727273,
+   "db": -12
+  },
+  {
+   "car": 30211,
+   "anello": "c7-M17-una-nave-strana",
+   "file": "anelli/c7-M17-una-nave-strana.mp4",
+   "battuta_s": 3.933333,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1151,
+   "car_fine": 2127,
+   "id": "D1",
+   "file": "rumori/gabbiani-1.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I gabbiani sull’abbazia"
+  },
+  {
+   "car": 2852,
+   "car_fine": 3112,
+   "id": "D2",
+   "file": "rumori/boa_campana-2-lontano.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "La boa con la campana"
+  },
+  {
+   "car": 4303,
+   "car_fine": 4553,
+   "id": "D3",
+   "file": "rumori/orologio_batte-6-lontano.mp4",
+   "db": -20.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 16.65,
+   "durata_min_s": 16.65,
+   "nome": "Le sei"
+  },
+  {
+   "car": 4627,
+   "car_fine": 5177,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-2.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il passo zoppo di Swales"
+  },
+  {
+   "car": 6000,
+   "car_fine": 6181,
+   "id": "D5",
+   "file": "rumori/foglio-4.mp4",
+   "db": -5.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il diario di Mina"
+  },
+  {
+   "car": 7650,
+   "car_fine": 7716,
+   "id": "D6",
+   "file": "rumori/pecore-2-lontano.mp4",
+   "db": -20.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Pecore nei campi"
+  },
+  {
+   "car": 9230,
+   "car_fine": 10390,
+   "id": "D7",
+   "file": "rumori/gabbiani-2-lontano.mp4",
+   "db": -22.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Gabbiani sul cimitero"
+  },
+  {
+   "car": 12444,
+   "car_fine": 12673,
+   "id": "D8",
+   "file": "rumori/bussa-2.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.42,
+   "durata_min_s": 0.99,
+   "nome": "Il bastone sulla lapide"
+  },
+  {
+   "car": 13864,
+   "car_fine": 14605,
+   "id": "D9",
+   "file": "rumori/orologio_batte-9-lontano.mp4",
+   "db": -17.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 24.95,
+   "durata_min_s": 24.95,
+   "nome": "Le nove"
+  },
+  {
+   "car": 14217,
+   "car_fine": 14605,
+   "id": "D10",
+   "file": "rumori/cavallo_trotto-2-lontano.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Zoccoli sulla strada lastricata"
+  },
+  {
+   "car": 15189,
+   "car_fine": 15540,
+   "id": "D11",
+   "file": "rumori/mosche-5.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le mosche"
+  },
+  {
+   "car": 16776,
+   "car_fine": 16965,
+   "id": "D12",
+   "file": "rumori/foglio-4.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Il taccuino di Renfield"
+  },
+  {
+   "car": 17705,
+   "car_fine": 18057,
+   "id": "D13",
+   "file": "rumori/passeri-2.mp4",
+   "db": -11.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I passeri"
+  },
+  {
+   "car": 19400,
+   "car_fine": 19625,
+   "id": "D14",
+   "file": "rumori/serratura-1.mp4",
+   "db": -4.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La cella"
+  },
+  {
+   "car": 23143,
+   "car_fine": 24905,
+   "id": "D15",
+   "file": "rumori/penna-2.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna di Mina"
+  },
+  {
+   "car": 26140,
+   "car_fine": 26270,
+   "id": "D16",
+   "file": "rumori/maniglia-2.mp4",
+   "db": -5.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Lucy prova la porta"
+  },
+  {
+   "car": 26658,
+   "car_fine": 27828,
+   "id": "D17",
+   "file": "rumori/fischio_vento-2-fuori.mp4",
+   "db": -23.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il vento si alza"
+  },
+  {
+   "car": 27500,
+   "car_fine": 27828,
+   "id": "D18",
+   "file": "rumori/gabbiani-3-lontano.mp4",
+   "db": -19.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I gabbiani nella nebbia"
+  },
+  {
+   "car": 30100,
+   "car_fine": 30210,
+   "id": "D19",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Swales se ne va zoppicando"
+  }
+ ]
+}
