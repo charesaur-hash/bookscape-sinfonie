@@ -1,0 +1,169 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 21,
+ "titolo": "Capitolo XXI",
+ "caratteri": 3964,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1194,
+   "titolo": "La lucciola",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1194,
+   "c1": 2718,
+   "titolo": "Il posto del cane",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 2718,
+   "c1": 3964,
+   "titolo": "«Oh se potessi rinascere!»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     298,
+     -17.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c21-M1-la-lucciola",
+   "file": "anelli/c21-M1-la-lucciola.mp4",
+   "battuta_s": 1.666667,
+   "db": -10
+  },
+  {
+   "car": 588,
+   "anello": "c21-M1-la-lucciola",
+   "file": "anelli/c21-M1-la-lucciola.mp4",
+   "battuta_s": 1.666667,
+   "db": -13
+  },
+  {
+   "car": 1194,
+   "anello": "c21-M2-il-posto-del-cane",
+   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 1636,
+   "anello": "c21-M2-il-posto-del-cane",
+   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
+   "battuta_s": 1.5,
+   "db": -12
+  },
+  {
+   "car": 1984,
+   "anello": "c21-M2-il-posto-del-cane",
+   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 2718,
+   "anello": "c21-M3-se-potessi-rinascere",
+   "file": "anelli/c21-M3-se-potessi-rinascere.mp4",
+   "battuta_s": 2.305556,
+   "db": -10,
+   "ripeti": false
+  },
+  {
+   "car": 3346,
+   "anello": "c21-M3-se-potessi-rinascere",
+   "file": "anelli/c21-M3-se-potessi-rinascere.mp4",
+   "battuta_s": 2.305556,
+   "db": -13,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1237,
+   "car_fine": 1477,
+   "id": "D1",
+   "file": "rumori/punta_piedi-5-lontano.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Passi nel campo"
+  },
+  {
+   "car": 1984,
+   "car_fine": 2119,
+   "id": "D2",
+   "file": "rumori/catenaccio-2.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.47,
+   "durata_min_s": 0.33,
+   "nome": "La tagliuola si apre"
+  },
+  {
+   "car": 2635,
+   "car_fine": 2717,
+   "id": "D3",
+   "file": "rumori/catene-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La catenella"
+  },
+  {
+   "car": 3068,
+   "car_fine": 3345,
+   "id": "D4",
+   "file": "rumori/catenaccio-5.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.36,
+   "durata_min_s": 0.25,
+   "nome": "Il catenaccio"
+  },
+  {
+   "car": 3923,
+   "car_fine": 3963,
+   "id": "D5",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La paglia del casotto"
+  }
+ ]
+}

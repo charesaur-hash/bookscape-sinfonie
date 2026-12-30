@@ -1,0 +1,243 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 17,
+ "titolo": "Capitolo XVII",
+ "caratteri": 7447,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2617,
+   "titolo": "«È dolce o amara?»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2617,
+   "c1": 3357,
+   "titolo": "Quattro conigli neri",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 3357,
+   "c1": 5828,
+   "titolo": "Rimesso al mondo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5828,
+   "c1": 7447,
+   "titolo": "Due specie di bugie",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     178,
+     -24.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c17-M1-e-dolce-o-amara",
+   "file": "anelli/c17-M1-e-dolce-o-amara.mp4",
+   "battuta_s": 3.461538,
+   "db": -9
+  },
+  {
+   "car": 614,
+   "anello": "c17-M1-e-dolce-o-amara",
+   "file": "anelli/c17-M1-e-dolce-o-amara.mp4",
+   "battuta_s": 3.461538,
+   "db": -12
+  },
+  {
+   "car": 2617,
+   "anello": "c17-M2-quattro-conigli-neri",
+   "file": "anelli/c17-M2-quattro-conigli-neri.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 3357,
+   "anello": "c17-M3-rimesso-al-mondo",
+   "file": "anelli/c17-M3-rimesso-al-mondo.mp4",
+   "battuta_s": 0.952381,
+   "db": -9
+  },
+  {
+   "car": 3864,
+   "anello": "c17-M3-rimesso-al-mondo",
+   "file": "anelli/c17-M3-rimesso-al-mondo.mp4",
+   "battuta_s": 0.952381,
+   "db": -12
+  },
+  {
+   "car": 5828,
+   "anello": "c17-M4-due-specie-di-bugie",
+   "file": "anelli/c17-M4-due-specie-di-bugie.mp4",
+   "battuta_s": 1.284127,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 6452,
+   "anello": "c17-M4-due-specie-di-bugie",
+   "file": "anelli/c17-M4-due-specie-di-bugie.mp4",
+   "battuta_s": 1.284127,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 6859,
+   "anello": "c17-M4-due-specie-di-bugie",
+   "file": "anelli/c17-M4-due-specie-di-bugie.mp4",
+   "battuta_s": 1.284127,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 361,
+   "car_fine": 475,
+   "id": "D1",
+   "file": "rumori/cucchiaino-2.mp4",
+   "db": -2.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "La polverina nel bicchiere"
+  },
+  {
+   "car": 1085,
+   "car_fine": 1162,
+   "id": "D2",
+   "file": "rumori/masticare-1.mp4",
+   "db": -8.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La pallina di zucchero"
+  },
+  {
+   "car": 2172,
+   "car_fine": 2213,
+   "id": "D3",
+   "file": "rumori/porta_chiude-4-lontano.mp4",
+   "db": -13.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La Fata chiude l’uscio"
+  },
+  {
+   "car": 2633,
+   "car_fine": 2781,
+   "id": "D4",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.63,
+   "nome": "La porta si spalanca"
+  },
+  {
+   "car": 3291,
+   "car_fine": 3356,
+   "id": "D5",
+   "file": "rumori/bicchiere-2.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.49,
+   "durata_min_s": 0.34,
+   "nome": "Vuota il bicchiere"
+  },
+  {
+   "car": 3597,
+   "car_fine": 3747,
+   "id": "D6",
+   "file": "rumori/zoccoli_corsa-f592837.mp4",
+   "db": -9.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.85,
+   "nome": "Salta giù dal letto"
+  },
+  {
+   "car": 6615,
+   "car_fine": 6826,
+   "id": "D7",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -3.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Il naso contro i vetri"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 2617,
+   "car_fine": 3110,
+   "scena": "C1",
+   "titolo": "Quattro conigli neri",
+   "file": "cinema/c17-bara.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -6,
+   "spazio_db": -6
+  },
+  {
+   "car": 3110,
+   "car_fine": 3357,
+   "scena": "C1",
+   "titolo": "Quattro conigli neri",
+   "file": "cinema/c17-bevi.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 0.9,
+   "tace_ambiente": false,
+   "spazio_db": -5
+  }
+ ]
+}

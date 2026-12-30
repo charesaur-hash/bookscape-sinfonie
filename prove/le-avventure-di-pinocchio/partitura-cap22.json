@@ -1,0 +1,175 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 22,
+ "titolo": "Capitolo XXII",
+ "caratteri": 4789,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2006,
+   "titolo": "Pissi-pissi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2006,
+   "c1": 3386,
+   "titolo": "Bù, bù-bù-bù",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3386,
+   "c1": 4789,
+   "titolo": "«I morti son morti»",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_notte_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     88,
+     -20.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c22-M1-pissi-pissi",
+   "file": "anelli/c22-M1-pissi-pissi.mp4",
+   "battuta_s": 1.153846,
+   "db": -9
+  },
+  {
+   "car": 602,
+   "anello": "c22-M1-pissi-pissi",
+   "file": "anelli/c22-M1-pissi-pissi.mp4",
+   "battuta_s": 1.153846,
+   "db": -12
+  },
+  {
+   "car": 2006,
+   "anello": "c22-M2-bu-bu-bu",
+   "file": "anelli/c22-M2-bu-bu-bu.mp4",
+   "battuta_s": 0.9375,
+   "db": -8
+  },
+  {
+   "car": 3077,
+   "anello": "c22-M2-bu-bu-bu",
+   "file": "anelli/c22-M2-bu-bu-bu.mp4",
+   "battuta_s": 0.9375,
+   "db": -11
+  },
+  {
+   "car": 3386,
+   "anello": "c22-M3-i-morti-son-morti",
+   "file": "anelli/c22-M3-i-morti-son-morti.mp4",
+   "battuta_s": 1.37451,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 3981,
+   "anello": "c22-M3-i-morti-son-morti",
+   "file": "anelli/c22-M3-i-morti-son-morti.mp4",
+   "battuta_s": 1.37451,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 555,
+   "car_fine": 601,
+   "id": "D1",
+   "file": "rumori/topo-1.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Una faina si avvicina"
+  },
+  {
+   "car": 2324,
+   "car_fine": 2384,
+   "id": "D2",
+   "file": "rumori/porta_sbatte-2.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.43,
+   "nome": "La porticina del pollaio"
+  },
+  {
+   "car": 2510,
+   "car_fine": 2555,
+   "id": "D3",
+   "file": "rumori/pietra_muove-1.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "La pietra contro la porta"
+  },
+  {
+   "car": 2734,
+   "car_fine": 2770,
+   "id": "D4",
+   "file": "rumori/finestra-3-lontano.mp4",
+   "db": -11.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Il contadino alla finestra"
+  },
+  {
+   "car": 2938,
+   "car_fine": 3076,
+   "id": "D5",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -1.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Il contadino corre al pollaio"
+  },
+  {
+   "car": 4758,
+   "car_fine": 4791,
+   "id": "D6",
+   "file": "rumori/catene-3.mp4",
+   "db": -1.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Via il collare"
+  }
+ ]
+}

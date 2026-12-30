@@ -1,0 +1,268 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 19,
+ "titolo": "Capitolo XIX",
+ "caratteri": 5508,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1388,
+   "titolo": "Tic, tac, tic, tac",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1388,
+   "c1": 3288,
+   "titolo": "Il Pappagallo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3288,
+   "c1": 4602,
+   "titolo": "Il giudice Gorilla",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4602,
+   "c1": 5508,
+   "titolo": "«Sono un malandrino anch’io»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     94,
+     -17.7
+    ],
+    [
+     904,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     904,
+     -20.0
+    ],
+    [
+     3288,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3288,
+     -15.0
+    ],
+    [
+     4602,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_prigione-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4602,
+     -7.2
+    ],
+    [
+     4745,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4745,
+     -16.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c19-M1-tic-tac-tic-tac",
+   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
+   "battuta_s": 1.034483,
+   "db": -9
+  },
+  {
+   "car": 445,
+   "anello": "c19-M1-tic-tac-tic-tac",
+   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
+   "battuta_s": 1.034483,
+   "db": -12
+  },
+  {
+   "car": 904,
+   "anello": "c19-M1-tic-tac-tic-tac",
+   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
+   "battuta_s": 1.034483,
+   "db": -9
+  },
+  {
+   "car": 1388,
+   "anello": "c19-M2-il-pappagallo",
+   "file": "anelli/c19-M2-il-pappagallo.mp4",
+   "battuta_s": 1.363636,
+   "db": -9
+  },
+  {
+   "car": 1980,
+   "anello": "c19-M2-il-pappagallo",
+   "file": "anelli/c19-M2-il-pappagallo.mp4",
+   "battuta_s": 1.363636,
+   "db": -12
+  },
+  {
+   "car": 3288,
+   "anello": "c19-M3-il-giudice-gorilla",
+   "file": "anelli/c19-M3-il-giudice-gorilla.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 4602,
+   "anello": "c19-M4-un-malandrino-anch-io",
+   "file": "anelli/c19-M4-un-malandrino-anch-io.mp4",
+   "battuta_s": 1.160257,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 5105,
+   "anello": "c19-M4-un-malandrino-anch-io",
+   "file": "anelli/c19-M4-un-malandrino-anch-io.mp4",
+   "battuta_s": 1.160257,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 205,
+   "car_fine": 263,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-3.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Verso il Campo dei miracoli"
+  },
+  {
+   "car": 1409,
+   "car_fine": 1565,
+   "id": "D2",
+   "file": "rumori/pappagallo-f845711.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La risata del Pappagallo"
+  },
+  {
+   "car": 1742,
+   "car_fine": 1852,
+   "id": "D3",
+   "file": "rumori/acqua_spruzzo-4.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Annaffia di nuovo"
+  },
+  {
+   "car": 3160,
+   "car_fine": 3287,
+   "id": "D4",
+   "file": "rumori/scava-2.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Scava con le unghie"
+  },
+  {
+   "car": 4093,
+   "car_fine": 4130,
+   "id": "D5",
+   "file": "rumori/campanello_mano-f438229.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Il campanello del giudice"
+  },
+  {
+   "car": 5453,
+   "car_fine": 5507,
+   "id": "D6",
+   "file": "rumori/porta_ferro-3.mp4",
+   "db": -4.6,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.02,
+   "durata_min_s": 0.71,
+   "nome": "Le porte della prigione"
+  }
+ ]
+}

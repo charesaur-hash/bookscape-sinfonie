@@ -1,0 +1,291 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 18,
+ "titolo": "Capitolo XVIII",
+ "caratteri": 7320,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1544,
+   "titolo": "Mille picchi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1544,
+   "c1": 3711,
+   "titolo": "Un cuore di Cesare",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3711,
+   "c1": 5032,
+   "titolo": "«Un altro giorno sarà tardi»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5032,
+   "c1": 6118,
+   "titolo": "Acchiappacitrulli",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6118,
+   "c1": 7320,
+   "titolo": "La semina",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     106,
+     -22.1
+    ],
+    [
+     1544,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_bosco-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1544,
+     -19.0
+    ],
+    [
+     5032,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5032,
+     -15.7
+    ],
+    [
+     5967,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5967,
+     -18.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c18-M1-mille-picchi",
+   "file": "anelli/c18-M1-mille-picchi.mp4",
+   "battuta_s": 3.75,
+   "db": -9
+  },
+  {
+   "car": 844,
+   "anello": "c18-M1-mille-picchi",
+   "file": "anelli/c18-M1-mille-picchi.mp4",
+   "battuta_s": 3.75,
+   "db": -12
+  },
+  {
+   "car": 1544,
+   "anello": "c18-M2-un-cuore-di-cesare",
+   "file": "anelli/c18-M2-un-cuore-di-cesare.mp4",
+   "battuta_s": 2.307692,
+   "db": -9
+  },
+  {
+   "car": 1938,
+   "anello": "c18-M2-un-cuore-di-cesare",
+   "file": "anelli/c18-M2-un-cuore-di-cesare.mp4",
+   "battuta_s": 2.307692,
+   "db": -12
+  },
+  {
+   "car": 2792,
+   "anello": "c18-M2-un-cuore-di-cesare",
+   "file": "anelli/c18-M2-un-cuore-di-cesare.mp4",
+   "battuta_s": 2.307692,
+   "db": -9
+  },
+  {
+   "car": 3107,
+   "anello": "c18-M2-un-cuore-di-cesare",
+   "file": "anelli/c18-M2-un-cuore-di-cesare.mp4",
+   "battuta_s": 2.307692,
+   "db": -12
+  },
+  {
+   "car": 3711,
+   "anello": "c18-M3-un-altro-giorno-sara-tardi",
+   "file": "anelli/c18-M3-un-altro-giorno-sara-tardi.mp4",
+   "battuta_s": 2.678571,
+   "db": -12
+  },
+  {
+   "car": 4679,
+   "anello": "c18-M3-un-altro-giorno-sara-tardi",
+   "file": "anelli/c18-M3-un-altro-giorno-sara-tardi.mp4",
+   "battuta_s": 2.678571,
+   "db": -9
+  },
+  {
+   "car": 5032,
+   "anello": "c18-M4-acchiappacitrulli",
+   "file": "anelli/c18-M4-acchiappacitrulli.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
+  },
+  {
+   "car": 6118,
+   "anello": "c18-M5-la-semina",
+   "file": "anelli/c18-M5-la-semina.mp4",
+   "battuta_s": 1.539743,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 6704,
+   "anello": "c18-M5-la-semina",
+   "file": "anelli/c18-M5-la-semina.mp4",
+   "battuta_s": 1.539743,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 699,
+   "car_fine": 843,
+   "id": "D1",
+   "file": "rumori/picchi-f867542.mp4",
+   "db": -10.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.05,
+   "nome": "Mille picchi"
+  },
+  {
+   "car": 1589,
+   "car_fine": 1937,
+   "id": "D2",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -2.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Corre nel bosco"
+  },
+  {
+   "car": 3932,
+   "car_fine": 4009,
+   "id": "D3",
+   "file": "rumori/monete-3.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.3,
+   "durata_min_s": 0.91,
+   "nome": "In tasca, quattro monete"
+  },
+  {
+   "car": 5019,
+   "car_fine": 5075,
+   "id": "D4",
+   "file": "rumori/passi_ghiaia-5-parte.mp4",
+   "db": -3.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "E partirono"
+  },
+  {
+   "car": 5781,
+   "car_fine": 5889,
+   "id": "D5",
+   "file": "rumori/carrozza_passa-5-lontano.mp4",
+   "db": -12.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una carrozza signorile"
+  },
+  {
+   "car": 6292,
+   "car_fine": 6405,
+   "id": "D6",
+   "file": "rumori/scavo-1.mp4",
+   "db": -0.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 4.21,
+   "nome": "La buca"
+  },
+  {
+   "car": 6652,
+   "car_fine": 6703,
+   "id": "D7",
+   "file": "rumori/acqua_spruzzo-4.mp4",
+   "db": -13.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 2.11,
+   "nome": "Una ciabatta d’acqua"
+  }
+ ]
+}
