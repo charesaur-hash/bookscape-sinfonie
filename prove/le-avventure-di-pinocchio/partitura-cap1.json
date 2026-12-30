@@ -3,50 +3,92 @@
  "capitolo": 1,
  "titolo": "Capitolo I",
  "caratteri": 3819,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1212,
-   "titolo": "C’era una volta un pezzo di legno",
+   "c1": 177,
+   "titolo": "C’era una volta un re",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 177,
+   "c1": 721,
+   "titolo": "Un pezzo di legno",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1212,
+   "c0": 721,
+   "c1": 958,
+   "titolo": "Una gamba di tavolino",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 958,
+   "c1": 1676,
+   "titolo": "Una vocina sottile sottile",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1676,
+   "c1": 1963,
+   "titolo": "Un solennissimo colpo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1963,
    "c1": 2726,
-   "titolo": "Chi ha parlato?",
+   "titolo": "Di stucco",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 2726,
-   "c1": 3303,
+   "c1": 2872,
    "titolo": "Contro le pareti",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3303,
-   "c1": 3819,
+   "c0": 2872,
+   "c1": 3200,
+   "titolo": "E nulla",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3200,
+   "c1": 3559,
    "titolo": "Il pizzicorino",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 3559,
+   "c1": 3819,
+   "titolo": "Per terra",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "file": "rumori/c1-L_casa-piano.mp4",
    "volume": [
     [
      0,
@@ -54,7 +96,7 @@
     ],
     [
      106,
-     -18.0
+     -21.9
     ]
    ]
   }
@@ -62,38 +104,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c1-N1-un-pezzo-di-legno",
-   "file": "anelli/c1-N1-un-pezzo-di-legno.mp4",
-   "battuta_s": 1.25,
-   "db": -13
-  },
-  {
-   "car": 1212,
-   "anello": "c1-N2-chi-ha-parlato",
-   "file": "anelli/c1-N2-chi-ha-parlato.mp4",
-   "battuta_s": 1.428572,
-   "db": -16
-  },
-  {
-   "car": 2243,
-   "anello": "c1-N2-chi-ha-parlato",
-   "file": "anelli/c1-N2-chi-ha-parlato.mp4",
-   "battuta_s": 1.428572,
-   "db": -19
-  },
-  {
-   "car": 2726,
-   "anello": "c1-N3-contro-le-pareti",
-   "file": "anelli/c1-N3-contro-le-pareti.mp4",
-   "battuta_s": 1.071428,
+   "anello": "c1-T1-c-era-una-volta-un-re",
+   "file": "anelli/c1-T1-c-era-una-volta-un-re.mp4",
+   "battuta_s": 2.142857,
    "db": -11
   },
   {
+   "car": 177,
+   "anello": "c1-T2-no",
+   "file": "anelli/c1-T2-no.mp4",
+   "battuta_s": 2.142857,
+   "db": -14
+  },
+  {
+   "car": 721,
+   "anello": "c1-T3-si-rallegra",
+   "file": "anelli/c1-T3-si-rallegra.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
+  },
+  {
+   "car": 958,
+   "anello": "c1-T4-col-braccio-in-aria",
+   "file": "anelli/c1-T4-col-braccio-in-aria.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.5
+  },
+  {
+   "car": 1144,
+   "anello": "c1-T5-la-finisce-un-altro",
+   "file": "anelli/c1-T5-la-finisce-un-altro.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
+  },
+  {
+   "car": 1307,
+   "anello": "c1-T6-e-nessuno",
+   "file": "anelli/c1-T6-e-nessuno.mp4",
+   "battuta_s": 2.142857,
+   "db": -15
+  },
+  {
+   "car": 1676,
+   "anello": "c1-T7-troppo-sicuro",
+   "file": "anelli/c1-T7-troppo-sicuro.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.5
+  },
+  {
+   "car": 1894,
+   "anello": "c1-T8-ohi",
+   "file": "anelli/c1-T8-ohi.mp4",
+   "battuta_s": 2.142857,
+   "db": -14
+  },
+  {
+   "car": 2243,
+   "anello": "c1-T9-parla-da-solo",
+   "file": "anelli/c1-T9-parla-da-solo.mp4",
+   "battuta_s": 2.142857,
+   "db": -14
+  },
+  {
+   "car": 2726,
+   "anello": "c1-T10-senza-carita",
+   "file": "anelli/c1-T10-senza-carita.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.5
+  },
+  {
+   "car": 2872,
+   "anello": "c1-T11-e-nulla",
+   "file": "anelli/c1-T11-e-nulla.mp4",
+   "battuta_s": 2.857143,
+   "db": -18
+  },
+  {
+   "car": 3028,
+   "anello": "c1-T12-si-fa-coraggio",
+   "file": "anelli/c1-T12-si-fa-coraggio.mp4",
+   "battuta_s": 2.142857,
+   "db": -14
+  },
+  {
    "car": 3303,
-   "anello": "c1-N4-il-pizzicorino",
-   "file": "anelli/c1-N4-il-pizzicorino.mp4",
-   "battuta_s": 1.009804,
-   "db": -8,
+   "anello": "c1-T13-la-pialla",
+   "file": "anelli/c1-T13-la-pialla.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
+  },
+  {
+   "car": 3511,
+   "anello": "c1-T14-il-pizzicorino",
+   "file": "anelli/c1-T14-il-pizzicorino.mp4",
+   "battuta_s": 2.142857,
+   "db": -5.5
+  },
+  {
+   "car": 3677,
+   "anello": "c1-T15-per-terra",
+   "file": "anelli/c1-T15-per-terra.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -103,10 +215,10 @@
    "car_fine": 1893,
    "id": "D1",
    "file": "rumori/ascia-f445782.mp4",
-   "db": -7.6,
+   "db": -5.0,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 1.4,
    "durata_min_s": 0.98,
    "nome": "Il colpo d’ascia"
@@ -115,13 +227,13 @@
    "car": 2804,
    "car_fine": 2871,
    "id": "D2",
-   "file": "rumori/legno_muro-f616858.mp4",
-   "db": -5.6,
+   "file": "rumori/c1-muro-c.mp4",
+   "db": -9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "spazio_db": -7,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
    "nome": "Il legno contro le pareti"
   },
   {
@@ -129,7 +241,7 @@
    "car_fine": 3510,
    "id": "D3",
    "file": "rumori/pialla-1.mp4",
-   "db": -5.4,
+   "db": -5.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -141,39 +253,15 @@
    "car": 3599,
    "car_fine": 3676,
    "id": "D4",
-   "file": "rumori/tonfo-5.mp4",
-   "db": -0.3,
+   "file": "rumori/c1-caduta-a.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.1,
-   "durata_min_s": 0.77,
+   "spazio_db": -8,
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.5,
    "nome": "Maestro Ciliegia per terra"
   }
  ],
- "cinema": [
-  {
-   "car": 1108,
-   "car_fine": 1307,
-   "scena": "C1",
-   "titolo": "La vocina",
-   "file": "cinema/c1-braccio.mp4",
-   "db": -11.0,
-   "entra_s": 0.12,
-   "ripeti": true
-  },
-  {
-   "car": 1307,
-   "car_fine": 1676,
-   "scena": "C1",
-   "titolo": "La vocina",
-   "file": "cinema/c1-cerca.mp4",
-   "db": -12.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 0.9,
-   "tace_ambiente": false,
-   "spazio_db": -5
-  }
- ]
+ "cinema": []
 }
