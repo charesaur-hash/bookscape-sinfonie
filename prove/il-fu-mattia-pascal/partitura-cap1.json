@@ -1,0 +1,114 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 1,
+ "titolo": "Premessa",
+ "caratteri": 3453,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1422,
+   "titolo": "Io mi chiamo Mattia Pascal",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1422,
+   "c1": 2659,
+   "titolo": "I libri di Monsignor Boccamazza",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 2659,
+   "c1": 3453,
+   "titolo": "Morto già due volte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1519,
+     -20.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-M1-io-mi-chiamo",
+   "file": "anelli/c1-M1-io-mi-chiamo.mp4",
+   "battuta_s": 1.5,
+   "db": -9
+  },
+  {
+   "car": 1422,
+   "anello": "c1-M2-i-libri-di-monsignore",
+   "file": "anelli/c1-M2-i-libri-di-monsignore.mp4",
+   "battuta_s": 1.714285,
+   "db": -9
+  },
+  {
+   "car": 2659,
+   "anello": "c1-M3-gia-due-volte",
+   "file": "anelli/c1-M3-gia-due-volte.mp4",
+   "battuta_s": 1.468519,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2149,
+   "car_fine": 2658,
+   "id": "D1",
+   "file": "rumori/libro_cade-2.mp4",
+   "db": -1.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.42,
+   "durata_min_s": 0.29,
+   "nome": "Un libro cade sul mucchio"
+  },
+  {
+   "car": 2621,
+   "car_fine": 2666,
+   "id": "D2",
+   "file": "rumori/topo-1.mp4",
+   "db": -6.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Un topo fra gli scaffali"
+  },
+  {
+   "car": 2845,
+   "car_fine": 3312,
+   "id": "D3",
+   "file": "rumori/penna-4.mp4",
+   "db": -5.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna sul foglio"
+  }
+ ]
+}
