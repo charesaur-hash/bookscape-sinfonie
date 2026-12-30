@@ -1,0 +1,226 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 2,
+ "titolo": "Premessa seconda (filosofica) a mo' di scusa",
+ "caratteri": 7251,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1708,
+   "titolo": "Al lume della lanterna",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1708,
+   "c1": 2969,
+   "titolo": "Polvere e ragni",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2969,
+   "c1": 4289,
+   "titolo": "«Maledetto sia Copernico!»",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 4289,
+   "c1": 5913,
+   "titolo": "Un’invisibile trottolina",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5913,
+   "c1": 7251,
+   "titolo": "La luna, per farci lume",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -21.7
+    ],
+    [
+     2547,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2547,
+     -20.6
+    ],
+    [
+     5913,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5913,
+     -25.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-la-chiesetta",
+   "file": "anelli/c2-M1-la-chiesetta.mp4",
+   "battuta_s": 1.363636,
+   "db": -14.6
+  },
+  {
+   "car": 1708,
+   "anello": "c2-M2-polvere-e-ragni",
+   "file": "anelli/c2-M2-polvere-e-ragni.mp4",
+   "battuta_s": 1.25,
+   "db": -10.5
+  },
+  {
+   "car": 2969,
+   "anello": "c2-M3-maledetto-copernico",
+   "file": "anelli/c2-M3-maledetto-copernico.mp4",
+   "battuta_s": 2.777778,
+   "db": -16.1
+  },
+  {
+   "car": 4289,
+   "anello": "c2-M4-una-trottolina",
+   "file": "anelli/c2-M4-una-trottolina.mp4",
+   "battuta_s": 1.730769,
+   "db": -5.8
+  },
+  {
+   "car": 5913,
+   "anello": "c2-M5-luna-e-lampioni",
+   "file": "anelli/c2-M5-luna-e-lampioni.mp4",
+   "battuta_s": 2.621569,
+   "db": -16.4,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 237,
+   "car_fine": 1707,
+   "id": "D1",
+   "file": "rumori/penna-2.mp4",
+   "db": -16.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna sul foglio"
+  },
+  {
+   "car": 1771,
+   "car_fine": 2239,
+   "id": "D2",
+   "file": "rumori/legno_scricchiola-2.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La scala da lampionaio"
+  },
+  {
+   "car": 1901,
+   "car_fine": 2239,
+   "id": "D3",
+   "file": "rumori/libro_cade-2.mp4",
+   "db": -3.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.42,
+   "durata_min_s": 0.29,
+   "nome": "Il libro sul tavolone"
+  },
+  {
+   "car": 2193,
+   "car_fine": 2239,
+   "id": "D4",
+   "file": "rumori/album-1.mp4",
+   "db": -1.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Le pagine"
+  },
+  {
+   "car": 2607,
+   "car_fine": 2755,
+   "id": "D5",
+   "file": "rumori/passi_ghiaia-2-lontano.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Don Eligio nell’orticello"
+  },
+  {
+   "car": 3299,
+   "car_fine": 3355,
+   "id": "D6",
+   "file": "rumori/passeri-2-lontano.mp4",
+   "db": -20.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Passeri sull’orto"
+  },
+  {
+   "car": 6201,
+   "car_fine": 6312,
+   "id": "D7",
+   "file": "rumori/civetta-3-lontano.mp4",
+   "db": -24.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Una civetta, nelle notti senza lampioni"
+  }
+ ]
+}

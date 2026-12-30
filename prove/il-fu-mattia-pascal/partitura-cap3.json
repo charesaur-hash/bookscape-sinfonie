@@ -1,0 +1,460 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 3,
+ "titolo": "La casa e la talpa",
+ "caratteri": 17669,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2232,
+   "titolo": "Il trabaccolo",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 2232,
+   "c1": 4322,
+   "titolo": "Santa donna, mia madre!",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4322,
+   "c1": 5516,
+   "titolo": "«Senti il vuoto? La talpa!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 5516,
+   "c1": 8035,
+   "titolo": "Il povero signor Pomino",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 8035,
+   "c1": 9768,
+   "titolo": "Pinzone",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9768,
+   "c1": 11290,
+   "titolo": "In cerca di nidi",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 11290,
+   "c1": 13145,
+   "titolo": "Eco",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 13145,
+   "c1": 14414,
+   "titolo": "«Bellino! bellino! bellino!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 14414,
+   "c1": 15716,
+   "titolo": "Un occhio per conto suo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 15716,
+   "c1": 17106,
+   "titolo": "«Un’altra bella bussata!»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 17106,
+   "c1": 17669,
+   "titolo": "Per il tono, per il tono…",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_mare_costa-4.mp4",
+   "volume": [
+    [
+     0,
+     -18.7
+    ],
+    [
+     1759,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2232,
+     -22.8
+    ],
+    [
+     9768,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10301,
+     -19.0
+    ],
+    [
+     10432,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10432,
+     -22.9
+    ],
+    [
+     12026,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12026,
+     -24.9
+    ],
+    [
+     13145,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_casa-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13145,
+     -21.0
+    ],
+    [
+     17106,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     17106,
+     -27.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-il-trabaccolo",
+   "file": "anelli/c3-M1-il-trabaccolo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 2232,
+   "anello": "c3-M2-santa-donna",
+   "file": "anelli/c3-M2-santa-donna.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.4
+  },
+  {
+   "car": 4322,
+   "anello": "c3-M3-la-talpa",
+   "file": "anelli/c3-M3-la-talpa.mp4",
+   "battuta_s": 1.153846,
+   "db": -5.8
+  },
+  {
+   "car": 5516,
+   "anello": "c3-M4-il-povero-signor-pomino",
+   "file": "anelli/c3-M4-il-povero-signor-pomino.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.1
+  },
+  {
+   "car": 8035,
+   "anello": "c3-M5-pinzone",
+   "file": "anelli/c3-M5-pinzone.mp4",
+   "battuta_s": 2.678571,
+   "db": -10.5
+  },
+  {
+   "car": 9768,
+   "anello": "c3-M6-in-cerca-di-nidi",
+   "file": "anelli/c3-M6-in-cerca-di-nidi.mp4",
+   "battuta_s": 1.0,
+   "db": -9.3
+  },
+  {
+   "car": 11290,
+   "anello": "c3-M7-eco",
+   "file": "anelli/c3-M7-eco.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 13145,
+   "anello": "c3-M8-muso-di-cane",
+   "file": "anelli/c3-M8-muso-di-cane.mp4",
+   "battuta_s": 1.304348,
+   "db": -8.0
+  },
+  {
+   "car": 14414,
+   "anello": "c3-M9-un-occhio-altrove",
+   "file": "anelli/c3-M9-un-occhio-altrove.mp4",
+   "battuta_s": 1.22449,
+   "db": -13.1
+  },
+  {
+   "car": 15716,
+   "anello": "c3-M10-un-altra-bella-bussata",
+   "file": "anelli/c3-M10-un-altra-bella-bussata.mp4",
+   "battuta_s": 1.578947,
+   "db": -10.5
+  },
+  {
+   "car": 17106,
+   "anello": "c3-M11-per-il-tono",
+   "file": "anelli/c3-M11-per-il-tono.mp4",
+   "battuta_s": 1.040741,
+   "db": -17.9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1360,
+   "car_fine": 1758,
+   "id": "D1",
+   "file": "rumori/vele-1.mp4",
+   "db": -10.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La vela del trabaccolo"
+  },
+  {
+   "car": 3712,
+   "car_fine": 3976,
+   "id": "D2",
+   "file": "rumori/campana-5-lontano.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "La messa della domenica"
+  },
+  {
+   "car": 4855,
+   "car_fine": 4890,
+   "id": "D3",
+   "file": "rumori/pesta_piede-2.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.46,
+   "durata_min_s": 0.32,
+   "nome": "Il piede della zia"
+  },
+  {
+   "car": 7279,
+   "car_fine": 7336,
+   "id": "D4",
+   "file": "rumori/sedia-3.mp4",
+   "db": -13.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.65,
+   "durata_min_s": 1.85,
+   "nome": "La seggiola del signor Pomino"
+  },
+  {
+   "car": 9228,
+   "car_fine": 9347,
+   "id": "D5",
+   "file": "rumori/risata_uomo-3-lontano.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il risolino di Pinzone"
+  },
+  {
+   "car": 10294,
+   "car_fine": 10555,
+   "id": "D6",
+   "file": "rumori/vino-5.mp4",
+   "db": -9.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Il litro di vino"
+  },
+  {
+   "car": 10362,
+   "car_fine": 10555,
+   "id": "D7",
+   "file": "rumori/ramo-3.mp4",
+   "db": -0.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.72,
+   "durata_min_s": 0.5,
+   "nome": "I rami"
+  },
+  {
+   "car": 11237,
+   "car_fine": 11289,
+   "id": "D8",
+   "file": "rumori/acqua_spruzzo-5.mp4",
+   "db": -9.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.83,
+   "durata_min_s": 1.98,
+   "nome": "Lo spruzzo"
+  },
+  {
+   "car": 12522,
+   "car_fine": 12615,
+   "id": "D9",
+   "file": "rumori/album-2.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il vecchio cartolare"
+  },
+  {
+   "car": 13716,
+   "car_fine": 14076,
+   "id": "D10",
+   "file": "rumori/passi_donna-1.mp4",
+   "db": -0.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "La zia per le stanze"
+  },
+  {
+   "car": 15679,
+   "car_fine": 15715,
+   "id": "D11",
+   "file": "rumori/fucilate_caccia-5-lontano.mp4",
+   "db": -18.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.99,
+   "durata_min_s": 2.09,
+   "nome": "A caccia"
+  },
+  {
+   "car": 15974,
+   "car_fine": 16042,
+   "id": "D12",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -5.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.53,
+   "nome": "Entra Malagna"
+  },
+  {
+   "car": 17202,
+   "car_fine": 17286,
+   "id": "D13",
+   "file": "rumori/legno_scricchiola-5.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La scala da lampionaio"
+  }
+ ]
+}
