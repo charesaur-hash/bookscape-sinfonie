@@ -1,0 +1,596 @@
+{
+ "libro": "dracula",
+ "capitolo": 10,
+ "titolo": "Capitolo IX",
+ "caratteri": 32543,
+ "versione": 21,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2304,
+   "titolo": "Magro e pallido",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2304,
+   "c1": 4264,
+   "titolo": "Il taccuino",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4264,
+   "c1": 5963,
+   "titolo": "Sulla sponda del letto",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5963,
+   "c1": 7329,
+   "titolo": "Una moglie felicissima",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7329,
+   "c1": 8466,
+   "titolo": "Oceani d’amore",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 8466,
+   "c1": 10508,
+   "titolo": "«Posso aspettare»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10508,
+   "c1": 11735,
+   "titolo": "Lo stratagemma",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11735,
+   "c1": 13096,
+   "titolo": "Dritto verso ovest",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 13096,
+   "c1": 14661,
+   "titolo": "Vorrei che Mina fosse qui",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 14661,
+   "c1": 16143,
+   "titolo": "Arthur chiede aiuto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 16143,
+   "c1": 17914,
+   "titolo": "La maschera cade",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 17914,
+   "c1": 19321,
+   "titolo": "Una cordicella rotta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 19321,
+   "c1": 20961,
+   "titolo": "Il mio vecchio maestro",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 20961,
+   "c1": 22250,
+   "titolo": "Quando il tuo amico chiama",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 22250,
+   "c1": 24553,
+   "titolo": "Il grano e il contadino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 24553,
+   "c1": 26517,
+   "titolo": "«Puff!»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 26517,
+   "c1": 28283,
+   "titolo": "Mezzogiorno",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 28283,
+   "c1": 30001,
+   "titolo": "«Sono stufo di quella roba»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 30001,
+   "c1": 31261,
+   "titolo": "Il tramonto su Londra",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 31261,
+   "c1": 32543,
+   "titolo": "Tre telegrammi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11735,
+     -24.7
+    ],
+    [
+     13090,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_notte_citta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13820,
+     -21.3
+    ],
+    [
+     14661,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22900,
+     -4.0
+    ],
+    [
+     24400,
+     -99
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c10-M1-un-relitto-di-se-stesso",
+   "file": "anelli/c10-M1-un-relitto-di-se-stesso.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 2304,
+   "anello": "c10-M2-il-taccuino",
+   "file": "anelli/c10-M2-il-taccuino.mp4",
+   "battuta_s": 2.0,
+   "db": -12
+  },
+  {
+   "car": 4264,
+   "anello": "c10-M3-le-nozze",
+   "file": "anelli/c10-M3-le-nozze.mp4",
+   "battuta_s": 2.142857,
+   "db": -12
+  },
+  {
+   "car": 5963,
+   "anello": "c10-M4-una-moglie-felice",
+   "file": "anelli/c10-M4-una-moglie-felice.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 7329,
+   "anello": "c10-M5-oceani-d-amore",
+   "file": "anelli/c10-M5-oceani-d-amore.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 8466,
+   "anello": "c10-M6-posso-aspettare",
+   "file": "anelli/c10-M6-posso-aspettare.mp4",
+   "battuta_s": 1.73913,
+   "db": -9
+  },
+  {
+   "car": 10508,
+   "anello": "c10-M7-uno-stratagemma",
+   "file": "anelli/c10-M7-uno-stratagemma.mp4",
+   "battuta_s": 2.625,
+   "db": -9
+  },
+  {
+   "car": 11735,
+   "anello": "c10-M8-dritto-verso-ovest",
+   "file": "anelli/c10-M8-dritto-verso-ovest.mp4",
+   "battuta_s": 1.666667,
+   "db": -9
+  },
+  {
+   "car": 13096,
+   "anello": "c10-M9-di-nuovo-il-buio",
+   "file": "anelli/c10-M9-di-nuovo-il-buio.mp4",
+   "battuta_s": 3.0,
+   "db": -9
+  },
+  {
+   "car": 14661,
+   "anello": "c10-M10-arthur-chiede-aiuto",
+   "file": "anelli/c10-M10-arthur-chiede-aiuto.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 16143,
+   "anello": "c10-M11-la-maschera",
+   "file": "anelli/c10-M11-la-maschera.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 17914,
+   "anello": "c10-M12-qualche-goccia",
+   "file": "anelli/c10-M12-qualche-goccia.mp4",
+   "battuta_s": 1.818182,
+   "db": -12
+  },
+  {
+   "car": 19321,
+   "anello": "c10-M13-ritratto-di-van-helsing",
+   "file": "anelli/c10-M13-ritratto-di-van-helsing.mp4",
+   "battuta_s": 3.26087,
+   "db": -12
+  },
+  {
+   "car": 20961,
+   "anello": "c10-M14-quando-il-coltello",
+   "file": "anelli/c10-M14-quando-il-coltello.mp4",
+   "battuta_s": 3.0,
+   "db": -12
+  },
+  {
+   "car": 22250,
+   "anello": "c10-M15-ciarla-di-tutto",
+   "file": "anelli/c10-M15-ciarla-di-tutto.mp4",
+   "battuta_s": 3.571429,
+   "db": -12
+  },
+  {
+   "car": 24553,
+   "anello": "c10-M16-puff",
+   "file": "anelli/c10-M16-puff.mp4",
+   "battuta_s": 1.666667,
+   "db": -12
+  },
+  {
+   "car": 26517,
+   "anello": "c10-M17-a-mezzogiorno",
+   "file": "anelli/c10-M17-a-mezzogiorno.mp4",
+   "battuta_s": 2.916667,
+   "db": -12
+  },
+  {
+   "car": 27066,
+   "anello": "c10-M17-a-mezzogiorno",
+   "file": "anelli/c10-M17-a-mezzogiorno.mp4",
+   "battuta_s": 2.916667,
+   "db": -9
+  },
+  {
+   "car": 28283,
+   "anello": "c10-M18-stufo-di-quella-roba",
+   "file": "anelli/c10-M18-stufo-di-quella-roba.mp4",
+   "battuta_s": 1.904762,
+   "db": -9
+  },
+  {
+   "car": 29385,
+   "anello": "c10-M18-stufo-di-quella-roba",
+   "file": "anelli/c10-M18-stufo-di-quella-roba.mp4",
+   "battuta_s": 1.904762,
+   "db": -12
+  },
+  {
+   "car": 30001,
+   "anello": "c10-M19-un-tramonto-a-londra",
+   "file": "anelli/c10-M19-un-tramonto-a-londra.mp4",
+   "battuta_s": 2.068966,
+   "db": -9
+  },
+  {
+   "car": 31261,
+   "anello": "c10-M20-tre-telegrammi",
+   "file": "anelli/c10-M20-tre-telegrammi.mp4",
+   "battuta_s": 2.372222,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 31579,
+   "anello": "c10-M20-tre-telegrammi",
+   "file": "anelli/c10-M20-tre-telegrammi.mp4",
+   "battuta_s": 2.372222,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 2327,
+   "car_fine": 2893,
+   "id": "D1",
+   "file": "rumori/abito-6.mp4",
+   "db": -11.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "La giacca di Jonathan"
+  },
+  {
+   "car": 4265,
+   "car_fine": 5962,
+   "id": "D2",
+   "file": "rumori/campana-1-lontano.mp4",
+   "db": -18.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campanella nell’ospedale"
+  },
+  {
+   "car": 5067,
+   "car_fine": 5962,
+   "id": "D3",
+   "file": "rumori/drappo-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "La carta bianca e il nastro"
+  },
+  {
+   "car": 7180,
+   "car_fine": 7281,
+   "id": "D4",
+   "file": "rumori/penna-3.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna di Mina"
+  },
+  {
+   "car": 9900,
+   "car_fine": 10232,
+   "id": "D5",
+   "file": "rumori/serratura-1.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.2,
+   "durata_min_s": 1.54,
+   "nome": "La cella di Renfield"
+  },
+  {
+   "car": 11100,
+   "car_fine": 11728,
+   "id": "D6",
+   "file": "rumori/passi_corsa-1-lontano.mp4",
+   "db": -5.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Gli infermieri"
+  },
+  {
+   "car": 12700,
+   "car_fine": 12918,
+   "id": "D7",
+   "file": "rumori/ali_pipistrello-1-lontano.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Un’ala nella luna"
+  },
+  {
+   "car": 14075,
+   "car_fine": 14660,
+   "id": "D8",
+   "file": "rumori/orologio_batte-12-lontano.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 32.05,
+   "durata_min_s": 32.05,
+   "nome": "Mezzanotte"
+  },
+  {
+   "car": 15400,
+   "car_fine": 15944,
+   "id": "D9",
+   "file": "rumori/foglio-3.mp4",
+   "db": -2.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.07,
+   "durata_min_s": 0.75,
+   "nome": "Il telegramma"
+  },
+  {
+   "car": 17607,
+   "car_fine": 17913,
+   "id": "D10",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -15.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "La porta del salotto"
+  },
+  {
+   "car": 18460,
+   "car_fine": 20932,
+   "id": "D11",
+   "file": "rumori/vetro_rompe-3-lontano.mp4",
+   "db": -11.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.71,
+   "durata_min_s": 0.5,
+   "nome": "Il vetro della finestra"
+  },
+  {
+   "car": 20961,
+   "car_fine": 21068,
+   "id": "D12",
+   "file": "rumori/foglio-4.mp4",
+   "db": -8.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "La lettera da Amsterdam"
+  },
+  {
+   "car": 23042,
+   "car_fine": 23713,
+   "id": "D13",
+   "file": "rumori/tazza-1.mp4",
+   "db": -7.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Una tazza di tè"
+  },
+  {
+   "car": 26300,
+   "car_fine": 26516,
+   "id": "D14",
+   "file": "rumori/passi_ghiaia-3-lontano.mp4",
+   "db": -14.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "In giardino"
+  },
+  {
+   "car": 26900,
+   "car_fine": 27381,
+   "id": "D15",
+   "file": "rumori/orologio_batte-12-lontano.mp4",
+   "db": -21.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 32.05,
+   "durata_min_s": 32.05,
+   "nome": "Mezzogiorno"
+  },
+  {
+   "car": 28880,
+   "car_fine": 29384,
+   "id": "D16",
+   "file": "rumori/mosche-1.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Le mosche"
+  },
+  {
+   "car": 30700,
+   "car_fine": 31578,
+   "id": "D17",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -17.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Campane su Londra"
+  }
+ ]
+}
