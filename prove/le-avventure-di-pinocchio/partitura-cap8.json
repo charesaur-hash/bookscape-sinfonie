@@ -3,37 +3,78 @@
  "capitolo": 8,
  "titolo": "Capitolo VIII",
  "caratteri": 3691,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1753,
-   "titolo": "Due piedi nuovi",
+   "c1": 943,
+   "titolo": "Tutti i ragazzi dicono così",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 943,
+   "c1": 1411,
+   "titolo": "Due pezzetti di legno stagionato",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 1411,
+   "c1": 1753,
+   "titolo": "Chiudi gli occhi e dormi",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 1753,
-   "c1": 3112,
-   "titolo": "Un vestituccio di carta",
+   "c1": 2135,
+   "titolo": "Mille capriole",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
+   "c0": 2135,
+   "c1": 2609,
+   "titolo": "Paio proprio un signore!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2609,
+   "c1": 3112,
+   "titolo": "E i quattrini?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 3112,
-   "c1": 3691,
+   "c1": 3533,
    "titolo": "La casacca",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3533,
+   "c1": 3691,
+   "titolo": "Al collo di Geppetto",
    "umore": "amore",
    "colore": "#C97B84"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_vento_interno-1.mp4",
+   "id": "c8-A1",
+   "file": "rumori/c8-A1-stanzina-giorno.mp4",
    "volume": [
     [
      0,
@@ -41,7 +82,29 @@
     ],
     [
      92,
-     -25.1
+     -20.5
+    ],
+    [
+     3112,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c8-A2",
+   "file": "rumori/c8-A2-nevica.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3112,
+     -18
+    ],
+    [
+     3690,
+     -99
     ]
    ]
   }
@@ -49,100 +112,110 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c8-M1-due-piedi-nuovi",
-   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
-  },
-  {
-   "car": 341,
-   "anello": "c8-M1-due-piedi-nuovi",
-   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
-   "battuta_s": 1.621622,
-   "db": -12
+   "anello": "c8-T1-tutti-i-ragazzi",
+   "file": "anelli/c8-T1-tutti-i-ragazzi.mp4",
+   "battuta_s": 1.730769,
+   "db": -14
   },
   {
    "car": 943,
-   "anello": "c8-M1-due-piedi-nuovi",
-   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c8-T2-grandissimo-impegno",
+   "file": "anelli/c8-T2-grandissimo-impegno.mp4",
+   "battuta_s": 1.730769,
+   "db": -11
+  },
+  {
+   "car": 1411,
+   "anello": "c8-T3-chiudi-gli-occhi",
+   "file": "anelli/c8-T3-chiudi-gli-occhi.mp4",
+   "battuta_s": 2.307692,
+   "db": -16
   },
   {
    "car": 1753,
-   "anello": "c8-M2-un-vestituccio-di-carta",
-   "file": "anelli/c8-M2-un-vestituccio-di-carta.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c8-T4-mille-capriole",
+   "file": "anelli/c8-T4-mille-capriole.mp4",
+   "battuta_s": 1.730769,
+   "db": -9.5
   },
   {
-   "car": 2450,
-   "anello": "c8-M2-un-vestituccio-di-carta",
-   "file": "anelli/c8-M2-un-vestituccio-di-carta.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 2135,
+   "anello": "c8-T5-un-signore",
+   "file": "anelli/c8-T5-un-signore.mp4",
+   "battuta_s": 1.730769,
+   "db": -12.5
   },
   {
-   "car": 3112,
-   "anello": "c8-M3-la-casacca",
-   "file": "anelli/c8-M3-la-casacca.mp4",
-   "battuta_s": 3.853333,
-   "db": -9,
+   "car": 2609,
+   "anello": "c8-T6-la-miseria",
+   "file": "anelli/c8-T6-la-miseria.mp4",
+   "battuta_s": 2.307692,
+   "db": -15
+  },
+  {
+   "car": 3533,
+   "anello": "c8-T7-al-collo",
+   "file": "anelli/c8-T7-al-collo.mp4",
+   "battuta_s": 3.461538,
+   "db": -7,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 1230,
-   "car_fine": 1286,
+   "car_fine": 1300,
    "id": "D1",
-   "file": "rumori/intaglio-f594298.mp4",
-   "db": -7.5,
+   "file": "rumori/c8-raspa-1.mp4",
+   "db": -16.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Due pezzetti di legno"
+   "durata_max_s": 4.67,
+   "durata_min_s": 3.27,
+   "nome": "Geppetto lavora di raspa"
   },
   {
-   "car": 1847,
-   "car_fine": 1945,
+   "car": 1870,
+   "car_fine": 1930,
    "id": "D2",
-   "file": "rumori/zoccoli_corsa-f592837.mp4",
-   "db": -8.9,
+   "file": "rumori/c8-ballo-2.mp4",
+   "db": -11.5,
    "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.5,
-   "durata_min_s": 3.85,
-   "nome": "Mille sgambetti"
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.24,
+   "durata_min_s": 3.24,
+   "nome": "Sgambetti e capriole"
   },
   {
-   "car": 2203,
-   "car_fine": 2324,
+   "car": 3255,
+   "car_fine": 3285,
    "id": "D3",
-   "file": "rumori/foglio-4.mp4",
-   "db": -6.1,
+   "file": "rumori/c8-porta-1.mp4",
+   "db": -21.4,
    "pan": 0,
-   "priorita": 2,
+   "priorita": 3,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Carta fiorita"
-  },
+   "durata_max_s": 1.92,
+   "durata_min_s": 1.92,
+   "nome": "La porta di casa"
+  }
+ ],
+ "cinema": [
   {
-   "car": 3272,
-   "car_fine": 3439,
-   "id": "D4",
-   "file": "rumori/porta_apre-1.mp4",
-   "db": -2.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.65,
-   "durata_min_s": 0.45,
-   "nome": "Il babbo torna"
+   "car": 3112,
+   "car_fine": 3533,
+   "scena": "C1",
+   "titolo": "La casacca",
+   "file": "cinema/c8-casacca.mp4",
+   "db": -11.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -5
   }
  ]
 }

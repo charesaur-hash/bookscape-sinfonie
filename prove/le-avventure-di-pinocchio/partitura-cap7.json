@@ -3,44 +3,71 @@
  "capitolo": 7,
  "titolo": "Capitolo VII",
  "caratteri": 5169,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1271,
+   "c1": 530,
    "titolo": "Un sacco di mestoli",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 530,
+   "c1": 1271,
+   "titolo": "«Aprimi!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 1271,
-   "c1": 2834,
-   "titolo": "«Pinocchiuccio mio!»",
+   "c1": 1642,
+   "titolo": "Senza piedi davvero",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 1642,
+   "c1": 2834,
+   "titolo": "Una nottata d’inferno, tutta d’un fiato",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 2834,
-   "c1": 4412,
+   "c1": 3781,
    "titolo": "Tre pere",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 4412,
+   "c0": 3781,
+   "c1": 4927,
+   "titolo": "I torsoli e le bucce",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4927,
    "c1": 5169,
-   "titolo": "«I casi son tanti!»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "I casi son tanti",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "id": "c7-A1",
+   "file": "rumori/c7-A1b-stanzina-mattina.mp4",
    "volume": [
     [
      0,
@@ -48,7 +75,11 @@
     ],
     [
      94,
-     -23.5
+     -21
+    ],
+    [
+     5168,
+     -99
     ]
    ]
   }
@@ -56,120 +87,82 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c7-M1-un-sacco-di-mestoli",
-   "file": "anelli/c7-M1-un-sacco-di-mestoli.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "anello": "c7-T1-un-sacco-di-mestoli",
+   "file": "anelli/c7-T1-un-sacco-di-mestoli.mp4",
+   "battuta_s": 1.730769,
+   "db": -13
   },
   {
    "car": 530,
-   "anello": "c7-M1-un-sacco-di-mestoli",
-   "file": "anelli/c7-M1-un-sacco-di-mestoli.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c7-T2-aprimi",
+   "file": "anelli/c7-T2-aprimi.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.5
   },
   {
    "car": 1271,
-   "anello": "c7-M2-pinocchiuccio-mio",
-   "file": "anelli/c7-M2-pinocchiuccio-mio.mp4",
-   "battuta_s": 2.5,
-   "db": -9
+   "anello": "c7-T3-senza-piedi",
+   "file": "anelli/c7-T3-senza-piedi.mp4",
+   "battuta_s": 3.461538,
+   "db": -7.5
   },
   {
-   "car": 1586,
-   "anello": "c7-M2-pinocchiuccio-mio",
-   "file": "anelli/c7-M2-pinocchiuccio-mio.mp4",
-   "battuta_s": 2.5,
+   "car": 1642,
+   "anello": "c7-T4-la-nottata-raccontata",
+   "file": "anelli/c7-T4-la-nottata-raccontata.mp4",
+   "battuta_s": 1.730769,
    "db": -12
   },
   {
    "car": 2834,
-   "anello": "c7-M3-tre-pere",
-   "file": "anelli/c7-M3-tre-pere.mp4",
-   "battuta_s": 2.25,
+   "anello": "c7-T5-tre-pere",
+   "file": "anelli/c7-T5-tre-pere.mp4",
+   "battuta_s": 2.307692,
+   "db": -15
+  },
+  {
+   "car": 3781,
+   "anello": "c7-T6-le-bucce",
+   "file": "anelli/c7-T6-le-bucce.mp4",
+   "battuta_s": 1.730769,
    "db": -13
   },
   {
-   "car": 3620,
-   "anello": "c7-M3-tre-pere",
-   "file": "anelli/c7-M3-tre-pere.mp4",
-   "battuta_s": 2.25,
-   "db": -10
-  },
-  {
-   "car": 4412,
-   "anello": "c7-M4-i-casi-son-tanti",
-   "file": "anelli/c7-M4-i-casi-son-tanti.mp4",
-   "battuta_s": 2.8,
-   "db": -11,
+   "car": 4927,
+   "anello": "c7-T7-i-casi-son-tanti",
+   "file": "anelli/c7-T7-i-casi-son-tanti.mp4",
+   "battuta_s": 1.875,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 440,
-   "car_fine": 529,
+   "car": 417,
+   "car_fine": 492,
    "id": "D1",
-   "file": "rumori/legno_muro-f616858.mp4",
-   "db": -3.3,
+   "file": "rumori/c7-mestoli-1.mp4",
+   "db": -13,
    "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.11,
+   "durata_min_s": 3.11,
    "nome": "Un sacco di mestoli"
   },
   {
-   "car": 878,
-   "car_fine": 967,
-   "id": "D2",
-   "file": "rumori/bussa_forte-2-fuori.mp4",
-   "db": -9.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Il babbo bussa"
-  },
-  {
-   "car": 1241,
-   "car_fine": 1270,
+   "car": 4840,
+   "car_fine": 4882,
    "id": "D3",
-   "file": "rumori/finestra-2.mp4",
-   "db": -2.2,
+   "file": "rumori/c7-mani-1.mp4",
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
-   "nome": "Entra dalla finestra"
-  },
-  {
-   "car": 3650,
-   "car_fine": 3780,
-   "id": "D4",
-   "file": "rumori/coltello-5.mp4",
-   "db": -2.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.51,
-   "durata_min_s": 0.36,
-   "nome": "Il coltellino e le pere"
-  },
-  {
-   "car": 4638,
-   "car_fine": 4902,
-   "id": "D5",
-   "file": "rumori/masticare-1.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Una buccia dopo l’altra"
+   "durata_max_s": 0.96,
+   "durata_min_s": 0.96,
+   "nome": "Le mani di legno sul corpo"
   }
- ]
+ ],
+ "cinema": []
 }
