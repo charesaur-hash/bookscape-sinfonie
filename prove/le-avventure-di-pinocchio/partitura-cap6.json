@@ -3,30 +3,64 @@
  "capitolo": 6,
  "titolo": "Capitolo VI",
  "caratteri": 2426,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1749,
+   "c1": 378,
    "titolo": "Una nottataccia d’inferno",
    "umore": "tempesta",
    "colore": "#4A6491"
   },
   {
+   "c0": 378,
+   "c1": 649,
+   "titolo": "Un centinaio di salti",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 649,
+   "c1": 990,
+   "titolo": "Il paese dei morti",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 990,
+   "c1": 1749,
+   "titolo": "Il vecchino col berretto da notte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 1749,
-   "c1": 2426,
+   "c1": 2120,
    "titolo": "I piedi sul caldano",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2120,
+   "c1": 2426,
+   "titolo": "La voce di Geppetto",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_temporale-1.mp4",
+   "id": "c6-A1",
+   "file": "rumori/c6-A1-tempesta-secca.mp4",
    "volume": [
     [
      0,
@@ -34,7 +68,25 @@
     ],
     [
      102,
-     -10.5
+     -11
+    ],
+    [
+     649,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "c6-A2",
+   "file": "rumori/c6-A2-paese-deserto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     649,
+     -19.5
     ],
     [
      1749,
@@ -43,8 +95,8 @@
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_vento_interno-1.mp4",
+   "id": "c6-A3",
+   "file": "rumori/c6-A3-caldano-vento.mp4",
    "volume": [
     [
      0,
@@ -52,25 +104,29 @@
     ],
     [
      1749,
-     -25.6
+     -17
     ],
     [
-     2213,
+     2120,
      -99
     ]
    ]
   },
   {
-   "id": "A3",
-   "file": "rumori/L_casa-f511755.mp4",
+   "id": "c6-A4",
+   "file": "rumori/c6-A4-alba.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     2213,
-     -22.8
+     2120,
+     -22
+    ],
+    [
+     2425,
+     -99
     ]
    ]
   }
@@ -78,99 +134,96 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c6-M1-nottataccia",
-   "file": "anelli/c6-M1-nottataccia.mp4",
-   "battuta_s": 3.103448,
-   "db": -8
+   "anello": "c6-T1-la-nottataccia",
+   "file": "anelli/c6-T1-la-nottataccia.mp4",
+   "battuta_s": 2.307692,
+   "db": -11.5
   },
   {
-   "car": 1084,
-   "anello": "c6-M1-nottataccia",
-   "file": "anelli/c6-M1-nottataccia.mp4",
-   "battuta_s": 3.103448,
-   "db": -11
+   "car": 378,
+   "anello": "c6-T2-la-carriera",
+   "file": "anelli/c6-T2-la-carriera.mp4",
+   "battuta_s": 1.730769,
+   "db": -7.5
   },
   {
-   "car": 1423,
-   "anello": "c6-M1-nottataccia",
-   "file": "anelli/c6-M1-nottataccia.mp4",
-   "battuta_s": 3.103448,
-   "db": -8
+   "car": 649,
+   "anello": "c6-T3-il-paese-dei-morti",
+   "file": "anelli/c6-T3-il-paese-dei-morti.mp4",
+   "battuta_s": 3.461538,
+   "db": -17
   },
   {
-   "car": 1749,
-   "anello": "c6-M2-i-piedi-sul-caldano",
-   "file": "anelli/c6-M2-i-piedi-sul-caldano.mp4",
-   "battuta_s": 2.253334,
-   "db": -11,
+   "car": 990,
+   "anello": "c6-T4-il-vecchino",
+   "file": "anelli/c6-T4-il-vecchino.mp4",
+   "battuta_s": 1.730769,
+   "db": -13
+  },
+  {
+   "car": 2120,
+   "anello": "c6-T5-la-voce-di-geppetto",
+   "file": "anelli/c6-T5-la-voce-di-geppetto.mp4",
+   "battuta_s": 1.875,
+   "db": -15,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 147,
-   "car_fine": 377,
+   "car_fine": 270,
    "id": "D1",
-   "file": "rumori/tuono-4.mp4",
-   "db": 0,
+   "file": "rumori/c6-tuono-1.mp4",
+   "db": -13.6,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
+   "durata_max_s": 8.21,
+   "durata_min_s": 8.21,
    "nome": "Il tuono"
   },
   {
-   "car": 873,
-   "car_fine": 962,
+   "car": 930,
+   "car_fine": 997,
    "id": "D2",
-   "file": "rumori/campanello_casa-4.mp4",
-   "db": -12.1,
+   "file": "rumori/c6-campanello-1.mp4",
+   "db": -17.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.0,
-   "durata_min_s": 1.4,
-   "nome": "Il campanello, nella notte"
+   "durata_max_s": 4.48,
+   "durata_min_s": 3.14,
+   "nome": "Il campanello tirato a distesa"
   },
   {
-   "car": 1607,
-   "car_fine": 1748,
+   "car": 1640,
+   "car_fine": 1688,
    "id": "D3",
-   "file": "rumori/acqua_spruzzo-2.mp4",
-   "db": -7.6,
+   "file": "rumori/c6-catinella-1.mp4",
+   "db": -12,
    "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "La catinella d’acqua"
-  },
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
+   "nome": "La catinellata"
+  }
+ ],
+ "cinema": [
   {
-   "car": 1940,
-   "car_fine": 2007,
-   "id": "D4",
-   "file": "rumori/braci-m444920-30.mp4",
-   "db": -3.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "La brace"
-  },
-  {
-   "car": 2262,
-   "car_fine": 2296,
-   "id": "D5",
-   "file": "rumori/bussa-2.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.42,
-   "durata_min_s": 0.99,
-   "nome": "Bussano"
+   "car": 1749,
+   "car_fine": 2120,
+   "scena": "C1",
+   "titolo": "I piedi sul caldano",
+   "file": "cinema/c6-caldano.mp4",
+   "db": -10.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -5
   }
  ]
 }
