@@ -3,45 +3,72 @@
  "capitolo": 4,
  "titolo": "Capitolo IV",
  "caratteri": 3534,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 862,
+   "c1": 583,
    "titolo": "Giù per i campi",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
+   "c0": 583,
+   "c1": 862,
+   "titolo": "Un gran sospirone",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 862,
-   "c1": 2485,
+   "c1": 2229,
    "titolo": "Il Grillo-parlante",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2485,
-   "c1": 3534,
-   "titolo": "La testa di legno",
+   "c0": 2229,
+   "c1": 3180,
+   "titolo": "Il mestiere del vagabondo",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3180,
+   "c1": 3320,
+   "titolo": "La testa di legno",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 3320,
+   "c1": 3534,
+   "titolo": "Crì-crì-crì",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_campagna-1.mp4",
+   "id": "c4-A1",
+   "file": "rumori/c4-A1-campi.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     142,
-     -18.8
+     171,
+     -19
     ],
     [
      583,
@@ -50,16 +77,20 @@
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_casa-f511755.mp4",
+   "id": "c4-A2",
+   "file": "rumori/c4-A2-stanzina-vuota.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     641,
-     -22.9
+     583,
+     -21.5
+    ],
+    [
+     3533,
+     -99
     ]
    ]
   }
@@ -67,87 +98,97 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c4-M1-giu-per-i-campi",
-   "file": "anelli/c4-M1-giu-per-i-campi.mp4",
-   "battuta_s": 0.869565,
-   "db": -9
+   "anello": "c4-T1-giu-per-i-campi",
+   "file": "anelli/c4-T1-giu-per-i-campi.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 583,
+   "anello": "c4-T2-il-sospirone",
+   "file": "anelli/c4-T2-il-sospirone.mp4",
+   "battuta_s": 1.730769,
+   "db": -14.5
   },
   {
    "car": 862,
-   "anello": "c4-M2-il-grillo",
-   "file": "anelli/c4-M2-il-grillo.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c4-T3-il-grillo-parlante",
+   "file": "anelli/c4-T3-il-grillo-parlante.mp4",
+   "battuta_s": 3.461538,
+   "db": -15
   },
   {
-   "car": 2485,
-   "anello": "c4-M3-la-testa-di-legno",
-   "file": "anelli/c4-M3-la-testa-di-legno.mp4",
-   "battuta_s": 1.397334,
-   "db": -12,
-   "ripeti": false
+   "car": 1591,
+   "anello": "c4-T4-canta-pure",
+   "file": "anelli/c4-T4-canta-pure.mp4",
+   "battuta_s": 1.730769,
+   "db": -13
+  },
+  {
+   "car": 2229,
+   "anello": "c4-T5-la-bizza",
+   "file": "anelli/c4-T5-la-bizza.mp4",
+   "battuta_s": 1.730769,
+   "db": -12.5
   },
   {
    "car": 3180,
-   "anello": "c4-M3-la-testa-di-legno",
-   "file": "anelli/c4-M3-la-testa-di-legno.mp4",
-   "battuta_s": 1.397334,
-   "db": -9,
+   "anello": "c4-T6-la-testa-di-legno",
+   "file": "anelli/c4-T6-la-testa-di-legno.mp4",
+   "battuta_s": 3.461538,
+   "db": -8.3
+  },
+  {
+   "car": 3320,
+   "anello": "c4-T7-stecchito",
+   "file": "anelli/c4-T7-stecchito.mp4",
+   "battuta_s": 3.461538,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 312,
-   "car_fine": 582,
+   "car": 680,
+   "car_fine": 718,
    "id": "D1",
-   "file": "rumori/passi_corsa-1.mp4",
-   "db": -3.2,
+   "file": "rumori/c4-paletto-1.mp4",
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Corre per i campi"
-  },
-  {
-   "car": 675,
-   "car_fine": 783,
-   "id": "D2",
-   "file": "rumori/catenaccio-3.mp4",
-   "db": -1.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.35,
-   "durata_min_s": 0.94,
+   "durata_max_s": 2.52,
+   "durata_min_s": 2.52,
    "nome": "Il paletto"
   },
   {
-   "car": 862,
-   "car_fine": 895,
-   "id": "D3",
-   "file": "rumori/grillo-f253447.mp4",
-   "db": -14.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Il Grillo"
-  },
-  {
    "car": 3282,
-   "car_fine": 3327,
-   "id": "D4",
-   "file": "rumori/legno_muro-f616858.mp4",
-   "db": -3.6,
+   "car_fine": 3320,
+   "id": "D2",
+   "file": "rumori/c4-martello-1.mp4",
+   "db": -5,
    "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 1.77,
+   "durata_min_s": 1.77,
    "nome": "Il martello contro il muro"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 3180,
+   "car_fine": 3320,
+   "scena": "C1",
+   "titolo": "La testa di legno",
+   "file": "cinema/c4-martello.mp4",
+   "db": -7.5,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -9
   }
  ]
 }
