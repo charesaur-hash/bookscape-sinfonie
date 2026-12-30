@@ -1,0 +1,175 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 7,
+ "titolo": "Capitolo VII",
+ "caratteri": 5169,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1271,
+   "titolo": "Un sacco di mestoli",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1271,
+   "c1": 2834,
+   "titolo": "«Pinocchiuccio mio!»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2834,
+   "c1": 4412,
+   "titolo": "Tre pere",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4412,
+   "c1": 5169,
+   "titolo": "«I casi son tanti!»",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     94,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c7-M1-un-sacco-di-mestoli",
+   "file": "anelli/c7-M1-un-sacco-di-mestoli.mp4",
+   "battuta_s": 1.25,
+   "db": -9
+  },
+  {
+   "car": 530,
+   "anello": "c7-M1-un-sacco-di-mestoli",
+   "file": "anelli/c7-M1-un-sacco-di-mestoli.mp4",
+   "battuta_s": 1.25,
+   "db": -12
+  },
+  {
+   "car": 1271,
+   "anello": "c7-M2-pinocchiuccio-mio",
+   "file": "anelli/c7-M2-pinocchiuccio-mio.mp4",
+   "battuta_s": 2.5,
+   "db": -9
+  },
+  {
+   "car": 1586,
+   "anello": "c7-M2-pinocchiuccio-mio",
+   "file": "anelli/c7-M2-pinocchiuccio-mio.mp4",
+   "battuta_s": 2.5,
+   "db": -12
+  },
+  {
+   "car": 2834,
+   "anello": "c7-M3-tre-pere",
+   "file": "anelli/c7-M3-tre-pere.mp4",
+   "battuta_s": 2.25,
+   "db": -13
+  },
+  {
+   "car": 3620,
+   "anello": "c7-M3-tre-pere",
+   "file": "anelli/c7-M3-tre-pere.mp4",
+   "battuta_s": 2.25,
+   "db": -10
+  },
+  {
+   "car": 4412,
+   "anello": "c7-M4-i-casi-son-tanti",
+   "file": "anelli/c7-M4-i-casi-son-tanti.mp4",
+   "battuta_s": 2.8,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 440,
+   "car_fine": 529,
+   "id": "D1",
+   "file": "rumori/legno_muro-f616858.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Un sacco di mestoli"
+  },
+  {
+   "car": 878,
+   "car_fine": 967,
+   "id": "D2",
+   "file": "rumori/bussa_forte-2-fuori.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Il babbo bussa"
+  },
+  {
+   "car": 1241,
+   "car_fine": 1270,
+   "id": "D3",
+   "file": "rumori/finestra-2.mp4",
+   "db": -2.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.64,
+   "durata_min_s": 0.45,
+   "nome": "Entra dalla finestra"
+  },
+  {
+   "car": 3650,
+   "car_fine": 3780,
+   "id": "D4",
+   "file": "rumori/coltello-5.mp4",
+   "db": -2.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.51,
+   "durata_min_s": 0.36,
+   "nome": "Il coltellino e le pere"
+  },
+  {
+   "car": 4638,
+   "car_fine": 4902,
+   "id": "D5",
+   "file": "rumori/masticare-1.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Una buccia dopo l’altra"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 9,
+ "titolo": "Capitolo IX",
+ "caratteri": 3794,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 960,
+   "titolo": "Castelli in aria",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 960,
+   "c1": 2463,
+   "titolo": "Pifferi e grancassa",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2463,
+   "c1": 3794,
+   "titolo": "Venduto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_campagna-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     75,
+     -18.9
+    ],
+    [
+     1832,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1832,
+     -17.0
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c9-M1-castelli-in-aria",
+   "file": "anelli/c9-M1-castelli-in-aria.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 358,
+   "anello": "c9-M1-castelli-in-aria",
+   "file": "anelli/c9-M1-castelli-in-aria.mp4",
+   "battuta_s": 1.2,
+   "db": -12
+  },
+  {
+   "car": 960,
+   "anello": "c9-M2-pifferi-e-grancassa",
+   "file": "anelli/c9-M2-pifferi-e-grancassa.mp4",
+   "battuta_s": 0.983607,
+   "db": -8
+  },
+  {
+   "car": 1994,
+   "anello": "c9-M2-pifferi-e-grancassa",
+   "file": "anelli/c9-M2-pifferi-e-grancassa.mp4",
+   "battuta_s": 0.983607,
+   "db": -11
+  },
+  {
+   "car": 2463,
+   "anello": "c9-M3-venduto",
+   "file": "anelli/c9-M3-venduto.mp4",
+   "battuta_s": 1.303921,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 163,
+   "car_fine": 323,
+   "id": "D1",
+   "file": "rumori/passi_ghiaia-3-parte.mp4",
+   "db": -4.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Verso la scuola"
+  },
+  {
+   "car": 1669,
+   "car_fine": 1831,
+   "id": "D2",
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -1.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Corre verso i pifferi"
+  },
+  {
+   "car": 1856,
+   "car_fine": 1993,
+   "id": "D3",
+   "file": "rumori/folla_accorre-2-lontano.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "La piazza"
+  },
+  {
+   "car": 3609,
+   "car_fine": 3793,
+   "id": "D4",
+   "file": "rumori/monete-4.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Quattro soldi"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 2,
+ "titolo": "Capitolo II",
+ "caratteri": 3827,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1803,
+   "titolo": "Polendina",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1803,
+   "c1": 3827,
+   "titolo": "La zuffa delle parrucche",
+   "umore": "ira",
+   "colore": "#A8614F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     188,
+     -21.2
+    ],
+    [
+     3708,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_aia-f680462.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3708,
+     -7.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c2-M1-polendina",
+   "file": "anelli/c2-M1-polendina.mp4",
+   "battuta_s": 1.304348,
+   "db": -9
+  },
+  {
+   "car": 717,
+   "anello": "c2-M1-polendina",
+   "file": "anelli/c2-M1-polendina.mp4",
+   "battuta_s": 1.304348,
+   "db": -12
+  },
+  {
+   "car": 1803,
+   "anello": "c2-M2-la-zuffa",
+   "file": "anelli/c2-M2-la-zuffa.mp4",
+   "battuta_s": 1.162643,
+   "db": -9,
+   "ripeti": false
+  },
+  {
+   "car": 2861,
+   "anello": "c2-M2-la-zuffa",
+   "file": "anelli/c2-M2-la-zuffa.mp4",
+   "battuta_s": 1.162643,
+   "db": -12,
+   "ripeti": false
+  },
+  {
+   "car": 3321,
+   "anello": "c2-M2-la-zuffa",
+   "file": "anelli/c2-M2-la-zuffa.mp4",
+   "battuta_s": 1.162643,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 188,
+   "car_fine": 224,
+   "id": "D1",
+   "file": "rumori/bussa-1.mp4",
+   "db": -5.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.42,
+   "nome": "Bussano alla bottega"
+  },
+  {
+   "car": 1831,
+   "car_fine": 1937,
+   "id": "D2",
+   "file": "rumori/sedia-7.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.85,
+   "durata_min_s": 1.29,
+   "nome": "Si azzuffano"
+  },
+  {
+   "car": 2786,
+   "car_fine": 2860,
+   "id": "D3",
+   "file": "rumori/legno_muro-f570296.mp4",
+   "db": -4.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Il legno negli stinchi"
+  },
+  {
+   "car": 3433,
+   "car_fine": 3472,
+   "id": "D4",
+   "file": "rumori/caduta-3.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "La seconda zuffa"
+  },
+  {
+   "car": 3796,
+   "car_fine": 3852,
+   "id": "D5",
+   "file": "rumori/passi_legno-1-parte.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Geppetto torna a casa"
+  }
+ ]
+}

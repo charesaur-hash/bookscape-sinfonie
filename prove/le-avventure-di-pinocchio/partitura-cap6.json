@@ -1,0 +1,176 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 6,
+ "titolo": "Capitolo VI",
+ "caratteri": 2426,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1749,
+   "titolo": "Una nottataccia d’inferno",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 1749,
+   "c1": 2426,
+   "titolo": "I piedi sul caldano",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_temporale-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     102,
+     -10.5
+    ],
+    [
+     1749,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1749,
+     -25.6
+    ],
+    [
+     2213,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2213,
+     -22.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c6-M1-nottataccia",
+   "file": "anelli/c6-M1-nottataccia.mp4",
+   "battuta_s": 3.103448,
+   "db": -8
+  },
+  {
+   "car": 1084,
+   "anello": "c6-M1-nottataccia",
+   "file": "anelli/c6-M1-nottataccia.mp4",
+   "battuta_s": 3.103448,
+   "db": -11
+  },
+  {
+   "car": 1423,
+   "anello": "c6-M1-nottataccia",
+   "file": "anelli/c6-M1-nottataccia.mp4",
+   "battuta_s": 3.103448,
+   "db": -8
+  },
+  {
+   "car": 1749,
+   "anello": "c6-M2-i-piedi-sul-caldano",
+   "file": "anelli/c6-M2-i-piedi-sul-caldano.mp4",
+   "battuta_s": 2.253334,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 147,
+   "car_fine": 377,
+   "id": "D1",
+   "file": "rumori/tuono-4.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 8.0,
+   "durata_min_s": 5.6,
+   "nome": "Il tuono"
+  },
+  {
+   "car": 873,
+   "car_fine": 962,
+   "id": "D2",
+   "file": "rumori/campanello_casa-4.mp4",
+   "db": -12.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Il campanello, nella notte"
+  },
+  {
+   "car": 1607,
+   "car_fine": 1748,
+   "id": "D3",
+   "file": "rumori/acqua_spruzzo-2.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La catinella d’acqua"
+  },
+  {
+   "car": 1940,
+   "car_fine": 2007,
+   "id": "D4",
+   "file": "rumori/braci-m444920-30.mp4",
+   "db": -3.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "La brace"
+  },
+  {
+   "car": 2262,
+   "car_fine": 2296,
+   "id": "D5",
+   "file": "rumori/bussa-2.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.42,
+   "durata_min_s": 0.99,
+   "nome": "Bussano"
+  }
+ ]
+}

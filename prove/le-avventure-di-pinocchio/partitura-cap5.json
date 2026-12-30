@@ -1,0 +1,140 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 5,
+ "titolo": "Capitolo V",
+ "caratteri": 3696,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1663,
+   "titolo": "Un’uggiolina allo stomaco",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1663,
+   "c1": 2983,
+   "titolo": "Un uovo!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2983,
+   "c1": 3696,
+   "titolo": "I gusci in mano",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     117,
+     -23.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c5-M1-uggiolina",
+   "file": "anelli/c5-M1-uggiolina.mp4",
+   "battuta_s": 1.538461,
+   "db": -10
+  },
+  {
+   "car": 1663,
+   "anello": "c5-M2-un-uovo",
+   "file": "anelli/c5-M2-un-uovo.mp4",
+   "battuta_s": 1.016949,
+   "db": -9
+  },
+  {
+   "car": 2983,
+   "anello": "c5-M3-il-guscio-vuoto",
+   "file": "anelli/c5-M3-il-guscio-vuoto.mp4",
+   "battuta_s": 2.373334,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 810,
+   "car_fine": 1121,
+   "id": "D1",
+   "file": "rumori/cassetti-f552153.mp4",
+   "db": -11.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Cerca nei cassetti"
+  },
+  {
+   "car": 2404,
+   "car_fine": 2611,
+   "id": "D2",
+   "file": "rumori/braci-m444920-30.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "La brace"
+  },
+  {
+   "car": 2502,
+   "car_fine": 2611,
+   "id": "D3",
+   "file": "rumori/uovo-f745722.mp4",
+   "db": -9.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "Il guscio dell’uovo"
+  },
+  {
+   "car": 2647,
+   "car_fine": 2745,
+   "id": "D4",
+   "file": "rumori/pulcino-f150298.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il pulcino"
+  },
+  {
+   "car": 3182,
+   "car_fine": 3249,
+   "id": "D5",
+   "file": "rumori/pesta_piede-2.mp4",
+   "db": -4.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.46,
+   "durata_min_s": 0.32,
+   "nome": "Batte i piedi"
+  }
+ ]
+}

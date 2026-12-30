@@ -1,0 +1,148 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 8,
+ "titolo": "Capitolo VIII",
+ "caratteri": 3691,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1753,
+   "titolo": "Due piedi nuovi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1753,
+   "c1": 3112,
+   "titolo": "Un vestituccio di carta",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3112,
+   "c1": 3691,
+   "titolo": "La casacca",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_interno-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     92,
+     -25.1
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c8-M1-due-piedi-nuovi",
+   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 341,
+   "anello": "c8-M1-due-piedi-nuovi",
+   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
+   "battuta_s": 1.621622,
+   "db": -12
+  },
+  {
+   "car": 943,
+   "anello": "c8-M1-due-piedi-nuovi",
+   "file": "anelli/c8-M1-due-piedi-nuovi.mp4",
+   "battuta_s": 1.621622,
+   "db": -9
+  },
+  {
+   "car": 1753,
+   "anello": "c8-M2-un-vestituccio-di-carta",
+   "file": "anelli/c8-M2-un-vestituccio-di-carta.mp4",
+   "battuta_s": 1.071428,
+   "db": -9
+  },
+  {
+   "car": 2450,
+   "anello": "c8-M2-un-vestituccio-di-carta",
+   "file": "anelli/c8-M2-un-vestituccio-di-carta.mp4",
+   "battuta_s": 1.071428,
+   "db": -12
+  },
+  {
+   "car": 3112,
+   "anello": "c8-M3-la-casacca",
+   "file": "anelli/c8-M3-la-casacca.mp4",
+   "battuta_s": 3.853333,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1230,
+   "car_fine": 1286,
+   "id": "D1",
+   "file": "rumori/intaglio-f594298.mp4",
+   "db": -7.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Due pezzetti di legno"
+  },
+  {
+   "car": 1847,
+   "car_fine": 1945,
+   "id": "D2",
+   "file": "rumori/zoccoli_corsa-f592837.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.85,
+   "nome": "Mille sgambetti"
+  },
+  {
+   "car": 2203,
+   "car_fine": 2324,
+   "id": "D3",
+   "file": "rumori/foglio-4.mp4",
+   "db": -6.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.41,
+   "durata_min_s": 0.99,
+   "nome": "Carta fiorita"
+  },
+  {
+   "car": 3272,
+   "car_fine": 3439,
+   "id": "D4",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "Il babbo torna"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 3,
+ "titolo": "Capitolo III",
+ "caratteri": 6202,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1094,
+   "titolo": "Il fuoco dipinto",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1094,
+   "c1": 2508,
+   "titolo": "Occhi, naso, bocca",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2508,
+   "c1": 3292,
+   "titolo": "«Male, ragazzo mio, male»",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3292,
+   "c1": 5125,
+   "titolo": "La prima fuga",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5125,
+   "c1": 6202,
+   "titolo": "In prigione ci va il babbo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     135,
+     -22.4
+    ],
+    [
+     3292,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_paese-f690572.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3398,
+     -16.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-M1-il-fuoco-dipinto",
+   "file": "anelli/c3-M1-il-fuoco-dipinto.mp4",
+   "battuta_s": 2.368421,
+   "db": -10
+  },
+  {
+   "car": 663,
+   "anello": "c3-M1-il-fuoco-dipinto",
+   "file": "anelli/c3-M1-il-fuoco-dipinto.mp4",
+   "battuta_s": 2.368421,
+   "db": -13
+  },
+  {
+   "car": 1094,
+   "anello": "c3-M2-occhi-naso-bocca",
+   "file": "anelli/c3-M2-occhi-naso-bocca.mp4",
+   "battuta_s": 1.2,
+   "db": -9
+  },
+  {
+   "car": 2508,
+   "anello": "c3-M3-male-ragazzo-mio",
+   "file": "anelli/c3-M3-male-ragazzo-mio.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 3292,
+   "anello": "c3-M4-la-prima-fuga",
+   "file": "anelli/c3-M4-la-prima-fuga.mp4",
+   "battuta_s": 0.810811,
+   "db": -8
+  },
+  {
+   "car": 5125,
+   "anello": "c3-M5-in-prigione",
+   "file": "anelli/c3-M5-in-prigione.mp4",
+   "battuta_s": 2.758974,
+   "db": -13,
+   "ripeti": false
+  },
+  {
+   "car": 5663,
+   "anello": "c3-M5-in-prigione",
+   "file": "anelli/c3-M5-in-prigione.mp4",
+   "battuta_s": 2.758974,
+   "db": -10,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 609,
+   "car_fine": 665,
+   "id": "D1",
+   "file": "rumori/intaglio-f594298.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Geppetto intaglia"
+  },
+  {
+   "car": 1578,
+   "car_fine": 1688,
+   "id": "D2",
+   "file": "rumori/intaglio-f594298.mp4",
+   "db": -8.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il naso cresce, e si ritaglia"
+  },
+  {
+   "car": 2908,
+   "car_fine": 2955,
+   "id": "D3",
+   "file": "rumori/tonfo-5.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.1,
+   "durata_min_s": 0.77,
+   "nome": "Un calcio sul naso"
+  },
+  {
+   "car": 3610,
+   "car_fine": 3727,
+   "id": "D4",
+   "file": "rumori/zoccoli_corsa-f592837.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.85,
+   "nome": "Piedi di legno sul lastrico"
+  },
+  {
+   "car": 3865,
+   "car_fine": 3952,
+   "id": "D5",
+   "file": "rumori/risate-1-lontano.mp4",
+   "db": -18.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La gente ride"
+  },
+  {
+   "car": 5210,
+   "car_fine": 5291,
+   "id": "D6",
+   "file": "rumori/folla_accorre-2-lontano.mp4",
+   "db": -22.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Il capannello"
+  }
+ ]
+}
