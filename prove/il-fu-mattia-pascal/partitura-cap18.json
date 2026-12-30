@@ -1,0 +1,889 @@
+{
+ "libro": "il-fu-mattia-pascal",
+ "capitolo": 18,
+ "titolo": "Il fu Mattia Pascal",
+ "caratteri": 28059,
+ "versione": 22,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1514,
+   "titolo": "Ansiosa rabbia, rabbiosa ansia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1514,
+   "c1": 2853,
+   "titolo": "Paesello mio addormentato",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2853,
+   "c1": 3649,
+   "titolo": "Una fascia di lutto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3649,
+   "c1": 5201,
+   "titolo": "«Mattia Pascal.»",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 5201,
+   "c1": 6825,
+   "titolo": "«Vivo! vivo! vivo!»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 6825,
+   "c1": 8007,
+   "titolo": "La piccina in braccio",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8007,
+   "c1": 9327,
+   "titolo": "«Guardami in faccia! Vivo o morto?»",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9327,
+   "c1": 10172,
+   "titolo": "Faccio valer la legge",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 10172,
+   "c1": 11354,
+   "titolo": "«Allegro, Pomino!»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11354,
+   "c1": 12666,
+   "titolo": "Chi muore giace",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 12666,
+   "c1": 14069,
+   "titolo": "Bella come un tempo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 14069,
+   "c1": 15522,
+   "titolo": "Una tazza di caffè, qualche sera",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 15522,
+   "c1": 16989,
+   "titolo": "Di fronte alla legge",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16989,
+   "c1": 18276,
+   "titolo": "Senza un fiore, senza una lacrima",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 18276,
+   "c1": 19686,
+   "titolo": "«Certo che piansi…»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 19686,
+   "c1": 20967,
+   "titolo": "Aspettammo l’alba",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 20967,
+   "c1": 22349,
+   "titolo": "«Tu, al solito, senza zucchero, è vero?»",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 22349,
+   "c1": 23367,
+   "titolo": "Nessuno mi riconosceva",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 23367,
+   "c1": 24589,
+   "titolo": "Le prime feste",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 24589,
+   "c1": 25753,
+   "titolo": "«Mattia Pascal è vivo!»",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 25753,
+   "c1": 26341,
+   "titolo": "Mio figlio!",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 26341,
+   "c1": 27057,
+   "titolo": "Nel letto della mamma",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 27057,
+   "c1": 28059,
+   "titolo": "Io sono il fu Mattia Pascal",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_notte_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2853,
+     -21.5
+    ],
+    [
+     3649,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5201,
+     -17.1
+    ],
+    [
+     6825,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_treno-1.mp4",
+   "volume": [
+    [
+     0,
+     -24.4
+    ],
+    [
+     1422,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_notte_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2211,
+     -24.2
+    ],
+    [
+     2853,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6825,
+     -26.9
+    ],
+    [
+     20967,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_strada-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22349,
+     -19.5
+    ],
+    [
+     23900,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     23900,
+     -21.6
+    ],
+    [
+     24589,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A8",
+   "file": "rumori/L_biblioteca-511755-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     26341,
+     -24.7
+    ],
+    [
+     27417,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A9",
+   "file": "rumori/L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     27417,
+     -23.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c18-M1-ansiosa-rabbia",
+   "file": "anelli/c18-M1-ansiosa-rabbia.mp4",
+   "battuta_s": 1.071428,
+   "db": -11.8
+  },
+  {
+   "car": 1514,
+   "anello": "c18-M2-paesello-mio-addormentato",
+   "file": "anelli/c18-M2-paesello-mio-addormentato.mp4",
+   "battuta_s": 1.428572,
+   "db": -14.6
+  },
+  {
+   "car": 2853,
+   "anello": "c18-M3-una-fascia-di-lutto",
+   "file": "anelli/c18-M3-una-fascia-di-lutto.mp4",
+   "battuta_s": 1.304348,
+   "db": -11.8
+  },
+  {
+   "car": 3649,
+   "anello": "c18-M4-mattia-pascal",
+   "file": "anelli/c18-M4-mattia-pascal.mp4",
+   "battuta_s": 1.363636,
+   "db": -10.5
+  },
+  {
+   "car": 5201,
+   "anello": "c18-M5-vivo-vivo-vivo",
+   "file": "anelli/c18-M5-vivo-vivo-vivo.mp4",
+   "battuta_s": 0.952381,
+   "db": -6.5
+  },
+  {
+   "car": 5506,
+   "anello": "c18-M5-vivo-vivo-vivo",
+   "file": "anelli/c18-M5-vivo-vivo-vivo.mp4",
+   "battuta_s": 0.952381,
+   "db": -6.5
+  },
+  {
+   "car": 6480,
+   "anello": "c18-M5-vivo-vivo-vivo",
+   "file": "anelli/c18-M5-vivo-vivo-vivo.mp4",
+   "battuta_s": 0.952381,
+   "db": -6.5
+  },
+  {
+   "car": 6825,
+   "anello": "c18-M6-la-piccina-in-braccio",
+   "file": "anelli/c18-M6-la-piccina-in-braccio.mp4",
+   "battuta_s": 2.727273,
+   "db": -16.4
+  },
+  {
+   "car": 7570,
+   "anello": "c18-M6-la-piccina-in-braccio",
+   "file": "anelli/c18-M6-la-piccina-in-braccio.mp4",
+   "battuta_s": 2.727273,
+   "db": -17.9
+  },
+  {
+   "car": 8007,
+   "anello": "c18-M7-vivo-o-morto",
+   "file": "anelli/c18-M7-vivo-o-morto.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.1
+  },
+  {
+   "car": 9327,
+   "anello": "c18-M8-faccio-valer-la-legge",
+   "file": "anelli/c18-M8-faccio-valer-la-legge.mp4",
+   "battuta_s": 1.071428,
+   "db": -12.3
+  },
+  {
+   "car": 10172,
+   "anello": "c18-M9-allegro-pomino",
+   "file": "anelli/c18-M9-allegro-pomino.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.5
+  },
+  {
+   "car": 11354,
+   "anello": "c18-M10-chi-muore-giace",
+   "file": "anelli/c18-M10-chi-muore-giace.mp4",
+   "battuta_s": 1.5,
+   "db": -16.1
+  },
+  {
+   "car": 12220,
+   "anello": "c18-M10-chi-muore-giace",
+   "file": "anelli/c18-M10-chi-muore-giace.mp4",
+   "battuta_s": 1.5,
+   "db": -13.1
+  },
+  {
+   "car": 12666,
+   "anello": "c18-M11-bella-come-un-tempo",
+   "file": "anelli/c18-M11-bella-come-un-tempo.mp4",
+   "battuta_s": 2.25,
+   "db": -14.8
+  },
+  {
+   "car": 14069,
+   "anello": "c18-M12-una-tazza-di-caffe",
+   "file": "anelli/c18-M12-una-tazza-di-caffe.mp4",
+   "battuta_s": 1.25,
+   "db": -16.1
+  },
+  {
+   "car": 15522,
+   "anello": "c18-M13-di-fronte-alla-legge",
+   "file": "anelli/c18-M13-di-fronte-alla-legge.mp4",
+   "battuta_s": 1.2,
+   "db": -14.8
+  },
+  {
+   "car": 16989,
+   "anello": "c18-M14-senza-un-fiore",
+   "file": "anelli/c18-M14-senza-un-fiore.mp4",
+   "battuta_s": 1.904762,
+   "db": -17.6
+  },
+  {
+   "car": 18276,
+   "anello": "c18-M15-vedovella-mia",
+   "file": "anelli/c18-M15-vedovella-mia.mp4",
+   "battuta_s": 1.666667,
+   "db": -17.6
+  },
+  {
+   "car": 19686,
+   "anello": "c18-M16-aspettammo-l-alba",
+   "file": "anelli/c18-M16-aspettammo-l-alba.mp4",
+   "battuta_s": 2.368421,
+   "db": -17.6
+  },
+  {
+   "car": 20190,
+   "anello": "c18-M16-aspettammo-l-alba",
+   "file": "anelli/c18-M16-aspettammo-l-alba.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.6
+  },
+  {
+   "car": 20967,
+   "anello": "c18-M17-senza-zucchero",
+   "file": "anelli/c18-M17-senza-zucchero.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.5
+  },
+  {
+   "car": 21722,
+   "anello": "c18-M17-senza-zucchero",
+   "file": "anelli/c18-M17-senza-zucchero.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 22349,
+   "anello": "c18-M18-nessuno-mi-riconosceva",
+   "file": "anelli/c18-M18-nessuno-mi-riconosceva.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.4
+  },
+  {
+   "car": 23367,
+   "anello": "c18-M19-don-eligio",
+   "file": "anelli/c18-M19-don-eligio.mp4",
+   "battuta_s": 1.363636,
+   "db": -13.1
+  },
+  {
+   "car": 24589,
+   "anello": "c18-M20-mattia-pascal-e-vivo",
+   "file": "anelli/c18-M20-mattia-pascal-e-vivo.mp4",
+   "battuta_s": 1.111111,
+   "db": -9.3
+  },
+  {
+   "car": 25753,
+   "anello": "c18-M21-mio-figlio",
+   "file": "anelli/c18-M21-mio-figlio.mp4",
+   "battuta_s": 3.461538,
+   "db": -11.8
+  },
+  {
+   "car": 26341,
+   "anello": "c18-M22-vivo-in-pace",
+   "file": "anelli/c18-M22-vivo-in-pace.mp4",
+   "battuta_s": 1.666667,
+   "db": -16.4
+  },
+  {
+   "car": 27057,
+   "anello": "c18-M23-io-sono-il-fu-mattia-pascal",
+   "file": "anelli/c18-M23-io-sono-il-fu-mattia-pascal.mp4",
+   "battuta_s": 1.853703,
+   "db": -13.1,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 494,
+   "car_fine": 737,
+   "id": "D1",
+   "file": "rumori/treno_fischio-3-lontano.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Il fischio del treno"
+  },
+  {
+   "car": 1422,
+   "car_fine": 1523,
+   "id": "D2",
+   "file": "rumori/treno_ferma-1.mp4",
+   "db": -10.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Il treno si ferma"
+  },
+  {
+   "car": 2301,
+   "car_fine": 2440,
+   "id": "D3",
+   "file": "rumori/cane-5-lontano.mp4",
+   "db": -20.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.46,
+   "durata_min_s": 2.42,
+   "nome": "Un cane, lontano"
+  },
+  {
+   "car": 3364,
+   "car_fine": 3439,
+   "id": "D4",
+   "file": "rumori/scale_pietra-524805-0.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Su per la scala"
+  },
+  {
+   "car": 4169,
+   "car_fine": 4237,
+   "id": "D5",
+   "file": "rumori/campanello_casa-5.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Il campanello"
+  },
+  {
+   "car": 4963,
+   "car_fine": 5021,
+   "id": "D6",
+   "file": "rumori/campanello_casa-1-lontano.mp4",
+   "db": -15.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.56,
+   "durata_min_s": 0.39,
+   "nome": "Il campanello, di nuovo"
+  },
+  {
+   "car": 5201,
+   "car_fine": 5301,
+   "id": "D7",
+   "file": "rumori/tonfo-1.mp4",
+   "db": -2.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.27,
+   "nome": "Pomino cade a sedere"
+  },
+  {
+   "car": 7263,
+   "car_fine": 7532,
+   "id": "D8",
+   "file": "rumori/neonato-5.mp4",
+   "db": -19.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.75,
+   "durata_min_s": 2.62,
+   "nome": "La piccina"
+  },
+  {
+   "car": 8807,
+   "car_fine": 8859,
+   "id": "D9",
+   "file": "rumori/singhiozzo-1.mp4",
+   "db": -24.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Romilda piange"
+  },
+  {
+   "car": 10172,
+   "car_fine": 10222,
+   "id": "D10",
+   "file": "rumori/risata_uomo-3.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La sua risata"
+  },
+  {
+   "car": 12098,
+   "car_fine": 12131,
+   "id": "D11",
+   "file": "rumori/legno_scricchiola-2-lontano.mp4",
+   "db": -23.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "La cuna"
+  },
+  {
+   "car": 13366,
+   "car_fine": 13399,
+   "id": "D12",
+   "file": "rumori/risata_uomo-2-lontano.mp4",
+   "db": -18.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Ride ancora"
+  },
+  {
+   "car": 15118,
+   "car_fine": 15145,
+   "id": "D13",
+   "file": "rumori/sedia-1.mp4",
+   "db": -18.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.4,
+   "durata_min_s": 1.68,
+   "nome": "La vedova Pescatore balza in piedi"
+  },
+  {
+   "car": 15803,
+   "car_fine": 15859,
+   "id": "D14",
+   "file": "rumori/passi_legno-2.mp4",
+   "db": -5.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Pomino, su e giù"
+  },
+  {
+   "car": 18008,
+   "car_fine": 18300,
+   "id": "D15",
+   "file": "rumori/orologio_batte-7-lontano.mp4",
+   "db": -27.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 19.45,
+   "durata_min_s": 19.45,
+   "nome": "L’orologio, nella notte"
+  },
+  {
+   "car": 20878,
+   "car_fine": 20966,
+   "id": "D16",
+   "file": "rumori/gallo-5-lontano.mp4",
+   "db": -23.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.06,
+   "durata_min_s": 1.44,
+   "nome": "Un gallo"
+  },
+  {
+   "car": 21130,
+   "car_fine": 21229,
+   "id": "D17",
+   "file": "rumori/tazza-1.mp4",
+   "db": -4.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "La tazza di caffè"
+  },
+  {
+   "car": 22349,
+   "car_fine": 22477,
+   "id": "D18",
+   "file": "rumori/porta_chiude-3.mp4",
+   "db": -19.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.91,
+   "durata_min_s": 0.64,
+   "nome": "Il portone, alle spalle"
+  },
+  {
+   "car": 24262,
+   "car_fine": 24588,
+   "id": "D19",
+   "file": "rumori/scale-555297-0.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "Don Eligio scende dalla scala"
+  },
+  {
+   "car": 25643,
+   "car_fine": 25752,
+   "id": "D20",
+   "file": "rumori/giornale-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.97,
+   "durata_min_s": 2.08,
+   "nome": "Il Foglietto"
+  },
+  {
+   "car": 26090,
+   "car_fine": 26340,
+   "id": "D21",
+   "file": "rumori/campane_festa-3.mp4",
+   "db": -15.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 12.0,
+   "durata_min_s": 8.4,
+   "nome": "All’uscita della messa"
+  },
+  {
+   "car": 26767,
+   "car_fine": 26927,
+   "id": "D22",
+   "file": "rumori/penna-5.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "La penna"
+  },
+  {
+   "car": 27543,
+   "car_fine": 27644,
+   "id": "D23",
+   "file": "rumori/campana-2-lontano.mp4",
+   "db": -22.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 6.3,
+   "nome": "Una campana"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 3649,
+   "car_fine": 4017,
+   "scena": "C1",
+   "titolo": "Il campanello",
+   "file": "cinema/scala_a.mp4",
+   "db": -10.9,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 4017,
+   "car_fine": 4427,
+   "scena": "C1",
+   "titolo": "Il campanello",
+   "file": "cinema/campanello_b.mp4",
+   "db": -9.9,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "ambiente_db": 0,
+   "spazio_db": -6
+  },
+  {
+   "car": 4427,
+   "car_fine": 4797,
+   "scena": "C1",
+   "titolo": "Il campanello",
+   "file": "cinema/nome_c.mp4",
+   "db": -9.9,
+   "entra_s": 0.12,
+   "ripeti": true
+  },
+  {
+   "car": 4797,
+   "car_fine": 5201,
+   "scena": "C1",
+   "titolo": "Il campanello",
+   "file": "cinema/attesa_d.mp4",
+   "db": -9.9,
+   "entra_s": 1.8,
+   "ripeti": true,
+   "stacco_s": 0.8,
+   "tace_ambiente": true
+  }
+ ]
+}
