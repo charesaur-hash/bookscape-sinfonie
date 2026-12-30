@@ -1,0 +1,238 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 13,
+ "titolo": "Capitolo XIII",
+ "caratteri": 5149,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1902,
+   "titolo": "L’osteria del Gambero Rosso",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1902,
+   "c1": 3275,
+   "titolo": "Zin, zin, zin",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 3275,
+   "c1": 4113,
+   "titolo": "Chi va là?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4113,
+   "c1": 5149,
+   "titolo": "L’ombra del Grillo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_locanda-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     31,
+     -25.9
+    ],
+    [
+     1902,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_notte_giardino-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3275,
+     -18.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c13-M1-il-gambero-rosso",
+   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
+   "battuta_s": 2.272727,
+   "db": -12
+  },
+  {
+   "car": 331,
+   "anello": "c13-M1-il-gambero-rosso",
+   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
+   "battuta_s": 2.272727,
+   "db": -9
+  },
+  {
+   "car": 1532,
+   "anello": "c13-M1-il-gambero-rosso",
+   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
+   "battuta_s": 2.272727,
+   "db": -12
+  },
+  {
+   "car": 1902,
+   "anello": "c13-M2-zin-zin-zin",
+   "file": "anelli/c13-M2-zin-zin-zin.mp4",
+   "battuta_s": 1.428572,
+   "db": -10
+  },
+  {
+   "car": 2560,
+   "anello": "c13-M2-zin-zin-zin",
+   "file": "anelli/c13-M2-zin-zin-zin.mp4",
+   "battuta_s": 1.428572,
+   "db": -13
+  },
+  {
+   "car": 3275,
+   "anello": "c13-M3-chi-va-la",
+   "file": "anelli/c13-M3-chi-va-la.mp4",
+   "battuta_s": 1.818182,
+   "db": -10
+  },
+  {
+   "car": 4113,
+   "anello": "c13-M4-l-ombra-del-grillo",
+   "file": "anelli/c13-M4-l-ombra-del-grillo.mp4",
+   "battuta_s": 1.916667,
+   "db": -13,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 352,
+   "car_fine": 417,
+   "id": "D1",
+   "file": "rumori/posate-5.mp4",
+   "db": -7.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "A tavola"
+  },
+  {
+   "car": 986,
+   "car_fine": 1144,
+   "id": "D2",
+   "file": "rumori/vassoio-1.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 1.75,
+   "nome": "Un piatto dopo l’altro"
+  },
+  {
+   "car": 2447,
+   "car_fine": 2498,
+   "id": "D3",
+   "file": "rumori/bussa_forte-1.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 1,
+   "spazio_db": -6,
+   "durata_max_s": 2.53,
+   "durata_min_s": 1.77,
+   "nome": "Tre colpi alla porta"
+  },
+  {
+   "car": 3185,
+   "car_fine": 3274,
+   "id": "D4",
+   "file": "rumori/monete-4.mp4",
+   "db": -8.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.0,
+   "durata_min_s": 1.4,
+   "nome": "Uno zecchino per la cena"
+  },
+  {
+   "car": 3545,
+   "car_fine": 3763,
+   "id": "D5",
+   "file": "rumori/ali-f616623.mp4",
+   "db": -1.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Uccellacci notturni"
+  },
+  {
+   "car": 4644,
+   "car_fine": 4671,
+   "id": "D6",
+   "file": "rumori/civetta-n475376-lontano.mp4",
+   "db": -24.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.41,
+   "durata_min_s": 1.69,
+   "nome": "Un gufo, lontano"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 3275,
+   "car_fine": 3791,
+   "scena": "C1",
+   "titolo": "Chi va là?",
+   "file": "cinema/c13-tastoni.mp4",
+   "db": -11.0,
+   "entra_s": 1.5,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 3791,
+   "car_fine": 4113,
+   "scena": "C1",
+   "titolo": "Chi va là?",
+   "file": "cinema/c13-lumino.mp4",
+   "db": -12.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 1.0,
+   "tace_ambiente": false,
+   "ambiente_db": -5
+  }
+ ]
+}

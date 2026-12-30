@@ -1,0 +1,244 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 15,
+ "titolo": "Capitolo XV",
+ "caratteri": 4174,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 1.8,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 854,
+   "titolo": "La casina bianca",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 854,
+   "c1": 1824,
+   "titolo": "«Sono morta anch’io»",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1824,
+   "c1": 3298,
+   "titolo": "«Impicchiamolo!»",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3298,
+   "c1": 4174,
+   "titolo": "«Oh babbo mio! se tu fossi qui!»",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_bosco-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     104,
+     -18.8
+    ],
+    [
+     3298,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_notte-m553733-5.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3298,
+     -21.6
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-M1-la-casina-bianca",
+   "file": "anelli/c15-M1-la-casina-bianca.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 854,
+   "anello": "c15-M2-sono-morta-anch-io",
+   "file": "anelli/c15-M2-sono-morta-anch-io.mp4",
+   "battuta_s": 3.75,
+   "db": -11
+  },
+  {
+   "car": 1225,
+   "anello": "c15-M2-sono-morta-anch-io",
+   "file": "anelli/c15-M2-sono-morta-anch-io.mp4",
+   "battuta_s": 3.75,
+   "db": -14
+  },
+  {
+   "car": 1824,
+   "anello": "c15-M3-impicchiamolo",
+   "file": "anelli/c15-M3-impicchiamolo.mp4",
+   "battuta_s": 2.884615,
+   "db": -9
+  },
+  {
+   "car": 3298,
+   "anello": "c15-M4-oh-babbo-mio",
+   "file": "anelli/c15-M4-oh-babbo-mio.mp4",
+   "battuta_s": 2.651515,
+   "db": -9,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 480,
+   "car_fine": 561,
+   "id": "D1",
+   "file": "rumori/passi_corsa-2.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.5,
+   "durata_min_s": 2.45,
+   "nome": "Corre nel bosco"
+  },
+  {
+   "car": 641,
+   "car_fine": 677,
+   "id": "D2",
+   "file": "rumori/bussa-3.mp4",
+   "db": 0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.51,
+   "durata_min_s": 0.36,
+   "nome": "Bussa alla casina"
+  },
+  {
+   "car": 929,
+   "car_fine": 1224,
+   "id": "D3",
+   "file": "rumori/calcio_porta-f403676.mp4",
+   "db": -11.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.12,
+   "nome": "Calci alla porta"
+  },
+  {
+   "car": 2436,
+   "car_fine": 2564,
+   "id": "D4",
+   "file": "rumori/lama_spezza-m389185-0.mp4",
+   "db": -7.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.49,
+   "nome": "Le lame si spezzano"
+  },
+  {
+   "car": 3441,
+   "car_fine": 3655,
+   "id": "D5",
+   "file": "rumori/corda_ramo-m500143-4.mp4",
+   "db": -2.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.0,
+   "durata_min_s": 4.2,
+   "nome": "La corda e il ramo"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 834,
+   "car_fine": 963,
+   "scena": "C1",
+   "titolo": "La casina",
+   "file": "cinema/c15-nessuno.mp4",
+   "db": -10.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -8
+  },
+  {
+   "car": 963,
+   "car_fine": 1547,
+   "scena": "C1",
+   "titolo": "La casina",
+   "file": "cinema/c15-bambina.mp4",
+   "db": -10.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "stacco_s": 0.9,
+   "tace_ambiente": false,
+   "ambiente_db": -8
+  },
+  {
+   "car": 3298,
+   "car_fine": 3845,
+   "scena": "C2",
+   "titolo": "La Quercia grande",
+   "file": "cinema/c15-tramontana.mp4",
+   "db": -8.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "spazio_db": -5
+  },
+  {
+   "car": 3845,
+   "car_fine": 4037,
+   "scena": "C2",
+   "titolo": "La Quercia grande",
+   "file": "cinema/c15-babbo.mp4",
+   "db": -9.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -8
+  },
+  {
+   "car": 4037,
+   "car_fine": 4173,
+   "scena": "C2",
+   "titolo": "La Quercia grande",
+   "file": "cinema/c15-intirizzito.mp4",
+   "db": -10.0,
+   "entra_s": 0.12,
+   "ripeti": true,
+   "ambiente_db": -5
+  }
+ ]
+}

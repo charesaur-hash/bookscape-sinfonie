@@ -1,0 +1,195 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 12,
+ "titolo": "Capitolo XII",
+ "caratteri": 6917,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 959,
+   "titolo": "Cinque monete d’oro",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 959,
+   "c1": 3664,
+   "titolo": "La Volpe e il Gatto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3664,
+   "c1": 4998,
+   "titolo": "Verso casa, o verso la fortuna",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4998,
+   "c1": 6917,
+   "titolo": "Il Campo dei miracoli",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     192,
+     -20.5
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c12-M1-cinque-monete-d-oro",
+   "file": "anelli/c12-M1-cinque-monete-d-oro.mp4",
+   "battuta_s": 1.956522,
+   "db": -12
+  },
+  {
+   "car": 959,
+   "anello": "c12-M2-la-volpe-e-il-gatto",
+   "file": "anelli/c12-M2-la-volpe-e-il-gatto.mp4",
+   "battuta_s": 2.380952,
+   "db": -9
+  },
+  {
+   "car": 1300,
+   "anello": "c12-M2-la-volpe-e-il-gatto",
+   "file": "anelli/c12-M2-la-volpe-e-il-gatto.mp4",
+   "battuta_s": 2.380952,
+   "db": -12
+  },
+  {
+   "car": 2094,
+   "anello": "c12-M2-la-volpe-e-il-gatto",
+   "file": "anelli/c12-M2-la-volpe-e-il-gatto.mp4",
+   "battuta_s": 2.380952,
+   "db": -9
+  },
+  {
+   "car": 2412,
+   "anello": "c12-M2-la-volpe-e-il-gatto",
+   "file": "anelli/c12-M2-la-volpe-e-il-gatto.mp4",
+   "battuta_s": 2.380952,
+   "db": -12
+  },
+  {
+   "car": 2970,
+   "anello": "c12-M2-la-volpe-e-il-gatto",
+   "file": "anelli/c12-M2-la-volpe-e-il-gatto.mp4",
+   "battuta_s": 2.380952,
+   "db": -9
+  },
+  {
+   "car": 3664,
+   "anello": "c12-M3-casa-o-fortuna",
+   "file": "anelli/c12-M3-casa-o-fortuna.mp4",
+   "battuta_s": 2.542373,
+   "db": -12
+  },
+  {
+   "car": 4998,
+   "anello": "c12-M4-il-campo-dei-miracoli",
+   "file": "anelli/c12-M4-il-campo-dei-miracoli.mp4",
+   "battuta_s": 1.522222,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 632,
+   "car_fine": 721,
+   "id": "D1",
+   "file": "rumori/monete-1.mp4",
+   "db": -12.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.22,
+   "durata_min_s": 0.85,
+   "nome": "Cinque monete d’oro"
+  },
+  {
+   "car": 2094,
+   "car_fine": 2147,
+   "id": "D2",
+   "file": "rumori/monete_conta-1.mp4",
+   "db": -0.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.5,
+   "durata_min_s": 3.15,
+   "nome": "Il suono delle monete"
+  },
+  {
+   "car": 3056,
+   "car_fine": 3134,
+   "id": "D3",
+   "file": "rumori/tordo-2.mp4",
+   "db": -9.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.0,
+   "durata_min_s": 4.9,
+   "nome": "Il Merlo bianco"
+  },
+  {
+   "car": 3223,
+   "car_fine": 3365,
+   "id": "D4",
+   "file": "rumori/ali-f532180.mp4",
+   "db": -7.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Un salto, un battito d’ali"
+  },
+  {
+   "car": 3664,
+   "car_fine": 3768,
+   "id": "D5",
+   "file": "rumori/passi_ghiaia-2.mp4",
+   "db": -5.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "Per strada"
+  },
+  {
+   "car": 6177,
+   "car_fine": 6205,
+   "id": "D6",
+   "file": "rumori/monete-2.mp4",
+   "db": -3.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.68,
+   "durata_min_s": 1.18,
+   "nome": "Lampanti e sonanti"
+  }
+ ]
+}

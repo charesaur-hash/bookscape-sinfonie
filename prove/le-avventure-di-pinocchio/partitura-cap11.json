@@ -1,0 +1,208 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 11,
+ "titolo": "Capitolo XI",
+ "caratteri": 5132,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1954,
+   "titolo": "Lo starnuto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1954,
+   "c1": 3628,
+   "titolo": "«Pietà, Eccellenza!»",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3628,
+   "c1": 5132,
+   "titolo": "«Avanti, signori giandarmi!»",
+   "umore": "amore",
+   "colore": "#C97B84"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     104,
+     -2.7
+    ],
+    [
+     4931,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_teatro-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4931,
+     -26.8
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c11-M1-lo-starnuto",
+   "file": "anelli/c11-M1-lo-starnuto.mp4",
+   "battuta_s": 2.045455,
+   "db": -9
+  },
+  {
+   "car": 1393,
+   "anello": "c11-M1-lo-starnuto",
+   "file": "anelli/c11-M1-lo-starnuto.mp4",
+   "battuta_s": 2.045455,
+   "db": -12
+  },
+  {
+   "car": 1954,
+   "anello": "c11-M2-pieta-eccellenza",
+   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 2306,
+   "anello": "c11-M2-pieta-eccellenza",
+   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
+   "battuta_s": 1.428572,
+   "db": -9
+  },
+  {
+   "car": 3001,
+   "anello": "c11-M2-pieta-eccellenza",
+   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
+   "battuta_s": 1.428572,
+   "db": -12
+  },
+  {
+   "car": 3628,
+   "anello": "c11-M3-avanti-signori-giandarmi",
+   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
+   "battuta_s": 1.192857,
+   "db": -11,
+   "ripeti": false
+  },
+  {
+   "car": 3938,
+   "anello": "c11-M3-avanti-signori-giandarmi",
+   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
+   "battuta_s": 1.192857,
+   "db": -8,
+   "ripeti": false
+  },
+  {
+   "car": 4616,
+   "anello": "c11-M3-avanti-signori-giandarmi",
+   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
+   "battuta_s": 1.192857,
+   "db": -11,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 612,
+   "car_fine": 652,
+   "id": "D1",
+   "file": "rumori/starnuto-f254884.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.15,
+   "durata_min_s": 0.8,
+   "nome": "Lo starnuto di Mangiafoco"
+  },
+  {
+   "car": 1809,
+   "car_fine": 1922,
+   "id": "D2",
+   "file": "rumori/fuoco_legna-m382616-2.5.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.0,
+   "durata_min_s": 3.5,
+   "nome": "I carboni"
+  },
+  {
+   "car": 2429,
+   "car_fine": 2474,
+   "id": "D3",
+   "file": "rumori/spade-1-lontano.mp4",
+   "db": -4.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 2.8,
+   "nome": "Le sciabole dei giandarmi"
+  },
+  {
+   "car": 2752,
+   "car_fine": 2776,
+   "id": "D4",
+   "file": "rumori/caduta-3.mp4",
+   "db": -4.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.79,
+   "durata_min_s": 0.55,
+   "nome": "Arlecchino sviene"
+  },
+  {
+   "car": 4307,
+   "car_fine": 4394,
+   "id": "D5",
+   "file": "rumori/starnuto-f505250.mp4",
+   "db": -11.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.04,
+   "durata_min_s": 0.73,
+   "nome": "Si commuove"
+  },
+  {
+   "car": 5065,
+   "car_fine": 5126,
+   "id": "D6",
+   "file": "rumori/zoccoli_corsa-f592837.mp4",
+   "db": -10.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.5,
+   "durata_min_s": 3.85,
+   "nome": "Ballano fino all’alba"
+  }
+ ]
+}

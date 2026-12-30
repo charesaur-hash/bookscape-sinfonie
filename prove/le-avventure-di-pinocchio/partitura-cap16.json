@@ -1,0 +1,205 @@
+{
+ "libro": "le-avventure-di-pinocchio",
+ "capitolo": 16,
+ "titolo": "Capitolo XVI",
+ "caratteri": 5530,
+ "versione": 20,
+ "regole": {
+  "distanza_minima_s": 1.2
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1567,
+   "titolo": "Tre piccoli colpi",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1567,
+   "c1": 3453,
+   "titolo": "Medoro, in livrea di gala",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3453,
+   "c1": 5530,
+   "titolo": "I tre medici",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_bosco-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     137,
+     -17.7
+    ],
+    [
+     2796,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_casa-f511755.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2796,
+     -22.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c16-M1-tre-piccoli-colpi",
+   "file": "anelli/c16-M1-tre-piccoli-colpi.mp4",
+   "battuta_s": 3.6,
+   "db": -9
+  },
+  {
+   "car": 671,
+   "anello": "c16-M1-tre-piccoli-colpi",
+   "file": "anelli/c16-M1-tre-piccoli-colpi.mp4",
+   "battuta_s": 3.6,
+   "db": -12
+  },
+  {
+   "car": 1567,
+   "anello": "c16-M2-il-can-barbone",
+   "file": "anelli/c16-M2-il-can-barbone.mp4",
+   "battuta_s": 1.607143,
+   "db": -9
+  },
+  {
+   "car": 2298,
+   "anello": "c16-M2-il-can-barbone",
+   "file": "anelli/c16-M2-il-can-barbone.mp4",
+   "battuta_s": 1.607143,
+   "db": -12
+  },
+  {
+   "car": 2645,
+   "anello": "c16-M2-il-can-barbone",
+   "file": "anelli/c16-M2-il-can-barbone.mp4",
+   "battuta_s": 1.607143,
+   "db": -9
+  },
+  {
+   "car": 3453,
+   "anello": "c16-M3-i-tre-medici",
+   "file": "anelli/c16-M3-i-tre-medici.mp4",
+   "battuta_s": 1.647619,
+   "db": -12,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 550,
+   "car_fine": 670,
+   "id": "D1",
+   "file": "rumori/ali-f532180.mp4",
+   "db": -7.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il Falco"
+  },
+  {
+   "car": 1205,
+   "car_fine": 1256,
+   "id": "D2",
+   "file": "rumori/ali-f616623.mp4",
+   "db": -3.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.0,
+   "durata_min_s": 2.1,
+   "nome": "Il Falco vola via"
+  },
+  {
+   "car": 2982,
+   "car_fine": 3178,
+   "id": "D3",
+   "file": "rumori/topo-1.mp4",
+   "db": -6.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Cento pariglie di topini"
+  },
+  {
+   "car": 3081,
+   "car_fine": 3178,
+   "id": "D4",
+   "file": "rumori/frusta-1-lontano.mp4",
+   "db": -8.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.55,
+   "durata_min_s": 0.39,
+   "nome": "La frusta del cocchiere"
+  },
+  {
+   "car": 3453,
+   "car_fine": 3556,
+   "id": "D5",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -3.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.45,
+   "nome": "Arrivano i medici"
+  },
+  {
+   "car": 4694,
+   "car_fine": 4733,
+   "id": "D6",
+   "file": "rumori/letto_sposta-4.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.52,
+   "durata_min_s": 2.46,
+   "nome": "Il letto trema"
+  },
+  {
+   "car": 5102,
+   "car_fine": 5283,
+   "id": "D7",
+   "file": "rumori/singhiozzo-1-fuori.mp4",
+   "db": -21.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 2.81,
+   "nome": "Sotto i lenzuoli"
+  }
+ ]
+}
