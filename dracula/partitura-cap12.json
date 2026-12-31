@@ -1,0 +1,796 @@
+{
+ "libro": "dracula",
+ "capitolo": 12,
+ "titolo": "Capitolo XI",
+ "caratteri": 29094,
+ "versione": 23,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 1069,
+   "titolo": "Ghirlande e fiori",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1069,
+   "c1": 2321,
+   "titolo": "Una mattina bellissima",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2321,
+   "c1": 2879,
+   "titolo": "La signora Westenra",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 2879,
+   "c1": 4729,
+   "titolo": "Il professore",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4729,
+   "c1": 6413,
+   "titolo": "Tocca al professore",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6413,
+   "c1": 8128,
+   "titolo": "Quattro notti di pace",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8128,
+   "c1": 11732,
+   "titolo": "Il lupo fuggito",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11732,
+   "c1": 14437,
+   "titolo": "Il vecchio Bersicker",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 14437,
+   "c1": 17690,
+   "titolo": "Mezzo sovrano",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 17690,
+   "c1": 19626,
+   "titolo": "Un colpo alla finestra",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 19626,
+   "c1": 21231,
+   "titolo": "Un coltello da tavola",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 21231,
+   "c1": 21636,
+   "titolo": "Riposo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 21636,
+   "c1": 22567,
+   "titolo": "Ventidue ore di ritardo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 22567,
+   "c1": 24351,
+   "titolo": "Un resoconto esatto",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 24351,
+   "c1": 25010,
+   "titolo": "Tra le mie braccia",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 25010,
+   "c1": 26400,
+   "titolo": "La tendina e il vento",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 26400,
+   "c1": 27961,
+   "titolo": "Un usignolo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 27961,
+   "c1": 28657,
+   "titolo": "Che cosa devo fare?",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 28657,
+   "c1": 29094,
+   "titolo": "Le luci azzurre",
+   "umore": "morte",
+   "colore": "#66788F"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     25,
+     -24.5
+    ],
+    [
+     1039,
+     -24.5
+    ],
+    [
+     1069,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/monte-L_campagna-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1039,
+     -99
+    ],
+    [
+     1069,
+     -25.4
+    ],
+    [
+     1621,
+     -25.4
+    ],
+    [
+     1651,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1621,
+     -99
+    ],
+    [
+     1651,
+     -16.6
+    ],
+    [
+     2291,
+     -16.6
+    ],
+    [
+     2321,
+     -17.3
+    ],
+    [
+     2849,
+     -17.3
+    ],
+    [
+     2879,
+     -13.4
+    ],
+    [
+     4699,
+     -13.4
+    ],
+    [
+     4729,
+     -15.6
+    ],
+    [
+     6383,
+     -15.6
+    ],
+    [
+     6413,
+     -14.5
+    ],
+    [
+     8098,
+     -14.5
+    ],
+    [
+     8128,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     19596,
+     -99
+    ],
+    [
+     19626,
+     -12.4
+    ],
+    [
+     21201,
+     -12.4
+    ],
+    [
+     21231,
+     -18.0
+    ],
+    [
+     21606,
+     -18.0
+    ],
+    [
+     21636,
+     -15.6
+    ],
+    [
+     22537,
+     -15.6
+    ],
+    [
+     22567,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8254,
+     -99
+    ],
+    [
+     8284,
+     -12.7
+    ],
+    [
+     11702,
+     -12.7
+    ],
+    [
+     11732,
+     -13.7
+    ],
+    [
+     14437,
+     -13.7
+    ],
+    [
+     17660,
+     -13.7
+    ],
+    [
+     17690,
+     -11.6
+    ],
+    [
+     19596,
+     -11.6
+    ],
+    [
+     19626,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22537,
+     -99
+    ],
+    [
+     22567,
+     -21.0
+    ],
+    [
+     24351,
+     -21.0
+    ],
+    [
+     24980,
+     -21.0
+    ],
+    [
+     25010,
+     -15.0
+    ],
+    [
+     26370,
+     -15.0
+    ],
+    [
+     26400,
+     -20.3
+    ],
+    [
+     27931,
+     -20.3
+    ],
+    [
+     27961,
+     -19.3
+    ],
+    [
+     28627,
+     -19.3
+    ],
+    [
+     28657,
+     -20.3
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c12-T1-cerchi-delizioso",
+   "file": "anelli/c12-T1-cerchi-delizioso.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 1069,
+   "anello": "c12-T2-cerchi-una-mattina",
+   "file": "anelli/c12-T2-cerchi-una-mattina.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 2321,
+   "anello": "c12-T3-cerchi-i-fiori",
+   "file": "anelli/c12-T3-cerchi-i-fiori.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 2879,
+   "anello": "c12-T4-cerchi-il-professore",
+   "file": "anelli/c12-T4-cerchi-il-professore.mp4",
+   "battuta_s": 1.956522,
+   "db": -9.4
+  },
+  {
+   "car": 4729,
+   "anello": "c12-T5-cerchi-ancora-una-volta",
+   "file": "anelli/c12-T5-cerchi-ancora-una-volta.mp4",
+   "battuta_s": 1.956522,
+   "db": -13
+  },
+  {
+   "car": 6413,
+   "anello": "c12-T6-cerchi-quattro-notti",
+   "file": "anelli/c12-T6-cerchi-quattro-notti.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.2
+  },
+  {
+   "car": 8128,
+   "anello": "c12-T7-cerchi-il-lupo-fuggito",
+   "file": "anelli/c12-T7-cerchi-il-lupo-fuggito.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 11732,
+   "anello": "c12-T8-cerchi-un-tipo-alto",
+   "file": "anelli/c12-T8-cerchi-un-tipo-alto.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.6
+  },
+  {
+   "car": 14437,
+   "anello": "c12-T9-cerchi-mezzo-sovrano",
+   "file": "anelli/c12-T9-cerchi-mezzo-sovrano.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.6
+  },
+  {
+   "car": 17690,
+   "anello": "c12-T10-cerchi-figliol-prodigo",
+   "file": "anelli/c12-T10-cerchi-figliol-prodigo.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.2
+  },
+  {
+   "car": 19626,
+   "anello": "c12-T11-cerchi-nello-studio",
+   "file": "anelli/c12-T11-cerchi-nello-studio.mp4",
+   "battuta_s": 2.608696,
+   "db": -7.6
+  },
+  {
+   "car": 21231,
+   "anello": "c12-T12-cerchi-riposo",
+   "file": "anelli/c12-T12-cerchi-riposo.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
+  },
+  {
+   "car": 21636,
+   "anello": "c12-T13-cerchi-in-ritardo",
+   "file": "anelli/c12-T13-cerchi-in-ritardo.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 22567,
+   "anello": "c12-T14-cerchi-un-foglio",
+   "file": "anelli/c12-T14-cerchi-un-foglio.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 24351,
+   "anello": "c12-T15-cerchi-tesoro",
+   "file": "anelli/c12-T15-cerchi-tesoro.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 25010,
+   "anello": "c12-T16-cerchi-la-finestra",
+   "file": "anelli/c12-T16-cerchi-la-finestra.mp4",
+   "battuta_s": 1.956522,
+   "db": -5.8
+  },
+  {
+   "car": 26400,
+   "anello": "c12-T17-cerchi-un-usignolo",
+   "file": "anelli/c12-T17-cerchi-un-usignolo.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 27961,
+   "anello": "c12-T18-cerchi-che-cosa-fare",
+   "file": "anelli/c12-T18-cerchi-che-cosa-fare.mp4",
+   "battuta_s": 1.956522,
+   "db": -13
+  },
+  {
+   "car": 28657,
+   "anello": "c12-T19-cerchi-luci-azzurre",
+   "file": "anelli/c12-T19-cerchi-luci-azzurre.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1180,
+   "car_fine": 1223,
+   "id": "D1",
+   "file": "rumori/carrozza_arriva-3.mp4",
+   "db": -15.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 9.0,
+   "nome": "La carrozza"
+  },
+  {
+   "car": 3383,
+   "car_fine": 3425,
+   "id": "D2",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -8.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.58,
+   "durata_min_s": 0.58,
+   "nome": "La porta della sala da pranzo"
+  },
+  {
+   "car": 4746,
+   "car_fine": 4809,
+   "id": "D3",
+   "file": "rumori/monte-tenda-1.mp4",
+   "db": -16.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.51,
+   "durata_min_s": 1.51,
+   "nome": "La tendina"
+  },
+  {
+   "car": 8980,
+   "car_fine": 9129,
+   "id": "D4",
+   "file": "rumori/monte-posate-2.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 4.01,
+   "nome": "Finito il tè"
+  },
+  {
+   "car": 13850,
+   "car_fine": 13894,
+   "id": "D5",
+   "file": "rumori/lupi-4-lontano.mp4",
+   "db": -22.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "I lupi, alla luna"
+  },
+  {
+   "car": 17734,
+   "car_fine": 17854,
+   "id": "D6",
+   "file": "rumori/frank-colpo_sordo-1.mp4",
+   "db": -7.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.19,
+   "durata_min_s": 1.19,
+   "nome": "Contro la finestra"
+  },
+  {
+   "car": 17939,
+   "car_fine": 17973,
+   "id": "D7",
+   "file": "rumori/porta_apre-4.mp4",
+   "db": -6.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.9,
+   "nome": "La porta aperta"
+  },
+  {
+   "car": 19846,
+   "car_fine": 19949,
+   "id": "D8",
+   "file": "rumori/monte-porta_sbatte-3.mp4",
+   "db": -13.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.9,
+   "nome": "La porta dello studio"
+  },
+  {
+   "car": 21636,
+   "car_fine": 21689,
+   "id": "D9",
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 2.22,
+   "nome": "Il telegramma"
+  },
+  {
+   "car": 23096,
+   "car_fine": 23267,
+   "id": "D10",
+   "file": "rumori/ali_pipistrello-3-lontano.mp4",
+   "db": -15.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.52,
+   "durata_min_s": 2.52,
+   "nome": "Ali contro i vetri"
+  },
+  {
+   "car": 23794,
+   "car_fine": 23815,
+   "id": "D11",
+   "file": "rumori/monte-porta_chiude-1.mp4",
+   "db": -21.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.68,
+   "durata_min_s": 0.68,
+   "nome": "La porta di Lucy"
+  },
+  {
+   "car": 25032,
+   "car_fine": 25190,
+   "id": "D12",
+   "file": "rumori/lupi-1.mp4",
+   "db": -19.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "Fra i cespugli"
+  },
+  {
+   "car": 25102,
+   "car_fine": 25190,
+   "id": "D13",
+   "file": "rumori/monte-vetro_rompe-2.mp4",
+   "db": -16.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.83,
+   "durata_min_s": 0.83,
+   "nome": "I vetri"
+  },
+  {
+   "car": 26516,
+   "car_fine": 26544,
+   "id": "D14",
+   "file": "rumori/campana-1-lontano.mp4",
+   "db": -20.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 9.0,
+   "nome": "La campana a morto"
+  },
+  {
+   "car": 26643,
+   "car_fine": 26663,
+   "id": "D15",
+   "file": "rumori/usignolo-1-fuori.mp4",
+   "db": -24.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "L’usignolo"
+  },
+  {
+   "car": 27142,
+   "car_fine": 27173,
+   "id": "D16",
+   "file": "rumori/monte-porta_sbatte-4.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.55,
+   "durata_min_s": 0.55,
+   "nome": "La porta sbatte"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 24684,
+   "car_fine": 25080,
+   "scena": "C1",
+   "titolo": "La tendina e il vento",
+   "file": "cinema/c12-fra_i_cespugli.mp4",
+   "db": -11.0,
+   "entra_s": 2.6,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 25080,
+   "car_fine": 25461,
+   "scena": "C1",
+   "titolo": "La tendina e il vento",
+   "file": "cinema/c12-schianto.mp4",
+   "db": -8.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 25461,
+   "car_fine": 25892,
+   "scena": "C1",
+   "titolo": "La tendina e il vento",
+   "file": "cinema/c12-si_aggrappa.mp4",
+   "db": -9.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 25892,
+   "car_fine": 26400,
+   "scena": "C1",
+   "titolo": "La tendina e il vento",
+   "file": "cinema/c12-puntini.mp4",
+   "db": -10.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -6
+  }
+ ]
+}

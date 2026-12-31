@@ -1,0 +1,834 @@
+{
+ "libro": "dracula",
+ "capitolo": 15,
+ "titolo": "Capitolo XIV",
+ "caratteri": 34925,
+ "versione": 23,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 713,
+   "titolo": "Le faccende sono finite",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 713,
+   "c1": 1663,
+   "titolo": "Povero caro",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1663,
+   "c1": 2316,
+   "titolo": "Una macchina per scrivere",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2316,
+   "c1": 3811,
+   "titolo": "Riservata",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3811,
+   "c1": 5803,
+   "titolo": "In attesa di una visita",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5803,
+   "c1": 7406,
+   "titolo": "Come in un sogno",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 7406,
+   "c1": 10227,
+   "titolo": "Il dottor Van Helsing",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 10227,
+   "c1": 11977,
+   "titolo": "Un piccolo scherzo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11977,
+   "c1": 14199,
+   "titolo": "Un foglio come il sole",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 14199,
+   "c1": 14889,
+   "titolo": "Due mani alzate",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 14889,
+   "c1": 16416,
+   "titolo": "Una dolcezza infinita",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 16416,
+   "c1": 18550,
+   "titolo": "Dopo pranzo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 18550,
+   "c1": 19474,
+   "titolo": "Una lettera a mano",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 19474,
+   "c1": 20387,
+   "titolo": "Il treno delle 18.25",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 20387,
+   "c1": 21373,
+   "titolo": "Un uomo nuovo",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 21373,
+   "c1": 23496,
+   "titolo": "Colazione",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 23496,
+   "c1": 24305,
+   "titolo": "Un altro aiuto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 24305,
+   "c1": 25014,
+   "titolo": "Al finestrino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 25014,
+   "c1": 26633,
+   "titolo": "Lo stesso registro",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 26633,
+   "c1": 28090,
+   "titolo": "Un trafiletto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 28090,
+   "c1": 29950,
+   "titolo": "Una lezione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 29950,
+   "c1": 31214,
+   "titolo": "Puoi dirmi perché?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 31214,
+   "c1": 32950,
+   "titolo": "Le stravaganze della natura",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 32950,
+   "c1": 34269,
+   "titolo": "L’allievo prediletto",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 34269,
+   "c1": 34925,
+   "titolo": "Quei piccoli buchi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     22,
+     -23.9
+    ],
+    [
+     683,
+     -23.9
+    ],
+    [
+     713,
+     -22.3
+    ],
+    [
+     1633,
+     -22.3
+    ],
+    [
+     1663,
+     -21.2
+    ],
+    [
+     2286,
+     -21.2
+    ],
+    [
+     2316,
+     -23.9
+    ],
+    [
+     3781,
+     -23.9
+    ],
+    [
+     3811,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3781,
+     -99
+    ],
+    [
+     3811,
+     -16.5
+    ],
+    [
+     5773,
+     -16.5
+    ],
+    [
+     5803,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     18520,
+     -99
+    ],
+    [
+     18550,
+     -10.1
+    ],
+    [
+     19444,
+     -10.1
+    ],
+    [
+     19474,
+     -12.3
+    ],
+    [
+     20357,
+     -12.3
+    ],
+    [
+     20387,
+     -9.0
+    ],
+    [
+     21343,
+     -9.0
+    ],
+    [
+     21373,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_strada_fuori-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     21343,
+     -99
+    ],
+    [
+     21373,
+     -18.3
+    ],
+    [
+     23466,
+     -18.3
+    ],
+    [
+     23496,
+     -17.2
+    ],
+    [
+     24275,
+     -17.2
+    ],
+    [
+     24305,
+     -16.1
+    ],
+    [
+     24984,
+     -16.1
+    ],
+    [
+     25014,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7376,
+     -99
+    ],
+    [
+     7406,
+     -15.4
+    ],
+    [
+     10197,
+     -15.4
+    ],
+    [
+     10227,
+     -13.7
+    ],
+    [
+     11947,
+     -13.7
+    ],
+    [
+     11977,
+     -11.6
+    ],
+    [
+     14199,
+     -11.6
+    ],
+    [
+     14859,
+     -11.6
+    ],
+    [
+     14889,
+     -14.7
+    ],
+    [
+     16416,
+     -14.7
+    ],
+    [
+     17931,
+     -14.7
+    ],
+    [
+     17961,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     24984,
+     -99
+    ],
+    [
+     25014,
+     -18.3
+    ],
+    [
+     26603,
+     -18.3
+    ],
+    [
+     26633,
+     -17.6
+    ],
+    [
+     28060,
+     -17.6
+    ],
+    [
+     28090,
+     -16.6
+    ],
+    [
+     29920,
+     -16.6
+    ],
+    [
+     29950,
+     -14.4
+    ],
+    [
+     31214,
+     -14.4
+    ],
+    [
+     32920,
+     -14.4
+    ],
+    [
+     32950,
+     -17.6
+    ],
+    [
+     34239,
+     -17.6
+    ],
+    [
+     34269,
+     -13.4
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c15-T1-cerchi-una-stanza-chiusa",
+   "file": "anelli/c15-T1-cerchi-una-stanza-chiusa.mp4",
+   "battuta_s": 2.093023,
+   "db": -15.8
+  },
+  {
+   "car": 713,
+   "anello": "c15-T2-cerchi-il-quaderno",
+   "file": "anelli/c15-T2-cerchi-il-quaderno.mp4",
+   "battuta_s": 2.093023,
+   "db": -13
+  },
+  {
+   "car": 1663,
+   "anello": "c15-T3-cerchi-i-tasti",
+   "file": "anelli/c15-T3-cerchi-i-tasti.mp4",
+   "battuta_s": 2.093023,
+   "db": -11.2
+  },
+  {
+   "car": 2316,
+   "anello": "c15-T4-cerchi-gentile-signora",
+   "file": "anelli/c15-T4-cerchi-gentile-signora.mp4",
+   "battuta_s": 2.093023,
+   "db": -15.8
+  },
+  {
+   "car": 3811,
+   "anello": "c15-T5-cerchi-si-avvicina-l-ora",
+   "file": "anelli/c15-T5-cerchi-si-avvicina-l-ora.mp4",
+   "battuta_s": 2.093023,
+   "db": -15.8
+  },
+  {
+   "car": 5803,
+   "anello": "c15-T6-cerchi-un-incontro-strano",
+   "file": "anelli/c15-T6-cerchi-un-incontro-strano.mp4",
+   "battuta_s": 2.093023,
+   "db": -13
+  },
+  {
+   "car": 7406,
+   "anello": "c15-T7-cerchi-il-dottore",
+   "file": "anelli/c15-T7-cerchi-il-dottore.mp4",
+   "battuta_s": 2.093023,
+   "db": -15.8
+  },
+  {
+   "car": 10227,
+   "anello": "c15-T8-cerchi-la-mela",
+   "file": "anelli/c15-T8-cerchi-la-mela.mp4",
+   "battuta_s": 1.730769,
+   "db": -13
+  },
+  {
+   "car": 11977,
+   "anello": "c15-T9-cerchi-come-il-sole",
+   "file": "anelli/c15-T9-cerchi-come-il-sole.mp4",
+   "battuta_s": 2.093023,
+   "db": -9.4
+  },
+  {
+   "car": 14199,
+   "anello": "c15-T10-cerchi-in-ginocchio",
+   "file": "anelli/c15-T10-cerchi-in-ginocchio.mp4",
+   "battuta_s": 2.093023,
+   "db": -9.4
+  },
+  {
+   "car": 14889,
+   "anello": "c15-T11-cerchi-sterile-e-solitaria",
+   "file": "anelli/c15-T11-cerchi-sterile-e-solitaria.mp4",
+   "battuta_s": 2.093023,
+   "db": -14.6
+  },
+  {
+   "car": 16416,
+   "anello": "c15-T12-cerchi-febbre-di-dubbio",
+   "file": "anelli/c15-T12-cerchi-febbre-di-dubbio.mp4",
+   "battuta_s": 2.093023,
+   "db": -14.6
+  },
+  {
+   "car": 18550,
+   "anello": "c15-T13-cerchi-e-vero",
+   "file": "anelli/c15-T13-cerchi-e-vero.mp4",
+   "battuta_s": 2.093023,
+   "db": -9.4
+  },
+  {
+   "car": 19474,
+   "anello": "c15-T14-cerchi-stasera",
+   "file": "anelli/c15-T14-cerchi-stasera.mp4",
+   "battuta_s": 2.093023,
+   "db": -13
+  },
+  {
+   "car": 20387,
+   "anello": "c15-T15-cerchi-un-uomo-nuovo",
+   "file": "anelli/c15-T15-cerchi-un-uomo-nuovo.mp4",
+   "battuta_s": 2.093023,
+   "db": -7.6
+  },
+  {
+   "car": 21373,
+   "anello": "c15-T16-cerchi-amici",
+   "file": "anelli/c15-T16-cerchi-amici.mp4",
+   "battuta_s": 2.093023,
+   "db": -13
+  },
+  {
+   "car": 23496,
+   "anello": "c15-T17-cerchi-anima-e-corpo",
+   "file": "anelli/c15-T17-cerchi-anima-e-corpo.mp4",
+   "battuta_s": 2.093023,
+   "db": -11.2
+  },
+  {
+   "car": 24305,
+   "anello": "c15-T18-cerchi-i-giornali",
+   "file": "anelli/c15-T18-cerchi-i-giornali.mp4",
+   "battuta_s": 2.093023,
+   "db": -9.4
+  },
+  {
+   "car": 25014,
+   "anello": "c15-T19-cerchi-niente-di-definitivo",
+   "file": "anelli/c15-T19-cerchi-niente-di-definitivo.mp4",
+   "battuta_s": 2.790698,
+   "db": -15.8
+  },
+  {
+   "car": 26633,
+   "anello": "c15-T20-cerchi-la-gazzetta",
+   "file": "anelli/c15-T20-cerchi-la-gazzetta.mp4",
+   "battuta_s": 2.790698,
+   "db": -14.6
+  },
+  {
+   "car": 28090,
+   "anello": "c15-T21-cerchi-il-difetto",
+   "file": "anelli/c15-T21-cerchi-il-difetto.mp4",
+   "battuta_s": 2.790698,
+   "db": -13
+  },
+  {
+   "car": 29950,
+   "anello": "c15-T22-cerchi-puoi-dirmi-perche",
+   "file": "anelli/c15-T22-cerchi-puoi-dirmi-perche.mp4",
+   "battuta_s": 2.666667,
+   "db": -9.4
+  },
+  {
+   "car": 31214,
+   "anello": "c15-T23-cerchi-la-tartaruga",
+   "file": "anelli/c15-T23-cerchi-la-tartaruga.mp4",
+   "battuta_s": 2.666667,
+   "db": -9.4
+  },
+  {
+   "car": 32950,
+   "anello": "c15-T24-cerchi-l-allievo",
+   "file": "anelli/c15-T24-cerchi-l-allievo.mp4",
+   "battuta_s": 2.790698,
+   "db": -14.6
+  },
+  {
+   "car": 34269,
+   "anello": "c15-T25-cerchi-ti-sbagli",
+   "file": "anelli/c15-T25-cerchi-ti-sbagli.mp4",
+   "battuta_s": 2.093023,
+   "db": -7.6,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 661,
+   "car_fine": 710,
+   "id": "D1",
+   "file": "rumori/maniglia-2.mp4",
+   "db": -15.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "La stanza chiusa"
+  },
+  {
+   "car": 1829,
+   "car_fine": 1913,
+   "id": "D2",
+   "file": "rumori/macchina_scrivere-1.mp4",
+   "db": -8.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 6.02,
+   "durata_min_s": 6.02,
+   "nome": "La macchina per scrivere"
+  },
+  {
+   "car": 2316,
+   "car_fine": 2359,
+   "id": "D3",
+   "file": "rumori/monte-lettera_apre-2.mp4",
+   "db": -13.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "Una lettera"
+  },
+  {
+   "car": 5538,
+   "car_fine": 5586,
+   "id": "D4",
+   "file": "rumori/monte-carrozza_arriva-1.mp4",
+   "db": -13.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 9.0,
+   "nome": "Una carrozza"
+  },
+  {
+   "car": 7434,
+   "car_fine": 7448,
+   "id": "D5",
+   "file": "rumori/monte-bussa-1.mp4",
+   "db": -12.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.62,
+   "nome": "Bussano"
+  },
+  {
+   "car": 10551,
+   "car_fine": 10610,
+   "id": "D6",
+   "file": "rumori/foglio-1.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 2.22,
+   "nome": "Le pagine"
+  },
+  {
+   "car": 11836,
+   "car_fine": 11921,
+   "id": "D7",
+   "file": "rumori/monte-passi_legno-2.mp4",
+   "db": -12.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Su e giù per la stanza"
+  },
+  {
+   "car": 18174,
+   "car_fine": 18211,
+   "id": "D8",
+   "file": "rumori/fischio_treno-1-lontano.mp4",
+   "db": -23.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
+   "nome": "Un treno, lontano"
+  },
+  {
+   "car": 19842,
+   "car_fine": 19944,
+   "id": "D9",
+   "file": "rumori/mattia-campanello_casa-1.mp4",
+   "db": -16.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.58,
+   "durata_min_s": 0.58,
+   "nome": "Il telegramma"
+  },
+  {
+   "car": 24097,
+   "car_fine": 24144,
+   "id": "D10",
+   "file": "rumori/monte-carrozza_parte-1.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 9.0,
+   "nome": "Verso la stazione"
+  },
+  {
+   "car": 24799,
+   "car_fine": 24864,
+   "id": "D11",
+   "file": "rumori/fischio_treno-1.mp4",
+   "db": -19.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
+   "nome": "Il treno parte"
+  },
+  {
+   "car": 26445,
+   "car_fine": 26538,
+   "id": "D12",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -15.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.77,
+   "nome": "Van Helsing entra"
+  },
+  {
+   "car": 26633,
+   "car_fine": 26702,
+   "id": "D13",
+   "file": "rumori/giornale-2.mp4",
+   "db": -11.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "La Westminster Gazette"
+  },
+  {
+   "car": 34757,
+   "car_fine": 34923,
+   "id": "D14",
+   "file": "rumori/monte-sedia-1.mp4",
+   "db": -13.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.41,
+   "durata_min_s": 2.41,
+   "nome": "Una sedia"
+  }
+ ],
+ "cinema": []
+}

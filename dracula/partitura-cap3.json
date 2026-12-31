@@ -1,0 +1,757 @@
+{
+ "libro": "dracula",
+ "capitolo": 3,
+ "titolo": "Capitolo II",
+ "caratteri": 29903,
+ "versione": 23,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 2532,
+   "titolo": "Il cortile",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2532,
+   "c1": 3420,
+   "titolo": "Un passo dietro la porta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3420,
+   "c1": 4683,
+   "titolo": "Entrate liberamente",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4683,
+   "c1": 7747,
+   "titolo": "Il fuoco di ceppi",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7747,
+   "c1": 9926,
+   "titolo": "Accanto al camino",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9926,
+   "c1": 10628,
+   "titolo": "I figli della notte",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 10628,
+   "c1": 12566,
+   "titolo": "Tavola per uno",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 12566,
+   "c1": 13226,
+   "titolo": "I libri inglesi",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 13226,
+   "c1": 16334,
+   "titolo": "L’intonazione inglese",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16334,
+   "c1": 18865,
+   "titolo": "Le fiamme azzurre",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 18865,
+   "c1": 20543,
+   "titolo": "Piante, atti e cifre",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 20543,
+   "c1": 22228,
+   "titolo": "Quatre Face",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 22228,
+   "c1": 23771,
+   "titolo": "Una famiglia antica",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 23771,
+   "c1": 25625,
+   "titolo": "Ora dopo ora",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 25625,
+   "c1": 26471,
+   "titolo": "Nessuno con cui parlare",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 26471,
+   "c1": 27693,
+   "titolo": "Lo specchio da barba",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 27693,
+   "c1": 28745,
+   "titolo": "Un taglio leggero",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 28745,
+   "c1": 29575,
+   "titolo": "Una stanza che guarda verso sud",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 29575,
+   "c1": 29903,
+   "titolo": "Porte, porte, porte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/c2-A6-vento-di-montagna.mp4",
+   "volume": [
+    [
+     0,
+     -22.5
+    ],
+    [
+     2502,
+     -22.5
+    ],
+    [
+     2532,
+     -21.7
+    ],
+    [
+     2882,
+     -21.7
+    ],
+    [
+     2912,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4981,
+     -99
+    ],
+    [
+     5011,
+     -12.4
+    ],
+    [
+     7717,
+     -12.4
+    ],
+    [
+     7747,
+     -13.4
+    ],
+    [
+     9896,
+     -13.4
+    ],
+    [
+     9926,
+     -10.2
+    ],
+    [
+     10598,
+     -10.2
+    ],
+    [
+     10628,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13196,
+     -99
+    ],
+    [
+     13226,
+     -14.0
+    ],
+    [
+     16304,
+     -14.0
+    ],
+    [
+     16334,
+     -13.0
+    ],
+    [
+     18835,
+     -13.0
+    ],
+    [
+     18865,
+     -14.0
+    ],
+    [
+     20513,
+     -14.0
+    ],
+    [
+     20543,
+     -14.7
+    ],
+    [
+     22198,
+     -14.7
+    ],
+    [
+     22228,
+     -13.0
+    ],
+    [
+     23741,
+     -13.0
+    ],
+    [
+     23771,
+     -14.7
+    ],
+    [
+     25349,
+     -14.7
+    ],
+    [
+     25379,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10598,
+     -99
+    ],
+    [
+     10628,
+     -23.3
+    ],
+    [
+     12536,
+     -23.3
+    ],
+    [
+     12566,
+     -22.5
+    ],
+    [
+     13196,
+     -22.5
+    ],
+    [
+     13226,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     25595,
+     -99
+    ],
+    [
+     25625,
+     -23.1
+    ],
+    [
+     26441,
+     -23.1
+    ],
+    [
+     26471,
+     -20.7
+    ],
+    [
+     27663,
+     -20.7
+    ],
+    [
+     27693,
+     -17.5
+    ],
+    [
+     28715,
+     -17.5
+    ],
+    [
+     28745,
+     -18.5
+    ],
+    [
+     29545,
+     -18.5
+    ],
+    [
+     29575,
+     -20.7
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c3-T1-cerchi-il-cortile",
+   "file": "anelli/c3-T1-cerchi-il-cortile.mp4",
+   "battuta_s": 1.875,
+   "db": -15.8
+  },
+  {
+   "car": 2532,
+   "anello": "c3-T2-cerchi-un-passo-pesante",
+   "file": "anelli/c3-T2-cerchi-un-passo-pesante.mp4",
+   "battuta_s": 2.5,
+   "db": -14.6
+  },
+  {
+   "car": 3420,
+   "anello": "c3-T3-cerchi-benvenuto",
+   "file": "anelli/c3-T3-cerchi-benvenuto.mp4",
+   "battuta_s": 2.5,
+   "db": -11.2
+  },
+  {
+   "car": 4683,
+   "anello": "c3-T4-cerchi-i-ceppi",
+   "file": "anelli/c3-T4-cerchi-i-ceppi.mp4",
+   "battuta_s": 2.5,
+   "db": -13
+  },
+  {
+   "car": 7747,
+   "anello": "c3-T5-cerchi-il-volto",
+   "file": "anelli/c3-T5-cerchi-il-volto.mp4",
+   "battuta_s": 2.5,
+   "db": -14.6
+  },
+  {
+   "car": 9926,
+   "anello": "c3-T6-cerchi-che-musica",
+   "file": "anelli/c3-T6-cerchi-che-musica.mp4",
+   "battuta_s": 1.875,
+   "db": -9.4
+  },
+  {
+   "car": 10628,
+   "anello": "c3-T7-cerchi-la-casa-d-oro",
+   "file": "anelli/c3-T7-cerchi-la-casa-d-oro.mp4",
+   "battuta_s": 1.875,
+   "db": -15.8
+  },
+  {
+   "car": 12566,
+   "anello": "c3-T8-cerchi-la-biblioteca",
+   "file": "anelli/c3-T8-cerchi-la-biblioteca.mp4",
+   "battuta_s": 1.875,
+   "db": -14.6
+  },
+  {
+   "car": 13226,
+   "anello": "c3-T9-cerchi-la-conversazione",
+   "file": "anelli/c3-T9-cerchi-la-conversazione.mp4",
+   "battuta_s": 2.5,
+   "db": -14.6
+  },
+  {
+   "car": 16334,
+   "anello": "c3-T10-cerchi-le-fiamme",
+   "file": "anelli/c3-T10-cerchi-le-fiamme.mp4",
+   "battuta_s": 2.5,
+   "db": -13
+  },
+  {
+   "car": 18865,
+   "anello": "c3-T11-cerchi-le-carte",
+   "file": "anelli/c3-T11-cerchi-le-carte.mp4",
+   "battuta_s": 2.5,
+   "db": -14.6
+  },
+  {
+   "car": 20543,
+   "anello": "c3-T12-cerchi-quattro-lati",
+   "file": "anelli/c3-T12-cerchi-quattro-lati.mp4",
+   "battuta_s": 1.875,
+   "db": -15.8
+  },
+  {
+   "car": 22228,
+   "anello": "c3-T13-cerchi-amo-l-ombra",
+   "file": "anelli/c3-T13-cerchi-amo-l-ombra.mp4",
+   "battuta_s": 2.5,
+   "db": -13
+  },
+  {
+   "car": 23771,
+   "anello": "c3-T14-cerchi-ora-dopo-ora",
+   "file": "anelli/c3-T14-cerchi-ora-dopo-ora.mp4",
+   "battuta_s": 2.5,
+   "db": -15.8
+  },
+  {
+   "car": 25625,
+   "anello": "c3-T15-cerchi-nessuno-con-cui-parlare",
+   "file": "anelli/c3-T15-cerchi-nessuno-con-cui-parlare.mp4",
+   "battuta_s": 2.5,
+   "db": -17
+  },
+  {
+   "car": 26471,
+   "anello": "c3-T16-cerchi-lo-specchio",
+   "file": "anelli/c3-T16-cerchi-lo-specchio.mp4",
+   "battuta_s": 2.5,
+   "db": -13
+  },
+  {
+   "car": 27693,
+   "anello": "c3-T17-cerchi-fate-attenzione",
+   "file": "anelli/c3-T17-cerchi-fate-attenzione.mp4",
+   "battuta_s": 1.875,
+   "db": -7.6
+  },
+  {
+   "car": 28745,
+   "anello": "c3-T18-cerchi-verso-sud",
+   "file": "anelli/c3-T18-cerchi-verso-sud.mp4",
+   "battuta_s": 1.875,
+   "db": -9.4
+  },
+  {
+   "car": 29575,
+   "anello": "c3-T19-cerchi-porte",
+   "file": "anelli/c3-T19-cerchi-porte.mp4",
+   "battuta_s": 1.875,
+   "db": -13,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 1068,
+   "car_fine": 1131,
+   "id": "D1",
+   "file": "rumori/carrozza_parte-5.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 9.0,
+   "durata_min_s": 9.0,
+   "nome": "La vettura se ne va"
+  },
+  {
+   "car": 2724,
+   "car_fine": 2818,
+   "id": "D2",
+   "file": "rumori/catene-3.mp4",
+   "db": -15.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "Le catene e i chiavistelli"
+  },
+  {
+   "car": 2883,
+   "car_fine": 2911,
+   "id": "D3",
+   "file": "rumori/porta_apre-2.mp4",
+   "db": -14.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.77,
+   "durata_min_s": 0.77,
+   "nome": "La grande porta"
+  },
+  {
+   "car": 4975,
+   "car_fine": 5010,
+   "id": "D4",
+   "file": "rumori/passi_pietra-5.mp4",
+   "db": -7.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Passi sulla pietra"
+  },
+  {
+   "car": 5866,
+   "car_fine": 5959,
+   "id": "D5",
+   "file": "rumori/porta_chiude-2.mp4",
+   "db": -12.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.58,
+   "durata_min_s": 0.58,
+   "nome": "La porta della camera"
+  },
+  {
+   "car": 6720,
+   "car_fine": 6751,
+   "id": "D6",
+   "file": "rumori/foglio-4.mp4",
+   "db": -10.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.43,
+   "durata_min_s": 1.43,
+   "nome": "La lettera di Hawkins"
+  },
+  {
+   "car": 7411,
+   "car_fine": 7496,
+   "id": "D7",
+   "file": "rumori/posate-5.mp4",
+   "db": -14.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 4.01,
+   "nome": "La cena"
+  },
+  {
+   "car": 9857,
+   "car_fine": 9881,
+   "id": "D8",
+   "file": "rumori/lupi-2-lontano.mp4",
+   "db": -20.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 8.0,
+   "durata_min_s": 8.0,
+   "nome": "I lupi, giù nella valle"
+  },
+  {
+   "car": 10876,
+   "car_fine": 10936,
+   "id": "D9",
+   "file": "rumori/tazza-1.mp4",
+   "db": -12.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.6,
+   "nome": "Il caffè"
+  },
+  {
+   "car": 12500,
+   "car_fine": 12565,
+   "id": "D10",
+   "file": "rumori/maniglia-5.mp4",
+   "db": -14.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "Una porta chiusa a chiave"
+  },
+  {
+   "car": 13251,
+   "car_fine": 13287,
+   "id": "D11",
+   "file": "rumori/porta_apre-3.mp4",
+   "db": -20.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.64,
+   "durata_min_s": 1.64,
+   "nome": "Il conte entra"
+  },
+  {
+   "car": 19072,
+   "car_fine": 19250,
+   "id": "D12",
+   "file": "rumori/posate-1-lontano.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 4.01,
+   "nome": "Porcellane e argento"
+  },
+  {
+   "car": 22945,
+   "car_fine": 23007,
+   "id": "D13",
+   "file": "rumori/fischio_vento-2-fuori.mp4",
+   "db": -26.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 7.02,
+   "durata_min_s": 7.02,
+   "nome": "Il vento fra i merli"
+  },
+  {
+   "car": 23369,
+   "car_fine": 23408,
+   "id": "D14",
+   "file": "rumori/album-1.mp4",
+   "db": -8.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "L’atlante"
+  },
+  {
+   "car": 24947,
+   "car_fine": 25051,
+   "id": "D15",
+   "file": "rumori/gallo-2-lontano.mp4",
+   "db": -27.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.47,
+   "durata_min_s": 2.47,
+   "nome": "Il gallo"
+  },
+  {
+   "car": 25404,
+   "car_fine": 25444,
+   "id": "D16",
+   "file": "rumori/tenda-2.mp4",
+   "db": -22.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.01,
+   "durata_min_s": 2.01,
+   "nome": "Le tende"
+  },
+  {
+   "car": 26658,
+   "car_fine": 26680,
+   "id": "D17",
+   "file": "rumori/rasoio-1.mp4",
+   "db": -9.2,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 4.01,
+   "nome": "Il rasoio"
+  },
+  {
+   "car": 28478,
+   "car_fine": 28554,
+   "id": "D18",
+   "file": "rumori/vetro_rompe-2-lontano.mp4",
+   "db": -14.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.83,
+   "durata_min_s": 0.83,
+   "nome": "Lo specchio sulle pietre del cortile"
+  },
+  {
+   "car": 29679,
+   "car_fine": 29748,
+   "id": "D19",
+   "file": "rumori/sbarre-1.mp4",
+   "db": -11.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.01,
+   "durata_min_s": 4.01,
+   "nome": "Porte sprangate"
+  }
+ ],
+ "cinema": []
+}

@@ -1,0 +1,799 @@
+{
+ "libro": "dracula",
+ "capitolo": 4,
+ "titolo": "Capitolo III",
+ "caratteri": 31910,
+ "versione": 23,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 472,
+   "titolo": "Su e giù per le scale",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 472,
+   "c1": 1326,
+   "titolo": "Seduto a pensare",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 1326,
+   "c1": 2422,
+   "titolo": "Chi rifà il letto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2422,
+   "c1": 3197,
+   "titolo": "Quella buona donna",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3197,
+   "c1": 4263,
+   "titolo": "Una lunga conversazione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4263,
+   "c1": 6092,
+   "titolo": "Noi",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 6092,
+   "c1": 7713,
+   "titolo": "E ancora, e ancora",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 7713,
+   "c1": 11568,
+   "titolo": "Fatti nudi e scarni",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 11568,
+   "c1": 14204,
+   "titolo": "Scrivete ora, mio giovane amico",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 14204,
+   "c1": 16081,
+   "titolo": "Le lettere sul tavolo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16081,
+   "c1": 17636,
+   "titolo": "La luna sulle colline",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 17636,
+   "c1": 19049,
+   "titolo": "Un piano sotto di me",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19049,
+   "c1": 21736,
+   "titolo": "Una lampada e tutte le porte",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21736,
+   "c1": 23100,
+   "titolo": "La stanza delle dame",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 23100,
+   "c1": 24417,
+   "titolo": "Le mie tavolette",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 24417,
+   "c1": 25525,
+   "titolo": "Un divano alla luna",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 25525,
+   "c1": 27331,
+   "titolo": "Non ero solo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 27331,
+   "c1": 28982,
+   "titolo": "Da sotto le ciglia",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 28982,
+   "c1": 30518,
+   "titolo": "Come osate toccarlo",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 30518,
+   "c1": 31254,
+   "titolo": "Una risata senza gioia",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 31254,
+   "c1": 31910,
+   "titolo": "Nei raggi della luna",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  }
+ ],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -18.3
+    ],
+    [
+     442,
+     -18.3
+    ],
+    [
+     472,
+     -21.0
+    ],
+    [
+     1296,
+     -21.0
+    ],
+    [
+     1326,
+     -20.3
+    ],
+    [
+     2422,
+     -20.3
+    ],
+    [
+     3167,
+     -20.3
+    ],
+    [
+     3197,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_vento_casa-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     19019,
+     -99
+    ],
+    [
+     19049,
+     -21.0
+    ],
+    [
+     21706,
+     -21.0
+    ],
+    [
+     21736,
+     -20.3
+    ],
+    [
+     23070,
+     -20.3
+    ],
+    [
+     23100,
+     -19.3
+    ],
+    [
+     24387,
+     -19.3
+    ],
+    [
+     24417,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3167,
+     -99
+    ],
+    [
+     3197,
+     -12.4
+    ],
+    [
+     4233,
+     -12.4
+    ],
+    [
+     4263,
+     -11.3
+    ],
+    [
+     6062,
+     -11.3
+    ],
+    [
+     6092,
+     -9.2
+    ],
+    [
+     7683,
+     -9.2
+    ],
+    [
+     7713,
+     -14.1
+    ],
+    [
+     11538,
+     -14.1
+    ],
+    [
+     11568,
+     -12.4
+    ],
+    [
+     14204,
+     -12.4
+    ],
+    [
+     14985,
+     -12.4
+    ],
+    [
+     15015,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/c2-A6-vento-di-montagna.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16051,
+     -99
+    ],
+    [
+     16081,
+     -20.5
+    ],
+    [
+     17606,
+     -20.5
+    ],
+    [
+     17636,
+     -17.3
+    ],
+    [
+     19019,
+     -17.3
+    ],
+    [
+     19049,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/c2-A6-vento-di-montagna.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13644,
+     -99
+    ],
+    [
+     13674,
+     -23.9
+    ],
+    [
+     14204,
+     -23.9
+    ],
+    [
+     16051,
+     -23.9
+    ],
+    [
+     16081,
+     -24.9
+    ],
+    [
+     17606,
+     -24.9
+    ],
+    [
+     17636,
+     -21.7
+    ],
+    [
+     19019,
+     -21.7
+    ],
+    [
+     19049,
+     -25.6
+    ],
+    [
+     21706,
+     -25.6
+    ],
+    [
+     21736,
+     -24.9
+    ],
+    [
+     23070,
+     -24.9
+    ],
+    [
+     23100,
+     -23.9
+    ],
+    [
+     24387,
+     -23.9
+    ],
+    [
+     24417,
+     -25.6
+    ],
+    [
+     25495,
+     -25.6
+    ],
+    [
+     25525,
+     -23.9
+    ],
+    [
+     27301,
+     -23.9
+    ],
+    [
+     27331,
+     -22.8
+    ],
+    [
+     28952,
+     -22.8
+    ],
+    [
+     28982,
+     -19.6
+    ],
+    [
+     30488,
+     -19.6
+    ],
+    [
+     30518,
+     -22.8
+    ],
+    [
+     31224,
+     -22.8
+    ],
+    [
+     31254,
+     -23.9
+    ]
+   ]
+  }
+ ],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c4-T1-cerchi-il-topo",
+   "file": "anelli/c4-T1-cerchi-il-topo.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.2
+  },
+  {
+   "car": 472,
+   "anello": "c4-T2-cerchi-tranquillo",
+   "file": "anelli/c4-T2-cerchi-tranquillo.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 1326,
+   "anello": "c4-T3-cerchi-il-letto-rifatto",
+   "file": "anelli/c4-T3-cerchi-il-letto-rifatto.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 2422,
+   "anello": "c4-T4-cerchi-quella-buona-donna",
+   "file": "anelli/c4-T4-cerchi-quella-buona-donna.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 3197,
+   "anello": "c4-T5-cerchi-mezzanotte",
+   "file": "anelli/c4-T5-cerchi-mezzanotte.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 4263,
+   "anello": "c4-T6-cerchi-noi",
+   "file": "anelli/c4-T6-cerchi-noi.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.2
+  },
+  {
+   "car": 6092,
+   "anello": "c4-T7-cerchi-e-ancora",
+   "file": "anelli/c4-T7-cerchi-e-ancora.mp4",
+   "battuta_s": 2.608696,
+   "db": -7.6
+  },
+  {
+   "car": 7713,
+   "anello": "c4-T8-cerchi-fatti-nudi",
+   "file": "anelli/c4-T8-cerchi-fatti-nudi.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.8
+  },
+  {
+   "car": 11568,
+   "anello": "c4-T9-cerchi-non-e-cosi",
+   "file": "anelli/c4-T9-cerchi-non-e-cosi.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 14204,
+   "anello": "c4-T10-cerchi-la-maniglia",
+   "file": "anelli/c4-T10-cerchi-la-maniglia.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 16081,
+   "anello": "c4-T11-cerchi-le-colline",
+   "file": "anelli/c4-T11-cerchi-le-colline.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 17636,
+   "anello": "c4-T12-cerchi-lungo-il-muro",
+   "file": "anelli/c4-T12-cerchi-lungo-il-muro.mp4",
+   "battuta_s": 1.956522,
+   "db": -9.4
+  },
+  {
+   "car": 19049,
+   "anello": "c4-T13-cerchi-una-lampada",
+   "file": "anelli/c4-T13-cerchi-una-lampada.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 21736,
+   "anello": "c4-T14-cerchi-le-dame",
+   "file": "anelli/c4-T14-cerchi-le-dame.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.6
+  },
+  {
+   "car": 23100,
+   "anello": "c4-T15-cerchi-le-tavolette",
+   "file": "anelli/c4-T15-cerchi-le-tavolette.mp4",
+   "battuta_s": 2.608696,
+   "db": -13
+  },
+  {
+   "car": 24417,
+   "anello": "c4-T16-cerchi-un-divano",
+   "file": "anelli/c4-T16-cerchi-un-divano.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.8
+  },
+  {
+   "car": 25525,
+   "anello": "c4-T17-cerchi-non-ero-solo",
+   "file": "anelli/c4-T17-cerchi-non-ero-solo.mp4",
+   "battuta_s": 1.956522,
+   "db": -13
+  },
+  {
+   "car": 27331,
+   "anello": "c4-T18-cerchi-la-prima",
+   "file": "anelli/c4-T18-cerchi-la-prima.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.2
+  },
+  {
+   "car": 28982,
+   "anello": "c4-T19-cerchi-come-osate",
+   "file": "anelli/c4-T19-cerchi-come-osate.mp4",
+   "battuta_s": 1.956522,
+   "db": -5.8
+  },
+  {
+   "car": 30518,
+   "anello": "c4-T20-cerchi-posso-amare",
+   "file": "anelli/c4-T20-cerchi-posso-amare.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.2
+  },
+  {
+   "car": 31254,
+   "anello": "c4-T21-cerchi-nei-raggi-della-luna",
+   "file": "anelli/c4-T21-cerchi-nei-raggi-della-luna.mp4",
+   "battuta_s": 1.956522,
+   "db": -13,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 139,
+   "car_fine": 240,
+   "id": "D1",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Su e giù per le scale"
+  },
+  {
+   "car": 1385,
+   "car_fine": 1458,
+   "id": "D2",
+   "file": "rumori/porta_ferro-3-lontano.mp4",
+   "db": -17.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.02,
+   "durata_min_s": 1.02,
+   "nome": "La grande porta in basso"
+  },
+  {
+   "car": 3987,
+   "car_fine": 4143,
+   "id": "D3",
+   "file": "rumori/passi_legno-1.mp4",
+   "db": -10.1,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Il conte va su e giù"
+  },
+  {
+   "car": 7869,
+   "car_fine": 7913,
+   "id": "D4",
+   "file": "rumori/gallo-1-lontano.mp4",
+   "db": -23.9,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.79,
+   "durata_min_s": 1.79,
+   "nome": "Il canto del gallo"
+  },
+  {
+   "car": 13100,
+   "car_fine": 13151,
+   "id": "D5",
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 2.22,
+   "nome": "Tre fogli e tre buste"
+  },
+  {
+   "car": 13765,
+   "car_fine": 13861,
+   "id": "D6",
+   "file": "rumori/penna-1.mp4",
+   "db": -15.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "La penna"
+  },
+  {
+   "car": 14514,
+   "car_fine": 14547,
+   "id": "D7",
+   "file": "rumori/maniglia-3.mp4",
+   "db": -12.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 3.01,
+   "durata_min_s": 3.01,
+   "nome": "La maniglia"
+  },
+  {
+   "car": 16188,
+   "car_fine": 16270,
+   "id": "D8",
+   "file": "rumori/scale_pietra-2.mp4",
+   "db": -10.8,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "La scala di pietra"
+  },
+  {
+   "car": 19844,
+   "car_fine": 19926,
+   "id": "D9",
+   "file": "rumori/catenaccio-3.mp4",
+   "db": -14.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.37,
+   "durata_min_s": 1.37,
+   "nome": "I chiavistelli"
+  },
+  {
+   "car": 20789,
+   "car_fine": 20833,
+   "id": "D10",
+   "file": "rumori/legno_scricchiola-1.mp4",
+   "db": -20.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.56,
+   "durata_min_s": 2.56,
+   "nome": "La porta che cede"
+  },
+  {
+   "car": 22806,
+   "car_fine": 22908,
+   "id": "D11",
+   "file": "rumori/penna-2.mp4",
+   "db": -15.4,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Il diario, in stenografia"
+  },
+  {
+   "car": 25114,
+   "car_fine": 25276,
+   "id": "D12",
+   "file": "rumori/mobile_pesante-1.mp4",
+   "db": -12.7,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.01,
+   "durata_min_s": 5.01,
+   "nome": "Il divano vicino alla finestra"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 17636,
+   "car_fine": 18049,
+   "scena": "C1",
+   "titolo": "Un piano sotto di me",
+   "file": "cinema/c4-si_sporge.mp4",
+   "db": -11.0,
+   "entra_s": 2.6,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 18049,
+   "car_fine": 18535,
+   "scena": "C1",
+   "titolo": "Un piano sotto di me",
+   "file": "cinema/c4-striscia.mp4",
+   "db": -9.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 18535,
+   "car_fine": 18804,
+   "scena": "C1",
+   "titolo": "Un piano sotto di me",
+   "file": "cinema/c4-lucertola.mp4",
+   "db": -9.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -6
+  }
+ ]
+}

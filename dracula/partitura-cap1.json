@@ -1,0 +1,52 @@
+{
+ "libro": "dracula",
+ "capitolo": 1,
+ "titolo": "Nota",
+ "caratteri": 531,
+ "versione": 23,
+ "regole": {
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
+ },
+ "scene": [
+  {
+   "c0": 0,
+   "c1": 531,
+   "titolo": "In ordine",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  }
+ ],
+ "letti": [],
+ "musica": [
+  {
+   "car": 0,
+   "anello": "c1-T1-cerchi-le-carte",
+   "file": "anelli/c1-T1-cerchi-le-carte.mp4",
+   "battuta_s": 2.045455,
+   "db": -14.6,
+   "ripeti": false
+  }
+ ],
+ "eventi": [
+  {
+   "car": 28,
+   "car_fine": 118,
+   "id": "D1",
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.6,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.22,
+   "durata_min_s": 2.22,
+   "nome": "Le carte messe in ordine"
+  }
+ ],
+ "cinema": []
+}
