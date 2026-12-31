@@ -3,42 +3,91 @@
  "capitolo": 15,
  "titolo": "Capitolo XV",
  "caratteri": 4174,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 854,
-   "titolo": "La casina bianca",
+   "c1": 451,
+   "titolo": "Una casina candida come la neve",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 854,
-   "c1": 1824,
-   "titolo": "«Sono morta anch’io»",
+   "c0": 451,
+   "c1": 678,
+   "titolo": "A carriera distesa",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 678,
+   "c1": 963,
+   "titolo": "Lo stesso silenzio",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 1824,
-   "c1": 3298,
-   "titolo": "«Impicchiamolo!»",
+   "c0": 963,
+   "c1": 1464,
+   "titolo": "La Bambina alla finestra",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1464,
+   "c1": 1694,
+   "titolo": "La finestra richiusa",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 3298,
+   "c0": 1694,
+   "c1": 2226,
+   "titolo": "Due vociacce",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 2226,
+   "c1": 2676,
+   "titolo": "Un legno durissimo",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 2676,
+   "c1": 3280,
+   "titolo": "La Quercia grande",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 3280,
+   "c1": 3656,
+   "titolo": "La tramontana",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 3656,
+   "c1": 3999,
+   "titolo": "Aspetta aspetta",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 3999,
    "c1": 4174,
-   "titolo": "«Oh babbo mio! se tu fossi qui!»",
+   "titolo": "Il suo povero babbo",
    "umore": "morte",
    "colore": "#66788F"
   }
@@ -54,10 +103,14 @@
     ],
     [
      104,
-     -18.8
+     -25
     ],
     [
-     3298,
+     3250,
+     -25
+    ],
+    [
+     3280,
      -99
     ]
    ]
@@ -71,8 +124,12 @@
      -99
     ],
     [
-     3298,
-     -21.6
+     3250,
+     -99
+    ],
+    [
+     3280,
+     -21
     ]
    ]
   }
@@ -80,165 +137,136 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c15-M1-la-casina-bianca",
-   "file": "anelli/c15-M1-la-casina-bianca.mp4",
+   "anello": "c15-T1-una-cosa-bianca",
+   "file": "anelli/c15-T1-una-cosa-bianca.mp4",
+   "battuta_s": 2.045455,
+   "db": -13.5
+  },
+  {
+   "car": 451,
+   "anello": "c15-T2-verso-una-nota-sola",
+   "file": "anelli/c15-T2-verso-una-nota-sola.mp4",
+   "battuta_s": 1.363636,
+   "db": -9.7
+  },
+  {
+   "car": 678,
+   "anello": "c15-T3-lo-stesso-silenzio",
+   "file": "anelli/c15-T3-lo-stesso-silenzio.mp4",
+   "battuta_s": 3.636364,
+   "db": -16
+  },
+  {
+   "car": 963,
+   "anello": "c15-T4-senza-il-basso",
+   "file": "anelli/c15-T4-senza-il-basso.mp4",
+   "battuta_s": 3.6,
+   "db": -17.5
+  },
+  {
+   "car": 1464,
+   "anello": "c15-T5-la-canta-lui",
+   "file": "anelli/c15-T5-la-canta-lui.mp4",
    "battuta_s": 2.142857,
-   "db": -9
+   "db": -11.5
   },
   {
-   "car": 854,
-   "anello": "c15-M2-sono-morta-anch-io",
-   "file": "anelli/c15-M2-sono-morta-anch-io.mp4",
-   "battuta_s": 3.75,
-   "db": -11
+   "car": 1694,
+   "anello": "c15-T6-le-giunture",
+   "file": "anelli/c15-T6-le-giunture.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
   },
   {
-   "car": 1225,
-   "anello": "c15-M2-sono-morta-anch-io",
-   "file": "anelli/c15-M2-sono-morta-anch-io.mp4",
-   "battuta_s": 3.75,
-   "db": -14
+   "car": 2226,
+   "anello": "c15-T7-due-lame",
+   "file": "anelli/c15-T7-due-lame.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.7
   },
   {
-   "car": 1824,
-   "anello": "c15-M3-impicchiamolo",
-   "file": "anelli/c15-M3-impicchiamolo.mp4",
-   "battuta_s": 2.884615,
-   "db": -9
+   "car": 2676,
+   "anello": "c15-T8-in-qua-e-in-la",
+   "file": "anelli/c15-T8-in-qua-e-in-la.mp4",
+   "battuta_s": 4.285714,
+   "db": -13.5
   },
   {
-   "car": 3298,
-   "anello": "c15-M4-oh-babbo-mio",
-   "file": "anelli/c15-M4-oh-babbo-mio.mp4",
-   "battuta_s": 2.651515,
-   "db": -9,
+   "car": 3280,
+   "anello": "c15-T9-tramontana",
+   "file": "anelli/c15-T9-tramontana.mp4",
+   "battuta_s": 3.333333,
+   "db": -5.8
+  },
+  {
+   "car": 3656,
+   "anello": "c15-T10-nessuno-proprio-nessuno",
+   "file": "anelli/c15-T10-nessuno-proprio-nessuno.mp4",
+   "battuta_s": 4.615385,
+   "db": -14.5
+  },
+  {
+   "car": 3999,
+   "anello": "c15-T11-la-domanda-senza-risposta",
+   "file": "anelli/c15-T11-la-domanda-senza-risposta.mp4",
+   "battuta_s": 3.6,
+   "db": -16.8,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 480,
-   "car_fine": 561,
+   "car_fine": 510,
    "id": "D1",
    "file": "rumori/passi_corsa-2.mp4",
-   "db": -5.0,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Corre nel bosco"
   },
   {
-   "car": 641,
-   "car_fine": 677,
+   "car": 634,
+   "car_fine": 676,
    "id": "D2",
    "file": "rumori/bussa-3.mp4",
-   "db": 0,
+   "db": -7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.51,
-   "durata_min_s": 0.36,
+   "durata_min_s": 0.51,
    "nome": "Bussa alla casina"
   },
   {
    "car": 929,
-   "car_fine": 1224,
+   "car_fine": 961,
    "id": "D3",
    "file": "rumori/calcio_porta-f403676.mp4",
-   "db": -11.7,
+   "db": -20,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
+   "durata_min_s": 1.6,
    "nome": "Calci alla porta"
   },
   {
    "car": 2436,
-   "car_fine": 2564,
+   "car_fine": 2456,
    "id": "D4",
    "file": "rumori/lama_spezza-m389185-0.mp4",
-   "db": -7.8,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.7,
-   "durata_min_s": 0.49,
+   "durata_min_s": 0.7,
    "nome": "Le lame si spezzano"
-  },
-  {
-   "car": 3441,
-   "car_fine": 3655,
-   "id": "D5",
-   "file": "rumori/corda_ramo-m500143-4.mp4",
-   "db": -2.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "La corda e il ramo"
   }
  ],
- "cinema": [
-  {
-   "car": 834,
-   "car_fine": 963,
-   "scena": "C1",
-   "titolo": "La casina",
-   "file": "cinema/c15-nessuno.mp4",
-   "db": -10.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -8
-  },
-  {
-   "car": 963,
-   "car_fine": 1547,
-   "scena": "C1",
-   "titolo": "La casina",
-   "file": "cinema/c15-bambina.mp4",
-   "db": -10.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 0.9,
-   "tace_ambiente": false,
-   "ambiente_db": -8
-  },
-  {
-   "car": 3298,
-   "car_fine": 3845,
-   "scena": "C2",
-   "titolo": "La Quercia grande",
-   "file": "cinema/c15-tramontana.mp4",
-   "db": -8.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 3845,
-   "car_fine": 4037,
-   "scena": "C2",
-   "titolo": "La Quercia grande",
-   "file": "cinema/c15-babbo.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -8
-  },
-  {
-   "car": 4037,
-   "car_fine": 4173,
-   "scena": "C2",
-   "titolo": "La Quercia grande",
-   "file": "cinema/c15-intirizzito.mp4",
-   "db": -10.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }

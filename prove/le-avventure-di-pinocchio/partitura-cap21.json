@@ -3,31 +3,79 @@
  "capitolo": 21,
  "titolo": "Capitolo XXI",
  "caratteri": 3964,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1194,
-   "titolo": "La lucciola",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "c1": 321,
+   "titolo": "Nessuna casa intorno",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 1194,
-   "c1": 2718,
-   "titolo": "Il posto del cane",
+   "c0": 321,
+   "c1": 662,
+   "titolo": "Al buio",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 2718,
-   "c1": 3964,
-   "titolo": "«Oh se potessi rinascere!»",
+   "c0": 662,
+   "c1": 1194,
+   "titolo": "Una lucciola",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1194,
+   "c1": 1636,
+   "titolo": "Passi nel campo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1636,
+   "c1": 2120,
+   "titolo": "Il contadino",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 2120,
+   "c1": 2718,
+   "titolo": "Il collare",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2718,
+   "c1": 3230,
+   "titolo": "La cuccia",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3230,
+   "c1": 3862,
+   "titolo": "Pur troppo mi sta bene",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3862,
+   "c1": 3964,
+   "titolo": "Nel casotto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -40,8 +88,8 @@
      -99
     ],
     [
-     298,
-     -17.7
+     95,
+     -22.5
     ]
    ]
   }
@@ -49,121 +97,109 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c21-M1-la-lucciola",
-   "file": "anelli/c21-M1-la-lucciola.mp4",
-   "battuta_s": 1.666667,
-   "db": -10
+   "anello": "c21-T1-cinque-note",
+   "file": "anelli/c21-T1-cinque-note.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
   },
   {
-   "car": 588,
-   "anello": "c21-M1-la-lucciola",
-   "file": "anelli/c21-M1-la-lucciola.mp4",
-   "battuta_s": 1.666667,
-   "db": -13
+   "car": 321,
+   "anello": "c21-T2-un-puntino",
+   "file": "anelli/c21-T2-un-puntino.mp4",
+   "battuta_s": 4.285714,
+   "db": -16
+  },
+  {
+   "car": 662,
+   "anello": "c21-T3-domande-piccole",
+   "file": "anelli/c21-T3-domande-piccole.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.5
   },
   {
    "car": 1194,
-   "anello": "c21-M2-il-posto-del-cane",
-   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c21-T4-una-quinta-aperta",
+   "file": "anelli/c21-T4-una-quinta-aperta.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.5
   },
   {
    "car": 1636,
-   "anello": "c21-M2-il-posto-del-cane",
-   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "anello": "c21-T5-una-zappa",
+   "file": "anelli/c21-T5-una-zappa.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
   },
   {
-   "car": 1984,
-   "anello": "c21-M2-il-posto-del-cane",
-   "file": "anelli/c21-M2-il-posto-del-cane.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "car": 2120,
+   "anello": "c21-T6-il-giro-comincia",
+   "file": "anelli/c21-T6-il-giro-comincia.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.3
   },
   {
    "car": 2718,
-   "anello": "c21-M3-se-potessi-rinascere",
-   "file": "anelli/c21-M3-se-potessi-rinascere.mp4",
-   "battuta_s": 2.305556,
-   "db": -10,
-   "ripeti": false
+   "anello": "c21-T7-fissata-nel-muro",
+   "file": "anelli/c21-T7-fissata-nel-muro.mp4",
+   "battuta_s": 4.137931,
+   "db": -13.5
   },
   {
-   "car": 3346,
-   "anello": "c21-M3-se-potessi-rinascere",
-   "file": "anelli/c21-M3-se-potessi-rinascere.mp4",
-   "battuta_s": 2.305556,
-   "db": -13,
+   "car": 3230,
+   "anello": "c21-T8-fino-al-fa",
+   "file": "anelli/c21-T8-fino-al-fa.mp4",
+   "battuta_s": 4.0,
+   "db": -7.3
+  },
+  {
+   "car": 3862,
+   "anello": "c21-T9-gira-ancora-due-volte",
+   "file": "anelli/c21-T9-gira-ancora-due-volte.mp4",
+   "battuta_s": 4.285714,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 1237,
-   "car_fine": 1477,
+   "car_fine": 1268,
    "id": "D1",
    "file": "rumori/punta_piedi-5-lontano.mp4",
-   "db": -3.4,
+   "db": -7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
+   "durata_min_s": 4.01,
    "nome": "Passi nel campo"
   },
   {
    "car": 1984,
-   "car_fine": 2119,
+   "car_fine": 2005,
    "id": "D2",
    "file": "rumori/catenaccio-2.mp4",
-   "db": -5.7,
+   "db": -9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
+   "durata_min_s": 0.47,
    "nome": "La tagliuola si apre"
   },
   {
-   "car": 2635,
-   "car_fine": 2717,
-   "id": "D3",
-   "file": "rumori/catene-3.mp4",
-   "db": -2.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "La catenella"
-  },
-  {
    "car": 3068,
-   "car_fine": 3345,
-   "id": "D4",
-   "file": "rumori/catenaccio-5.mp4",
-   "db": -3.7,
+   "car_fine": 3110,
+   "id": "D3",
+   "file": "rumori/c4-paletto-1.mp4",
+   "db": -13,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
+   "durata_max_s": 2.52,
+   "durata_min_s": 2.52,
    "nome": "Il catenaccio"
-  },
-  {
-   "car": 3923,
-   "car_fine": 3963,
-   "id": "D5",
-   "file": "rumori/legno_scricchiola-5.mp4",
-   "db": -7.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "La paglia del casotto"
   }
- ]
+ ],
+ "cinema": []
 }

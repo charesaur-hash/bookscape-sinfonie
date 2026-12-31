@@ -3,45 +3,104 @@
  "capitolo": 25,
  "titolo": "Capitolo XXV",
  "caratteri": 4336,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2119,
-   "titolo": "«Mi lasciasti bambina, e ora mi ritrovi donna»",
+   "c1": 487,
+   "titolo": "Il gran bene",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 487,
+   "c1": 1092,
+   "titolo": "Un segreto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1092,
+   "c1": 1317,
+   "titolo": "Se saprai meritarlo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1317,
+   "c1": 2119,
+   "titolo": "I ragazzi perbene",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 2119,
-   "c1": 3124,
-   "titolo": "«Dunque non è vero che tu sia morta?»",
+   "c1": 2343,
+   "titolo": "Con tanta foga",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2343,
+   "c1": 2530,
+   "titolo": "Dimmi, mammina",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 2530,
+   "c1": 2888,
+   "titolo": "La sincerità del tuo dolore",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
-   "c0": 3124,
-   "c1": 4336,
-   "titolo": "«Mi pare un po’ tardi…»",
+   "c0": 2888,
+   "c1": 3253,
+   "titolo": "Un po’ meno allegro",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 3253,
+   "c1": 3989,
+   "titolo": "Fra i denti",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3989,
+   "c1": 4336,
+   "titolo": "A tutti i costi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "file": "rumori/c1-L_casa-piano.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     100,
+     -99
+    ],
+    [
      130,
-     -23.7
+     -15
     ]
    ]
   }
@@ -49,47 +108,83 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c25-M1-mi-lasciasti-bambina",
-   "file": "anelli/c25-M1-mi-lasciasti-bambina.mp4",
-   "battuta_s": 3.913043,
-   "db": -9
+   "anello": "c25-T1-una-quinta-sotto",
+   "file": "anelli/c25-T1-una-quinta-sotto.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.5
   },
   {
-   "car": 365,
-   "anello": "c25-M1-mi-lasciasti-bambina",
-   "file": "anelli/c25-M1-mi-lasciasti-bambina.mp4",
-   "battuta_s": 3.913043,
-   "db": -12
+   "car": 487,
+   "anello": "c25-T2-tre-battute-per-una",
+   "file": "anelli/c25-T2-tre-battute-per-una.mp4",
+   "battuta_s": 2.5,
+   "db": -14.5
+  },
+  {
+   "car": 1092,
+   "anello": "c25-T3-stufo",
+   "file": "anelli/c25-T3-stufo.mp4",
+   "battuta_s": 2.25,
+   "db": -12.5
+  },
+  {
+   "car": 1317,
+   "anello": "c25-T4-contro-di-se",
+   "file": "anelli/c25-T4-contro-di-se.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
    "car": 2119,
-   "anello": "c25-M2-dunque-non-e-vero",
-   "file": "anelli/c25-M2-dunque-non-e-vero.mp4",
-   "battuta_s": 4.736842,
-   "db": -12
+   "anello": "c25-T5-gli-rispondono-di-si",
+   "file": "anelli/c25-T5-gli-rispondono-di-si.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.3
   },
   {
-   "car": 3124,
-   "anello": "c25-M3-mi-pare-un-po-tardi",
-   "file": "anelli/c25-M3-mi-pare-un-po-tardi.mp4",
-   "battuta_s": 1.187255,
-   "db": -12,
+   "car": 2343,
+   "anello": "c25-T6-sale-di-mezzo-tono",
+   "file": "anelli/c25-T6-sale-di-mezzo-tono.mp4",
+   "battuta_s": 3.214286,
+   "db": -16
+  },
+  {
+   "car": 2530,
+   "anello": "c25-T7-la-tua-mamma",
+   "file": "anelli/c25-T7-la-tua-mamma.mp4",
+   "battuta_s": 2.857143,
+   "db": -5.8
+  },
+  {
+   "car": 2888,
+   "anello": "c25-T8-una-battuta-alla-volta",
+   "file": "anelli/c25-T8-una-battuta-alla-volta.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
+  },
+  {
+   "car": 3253,
+   "anello": "c25-T9-senza-martelli",
+   "file": "anelli/c25-T9-senza-martelli.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.5
+  },
+  {
+   "car": 3989,
+   "anello": "c25-T10-non-salta-niente-b",
+   "file": "anelli/c25-T10-non-salta-niente-b.mp4",
+   "battuta_s": 2.5,
+   "db": -11.5
+  },
+  {
+   "car": 4293,
+   "anello": "c25-T11-la-tiene-lei",
+   "file": "anelli/c25-T11-la-tiene-lei.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5,
    "ripeti": false
   }
  ],
- "eventi": [
-  {
-   "car": 2927,
-   "car_fine": 2952,
-   "id": "D1",
-   "file": "rumori/sedia-6.mp4",
-   "db": -12.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "Salta dall’allegrezza"
-  }
- ]
+ "eventi": [],
+ "cinema": []
 }

@@ -3,54 +3,89 @@
  "capitolo": 9,
  "titolo": "Capitolo IX",
  "caratteri": 3794,
- "versione": 21,
+ "versione": 22,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 960,
-   "titolo": "Mille castelli in aria",
+   "c1": 324,
+   "titolo": "La strada della scuola",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 960,
-   "c1": 1620,
-   "titolo": "I pifferi in fondo alla strada",
+   "c0": 324,
+   "c1": 960,
+   "titolo": "Castelli in aria",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
+   "c0": 960,
+   "c1": 1284,
+   "titolo": "In fondo alla strada",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1284,
+   "c1": 1620,
+   "titolo": "O a scuola, o i pifferi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 1620,
+   "c1": 1832,
+   "titolo": "A gambe",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1832,
    "c1": 1994,
-   "titolo": "Una piazza piena di gente",
+   "titolo": "Il gran baraccone",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 1994,
+   "c1": 2463,
+   "titolo": "Il cartello",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2463,
    "c1": 3159,
-   "titolo": "Quattro soldi",
+   "titolo": "La febbre della curiosità",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 3159,
-   "c1": 3609,
+   "c1": 3476,
    "titolo": "Sulle spine",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3609,
+   "c0": 3476,
+   "c1": 3648,
+   "titolo": "Quattro soldi",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3648,
    "c1": 3794,
    "titolo": "In maniche di camicia",
    "umore": "triste",
@@ -59,7 +94,7 @@
  ],
  "letti": [
   {
-   "id": "c9-A1",
+   "id": "A1",
    "file": "rumori/c9-A1-strada-neve.mp4",
    "volume": [
     [
@@ -71,13 +106,17 @@
      -19
     ],
     [
+     930,
+     -19
+    ],
+    [
      960,
      -99
     ]
    ]
   },
   {
-   "id": "c9-A2",
+   "id": "A2",
    "file": "rumori/c9-A2-strada-traversa.mp4",
    "volume": [
     [
@@ -85,7 +124,15 @@
      -99
     ],
     [
+     930,
+     -99
+    ],
+    [
      960,
+     -20
+    ],
+    [
+     1802,
      -20
     ],
     [
@@ -95,7 +142,7 @@
    ]
   },
   {
-   "id": "c9-A3",
+   "id": "A3",
    "file": "rumori/c9-A3-piazza-piena.mp4",
    "volume": [
     [
@@ -103,17 +150,25 @@
      -99
     ],
     [
-     1832,
-     -17
+     1802,
+     -99
     ],
     [
-     3609,
+     1832,
+     -18.5
+    ],
+    [
+     3618,
+     -18.5
+    ],
+    [
+     3648,
      -99
     ]
    ]
   },
   {
-   "id": "c9-A4",
+   "id": "A4",
    "file": "rumori/c9-A4-stanza-fredda.mp4",
    "volume": [
     [
@@ -121,12 +176,12 @@
      -99
     ],
     [
-     3609,
-     -23
+     3618,
+     -99
     ],
     [
-     3793,
-     -99
+     3648,
+     -26
     ]
    ]
   }
@@ -134,68 +189,103 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c9-T1-castelli-in-aria",
-   "file": "anelli/c9-T1-castelli-in-aria.mp4",
-   "battuta_s": 2.307692,
-   "db": -12.5
+   "anello": "c9-T1-un-passo-per-nota",
+   "file": "anelli/c9-T1-un-passo-per-nota.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.0
+  },
+  {
+   "car": 324,
+   "anello": "c9-T2-castelli-in-aria",
+   "file": "anelli/c9-T2-castelli-in-aria.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.5
   },
   {
    "car": 960,
-   "anello": "c9-T2-i-pifferi",
-   "file": "anelli/c9-T2-i-pifferi.mp4",
-   "battuta_s": 2.307692,
-   "db": -16
-  },
-  {
-   "car": 1620,
-   "anello": "c9-T3-la-piazza",
-   "file": "anelli/c9-T3-la-piazza.mp4",
-   "battuta_s": 1.730769,
-   "db": -7.5
-  },
-  {
-   "car": 1994,
-   "anello": "c9-T4-quattro-soldi",
-   "file": "anelli/c9-T4-quattro-soldi.mp4",
-   "battuta_s": 2.307692,
-   "db": -14
-  },
-  {
-   "car": 3159,
-   "anello": "c9-T5-sulle-spine",
-   "file": "anelli/c9-T5-sulle-spine.mp4",
-   "battuta_s": 3.461538,
+   "anello": "c9-T3-in-fondo-alla-strada",
+   "file": "anelli/c9-T3-in-fondo-alla-strada.mp4",
+   "battuta_s": 2.608696,
    "db": -15.5
   },
   {
-   "car": 3609,
-   "anello": "c9-T6-in-maniche-di-camicia",
-   "file": "anelli/c9-T6-in-maniche-di-camicia.mp4",
-   "battuta_s": 2.307692,
-   "db": -16.5,
+   "car": 1284,
+   "anello": "c9-T4-due-toni",
+   "file": "anelli/c9-T4-due-toni.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.5
+  },
+  {
+   "car": 1620,
+   "anello": "c9-T5-solo-in-la",
+   "file": "anelli/c9-T5-solo-in-la.mp4",
+   "battuta_s": 2.0,
+   "db": -10.3
+  },
+  {
+   "car": 1832,
+   "anello": "c9-T6-mille-colori",
+   "file": "anelli/c9-T6-mille-colori.mp4",
+   "battuta_s": 2.222222,
+   "db": -5.2
+  },
+  {
+   "car": 1994,
+   "anello": "c9-T7-dietro-la-tela",
+   "file": "anelli/c9-T7-dietro-la-tela.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.0
+  },
+  {
+   "car": 2463,
+   "anello": "c9-T8-un-gradino-sotto",
+   "file": "anelli/c9-T8-un-gradino-sotto.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.0
+  },
+  {
+   "car": 3159,
+   "anello": "c9-T9-sulle-spine",
+   "file": "anelli/c9-T9-sulle-spine.mp4",
+   "battuta_s": 2.857143,
+   "db": -14.5
+  },
+  {
+   "car": 3476,
+   "anello": "c9-T10-su-due-piedi",
+   "file": "anelli/c9-T10-su-due-piedi.mp4",
+   "battuta_s": 2.222222,
+   "db": -10.3
+  },
+  {
+   "car": 3648,
+   "anello": "c9-T11-chi-e-rimasto-a-casa",
+   "file": "anelli/c9-T11-chi-e-rimasto-a-casa.mp4",
+   "battuta_s": 3.103448,
+   "db": -18,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 163,
-   "car_fine": 271,
+   "car_fine": 178,
    "id": "D1",
    "file": "rumori/c9-passetti-1.mp4",
-   "db": -9.5,
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 6.81,
-   "durata_min_s": 4.77,
+   "durata_min_s": 6.81,
    "nome": "Passetti sulla neve"
   },
   {
    "car": 3609,
-   "car_fine": 3663,
+   "car_fine": 3630,
    "id": "D2",
    "file": "rumori/c9-monete-1.mp4",
-   "db": -14.1,
+   "db": -9.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,

@@ -3,44 +3,93 @@
  "capitolo": 10,
  "titolo": "Capitolo X",
  "caratteri": 4178,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1020,
-   "titolo": "La commedia",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "c1": 378,
+   "titolo": "Il sipario è già su",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 1020,
+   "c0": 378,
+   "c1": 824,
+   "titolo": "Arlecchino e Pulcinella",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 824,
+   "c1": 1227,
+   "titolo": "Numi del firmamento",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1227,
+   "c1": 1513,
+   "titolo": "Il nostro fratello",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1513,
+   "c1": 1995,
+   "titolo": "Fratelli di legno",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1995,
+   "c1": 2203,
+   "titolo": "La platea s’impazientisce",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2203,
    "c1": 2402,
-   "titolo": "«È il nostro fratello Pinocchio!»",
+   "titolo": "Ai lumi della ribalta",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 2402,
-   "c1": 3084,
-   "titolo": "Mangiafoco",
+   "c1": 2893,
+   "titolo": "Il burattinaio",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 3084,
-   "c1": 4178,
-   "titolo": "Il montone non è cotto",
+   "c0": 2893,
+   "c1": 3343,
+   "titolo": "Ammutolirono tutti",
    "umore": "paura",
    "colore": "#4F72A8"
+  },
+  {
+   "c0": 3343,
+   "c1": 3840,
+   "titolo": "In cucina",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3840,
+   "c1": 4178,
+   "titolo": "Babbo mio",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   }
  ],
  "letti": [
@@ -53,8 +102,16 @@
      -99
     ],
     [
+     163,
+     -99
+    ],
+    [
      193,
-     -17.4
+     -19
+    ],
+    [
+     3313,
+     -19
     ],
     [
      3343,
@@ -71,8 +128,12 @@
      -99
     ],
     [
+     3313,
+     -99
+    ],
+    [
      3343,
-     0
+     -13
     ]
    ]
   }
@@ -80,132 +141,143 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c10-M1-la-commedia",
-   "file": "anelli/c10-M1-la-commedia.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "anello": "c10-T1-come-tutte-le-sere",
+   "file": "anelli/c10-T1-come-tutte-le-sere.mp4",
+   "battuta_s": 2.4,
+   "db": -13.5
   },
   {
-   "car": 1020,
-   "anello": "c10-M2-fratello-di-legno",
-   "file": "anelli/c10-M2-fratello-di-legno.mp4",
-   "battuta_s": 0.952381,
-   "db": -11
+   "car": 378,
+   "anello": "c10-T2-un-carico-di-schiaffi",
+   "file": "anelli/c10-T2-un-carico-di-schiaffi.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 824,
+   "anello": "c10-T3-recitativo",
+   "file": "anelli/c10-T3-recitativo.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.5
+  },
+  {
+   "car": 1227,
+   "anello": "c10-T4-canone-di-legno",
+   "file": "anelli/c10-T4-canone-di-legno.mp4",
+   "battuta_s": 2.222222,
+   "db": -10.3
   },
   {
    "car": 1513,
-   "anello": "c10-M2-fratello-di-legno",
-   "file": "anelli/c10-M2-fratello-di-legno.mp4",
-   "battuta_s": 0.952381,
-   "db": -8
+   "anello": "c10-T5-compagnia-vegetale",
+   "file": "anelli/c10-T5-compagnia-vegetale.mp4",
+   "battuta_s": 2.068966,
+   "db": -8.7
+  },
+  {
+   "car": 1995,
+   "anello": "c10-T6-quattro-note-coi-piedi",
+   "file": "anelli/c10-T6-quattro-note-coi-piedi.mp4",
+   "battuta_s": 2.222222,
+   "db": -11.5
+  },
+  {
+   "car": 2203,
+   "anello": "c10-T7-alla-ribalta",
+   "file": "anelli/c10-T7-alla-ribalta.mp4",
+   "battuta_s": 2.222222,
+   "db": -5.8
   },
   {
    "car": 2402,
-   "anello": "c10-M3-mangiafoco",
-   "file": "anelli/c10-M3-mangiafoco.mp4",
-   "battuta_s": 2.142857,
-   "db": -8
+   "anello": "c10-T8-un-omone",
+   "file": "anelli/c10-T8-un-omone.mp4",
+   "battuta_s": 3.636364,
+   "db": -8.7
   },
   {
-   "car": 3084,
-   "anello": "c10-M4-il-montone-non-e-cotto",
-   "file": "anelli/c10-M4-il-montone-non-e-cotto.mp4",
-   "battuta_s": 2.143137,
-   "db": -8,
+   "car": 2893,
+   "anello": "c10-T9-volare-una-mosca",
+   "file": "anelli/c10-T9-volare-una-mosca.mp4",
+   "battuta_s": 4.0,
+   "db": -17
+  },
+  {
+   "car": 3343,
+   "anello": "c10-T10-gira-lo-spiede",
+   "file": "anelli/c10-T10-gira-lo-spiede.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
+  },
+  {
+   "car": 3840,
+   "anello": "c10-T11-sulle-braccia",
+   "file": "anelli/c10-T11-sulle-braccia.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 4107,
+   "anello": "c10-T12-mezza-canzone-gridata-b",
+   "file": "anelli/c10-T12-mezza-canzone-gridata-b.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 593,
-   "car_fine": 823,
+   "car_fine": 630,
    "id": "D1",
    "file": "rumori/risate-1.mp4",
-   "db": -16.1,
+   "db": -16,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_max_s": 3,
+   "durata_min_s": 3,
    "nome": "La platea ride"
   },
   {
-   "car": 1541,
-   "car_fine": 1735,
+   "car": 1551,
+   "car_fine": 1578,
    "id": "D2",
    "file": "rumori/zoccoli_corsa-f592837.mp4",
-   "db": -7.7,
+   "db": -13,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.5,
-   "durata_min_s": 3.85,
+   "durata_min_s": 5.5,
    "nome": "Di salto in salto fino al palco"
   },
   {
-   "car": 2138,
-   "car_fine": 2205,
+   "car": 2157,
+   "car_fine": 2177,
    "id": "D3",
    "file": "rumori/folla_grido-1-lontano.mp4",
-   "db": -16.5,
+   "db": -17.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
+   "durata_max_s": 6,
+   "durata_min_s": 6,
    "nome": "Vogliamo la commedia!"
   },
   {
    "car": 2803,
-   "car_fine": 2892,
+   "car_fine": 2831,
    "id": "D4",
    "file": "rumori/frusta-3.mp4",
-   "db": -10.1,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.69,
-   "durata_min_s": 0.48,
+   "durata_min_s": 0.69,
    "nome": "La frusta di Mangiafoco"
-  },
-  {
-   "car": 3450,
-   "car_fine": 3625,
-   "id": "D5",
-   "file": "rumori/fuoco_legna-m382616-2.5.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Il fuoco della cucina"
   }
  ],
- "cinema": [
-  {
-   "car": 2402,
-   "car_fine": 2938,
-   "scena": "C1",
-   "titolo": "Esce Mangiafoco",
-   "file": "cinema/c10-omone.mp4",
-   "db": -8.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 2938,
-   "car_fine": 3084,
-   "scena": "C1",
-   "titolo": "Esce Mangiafoco",
-   "file": "cinema/c10-zitti.mp4",
-   "db": -11.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 1.0,
-   "tace_ambiente": false,
-   "ambiente_db": -9
-  }
- ]
+ "cinema": []
 }

@@ -3,31 +3,86 @@
  "capitolo": 22,
  "titolo": "Capitolo XXII",
  "caratteri": 4789,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2006,
-   "titolo": "Pissi-pissi",
+   "c1": 602,
+   "titolo": "Pissi pissi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2006,
-   "c1": 3386,
-   "titolo": "Bù, bù-bù-bù",
+   "c0": 602,
+   "c1": 1126,
+   "titolo": "O dunque chi sei?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1126,
+   "c1": 1853,
+   "titolo": "Gli stessi patti",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1853,
+   "c1": 2385,
+   "titolo": "Fra poco ci riparleremo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 2385,
+   "c1": 3077,
+   "titolo": "Bù bù-bù-bù",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3077,
+   "c1": 3386,
+   "titolo": "Uomini generosi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
    "c0": 3386,
-   "c1": 4789,
-   "titolo": "«I morti son morti»",
+   "c1": 3636,
+   "titolo": "Il mio fido Melampo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3636,
+   "c1": 3981,
+   "titolo": "A che serve accusare i morti",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 3981,
+   "c1": 4564,
+   "titolo": "Star di balla",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 4564,
+   "c1": 4789,
+   "titolo": "Bravo ragazzo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   }
  ],
  "letti": [
@@ -41,7 +96,7 @@
     ],
     [
      88,
-     -20.9
+     -21
     ]
    ]
   }
@@ -49,127 +104,116 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c22-M1-pissi-pissi",
-   "file": "anelli/c22-M1-pissi-pissi.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c22-T1-da-quattro-posti",
+   "file": "anelli/c22-T1-da-quattro-posti.mp4",
+   "battuta_s": 3.157895,
+   "db": -16
   },
   {
    "car": 602,
-   "anello": "c22-M1-pissi-pissi",
-   "file": "anelli/c22-M1-pissi-pissi.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c22-T2-una-faina-premurosa",
+   "file": "anelli/c22-T2-una-faina-premurosa.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
   },
   {
-   "car": 2006,
-   "anello": "c22-M2-bu-bu-bu",
-   "file": "anelli/c22-M2-bu-bu-bu.mp4",
-   "battuta_s": 0.9375,
-   "db": -8
+   "car": 1126,
+   "anello": "c22-T3-sette-e-una",
+   "file": "anelli/c22-T3-sette-e-una.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
+  },
+  {
+   "car": 1853,
+   "anello": "c22-T4-ci-sono-tutte",
+   "file": "anelli/c22-T4-ci-sono-tutte.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 2385,
+   "anello": "c22-T5-non-piu-pizzicato",
+   "file": "anelli/c22-T5-non-piu-pizzicato.mp4",
+   "battuta_s": 2.222222,
+   "db": -5.8
   },
   {
    "car": 3077,
-   "anello": "c22-M2-bu-bu-bu",
-   "file": "anelli/c22-M2-bu-bu-bu.mp4",
-   "battuta_s": 0.9375,
-   "db": -11
+   "anello": "c22-T6-gente-generosa",
+   "file": "anelli/c22-T6-gente-generosa.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
   },
   {
    "car": 3386,
-   "anello": "c22-M3-i-morti-son-morti",
-   "file": "anelli/c22-M3-i-morti-son-morti.mp4",
-   "battuta_s": 1.37451,
-   "db": -9,
-   "ripeti": false
+   "anello": "c22-T7-il-mio-fido",
+   "file": "anelli/c22-T7-il-mio-fido.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.5
+  },
+  {
+   "car": 3636,
+   "anello": "c22-T8-un-corno-solo",
+   "file": "anelli/c22-T8-un-corno-solo.mp4",
+   "battuta_s": 4.0,
+   "db": -14.5
   },
   {
    "car": 3981,
-   "anello": "c22-M3-i-morti-son-morti",
-   "file": "anelli/c22-M3-i-morti-son-morti.mp4",
-   "battuta_s": 1.37451,
-   "db": -12,
+   "anello": "c22-T9-la-catena-inciampa",
+   "file": "anelli/c22-T9-la-catena-inciampa.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 4564,
+   "anello": "c22-T10-esce-dalle-cinque",
+   "file": "anelli/c22-T10-esce-dalle-cinque.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.7,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 555,
-   "car_fine": 601,
+   "car": 2347,
+   "car_fine": 2383,
    "id": "D1",
-   "file": "rumori/topo-1.mp4",
-   "db": -7.1,
+   "file": "rumori/porta_sbatte-2.mp4",
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
-   "nome": "Una faina si avvicina"
-  },
-  {
-   "car": 2324,
-   "car_fine": 2384,
-   "id": "D2",
-   "file": "rumori/porta_sbatte-2.mp4",
-   "db": -0.6,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
    "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
+   "durata_min_s": 0.62,
    "nome": "La porticina del pollaio"
   },
   {
    "car": 2510,
-   "car_fine": 2555,
-   "id": "D3",
+   "car_fine": 2527,
+   "id": "D2",
    "file": "rumori/pietra_muove-1.mp4",
-   "db": -10.8,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
+   "durata_min_s": 4.01,
    "nome": "La pietra contro la porta"
   },
   {
    "car": 2734,
-   "car_fine": 2770,
-   "id": "D4",
+   "car_fine": 2760,
+   "id": "D3",
    "file": "rumori/finestra-3-lontano.mp4",
    "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_min_s": 0.79,
    "nome": "Il contadino alla finestra"
-  },
-  {
-   "car": 2938,
-   "car_fine": 3076,
-   "id": "D5",
-   "file": "rumori/passi_corsa-1.mp4",
-   "db": -1.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Il contadino corre al pollaio"
-  },
-  {
-   "car": 4758,
-   "car_fine": 4791,
-   "id": "D6",
-   "file": "rumori/catene-3.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "Via il collare"
   }
- ]
+ ],
+ "cinema": []
 }

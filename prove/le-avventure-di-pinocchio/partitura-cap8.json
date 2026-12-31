@@ -3,77 +3,98 @@
  "capitolo": 8,
  "titolo": "Capitolo VIII",
  "caratteri": 3691,
- "versione": 22,
+ "versione": 23,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 943,
-   "titolo": "Tutti i ragazzi dicono così",
+   "c1": 341,
+   "titolo": "Un paio di piedi nuovi",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 341,
+   "c1": 943,
+   "titolo": "Promesse",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 943,
    "c1": 1411,
-   "titolo": "Due pezzetti di legno stagionato",
+   "titolo": "Il cuore grosso",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 1411,
    "c1": 1753,
-   "titolo": "Chiudi gli occhi e dormi",
+   "titolo": "Finta di dormire",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
    "c0": 1753,
-   "c1": 2135,
+   "c1": 1946,
    "titolo": "Mille capriole",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 2135,
+   "c0": 1946,
    "c1": 2609,
-   "titolo": "Paio proprio un signore!",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Il vestito di carta",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 2609,
+   "c1": 2953,
+   "titolo": "Il più e il meglio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2953,
    "c1": 3112,
-   "titolo": "E i quattrini?",
+   "titolo": "La miseria davvero",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 3112,
+   "c1": 3272,
+   "titolo": "Di corsa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3272,
    "c1": 3533,
-   "titolo": "La casacca",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "Fuori nevicava",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
    "c0": 3533,
    "c1": 3691,
-   "titolo": "Al collo di Geppetto",
+   "titolo": "A volo",
    "umore": "amore",
    "colore": "#C97B84"
   }
  ],
  "letti": [
   {
-   "id": "c8-A1",
+   "id": "A1",
    "file": "rumori/c8-A1-stanzina-giorno.mp4",
    "volume": [
     [
@@ -85,13 +106,17 @@
      -20.5
     ],
     [
+     3082,
+     -20.5
+    ],
+    [
      3112,
      -99
     ]
    ]
   },
   {
-   "id": "c8-A2",
+   "id": "A2",
    "file": "rumori/c8-A2-nevica.mp4",
    "volume": [
     [
@@ -99,12 +124,12 @@
      -99
     ],
     [
-     3112,
-     -18
+     3082,
+     -99
     ],
     [
-     3690,
-     -99
+     3112,
+     -18
     ]
    ]
   }
@@ -112,59 +137,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c8-T1-tutti-i-ragazzi",
-   "file": "anelli/c8-T1-tutti-i-ragazzi.mp4",
-   "battuta_s": 1.730769,
-   "db": -14
+   "anello": "c8-T1-senza-i-colpi",
+   "file": "anelli/c8-T1-senza-i-colpi.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.5
+  },
+  {
+   "car": 341,
+   "anello": "c8-T2-di-grado-in-grado",
+   "file": "anelli/c8-T2-di-grado-in-grado.mp4",
+   "battuta_s": 3.0,
+   "db": -13.5
   },
   {
    "car": 943,
-   "anello": "c8-T2-grandissimo-impegno",
-   "file": "anelli/c8-T2-grandissimo-impegno.mp4",
-   "battuta_s": 1.730769,
-   "db": -11
+   "anello": "c8-T3-quello-che-non-dice",
+   "file": "anelli/c8-T3-quello-che-non-dice.mp4",
+   "battuta_s": 2.5,
+   "db": -11.5
   },
   {
    "car": 1411,
-   "anello": "c8-T3-chiudi-gli-occhi",
-   "file": "anelli/c8-T3-chiudi-gli-occhi.mp4",
-   "battuta_s": 2.307692,
+   "anello": "c8-T4-un-occhio-aperto",
+   "file": "anelli/c8-T4-un-occhio-aperto.mp4",
+   "battuta_s": 2.727273,
    "db": -16
   },
   {
    "car": 1753,
-   "anello": "c8-T4-mille-capriole",
-   "file": "anelli/c8-T4-mille-capriole.mp4",
-   "battuta_s": 1.730769,
-   "db": -9.5
+   "anello": "c8-T5-piedini-nuovi",
+   "file": "anelli/c8-T5-piedini-nuovi.mp4",
+   "battuta_s": 1.551724,
+   "db": -10.3
   },
   {
-   "car": 2135,
-   "anello": "c8-T5-un-signore",
-   "file": "anelli/c8-T5-un-signore.mp4",
-   "battuta_s": 1.730769,
+   "car": 1946,
+   "anello": "c8-T6-carta-scorza-e-midolla",
+   "file": "anelli/c8-T6-carta-scorza-e-midolla.mp4",
+   "battuta_s": 2.857143,
    "db": -12.5
   },
   {
    "car": 2609,
-   "anello": "c8-T6-la-miseria",
-   "file": "anelli/c8-T6-la-miseria.mp4",
-   "battuta_s": 2.307692,
-   "db": -15
+   "anello": "c8-T7-il-penultimo-gradino",
+   "file": "anelli/c8-T7-il-penultimo-gradino.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.5
+  },
+  {
+   "car": 2953,
+   "anello": "c8-T8-la-intendono-tutti",
+   "file": "anelli/c8-T8-la-intendono-tutti.mp4",
+   "battuta_s": 4.0,
+   "db": -16
+  },
+  {
+   "car": 3112,
+   "anello": "c8-T9-giu-per-la-strada",
+   "file": "anelli/c8-T9-giu-per-la-strada.mp4",
+   "battuta_s": 1.5,
+   "db": -11.5
+  },
+  {
+   "car": 3272,
+   "anello": "c8-T10-la-risposta-piu-piccola",
+   "file": "anelli/c8-T10-la-risposta-piu-piccola.mp4",
+   "battuta_s": 4.444444,
+   "db": -18
   },
   {
    "car": 3533,
-   "anello": "c8-T7-al-collo",
-   "file": "anelli/c8-T7-al-collo.mp4",
-   "battuta_s": 3.461538,
-   "db": -7,
+   "anello": "c8-T11-intera-fra-loro-due",
+   "file": "anelli/c8-T11-intera-fra-loro-due.mp4",
+   "battuta_s": 2.608696,
+   "db": -5.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 1230,
-   "car_fine": 1300,
+   "car_fine": 1263,
    "id": "D1",
    "file": "rumori/c8-raspa-1.mp4",
    "db": -16.3,
@@ -172,50 +225,35 @@
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.67,
-   "durata_min_s": 3.27,
+   "durata_min_s": 4.67,
    "nome": "Geppetto lavora di raspa"
   },
   {
-   "car": 1870,
-   "car_fine": 1930,
+   "car": 1847,
+   "car_fine": 1879,
    "id": "D2",
    "file": "rumori/c8-ballo-2.mp4",
    "db": -11.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 3.24,
    "durata_min_s": 3.24,
    "nome": "Sgambetti e capriole"
   },
   {
-   "car": 3255,
-   "car_fine": 3285,
+   "car": 3249,
+   "car_fine": 3270,
    "id": "D3",
    "file": "rumori/c8-porta-1.mp4",
    "db": -17.5,
    "pan": 0,
-   "priorita": 3,
+   "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.92,
    "durata_min_s": 1.92,
    "nome": "La porta di casa"
   }
  ],
- "cinema": [
-  {
-   "car": 3112,
-   "car_fine": 3533,
-   "scena": "C1",
-   "titolo": "La casacca",
-   "file": "cinema/c8-casacca.mp4",
-   "db": -11.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }

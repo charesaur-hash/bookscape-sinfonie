@@ -3,83 +3,175 @@
  "capitolo": 32,
  "titolo": "Capitolo XXXII",
  "caratteri": 8472,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 349,
+   "titolo": "Una sorpresa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 349,
+   "c1": 1104,
+   "titolo": "La catinella",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1104,
    "c1": 1287,
-   "titolo": "Due spazzole di padule",
+   "titolo": "Più si disperava",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 1287,
-   "c1": 3034,
-   "titolo": "La febbre del somaro",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 3034,
-   "c1": 4499,
-   "titolo": "«È tutta colpa di Lucignolo!»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 4499,
-   "c1": 6657,
-   "titolo": "Due berretti di cotone",
+   "c1": 1927,
+   "titolo": "La Marmottina",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 6657,
+   "c0": 1927,
+   "c1": 2349,
+   "titolo": "Una brutta febbre",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2349,
+   "c1": 3034,
+   "titolo": "Povero me",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3034,
+   "c1": 3595,
+   "titolo": "La colpa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3595,
+   "c1": 4030,
+   "titolo": "Un zinzino di cuore",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4030,
+   "c1": 4499,
+   "titolo": "Il berretto di cotone",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4499,
+   "c1": 4872,
+   "titolo": "Mezz’ora alla porta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4872,
+   "c1": 5687,
+   "titolo": "Due berretti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5687,
+   "c1": 5835,
+   "titolo": "Un lunghissimo silenzio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5835,
+   "c1": 6487,
+   "titolo": "Lo stesso male",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6487,
+   "c1": 6827,
+   "titolo": "Un patto da buoni amici",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6827,
    "c1": 7358,
-   "titolo": "Uno! Due! Tre!",
+   "titolo": "Una bella risata",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 7358,
-   "c1": 7871,
-   "titolo": "«Non mi riesce più di star ritto»",
+   "c1": 7531,
+   "titolo": "Aiuto",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 7871,
-   "c1": 8472,
-   "titolo": "J-a, j-a",
+   "c0": 7531,
+   "c1": 8131,
+   "titolo": "Per la stanza",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 8131,
+   "c1": 8292,
+   "titolo": "Tutt’e due in coro",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 8292,
+   "c1": 8472,
+   "titolo": "Una voce di fuori",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "file": "rumori/c1-L_casa-piano.mp4",
    "volume": [
     [
      0,
-     -99
+     -14
     ],
     [
-     100,
-     -26.1
+     4256,
+     -14
     ],
     [
      4286,
      -99
+    ],
+    [
+     4469,
+     -99
+    ],
+    [
+     4499,
+     -14
     ]
    ]
   },
@@ -92,26 +184,20 @@
      -99
     ],
     [
+     4256,
+     -99
+    ],
+    [
      4286,
-     -25.5
+     -26
     ],
     [
-     4669,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
-   "file": "rumori/L_casa-f511755.mp4",
-   "volume": [
-    [
-     0,
-     -99
+     4469,
+     -26
     ],
     [
-     4669,
-     -26.8
+     4499,
+     -99
     ]
    ]
   }
@@ -119,205 +205,218 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c32-M1-due-spazzole-di-padule",
-   "file": "anelli/c32-M1-due-spazzole-di-padule.mp4",
-   "battuta_s": 1.363636,
-   "db": -14
-  },
-  {
-   "car": 1287,
-   "anello": "c32-M2-la-febbre-del-somaro",
-   "file": "anelli/c32-M2-la-febbre-del-somaro.mp4",
-   "battuta_s": 4.5,
-   "db": -18
-  },
-  {
-   "car": 3034,
-   "anello": "c32-M3-tutta-colpa-di-lucignolo",
-   "file": "anelli/c32-M3-tutta-colpa-di-lucignolo.mp4",
-   "battuta_s": 1.25,
-   "db": -13.5
-  },
-  {
-   "car": 4030,
-   "anello": "c32-M3-tutta-colpa-di-lucignolo",
-   "file": "anelli/c32-M3-tutta-colpa-di-lucignolo.mp4",
-   "battuta_s": 1.25,
-   "db": -10.5
-  },
-  {
-   "car": 4499,
-   "anello": "c32-M4-due-berretti-di-cotone",
-   "file": "anelli/c32-M4-due-berretti-di-cotone.mp4",
-   "battuta_s": 1.304348,
+   "anello": "c32-T1-fa-finta-di-niente",
+   "file": "anelli/c32-T1-fa-finta-di-niente.mp4",
+   "battuta_s": 3.157895,
    "db": -14.5
   },
   {
-   "car": 4963,
-   "anello": "c32-M4-due-berretti-di-cotone",
-   "file": "anelli/c32-M4-due-berretti-di-cotone.mp4",
-   "battuta_s": 1.304348,
-   "db": -17.5
+   "car": 349,
+   "anello": "c32-T2-dritta-e-rovesciata",
+   "file": "anelli/c32-T2-dritta-e-rovesciata.mp4",
+   "battuta_s": 3.0,
+   "db": -13.5
   },
   {
-   "car": 6657,
-   "anello": "c32-M5-uno-due-tre",
-   "file": "anelli/c32-M5-uno-due-tre.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "car": 1104,
+   "anello": "c32-T3-mezzo-tono-piu-su",
+   "file": "anelli/c32-T3-mezzo-tono-piu-su.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.3
+  },
+  {
+   "car": 1287,
+   "anello": "c32-T4-minuetto-da-visita",
+   "file": "anelli/c32-T4-minuetto-da-visita.mp4",
+   "battuta_s": 2.142857,
+   "db": -14.5
+  },
+  {
+   "car": 1927,
+   "anello": "c32-T5-mezzo-tono-piu-giu",
+   "file": "anelli/c32-T5-mezzo-tono-piu-giu.mp4",
+   "battuta_s": 2.25,
+   "db": -13.5
+  },
+  {
+   "car": 2349,
+   "anello": "c32-T6-decreti",
+   "file": "anelli/c32-T6-decreti.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 3034,
+   "anello": "c32-T7-gli-viene-storta",
+   "file": "anelli/c32-T7-gli-viene-storta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 3595,
+   "anello": "c32-T8-la-settima-s-arrabbia",
+   "file": "anelli/c32-T8-la-settima-s-arrabbia.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
+  },
+  {
+   "car": 4030,
+   "anello": "c32-T9-musica-imbottita",
+   "file": "anelli/c32-T9-musica-imbottita.mp4",
+   "battuta_s": 2.5,
+   "db": -14.5
+  },
+  {
+   "car": 4499,
+   "anello": "c32-T10-mezz-ora",
+   "file": "anelli/c32-T10-mezz-ora.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.9
+  },
+  {
+   "car": 4872,
+   "anello": "c32-T11-la-stessa-bugia",
+   "file": "anelli/c32-T11-la-stessa-bugia.mp4",
+   "battuta_s": 2.857143,
+   "db": -14.5
+  },
+  {
+   "car": 5687,
+   "anello": "c32-T12-due-pizzichi-si-guardano",
+   "file": "anelli/c32-T12-due-pizzichi-si-guardano.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.4
+  },
+  {
+   "car": 5835,
+   "anello": "c32-T13-a-mezza-battuta",
+   "file": "anelli/c32-T13-a-mezza-battuta.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.5
+  },
+  {
+   "car": 6487,
+   "anello": "c32-T14-tre-battute-sul-filo",
+   "file": "anelli/c32-T14-tre-battute-sul-filo.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
+  },
+  {
+   "car": 6827,
+   "anello": "c32-T15-due-colpi-e-una-caduta",
+   "file": "anelli/c32-T15-due-colpi-e-una-caduta.mp4",
+   "battuta_s": 2.142857,
+   "db": -5.6
   },
   {
    "car": 7358,
-   "anello": "c32-M6-non-mi-riesce-piu",
-   "file": "anelli/c32-M6-non-mi-riesce-piu.mp4",
-   "battuta_s": 1.5,
-   "db": -16.5
+   "anello": "c32-T16-manca-il-tempo-forte",
+   "file": "anelli/c32-T16-manca-il-tempo-forte.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
   },
   {
-   "car": 7871,
-   "anello": "c32-M7-j-a-j-a",
-   "file": "anelli/c32-M7-j-a-j-a.mp4",
-   "battuta_s": 1.538461,
-   "db": -6.5,
+   "car": 7531,
+   "anello": "c32-T17-la-voce-si-allunga",
+   "file": "anelli/c32-T17-la-voce-si-allunga.mp4",
+   "battuta_s": 1.428571,
+   "db": -8.7
+  },
+  {
+   "car": 8131,
+   "anello": "c32-T18-le-stesse-note",
+   "file": "anelli/c32-T18-le-stesse-note.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.3
+  },
+  {
+   "car": 8292,
+   "anello": "c32-T19-senza-piu-zucchero",
+   "file": "anelli/c32-T19-senza-piu-zucchero.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 829,
-   "car_fine": 1103,
+   "car_fine": 854,
    "id": "D1",
    "file": "rumori/acqua_lava-5.mp4",
-   "db": -11.0,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
-   "nome": "La catinella per specchio"
-  },
-  {
-   "car": 1325,
-   "car_fine": 1478,
-   "id": "D2",
-   "file": "rumori/porta_apre-1.mp4",
-   "db": -9.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.65,
-   "durata_min_s": 0.45,
-   "nome": "Entra la Marmottina"
-  },
-  {
-   "car": 4190,
-   "car_fine": 4285,
-   "id": "D3",
-   "file": "rumori/abito-6.mp4",
-   "db": -9.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.52,
-   "durata_min_s": 1.76,
-   "nome": "Il berretto di cotone"
+   "durata_max_s": 4.0,
+   "durata_min_s": 4.0,
+   "nome": "L’acqua nella catinella"
   },
   {
    "car": 4532,
-   "car_fine": 4559,
-   "id": "D4",
+   "car_fine": 4558,
+   "id": "D2",
    "file": "rumori/bussa-1.mp4",
-   "db": -11.9,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.6,
-   "durata_min_s": 0.42,
+   "durata_min_s": 0.6,
    "nome": "Bussa da Lucignolo"
   },
   {
-   "car": 7555,
-   "car_fine": 7870,
-   "id": "D5",
+   "car": 4683,
+   "car_fine": 4699,
+   "id": "D3",
+   "file": "rumori/porta_apre-1.mp4",
+   "db": -11,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.65,
+   "durata_min_s": 0.65,
+   "nome": "La porta si apre"
+  },
+  {
+   "car": 7598,
+   "car_fine": 7632,
+   "id": "D4",
    "file": "rumori/caduta-1.mp4",
-   "db": -2.4,
+   "db": -12,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.32,
-   "durata_min_s": 0.22,
+   "durata_min_s": 0.32,
    "nome": "Carponi a terra"
   },
   {
-   "car": 8188,
-   "car_fine": 8291,
-   "id": "D6",
+   "car": 8277,
+   "car_fine": 8290,
+   "id": "D5",
    "file": "rumori/asino-f157763.mp4",
-   "db": -3.8,
+   "db": -15,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.5,
-   "durata_min_s": 3.15,
-   "nome": "Il raglio"
+   "durata_min_s": 4.5,
+   "nome": "I ragli"
   },
   {
-   "car": 8292,
-   "car_fine": 8359,
-   "id": "D7",
+   "car": 8310,
+   "car_fine": 8331,
+   "id": "D6",
    "file": "rumori/bussa_forte-2.mp4",
-   "db": -1.6,
+   "db": -18.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Bussano"
+   "durata_min_s": 3.5,
+   "nome": "Bussano di fuori"
   }
  ],
- "cinema": [
-  {
-   "car": 7175,
-   "car_fine": 7531,
-   "scena": "C1",
-   "titolo": "E risero, risero",
-   "file": "cinema/c32-risero.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true
-  },
-  {
-   "car": 7531,
-   "car_fine": 7871,
-   "scena": "C1",
-   "titolo": "E risero, risero",
-   "file": "cinema/c32-carponi.mp4",
-   "db": -12.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 7871,
-   "car_fine": 8131,
-   "scena": "C1",
-   "titolo": "E risero, risero",
-   "file": "cinema/c32-coda.mp4",
-   "db": -8.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -8
-  },
-  {
-   "car": 8131,
-   "car_fine": 8471,
-   "scena": "C1",
-   "titolo": "E risero, risero",
-   "file": "cinema/c32-ragli.mp4",
-   "db": -8.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -7
-  }
- ]
+ "cinema": []
 }

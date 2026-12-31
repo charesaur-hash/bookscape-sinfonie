@@ -3,70 +3,175 @@
  "capitolo": 35,
  "titolo": "Capitolo XXXV",
  "caratteri": 9344,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 564,
+   "titolo": "Un piccolo chiarore",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 564,
    "c1": 1099,
-   "titolo": "Verso quel chiarore",
+   "titolo": "Una candela accesa",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 1099,
-   "c1": 1437,
-   "titolo": "Voleva ridere, voleva piangere",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "c1": 1519,
+   "titolo": "Un’allegrezza così grande",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 1437,
+   "c0": 1519,
    "c1": 1988,
-   "titolo": "«Oh! babbino mio!»",
+   "titolo": "Babbino mio",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 1988,
+   "c1": 2422,
+   "titolo": "Tutto d’un fiato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2422,
+   "c1": 2624,
+   "titolo": "E io via, e loro dietro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2624,
+   "c1": 3256,
+   "titolo": "La carrozzina",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 3256,
+   "c1": 3598,
+   "titolo": "Il collare e il serpente",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3598,
+   "c1": 4057,
+   "titolo": "Tutta la notte in volo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 4057,
    "c1": 4298,
-   "titolo": "«E io via, e loro dietro, e io via»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Una barchetta",
+   "umore": "mare",
+   "colore": "#5E9BB5"
   },
   {
    "c0": 4298,
-   "c1": 6020,
-   "titolo": "L’ultima candela",
+   "c1": 4660,
+   "titolo": "Il mare era grosso",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 4660,
+   "c1": 4945,
+   "titolo": "Due anni",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 4945,
+   "c1": 5480,
+   "titolo": "Un bastimento mercantile",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 6020,
-   "c1": 7532,
-   "titolo": "«Venite dietro a me, e non abbiate paura»",
+   "c0": 5480,
+   "c1": 5960,
+   "titolo": "Tutta questa grazia di Dio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5960,
+   "c1": 6414,
+   "titolo": "E dopo?",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6414,
+   "c1": 6787,
+   "titolo": "Illusioni, ragazzo mio",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 7532,
+   "c0": 6787,
+   "c1": 7191,
+   "titolo": "Venite dietro a me",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7191,
+   "c1": 7767,
+   "titolo": "Un bel pezzo di cielo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 7767,
+   "c1": 8065,
+   "titolo": "In punta di piedi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8065,
+   "c1": 8288,
+   "titolo": "Sul più bello",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 8288,
    "c1": 8628,
-   "titolo": "In punta di piedi sulla lingua",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "titolo": "Al buio",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 8628,
+   "c1": 8904,
+   "titolo": "Per mano",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8904,
    "c1": 9344,
-   "titolo": "A cavalluccio",
+   "titolo": "La luna sul mare",
    "umore": "mare",
    "colore": "#5E9BB5"
   }
@@ -74,33 +179,37 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_ventre-f870748.mp4",
+   "file": "rumori/L_grotta-1.mp4",
    "volume": [
     [
      0,
-     -99
+     -25
     ],
     [
-     95,
-     -16.6
+     8874,
+     -25
     ],
     [
-     8837,
+     8904,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_mare_costa-1.mp4",
+   "file": "rumori/L_mare_costa-3.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     8837,
-     -23.7
+     8874,
+     -99
+    ],
+    [
+     8904,
+     -24
     ]
    ]
   }
@@ -108,174 +217,220 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c35-M1-verso-quel-chiarore",
-   "file": "anelli/c35-M1-verso-quel-chiarore.mp4",
-   "battuta_s": 1.818182,
+   "anello": "c35-T1-tasta-il-pavimento",
+   "file": "anelli/c35-T1-tasta-il-pavimento.mp4",
+   "battuta_s": 2.727273,
    "db": -16
   },
   {
-   "car": 1099,
-   "anello": "c35-M2-voleva-ridere-voleva-piangere",
-   "file": "anelli/c35-M2-voleva-ridere-voleva-piangere.mp4",
-   "battuta_s": 1.818182,
-   "db": -14
+   "car": 564,
+   "anello": "c35-T2-una-nota-che-trema",
+   "file": "anelli/c35-T2-una-nota-che-trema.mp4",
+   "battuta_s": 2.857143,
+   "db": -14.5
   },
   {
-   "car": 1437,
-   "anello": "c35-M3-babbino-mio",
-   "file": "anelli/c35-M3-babbino-mio.mp4",
-   "battuta_s": 1.714285,
-   "db": -8
+   "car": 1099,
+   "anello": "c35-T3-a-pezzi",
+   "file": "anelli/c35-T3-a-pezzi.mp4",
+   "battuta_s": 2.045455,
+   "db": -11.5
+  },
+  {
+   "car": 1519,
+   "anello": "c35-T4-ci-sta-esatta",
+   "file": "anelli/c35-T4-ci-sta-esatta.mp4",
+   "battuta_s": 2.368421,
+   "db": -5.8
   },
   {
    "car": 1988,
-   "anello": "c35-M4-e-io-via-e-loro-dietro",
-   "file": "anelli/c35-M4-e-io-via-e-loro-dietro.mp4",
-   "battuta_s": 0.952381,
-   "db": -14
-  },
-  {
-   "car": 4298,
-   "anello": "c35-M5-l-ultima-candela",
-   "file": "anelli/c35-M5-l-ultima-candela.mp4",
-   "battuta_s": 3.0,
-   "db": -18.5
-  },
-  {
-   "car": 6020,
-   "anello": "c35-M6-venite-dietro-a-me",
-   "file": "anelli/c35-M6-venite-dietro-a-me.mp4",
-   "battuta_s": 1.666667,
-   "db": -15.5
-  },
-  {
-   "car": 6787,
-   "anello": "c35-M6-venite-dietro-a-me",
-   "file": "anelli/c35-M6-venite-dietro-a-me.mp4",
-   "battuta_s": 1.666667,
+   "anello": "c35-T5-passano-tutti",
+   "file": "anelli/c35-T5-passano-tutti.mp4",
+   "battuta_s": 2.4,
    "db": -12.5
   },
   {
-   "car": 7532,
-   "anello": "c35-M7-in-punta-di-piedi-sulla-lingua",
-   "file": "anelli/c35-M7-in-punta-di-piedi-sulla-lingua.mp4",
-   "battuta_s": 1.578947,
+   "car": 2422,
+   "anello": "c35-T6-non-ha-preso-fiato",
+   "file": "anelli/c35-T6-non-ha-preso-fiato.mp4",
+   "battuta_s": 1.818182,
+   "db": -10.3
+  },
+  {
+   "car": 2624,
+   "anello": "c35-T7-tirata-per-la-manica",
+   "file": "anelli/c35-T7-tirata-per-la-manica.mp4",
+   "battuta_s": 1.5,
+   "db": -12.5
+  },
+  {
+   "car": 3256,
+   "anello": "c35-T8-con-la-fretta-di-chi-e-fuori",
+   "file": "anelli/c35-T8-con-la-fretta-di-chi-e-fuori.mp4",
+   "battuta_s": 2.307692,
+   "db": -13.5
+  },
+  {
+   "car": 3598,
+   "anello": "c35-T9-il-basso-vola",
+   "file": "anelli/c35-T9-il-basso-vola.mp4",
+   "battuta_s": 1.666667,
+   "db": -10.3
+  },
+  {
+   "car": 4057,
+   "anello": "c35-T10-chiamata-e-risposta",
+   "file": "anelli/c35-T10-chiamata-e-risposta.mp4",
+   "battuta_s": 1.666667,
+   "db": -11.5
+  },
+  {
+   "car": 4298,
+   "anello": "c35-T11-vista-dalla-barca",
+   "file": "anelli/c35-T11-vista-dalla-barca.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
+  },
+  {
+   "car": 4660,
+   "anello": "c35-T12-conta-il-tempo",
+   "file": "anelli/c35-T12-conta-il-tempo.mp4",
+   "battuta_s": 3.214286,
+   "db": -14.5
+  },
+  {
+   "car": 4945,
+   "anello": "c35-T13-in-un-boccone",
+   "file": "anelli/c35-T13-in-un-boccone.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 5480,
+   "anello": "c35-T14-contata-sulle-dita",
+   "file": "anelli/c35-T14-contata-sulle-dita.mp4",
+   "battuta_s": 2.857143,
+   "db": -14.5
+  },
+  {
+   "car": 5960,
+   "anello": "c35-T15-un-tono-piu-su-di-lui",
+   "file": "anelli/c35-T15-un-tono-piu-su-di-lui.mp4",
+   "battuta_s": 2.5,
+   "db": -14.5
+  },
+  {
+   "car": 6414,
+   "anello": "c35-T16-la-risposta-e-in-maggiore",
+   "file": "anelli/c35-T16-la-risposta-e-in-maggiore.mp4",
+   "battuta_s": 3.0,
+   "db": -11.5
+  },
+  {
+   "car": 6787,
+   "anello": "c35-T17-comincia-il-figlio",
+   "file": "anelli/c35-T17-comincia-il-figlio.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.5
+  },
+  {
+   "car": 7191,
+   "anello": "c35-T18-il-respiro-in-maggiore",
+   "file": "anelli/c35-T18-il-respiro-in-maggiore.mp4",
+   "battuta_s": 4.0,
+   "db": -12.5
+  },
+  {
+   "car": 7767,
+   "anello": "c35-T19-una-nota-per-piede",
+   "file": "anelli/c35-T19-una-nota-per-piede.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.5
+  },
+  {
+   "car": 8065,
+   "anello": "c35-T20-il-respiro-si-rovescia",
+   "file": "anelli/c35-T20-il-respiro-si-rovescia.mp4",
+   "battuta_s": 2.0,
+   "db": -8.7
+  },
+  {
+   "car": 8288,
+   "anello": "c35-T21-la-stessa-nota-al-buio",
+   "file": "anelli/c35-T21-la-stessa-nota-al-buio.mp4",
+   "battuta_s": 3.461538,
    "db": -16
   },
   {
    "car": 8628,
-   "anello": "c35-M8-a-cavalluccio",
-   "file": "anelli/c35-M8-a-cavalluccio.mp4",
-   "battuta_s": 4.333333,
-   "db": -10,
+   "anello": "c35-T22-per-mano",
+   "file": "anelli/c35-T22-per-mano.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
+  },
+  {
+   "car": 8904,
+   "anello": "c35-T23-lo-porta",
+   "file": "anelli/c35-T23-lo-porta.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 398,
-   "car_fine": 563,
+   "car_fine": 428,
    "id": "D1",
    "file": "rumori/pozzanghera-f265582.mp4",
-   "db": -8.2,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Un’acqua grassa"
-  },
-  {
-   "car": 4298,
-   "car_fine": 4659,
-   "id": "D2",
-   "file": "rumori/goccia-5.mp4",
-   "db": -14.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.87,
-   "durata_min_s": 4.11,
-   "nome": "Gocce, nel ventre"
-  },
-  {
-   "car": 5884,
-   "car_fine": 5959,
-   "id": "D3",
-   "file": "rumori/bicchiere-1.mp4",
-   "db": -19.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "La candela nella bottiglia"
-  },
-  {
-   "car": 6938,
-   "car_fine": 7190,
-   "id": "D4",
-   "file": "rumori/goccia-5.mp4",
-   "db": -8.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.87,
-   "durata_min_s": 4.11,
-   "nome": "Gocce, nel buio"
+   "durata_min_s": 5.0,
+   "nome": "I piedi nella pozzanghera"
   },
   {
    "car": 8230,
-   "car_fine": 8287,
-   "id": "D5",
+   "car_fine": 8262,
+   "id": "D2",
    "file": "rumori/caduta-2.mp4",
-   "db": -2.2,
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.32,
-   "durata_min_s": 0.22,
-   "nome": "Di nuovo in fondo"
+   "durata_min_s": 0.32,
+   "nome": "In fondo allo stomaco"
+  },
+  {
+   "car": 8837,
+   "car_fine": 8869,
+   "id": "D3",
+   "file": "rumori/goccia-5.mp4",
+   "db": -10.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 5.85,
+   "durata_min_s": 5.85,
+   "nome": "Una goccia"
   },
   {
    "car": 9107,
-   "car_fine": 9343,
-   "id": "D6",
+   "car_fine": 9126,
+   "id": "D4",
    "file": "rumori/tuffo-3.mp4",
-   "db": -6.9,
+   "db": -13,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 2.52,
-   "durata_min_s": 1.76,
-   "nome": "Il gran salto"
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 2.5,
+   "nome": "Nell’acqua"
   }
  ],
- "cinema": [
-  {
-   "car": 7767,
-   "car_fine": 7989,
-   "scena": "C1",
-   "titolo": "In punta di piedi",
-   "file": "cinema/c35-lingua.mp4",
-   "db": -13.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -3
-  },
-  {
-   "car": 7989,
-   "car_fine": 8375,
-   "scena": "C1",
-   "titolo": "In punta di piedi",
-   "file": "cinema/c35-starnuto.mp4",
-   "db": -10.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 1.2,
-   "tace_ambiente": false,
-   "ambiente_db": -6,
-   "spazio_db": -4
-  }
- ]
+ "cinema": []
 }

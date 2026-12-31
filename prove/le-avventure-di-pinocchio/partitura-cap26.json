@@ -3,45 +3,104 @@
  "capitolo": 26,
  "titolo": "Capitolo XXVI",
  "caratteri": 4263,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1653,
-   "titolo": "Un burattino a scuola",
+   "c1": 550,
+   "titolo": "La Scuola comunale",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 1653,
-   "c1": 2457,
+   "c0": 550,
+   "c1": 866,
+   "titolo": "A muso duro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 866,
+   "c1": 1449,
+   "titolo": "Matte risate",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1449,
+   "c1": 2003,
    "titolo": "Sempre il primo",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
+   "c0": 2003,
+   "c1": 2457,
+   "titolo": "Un avvertimento",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
    "c0": 2457,
-   "c1": 4263,
-   "titolo": "Grosso come una montagna",
+   "c1": 2788,
+   "titolo": "La gran notizia",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2788,
+   "c1": 3201,
+   "titolo": "E la mia mamma?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3201,
+   "c1": 3670,
+   "titolo": "Un’ora sola",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3670,
+   "c1": 3959,
+   "titolo": "Chi più corre",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3959,
+   "c1": 4263,
+   "titolo": "Avanti a tutti",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "file": "rumori/c1-L_casa-piano.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     146,
-     -23.3
+     94,
+     -13.5
+    ],
+    [
+     2427,
+     -13.5
     ],
     [
      2457,
@@ -58,8 +117,12 @@
      -99
     ],
     [
+     2427,
+     -99
+    ],
+    [
      2457,
-     -20.7
+     -20
     ]
    ]
   }
@@ -67,114 +130,123 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c26-M1-un-burattino-a-scuola",
-   "file": "anelli/c26-M1-un-burattino-a-scuola.mp4",
-   "battuta_s": 1.016949,
-   "db": -9
+   "anello": "c26-T1-arriva-a-scuola",
+   "file": "anelli/c26-T1-arriva-a-scuola.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
-   "car": 746,
-   "anello": "c26-M1-un-burattino-a-scuola",
-   "file": "anelli/c26-M1-un-burattino-a-scuola.mp4",
-   "battuta_s": 1.016949,
-   "db": -12
+   "car": 550,
+   "anello": "c26-T2-meta-passo",
+   "file": "anelli/c26-T2-meta-passo.mp4",
+   "battuta_s": 3.0,
+   "db": -13.5
   },
   {
-   "car": 1653,
-   "anello": "c26-M2-sempre-il-primo",
-   "file": "anelli/c26-M2-sempre-il-primo.mp4",
-   "battuta_s": 1.25,
-   "db": -10
+   "car": 866,
+   "anello": "c26-T3-storpiata",
+   "file": "anelli/c26-T3-storpiata.mp4",
+   "battuta_s": 2.307692,
+   "db": -10.3
   },
   {
-   "car": 2114,
-   "anello": "c26-M2-sempre-il-primo",
-   "file": "anelli/c26-M2-sempre-il-primo.mp4",
-   "battuta_s": 1.25,
-   "db": -13
+   "car": 1449,
+   "anello": "c26-T4-la-imparano",
+   "file": "anelli/c26-T4-la-imparano.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 2003,
+   "anello": "c26-T5-quattro-battute-di-mamma",
+   "file": "anelli/c26-T5-quattro-battute-di-mamma.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.5
   },
   {
    "car": 2457,
-   "anello": "c26-M3-grosso-come-una-montagna",
-   "file": "anelli/c26-M3-grosso-come-una-montagna.mp4",
-   "battuta_s": 1.037357,
-   "db": -12,
-   "ripeti": false
+   "anello": "c26-T6-un-branco-che-bisbiglia",
+   "file": "anelli/c26-T6-un-branco-che-bisbiglia.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
   },
   {
-   "car": 3734,
-   "anello": "c26-M3-grosso-come-una-montagna",
-   "file": "anelli/c26-M3-grosso-come-una-montagna.mp4",
-   "battuta_s": 1.037357,
-   "db": -9,
+   "car": 2788,
+   "anello": "c26-T7-comoda",
+   "file": "anelli/c26-T7-comoda.mp4",
+   "battuta_s": 3.0,
+   "db": -13.5
+  },
+  {
+   "car": 3201,
+   "anello": "c26-T8-non-trova-il-pianoforte",
+   "file": "anelli/c26-T8-non-trova-il-pianoforte.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
+  },
+  {
+   "car": 3670,
+   "anello": "c26-T9-le-ali-ai-piedi",
+   "file": "anelli/c26-T9-le-ali-ai-piedi.mp4",
+   "battuta_s": 1.904762,
+   "db": -5.8
+  },
+  {
+   "car": 3959,
+   "anello": "c26-T10-di-cuore",
+   "file": "anelli/c26-T10-di-cuore.mp4",
+   "battuta_s": 2.0,
+   "db": -11.5
+  },
+  {
+   "car": 4160,
+   "anello": "c26-T11-un-tono-sotto-b",
+   "file": "anelli/c26-T11-un-tono-sotto-b.mp4",
+   "battuta_s": 2.0,
+   "db": -13.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 236,
-   "car_fine": 549,
+   "car_fine": 249,
    "id": "D1",
-   "file": "rumori/bimbi_giocano-1-lontano.mp4",
-   "db": -17.7,
+   "file": "rumori/c3-risata-1.mp4",
+   "db": -16,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 7.02,
-   "durata_min_s": 4.91,
+   "durata_max_s": 3.9,
+   "durata_min_s": 3.9,
    "nome": "La scolaresca ride"
   },
   {
-   "car": 1171,
-   "car_fine": 1209,
+   "car": 1137,
+   "car_fine": 1167,
    "id": "D2",
-   "file": "rumori/sedia-2.mp4",
-   "db": -22.6,
+   "file": "rumori/c4-martello-1.mp4",
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.51,
-   "durata_min_s": 1.06,
+   "durata_max_s": 0.6,
+   "durata_min_s": 0.6,
    "nome": "Una pedata sotto la tavola"
   },
   {
-   "car": 1703,
-   "car_fine": 1829,
-   "id": "D3",
-   "file": "rumori/penna-f513470.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Attento, studioso"
-  },
-  {
-   "car": 2488,
-   "car_fine": 2600,
-   "id": "D4",
-   "file": "rumori/passi_ghiaia-4.mp4",
-   "db": -4.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Verso la scuola"
-  },
-  {
    "car": 3844,
-   "car_fine": 3958,
-   "id": "D5",
+   "car_fine": 3875,
+   "id": "D3",
    "file": "rumori/passi_corsa-1.mp4",
-   "db": -3.6,
+   "db": -12,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Corrono al mare"
   }
- ]
+ ],
+ "cinema": []
 }

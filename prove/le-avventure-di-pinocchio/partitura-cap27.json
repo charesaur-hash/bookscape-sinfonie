@@ -3,54 +3,124 @@
  "capitolo": 27,
  "titolo": "Capitolo XXVII",
  "caratteri": 10032,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2155,
+   "c1": 532,
+   "titolo": "Un gran cristallo da specchio",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 532,
+   "c1": 1453,
    "titolo": "Una brutta celia",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 2155,
-   "c1": 4744,
-   "titolo": "«Cucù!»",
+   "c0": 1453,
+   "c1": 2085,
+   "titolo": "Tre grandi nemici",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2085,
+   "c1": 2675,
+   "titolo": "Cucù",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2675,
+   "c1": 3187,
+   "titolo": "Botta e risposta",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
+   "c0": 3187,
+   "c1": 3702,
+   "titolo": "I libri in aria",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 3702,
+   "c1": 4031,
+   "titolo": "I pesci",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 4031,
+   "c1": 4744,
+   "titolo": "Un grosso Granchio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 4744,
-   "c1": 5613,
+   "c1": 5408,
    "titolo": "Il Trattato di Aritmetica",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
+   "c0": 5408,
+   "c1": 5613,
+   "titolo": "Sulla rena del lido",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
    "c0": 5613,
-   "c1": 7038,
-   "titolo": "«Eugenio!… povero Eugenio mio!»",
+   "c1": 6853,
+   "titolo": "Povero Eugenio",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 7038,
-   "c1": 8973,
-   "titolo": "«Via con noi!»",
+   "c0": 6853,
+   "c1": 7379,
+   "titolo": "Un rumore sordo di passi",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
+   "c0": 7379,
+   "c1": 7889,
+   "titolo": "Con questo libro",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7889,
+   "c1": 8973,
+   "titolo": "Per la viottola",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 8973,
+   "c1": 9282,
+   "titolo": "Il berretto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9282,
    "c1": 10032,
    "titolo": "Come una palla di fucile",
    "umore": "pericolo",
@@ -67,8 +137,16 @@
      -99
     ],
     [
+     103,
+     -99
+    ],
+    [
      133,
-     -18.9
+     -22
+    ],
+    [
+     8302,
+     -22
     ],
     [
      8332,
@@ -85,8 +163,12 @@
      -99
     ],
     [
+     8302,
+     -99
+    ],
+    [
      8332,
-     -18.6
+     -21
     ]
    ]
   }
@@ -94,220 +176,198 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c27-M1-una-brutta-celia",
-   "file": "anelli/c27-M1-una-brutta-celia.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c27-T1-come-un-cristallo",
+   "file": "anelli/c27-T1-come-un-cristallo.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.5
   },
   {
-   "car": 770,
-   "anello": "c27-M1-una-brutta-celia",
-   "file": "anelli/c27-M1-una-brutta-celia.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 532,
+   "anello": "c27-T2-sempre-la-stessa-frasetta",
+   "file": "anelli/c27-T2-sempre-la-stessa-frasetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
   },
   {
-   "car": 2155,
-   "anello": "c27-M2-sette-peccati-mortali",
-   "file": "anelli/c27-M2-sette-peccati-mortali.mp4",
-   "battuta_s": 0.869565,
-   "db": -11
+   "car": 1453,
+   "anello": "c27-T3-la-canta-dritta",
+   "file": "anelli/c27-T3-la-canta-dritta.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 2085,
+   "anello": "c27-T4-cucu",
+   "file": "anelli/c27-T4-cucu.mp4",
+   "battuta_s": 2.4,
+   "db": -11.5
   },
   {
    "car": 2675,
-   "anello": "c27-M2-sette-peccati-mortali",
-   "file": "anelli/c27-M2-sette-peccati-mortali.mp4",
-   "battuta_s": 0.869565,
-   "db": -8
+   "anello": "c27-T5-a-pugni",
+   "file": "anelli/c27-T5-a-pugni.mp4",
+   "battuta_s": 1.818182,
+   "db": -8.7
+  },
+  {
+   "car": 3187,
+   "anello": "c27-T6-una-nota-per-libro",
+   "file": "anelli/c27-T6-una-nota-per-libro.mp4",
+   "battuta_s": 2.0,
+   "db": -7.3
+  },
+  {
+   "car": 3702,
+   "anello": "c27-T7-un-valzerino-bagnato",
+   "file": "anelli/c27-T7-un-valzerino-bagnato.mp4",
+   "battuta_s": 1.730769,
+   "db": -14.5
+  },
+  {
+   "car": 4031,
+   "anello": "c27-T8-un-trombone-infreddato",
+   "file": "anelli/c27-T8-un-trombone-infreddato.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
   },
   {
    "car": 4744,
-   "anello": "c27-M3-il-trattato-di-aritmetica",
-   "file": "anelli/c27-M3-il-trattato-di-aritmetica.mp4",
-   "battuta_s": 1.0,
-   "db": -9
+   "anello": "c27-T9-si-solleva-da-terra",
+   "file": "anelli/c27-T9-si-solleva-da-terra.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 5125,
+   "anello": "c27-T10-quanto-era-peso",
+   "file": "anelli/c27-T10-quanto-era-peso.mp4",
+   "battuta_s": 1.904762,
+   "db": -5.4
+  },
+  {
+   "car": 5408,
+   "anello": "c27-T11-un-sol",
+   "file": "anelli/c27-T11-un-sol.mp4",
+   "battuta_s": 4.8,
+   "db": -17.2
   },
   {
    "car": 5613,
-   "anello": "c27-M4-eugenio",
-   "file": "anelli/c27-M4-eugenio.mp4",
-   "battuta_s": 1.935484,
-   "db": -9
+   "anello": "c27-T12-il-pianoforte-ripete",
+   "file": "anelli/c27-T12-il-pianoforte-ripete.mp4",
+   "battuta_s": 4.137931,
+   "db": -12.5
   },
   {
-   "car": 5934,
-   "anello": "c27-M4-eugenio",
-   "file": "anelli/c27-M4-eugenio.mp4",
-   "battuta_s": 1.935484,
-   "db": -12
+   "car": 6853,
+   "anello": "c27-T13-nessuna-fretta",
+   "file": "anelli/c27-T13-nessuna-fretta.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.5
   },
   {
-   "car": 7038,
-   "anello": "c27-M5-via-con-noi",
-   "file": "anelli/c27-M5-via-con-noi.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 7379,
+   "anello": "c27-T14-domande-di-tre-note",
+   "file": "anelli/c27-T14-domande-di-tre-note.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
   },
   {
    "car": 7889,
-   "anello": "c27-M5-via-con-noi",
-   "file": "anelli/c27-M5-via-con-noi.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c27-T15-ogni-nota-ha-la-sua-ombra",
+   "file": "anelli/c27-T15-ogni-nota-ha-la-sua-ombra.mp4",
+   "battuta_s": 4.0,
+   "db": -14.5
   },
   {
    "car": 8973,
-   "anello": "c27-M6-come-una-palla-di-fucile",
-   "file": "anelli/c27-M6-come-una-palla-di-fucile.mp4",
-   "battuta_s": 0.839682,
-   "db": -8,
+   "anello": "c27-T16-sta-gia-contando",
+   "file": "anelli/c27-T16-sta-gia-contando.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 9282,
+   "anello": "c27-T17-fra-i-denti",
+   "file": "anelli/c27-T17-fra-i-denti.mp4",
+   "battuta_s": 1.304348,
+   "db": -8.7
+  },
+  {
+   "car": 9857,
+   "anello": "c27-T18-nel-polverone-b",
+   "file": "anelli/c27-T18-nel-polverone-b.mp4",
+   "battuta_s": 1.304348,
+   "db": -12.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 568,
-   "car_fine": 769,
-   "id": "D1",
-   "file": "rumori/bimbi_giocano-1-lontano.mp4",
-   "db": -17.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.02,
-   "durata_min_s": 4.91,
-   "nome": "Risatacce"
-  },
-  {
    "car": 2691,
-   "car_fine": 2723,
-   "id": "D2",
+   "car_fine": 2713,
+   "id": "D1",
    "file": "rumori/schiaffo-m396345-0.05.mp4",
-   "db": -2.6,
+   "db": -6.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.6,
-   "durata_min_s": 0.42,
+   "durata_min_s": 0.6,
    "nome": "Il primo pugno"
   },
   {
    "car": 3667,
-   "car_fine": 3701,
-   "id": "D3",
+   "car_fine": 3700,
+   "id": "D2",
    "file": "rumori/sassi_acqua-1.mp4",
-   "db": -5.2,
+   "db": -12,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -5,
    "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
+   "durata_min_s": 3.01,
    "nome": "I libri in mare"
   },
   {
-   "car": 5145,
-   "car_fine": 5407,
-   "id": "D4",
+   "car": 5289,
+   "car_fine": 5323,
+   "id": "D3",
    "file": "rumori/libri-f346632.mp4",
-   "db": -3.0,
+   "db": -9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -10,
    "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
+   "durata_min_s": 0.36,
    "nome": "Il Trattato di Aritmetica"
   },
   {
    "car": 5545,
-   "car_fine": 5612,
-   "id": "D5",
+   "car_fine": 5574,
+   "id": "D4",
    "file": "rumori/passi_corsa-2.mp4",
-   "db": -5.9,
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Scappano tutti"
   },
   {
-   "car": 5726,
-   "car_fine": 5933,
-   "id": "D6",
-   "file": "rumori/acqua_lava-3.mp4",
-   "db": -8.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
-   "nome": "Il fazzoletto bagnato"
-  },
-  {
-   "car": 6992,
-   "car_fine": 7048,
-   "id": "D7",
-   "file": "rumori/passi_ghiaia-2-arriva.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi che si avvicinano"
-  },
-  {
-   "car": 8281,
-   "car_fine": 8331,
-   "id": "D8",
-   "file": "rumori/stivali-2.mp4",
-   "db": -16.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "In mezzo ai carabinieri"
-  },
-  {
-   "car": 9558,
-   "car_fine": 10031,
-   "id": "D9",
+   "car": 9579,
+   "car_fine": 9601,
+   "id": "D5",
    "file": "rumori/cane-5.mp4",
    "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.48,
-   "durata_min_s": 2.44,
+   "durata_min_s": 3.48,
    "nome": "Il mastino"
   }
  ],
- "cinema": [
-  {
-   "car": 4940,
-   "car_fine": 5253,
-   "scena": "C1",
-   "titolo": "Un colpo solo",
-   "file": "cinema/c27-lancio.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 5253,
-   "car_fine": 5613,
-   "scena": "C1",
-   "titolo": "Un colpo solo",
-   "file": "cinema/c27-colpo.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 1.2,
-   "tace_ambiente": false,
-   "ambiente_db": -6,
-   "spazio_db": -4
-  }
- ]
+ "cinema": []
 }

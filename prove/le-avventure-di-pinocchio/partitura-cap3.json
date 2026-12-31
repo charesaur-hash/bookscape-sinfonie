@@ -3,58 +3,93 @@
  "capitolo": 3,
  "titolo": "Capitolo III",
  "caratteri": 6202,
- "versione": 21,
+ "versione": 22,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1094,
-   "titolo": "Il fuoco dipinto",
+   "c1": 663,
+   "titolo": "La stanzina col fuoco dipinto",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 1094,
+   "c0": 663,
+   "c1": 953,
+   "titolo": "Un nome",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 953,
    "c1": 1391,
-   "titolo": "Gli occhi di legno",
+   "titolo": "Due occhi di legno",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 1391,
+   "c1": 1689,
+   "titolo": "Il naso",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1689,
+   "c1": 2007,
+   "titolo": "La bocca",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2007,
    "c1": 2508,
-   "titolo": "Naso, bocca e parrucca",
+   "titolo": "Le mani",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 2508,
+   "c1": 2816,
+   "titolo": "Come non era stato mai",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2816,
    "c1": 3292,
-   "titolo": "«Male, ragazzo mio, male»",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "Un passo dietro l’altro",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 3292,
    "c1": 3953,
-   "titolo": "La prima fuga",
+   "titolo": "Per la strada",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 3953,
+   "c1": 4439,
+   "titolo": "A gambe larghe",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4439,
    "c1": 5125,
-   "titolo": "Il carabiniere",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Per il naso",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 5125,
@@ -65,10 +100,17 @@
   },
   {
    "c0": 5663,
-   "c1": 6202,
-   "titolo": "In prigione ci va il babbo",
+   "c1": 6077,
+   "titolo": "Quel pover’uomo di Geppetto",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 6077,
+   "c1": 6202,
+   "titolo": "In quest’altri capitoli",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
@@ -81,7 +123,15 @@
      -99
     ],
     [
+     105,
+     -99
+    ],
+    [
      135,
+     -21
+    ],
+    [
+     3403,
      -21
     ],
     [
@@ -99,11 +149,23 @@
      -99
     ],
     [
+     3403,
+     -99
+    ],
+    [
      3433,
      -17.5
     ],
     [
+     5095,
+     -17.5
+    ],
+    [
      5125,
+     -99
+    ],
+    [
+     5633,
      -99
     ],
     [
@@ -121,7 +183,15 @@
      -99
     ],
     [
+     5095,
+     -99
+    ],
+    [
      5125,
+     -17
+    ],
+    [
+     5633,
      -17
     ],
     [
@@ -134,93 +204,121 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c3-T1-la-stanzina",
-   "file": "anelli/c3-T1-la-stanzina.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c3-T1-fuoco-dipinto",
+   "file": "anelli/c3-T1-fuoco-dipinto.mp4",
+   "battuta_s": 2.368421,
    "db": -14.5
   },
   {
    "car": 663,
-   "anello": "c3-T1-la-stanzina",
-   "file": "anelli/c3-T1-la-stanzina.mp4",
-   "battuta_s": 1.730769,
-   "db": -16.5
+   "anello": "c3-T2-due-colpi-un-nome",
+   "file": "anelli/c3-T2-due-colpi-un-nome.mp4",
+   "battuta_s": 2.368421,
+   "db": -16
   },
   {
    "car": 953,
-   "anello": "c3-T1-la-stanzina",
-   "file": "anelli/c3-T1-la-stanzina.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c3-T3-gli-occhi-di-legno",
+   "file": "anelli/c3-T3-gli-occhi-di-legno.mp4",
+   "battuta_s": 2.142857,
    "db": -14.5
   },
   {
    "car": 1391,
-   "anello": "c3-T2-il-naso",
-   "file": "anelli/c3-T2-il-naso.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
-  },
-  {
-   "car": 2508,
-   "anello": "c3-T3-la-lacrima",
-   "file": "anelli/c3-T3-la-lacrima.mp4",
-   "battuta_s": 1.730769,
-   "db": -17
-  },
-  {
-   "car": 2816,
-   "anello": "c3-T3-la-lacrima",
-   "file": "anelli/c3-T3-la-lacrima.mp4",
-   "battuta_s": 1.730769,
-   "db": -16
-  },
-  {
-   "car": 3292,
-   "anello": "c3-T4-la-fuga",
-   "file": "anelli/c3-T4-la-fuga.mp4",
-   "battuta_s": 1.730769,
-   "db": -8.5
-  },
-  {
-   "car": 3953,
-   "anello": "c3-T5-il-carabiniere",
-   "file": "anelli/c3-T5-il-carabiniere.mp4",
-   "battuta_s": 1.730769,
-   "db": -11
-  },
-  {
-   "car": 5125,
-   "anello": "c3-T6-il-capannello",
-   "file": "anelli/c3-T6-il-capannello.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c3-T4-il-salto-cresce",
+   "file": "anelli/c3-T4-il-salto-cresce.mp4",
+   "battuta_s": 2.142857,
    "db": -12.5
   },
   {
-   "car": 5325,
-   "anello": "c3-T6-il-capannello",
-   "file": "anelli/c3-T6-il-capannello.mp4",
-   "battuta_s": 1.730769,
+   "car": 1689,
+   "anello": "c3-T5-nasce-la-voce",
+   "file": "anelli/c3-T5-nasce-la-voce.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 2007,
+   "anello": "c3-T6-quasi-intero",
+   "file": "anelli/c3-T6-quasi-intero.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
+  },
+  {
+   "car": 2508,
+   "anello": "c3-T7-tristo-e-melanconico",
+   "file": "anelli/c3-T7-tristo-e-melanconico.mp4",
+   "battuta_s": 2.727273,
+   "db": -16
+  },
+  {
+   "car": 2660,
+   "anello": "c3-T7-tristo-e-melanconico",
+   "file": "anelli/c3-T7-tristo-e-melanconico.mp4",
+   "battuta_s": 2.727273,
+   "db": -18.5
+  },
+  {
+   "car": 2789,
+   "anello": "c3-T7-tristo-e-melanconico",
+   "file": "anelli/c3-T7-tristo-e-melanconico.mp4",
+   "battuta_s": 2.727273,
+   "db": -16
+  },
+  {
+   "car": 2816,
+   "anello": "c3-T8-a-pezzetti-per-mano",
+   "file": "anelli/c3-T8-a-pezzetti-per-mano.mp4",
+   "battuta_s": 2.368421,
    "db": -13.5
   },
   {
-   "car": 5507,
-   "anello": "c3-T6-il-capannello",
-   "file": "anelli/c3-T6-il-capannello.mp4",
-   "battuta_s": 1.730769,
-   "db": -12.0
+   "car": 3292,
+   "anello": "c3-T9-intero-e-scappa",
+   "file": "anelli/c3-T9-intero-e-scappa.mp4",
+   "battuta_s": 1.363636,
+   "db": -5.8
+  },
+  {
+   "car": 3953,
+   "anello": "c3-T10-piantato-in-mezzo",
+   "file": "anelli/c3-T10-piantato-in-mezzo.mp4",
+   "battuta_s": 2.727273,
+   "db": -10.3
+  },
+  {
+   "car": 4439,
+   "anello": "c3-T11-il-salto-a-testa-in-giu",
+   "file": "anelli/c3-T11-il-salto-a-testa-in-giu.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 5036,
+   "anello": "c3-T11-il-salto-a-testa-in-giu",
+   "file": "anelli/c3-T11-il-salto-a-testa-in-giu.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.0
+  },
+  {
+   "car": 5125,
+   "anello": "c3-T12-di-bocca-in-bocca",
+   "file": "anelli/c3-T12-di-bocca-in-bocca.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
   },
   {
    "car": 5663,
-   "anello": "c3-T7-in-prigione",
-   "file": "anelli/c3-T7-in-prigione.mp4",
-   "battuta_s": 3.461538,
-   "db": -8
+   "anello": "c3-T13-la-domanda-sola",
+   "file": "anelli/c3-T13-la-domanda-sola.mp4",
+   "battuta_s": 3.0,
+   "db": -10.3
   },
   {
    "car": 6077,
-   "anello": "c3-T8-altri-capitoli",
-   "file": "anelli/c3-T8-altri-capitoli.mp4",
-   "battuta_s": 1.875,
+   "anello": "c3-T14-dietro-l-angolo",
+   "file": "anelli/c3-T14-dietro-l-angolo.mp4",
+   "battuta_s": 2.368421,
    "db": -16,
    "ripeti": false
   }
@@ -244,7 +342,7 @@
    "car_fine": 3725,
    "id": "D2",
    "file": "rumori/c3-zoccoli-1.mp4",
-   "db": -7.5,
+   "db": -9.5,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
@@ -257,7 +355,7 @@
    "car_fine": 3957,
    "id": "D3",
    "file": "rumori/c3-risata-1.mp4",
-   "db": -12.5,
+   "db": -14.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -279,20 +377,5 @@
    "nome": "Pinocchio si butta per terra"
   }
  ],
- "cinema": [
-  {
-   "car": 1094,
-   "car_fine": 1391,
-   "scena": "C1",
-   "titolo": "Gli occhi di legno",
-   "file": "cinema/c3-occhi.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -7
-  }
- ]
+ "cinema": []
 }

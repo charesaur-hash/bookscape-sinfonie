@@ -3,31 +3,93 @@
  "capitolo": 11,
  "titolo": "Capitolo XI",
  "caratteri": 5132,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 653,
+   "titolo": "Il burattinaio Mangiafoco",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 653,
+   "c1": 1305,
+   "titolo": "Buone nuove",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1305,
    "c1": 1954,
-   "titolo": "Lo starnuto",
+   "titolo": "Fa il burbero",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 1954,
-   "c1": 3628,
-   "titolo": "«Pietà, Eccellenza!»",
+   "c1": 2306,
+   "titolo": "Il montone arrosto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 2306,
+   "c1": 2777,
+   "titolo": "Due giandarmi di legno",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 2777,
+   "c1": 3242,
+   "titolo": "Pietà",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3242,
+   "c1": 3628,
+   "titolo": "Il bocchino tondo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 3628,
+   "c1": 3938,
+   "titolo": "Il mio dovere",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3938,
+   "c1": 4395,
+   "titolo": "Come due agnellini",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4395,
+   "c1": 4931,
+   "titolo": "Un gran bravo ragazzo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4931,
    "c1": 5132,
-   "titolo": "«Avanti, signori giandarmi!»",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "Come in serata di gala",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   }
  ],
  "letti": [
@@ -41,7 +103,11 @@
     ],
     [
      104,
-     -2.7
+     -13
+    ],
+    [
+     4901,
+     -13
     ],
     [
      4931,
@@ -58,8 +124,12 @@
      -99
     ],
     [
+     4901,
+     -99
+    ],
+    [
      4931,
-     -26.8
+     -26
     ]
    ]
   }
@@ -67,142 +137,149 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c11-M1-lo-starnuto",
-   "file": "anelli/c11-M1-lo-starnuto.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c11-T1-non-dico-di-no",
+   "file": "anelli/c11-T1-non-dico-di-no.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.5
   },
   {
-   "car": 1393,
-   "anello": "c11-M1-lo-starnuto",
-   "file": "anelli/c11-M1-lo-starnuto.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "car": 653,
+   "anello": "c11-T2-sottovoce",
+   "file": "anelli/c11-T2-sottovoce.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 1305,
+   "anello": "c11-T3-la-terza-sale",
+   "file": "anelli/c11-T3-la-terza-sale.mp4",
+   "battuta_s": 3.478261,
+   "db": -13.5
   },
   {
    "car": 1954,
-   "anello": "c11-M2-pieta-eccellenza",
-   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c11-T4-finite-le-legna",
+   "file": "anelli/c11-T4-finite-le-legna.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.5
   },
   {
    "car": 2306,
-   "anello": "c11-M2-pieta-eccellenza",
-   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c11-T5-giandarmi-di-legno",
+   "file": "anelli/c11-T5-giandarmi-di-legno.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.3
   },
   {
-   "car": 3001,
-   "anello": "c11-M2-pieta-eccellenza",
-   "file": "anelli/c11-M2-pieta-eccellenza.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "car": 2777,
+   "anello": "c11-T6-un-titolo-piu-su",
+   "file": "anelli/c11-T6-un-titolo-piu-su.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
+  },
+  {
+   "car": 3242,
+   "anello": "c11-T7-eccellenza",
+   "file": "anelli/c11-T7-eccellenza.mp4",
+   "battuta_s": 2.045455,
+   "db": -14.5
   },
   {
    "car": 3628,
-   "anello": "c11-M3-avanti-signori-giandarmi",
-   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
-   "battuta_s": 1.192857,
-   "db": -11,
-   "ripeti": false
+   "anello": "c11-T8-il-corno-al-posto-del-flauto",
+   "file": "anelli/c11-T8-il-corno-al-posto-del-flauto.mp4",
+   "battuta_s": 2.25,
+   "db": -5.8
   },
   {
    "car": 3938,
-   "anello": "c11-M3-avanti-signori-giandarmi",
-   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
-   "battuta_s": 1.192857,
-   "db": -8,
-   "ripeti": false
+   "anello": "c11-T9-un-pezzo-di-ghiaccio",
+   "file": "anelli/c11-T9-un-pezzo-di-ghiaccio.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.5
   },
   {
-   "car": 4616,
-   "anello": "c11-M3-avanti-signori-giandarmi",
-   "file": "anelli/c11-M3-avanti-signori-giandarmi.mp4",
-   "battuta_s": 1.192857,
-   "db": -11,
+   "car": 4395,
+   "anello": "c11-T10-la-stessa-in-maggiore",
+   "file": "anelli/c11-T10-la-stessa-in-maggiore.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.5
+  },
+  {
+   "car": 4931,
+   "anello": "c11-T11-ballavano-sempre",
+   "file": "anelli/c11-T11-ballavano-sempre.mp4",
+   "battuta_s": 1.551724,
+   "db": -10.3,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 612,
-   "car_fine": 652,
+   "car_fine": 651,
    "id": "D1",
    "file": "rumori/starnuto-f254884.mp4",
-   "db": -16.8,
+   "db": -18,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.15,
-   "durata_min_s": 0.8,
+   "durata_min_s": 1.15,
    "nome": "Lo starnuto di Mangiafoco"
   },
   {
-   "car": 1809,
-   "car_fine": 1922,
+   "car": 2436,
+   "car_fine": 2454,
    "id": "D2",
-   "file": "rumori/fuoco_legna-m382616-2.5.mp4",
-   "db": -12.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "I carboni"
-  },
-  {
-   "car": 2429,
-   "car_fine": 2474,
-   "id": "D3",
    "file": "rumori/spade-1-lontano.mp4",
-   "db": -4.7,
+   "db": -13,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
    "nome": "Le sciabole dei giandarmi"
   },
   {
    "car": 2752,
-   "car_fine": 2776,
-   "id": "D4",
-   "file": "rumori/caduta-3.mp4",
-   "db": -4.2,
+   "car_fine": 2775,
+   "id": "D3",
+   "file": "rumori/c3-burattino-cade-1.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Arlecchino sviene"
+   "durata_max_s": 0.96,
+   "durata_min_s": 0.96,
+   "nome": "Arlecchino cade bocconi"
   },
   {
-   "car": 4307,
-   "car_fine": 4394,
-   "id": "D5",
-   "file": "rumori/starnuto-f505250.mp4",
-   "db": -11.9,
+   "car": 4258,
+   "car_fine": 4305,
+   "id": "D4",
+   "file": "rumori/starnuto-f254884.mp4",
+   "db": -20,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.04,
-   "durata_min_s": 0.73,
+   "durata_max_s": 1.15,
+   "durata_min_s": 1.15,
    "nome": "Si commuove"
   },
   {
    "car": 5065,
-   "car_fine": 5126,
-   "id": "D6",
+   "car_fine": 5099,
+   "id": "D5",
    "file": "rumori/zoccoli_corsa-f592837.mp4",
-   "db": -10.9,
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.5,
-   "durata_min_s": 3.85,
-   "nome": "Ballano fino all’alba"
+   "durata_min_s": 5.5,
+   "nome": "Piedi di legno che ballano"
   }
- ]
+ ],
+ "cinema": []
 }

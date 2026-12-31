@@ -3,42 +3,91 @@
  "capitolo": 13,
  "titolo": "Capitolo XIII",
  "caratteri": 5149,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1902,
+   "c1": 331,
    "titolo": "L’osteria del Gambero Rosso",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1902,
-   "c1": 3275,
-   "titolo": "Zin, zin, zin",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "c0": 331,
+   "c1": 1233,
+   "titolo": "Senza appetito",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 3275,
-   "c1": 4113,
-   "titolo": "Chi va là?",
+   "c0": 1233,
+   "c1": 1486,
+   "titolo": "Uno spicchio di noce",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1486,
+   "c1": 1902,
+   "titolo": "L’oste",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 4113,
+   "c0": 1902,
+   "c1": 2499,
+   "titolo": "Un campo di zecchini",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2499,
+   "c1": 3185,
+   "titolo": "La mezzanotte",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3185,
+   "c1": 3764,
+   "titolo": "Un buio così buio",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 3764,
+   "c1": 4153,
+   "titolo": "Un lumino pallido",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4153,
+   "c1": 4588,
+   "titolo": "Un consiglio",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 4588,
+   "c1": 4768,
+   "titolo": "Avanti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4768,
    "c1": 5149,
-   "titolo": "L’ombra del Grillo",
+   "titolo": "Più buia di prima",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -50,14 +99,30 @@
    "volume": [
     [
      0,
-     -99
+     -26
     ],
     [
-     31,
-     -25.9
+     1872,
+     -26
     ],
     [
      1902,
+     -99
+    ],
+    [
+     2469,
+     -99
+    ],
+    [
+     2499,
+     -29
+    ],
+    [
+     3155,
+     -29
+    ],
+    [
+     3185,
      -99
     ]
    ]
@@ -71,8 +136,12 @@
      -99
     ],
     [
-     3275,
-     -18.7
+     3155,
+     -99
+    ],
+    [
+     3185,
+     -24
     ]
    ]
   }
@@ -80,159 +149,149 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c13-M1-il-gambero-rosso",
-   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
-   "battuta_s": 2.272727,
-   "db": -12
+   "anello": "c13-T1-stanchi-morti",
+   "file": "anelli/c13-T1-stanchi-morti.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.5
   },
   {
    "car": 331,
-   "anello": "c13-M1-il-gambero-rosso",
-   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
-   "battuta_s": 2.272727,
-   "db": -9
+   "anello": "c13-T2-in-cima-un-lamento",
+   "file": "anelli/c13-T2-in-cima-un-lamento.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.5
   },
   {
-   "car": 1532,
-   "anello": "c13-M1-il-gambero-rosso",
-   "file": "anelli/c13-M1-il-gambero-rosso.mp4",
-   "battuta_s": 2.272727,
-   "db": -12
+   "car": 1233,
+   "anello": "c13-T3-pensiero-fisso",
+   "file": "anelli/c13-T3-pensiero-fisso.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.5
+  },
+  {
+   "car": 1486,
+   "anello": "c13-T4-strizza-l-occhio",
+   "file": "anelli/c13-T4-strizza-l-occhio.mp4",
+   "battuta_s": 3.0,
+   "db": -13.5
   },
   {
    "car": 1902,
-   "anello": "c13-M2-zin-zin-zin",
-   "file": "anelli/c13-M2-zin-zin-zin.mp4",
-   "battuta_s": 1.428572,
-   "db": -10
+   "anello": "c13-T5-senza-pavimento",
+   "file": "anelli/c13-T5-senza-pavimento.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.9
   },
   {
-   "car": 2560,
-   "anello": "c13-M2-zin-zin-zin",
-   "file": "anelli/c13-M2-zin-zin-zin.mp4",
-   "battuta_s": 1.428572,
-   "db": -13
+   "car": 2499,
+   "anello": "c13-T6-altro-che-pronti",
+   "file": "anelli/c13-T6-altro-che-pronti.mp4",
+   "battuta_s": 3.0,
+   "db": -13.1
   },
   {
-   "car": 3275,
-   "anello": "c13-M3-chi-va-la",
-   "file": "anelli/c13-M3-chi-va-la.mp4",
-   "battuta_s": 1.818182,
-   "db": -10
+   "car": 3185,
+   "anello": "c13-T7-tre-corni-lontani",
+   "file": "anelli/c13-T7-tre-corni-lontani.mp4",
+   "battuta_s": 4.0,
+   "db": -14.2
   },
   {
-   "car": 4113,
-   "anello": "c13-M4-l-ombra-del-grillo",
-   "file": "anelli/c13-M4-l-ombra-del-grillo.mp4",
-   "battuta_s": 1.916667,
-   "db": -13,
+   "car": 3764,
+   "anello": "c13-T8-una-luce-pallida",
+   "file": "anelli/c13-T8-una-luce-pallida.mp4",
+   "battuta_s": 4.0,
+   "db": -17.5
+  },
+  {
+   "car": 4153,
+   "anello": "c13-T9-l-ombra-e-i-duemila",
+   "file": "anelli/c13-T9-l-ombra-e-i-duemila.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.5
+  },
+  {
+   "car": 4588,
+   "anello": "c13-T10-quattro-volte-avanti",
+   "file": "anelli/c13-T10-quattro-volte-avanti.mp4",
+   "battuta_s": 2.727273,
+   "db": -5.8
+  },
+  {
+   "car": 4768,
+   "anello": "c13-T11-si-spegne-la-nota",
+   "file": "anelli/c13-T11-si-spegne-la-nota.mp4",
+   "battuta_s": 4.137931,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 352,
-   "car_fine": 417,
+   "car": 331,
+   "car_fine": 351,
    "id": "D1",
    "file": "rumori/posate-5.mp4",
-   "db": -7.9,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
    "nome": "A tavola"
   },
   {
-   "car": 986,
-   "car_fine": 1144,
+   "car": 1000,
+   "car_fine": 1030,
    "id": "D2",
    "file": "rumori/vassoio-1.mp4",
-   "db": -11.0,
+   "db": -12,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
+   "durata_min_s": 2.5,
    "nome": "Un piatto dopo l’altro"
   },
   {
    "car": 2447,
-   "car_fine": 2498,
+   "car_fine": 2470,
    "id": "D3",
-   "file": "rumori/bussa_forte-1.mp4",
-   "db": 0,
+   "file": "rumori/bussa_forte-tre.mp4",
+   "db": -10.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 2.53,
-   "durata_min_s": 1.77,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.9,
+   "durata_min_s": 1.9,
    "nome": "Tre colpi alla porta"
   },
   {
    "car": 3185,
-   "car_fine": 3274,
+   "car_fine": 3212,
    "id": "D4",
    "file": "rumori/monete-4.mp4",
-   "db": -8.7,
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.0,
-   "durata_min_s": 1.4,
+   "durata_max_s": 2,
+   "durata_min_s": 2,
    "nome": "Uno zecchino per la cena"
   },
   {
    "car": 3545,
-   "car_fine": 3763,
+   "car_fine": 3571,
    "id": "D5",
    "file": "rumori/ali-f616623.mp4",
-   "db": -1.7,
+   "db": -9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_max_s": 3,
+   "durata_min_s": 3,
    "nome": "Uccellacci notturni"
-  },
-  {
-   "car": 4644,
-   "car_fine": 4671,
-   "id": "D6",
-   "file": "rumori/civetta-n475376-lontano.mp4",
-   "db": -24.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
-   "nome": "Un gufo, lontano"
   }
  ],
- "cinema": [
-  {
-   "car": 3275,
-   "car_fine": 3791,
-   "scena": "C1",
-   "titolo": "Chi va là?",
-   "file": "cinema/c13-tastoni.mp4",
-   "db": -11.0,
-   "entra_s": 1.5,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 3791,
-   "car_fine": 4113,
-   "scena": "C1",
-   "titolo": "Chi va là?",
-   "file": "cinema/c13-lumino.mp4",
-   "db": -12.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 1.0,
-   "tace_ambiente": false,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }

@@ -3,13 +3,13 @@
  "capitolo": 4,
  "titolo": "Capitolo IV",
  "caratteri": 3534,
- "versione": 22,
+ "versione": 23,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
@@ -17,49 +17,77 @@
   {
    "c0": 0,
    "c1": 583,
-   "titolo": "Giù per i campi",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Giù attraverso ai campi",
+   "umore": "natura",
+   "colore": "#8FAE8A"
   },
   {
    "c0": 583,
-   "c1": 862,
-   "titolo": "Un gran sospirone",
+   "c1": 784,
+   "titolo": "Tanto di paletto",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 862,
-   "c1": 2229,
-   "titolo": "Il Grillo-parlante",
+   "c0": 784,
+   "c1": 1033,
+   "titolo": "Qualcuno nella stanza",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2229,
+   "c0": 1033,
+   "c1": 1591,
+   "titolo": "Una gran verità",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 1591,
+   "c1": 2033,
+   "titolo": "Farfalle e uccellini di nido",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 2033,
+   "c1": 2485,
+   "titolo": "Paziente e filosofo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 2485,
+   "c1": 2943,
+   "titolo": "Un mestiere solo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2943,
    "c1": 3180,
-   "titolo": "Il mestiere del vagabondo",
+   "titolo": "La pazienza che finisce",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 3180,
    "c1": 3320,
-   "titolo": "La testa di legno",
+   "titolo": "Tutt’infuriato",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 3320,
    "c1": 3534,
-   "titolo": "Crì-crì-crì",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "Nella stanza, dopo",
+   "umore": "morte",
+   "colore": "#66788F"
   }
  ],
  "letti": [
   {
-   "id": "c4-A1",
+   "id": "A1",
    "file": "rumori/c4-A1-campi.mp4",
    "volume": [
     [
@@ -67,7 +95,15 @@
      -99
     ],
     [
-     171,
+     112,
+     -99
+    ],
+    [
+     142,
+     -19
+    ],
+    [
+     553,
      -19
     ],
     [
@@ -77,20 +113,20 @@
    ]
   },
   {
-   "id": "c4-A2",
-   "file": "rumori/c4-A2-stanzina-vuota.mp4",
+   "id": "A2",
+   "file": "rumori/c3-A1-stanzina.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     583,
-     -21.5
+     553,
+     -99
     ],
     [
-     3533,
-     -99
+     583,
+     -21.5
     ]
    ]
   }
@@ -98,62 +134,90 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c4-T1-corre-nei-campi",
-   "file": "anelli/c4-T1-corre-nei-campi.mp4",
-   "battuta_s": 2.307692,
-   "db": -10
+   "anello": "c4-T1-greppi-siepi-fossi",
+   "file": "anelli/c4-T1-greppi-siepi-fossi.mp4",
+   "battuta_s": 1.607143,
+   "db": -11.5
   },
   {
    "car": 583,
-   "anello": "c4-T2-il-sospirone",
-   "file": "anelli/c4-T2-il-sospirone.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c4-T2-tanto-di-paletto",
+   "file": "anelli/c4-T2-tanto-di-paletto.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.5
+  },
+  {
+   "car": 784,
+   "anello": "c4-T3-tre-note-e-un-vuoto",
+   "file": "anelli/c4-T3-tre-note-e-un-vuoto.mp4",
+   "battuta_s": 3.333333,
+   "db": -17
+  },
+  {
+   "car": 1033,
+   "anello": "c4-T4-il-passo-di-cent-anni",
+   "file": "anelli/c4-T4-il-passo-di-cent-anni.mp4",
+   "battuta_s": 3.333333,
    "db": -14.5
   },
   {
-   "car": 862,
-   "anello": "c4-T3-la-gran-verita",
-   "file": "anelli/c4-T3-la-gran-verita.mp4",
-   "battuta_s": 3.461538,
-   "db": -15
+   "car": 1140,
+   "anello": "c4-T4-il-passo-di-cent-anni",
+   "file": "anelli/c4-T4-il-passo-di-cent-anni.mp4",
+   "battuta_s": 3.333333,
+   "db": -16.0
   },
   {
    "car": 1591,
-   "anello": "c4-T4-farfalle-e-uccellini",
-   "file": "anelli/c4-T4-farfalle-e-uccellini.mp4",
-   "battuta_s": 2.307692,
-   "db": -13
+   "anello": "c4-T5-fuori-dalla-finestra",
+   "file": "anelli/c4-T5-fuori-dalla-finestra.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.0
   },
   {
-   "car": 2229,
-   "anello": "c4-T5-mi-fai-compassione",
-   "file": "anelli/c4-T5-mi-fai-compassione.mp4",
-   "battuta_s": 3.461538,
-   "db": -12.5
+   "car": 2033,
+   "anello": "c4-T6-lo-stesso-passo",
+   "file": "anelli/c4-T6-lo-stesso-passo.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.9
+  },
+  {
+   "car": 2485,
+   "anello": "c4-T7-la-vita-sdraiata",
+   "file": "anelli/c4-T7-la-vita-sdraiata.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.0
+  },
+  {
+   "car": 2943,
+   "anello": "c4-T8-due-tempi-insieme",
+   "file": "anelli/c4-T8-due-tempi-insieme.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.3
   },
   {
    "car": 3180,
-   "anello": "c4-T6-la-testa-di-legno",
-   "file": "anelli/c4-T6-la-testa-di-legno.mp4",
-   "battuta_s": 3.461538,
-   "db": -8.3
+   "anello": "c4-T9-quattro-battute",
+   "file": "anelli/c4-T9-quattro-battute.mp4",
+   "battuta_s": 2.222222,
+   "db": -5.2
   },
   {
    "car": 3320,
-   "anello": "c4-T7-stecchito",
-   "file": "anelli/c4-T7-stecchito.mp4",
-   "battuta_s": 3.461538,
-   "db": -16,
+   "anello": "c4-T10-la-frase-a-meta",
+   "file": "anelli/c4-T10-la-frase-a-meta.mp4",
+   "battuta_s": 3.636364,
+   "db": -18,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 680,
-   "car_fine": 718,
+   "car": 675,
+   "car_fine": 702,
    "id": "D1",
    "file": "rumori/c4-paletto-1.mp4",
-   "db": -14,
+   "db": -15,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -162,33 +226,18 @@
    "nome": "Il paletto"
   },
   {
-   "car": 3282,
-   "car_fine": 3320,
+   "car": 3285,
+   "car_fine": 3309,
    "id": "D2",
    "file": "rumori/c4-martello-1.mp4",
-   "db": -6,
+   "db": -13,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -9,
    "durata_max_s": 1.77,
    "durata_min_s": 1.77,
    "nome": "Il martello contro il muro"
   }
  ],
- "cinema": [
-  {
-   "car": 3180,
-   "car_fine": 3320,
-   "scena": "C1",
-   "titolo": "La testa di legno",
-   "file": "cinema/c4-martello.mp4",
-   "db": -7.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -9
-  }
- ]
+ "cinema": []
 }

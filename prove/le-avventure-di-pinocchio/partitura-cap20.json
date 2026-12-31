@@ -3,35 +3,84 @@
  "capitolo": 20,
  "titolo": "Capitolo XX",
  "caratteri": 4544,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 727,
+   "titolo": "Fino a mezza gamba",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 727,
    "c1": 1650,
-   "titolo": "Nel pantano",
+   "titolo": "Buoni propositi",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 1650,
-   "c1": 3955,
-   "titolo": "Il signor Serpente",
+   "c1": 1940,
+   "titolo": "Attraverso alla strada",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
+   "c0": 1940,
+   "c1": 2394,
+   "titolo": "Sopra un monticello di sassi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2394,
+   "c1": 2943,
+   "titolo": "Signor Serpente",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2943,
+   "c1": 3177,
+   "titolo": "Quasi irrigidito",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3177,
+   "c1": 3686,
+   "titolo": "Dall’altra parte della strada",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3686,
+   "c1": 3955,
+   "titolo": "Ridi, ridi, ridi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
    "c0": 3955,
+   "c1": 4229,
+   "titolo": "Poche ciocche d’uva",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4229,
    "c1": 4544,
-   "titolo": "La tagliuola",
+   "titolo": "Quante stelle",
    "umore": "pericolo",
    "colore": "#3E8580"
   }
@@ -46,8 +95,12 @@
      -99
     ],
     [
+     117,
+     -99
+    ],
+    [
      147,
-     -18.8
+     -20
     ]
    ]
   }
@@ -55,138 +108,116 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c20-M1-nel-pantano",
-   "file": "anelli/c20-M1-nel-pantano.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c20-T1-i-piedi-a-uno-a-uno",
+   "file": "anelli/c20-T1-i-piedi-a-uno-a-uno.mp4",
+   "battuta_s": 1.875,
+   "db": -12.5
   },
   {
    "car": 727,
-   "anello": "c20-M1-nel-pantano",
-   "file": "anelli/c20-M1-nel-pantano.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "anello": "c20-T2-un-gradino-per-proposito",
+   "file": "anelli/c20-T2-un-gradino-per-proposito.mp4",
+   "battuta_s": 2.25,
+   "db": -11.5
   },
   {
    "car": 1650,
-   "anello": "c20-M2-il-serpente",
-   "file": "anelli/c20-M2-il-serpente.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c20-T3-una-nota-sola",
+   "file": "anelli/c20-T3-una-nota-sola.mp4",
+   "battuta_s": 4.0,
+   "db": -13.5
   },
   {
-   "car": 2550,
-   "anello": "c20-M2-il-serpente",
-   "file": "anelli/c20-M2-il-serpente.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 1940,
+   "anello": "c20-T4-sta-bene-con-tutti",
+   "file": "anelli/c20-T4-sta-bene-con-tutti.mp4",
+   "battuta_s": 4.285714,
+   "db": -16
   },
   {
-   "car": 3567,
-   "anello": "c20-M2-il-serpente",
-   "file": "anelli/c20-M2-il-serpente.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 2394,
+   "anello": "c20-T5-col-cappello-in-mano",
+   "file": "anelli/c20-T5-col-cappello-in-mano.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.5
+  },
+  {
+   "car": 2943,
+   "anello": "c20-T6-il-posto-dov-era",
+   "file": "anelli/c20-T6-il-posto-dov-era.mp4",
+   "battuta_s": 4.444444,
+   "db": -17.5
+  },
+  {
+   "car": 3177,
+   "anello": "c20-T7-una-molla",
+   "file": "anelli/c20-T7-una-molla.mp4",
+   "battuta_s": 1.5,
+   "db": -8.7
+  },
+  {
+   "car": 3686,
+   "anello": "c20-T8-la-nota-balla",
+   "file": "anelli/c20-T8-la-nota-balla.mp4",
+   "battuta_s": 1.428571,
+   "db": -5.8
   },
   {
    "car": 3955,
-   "anello": "c20-M3-la-tagliuola",
-   "file": "anelli/c20-M3-la-tagliuola.mp4",
-   "battuta_s": 1.088889,
-   "db": -9,
+   "anello": "c20-T9-poche-ciocche",
+   "file": "anelli/c20-T9-poche-ciocche.mp4",
+   "battuta_s": 1.730769,
+   "db": -12.5
+  },
+  {
+   "car": 4229,
+   "anello": "c20-T10-due-ferri",
+   "file": "anelli/c20-T10-due-ferri.mp4",
+   "battuta_s": 3.636364,
+   "db": -11.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 585,
-   "car_fine": 726,
+   "car_fine": 612,
    "id": "D1",
    "file": "rumori/fango-1.mp4",
-   "db": 0,
+   "db": -2.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_max_s": 5,
+   "durata_min_s": 5,
    "nome": "Corre nel fango"
   },
   {
-   "car": 1769,
-   "car_fine": 1939,
+   "car": 1838,
+   "car_fine": 1858,
    "id": "D2",
    "file": "rumori/serpente-f553374.mp4",
-   "db": -9.2,
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_max_s": 3,
+   "durata_min_s": 3,
    "nome": "Il serpente"
   },
   {
    "car": 3539,
-   "car_fine": 3566,
+   "car_fine": 3555,
    "id": "D3",
-   "file": "rumori/caduta-3.mp4",
-   "db": -7.4,
+   "file": "rumori/c3-burattino-cade-1.mp4",
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Cade nel fango"
-  },
-  {
-   "car": 3955,
-   "car_fine": 4228,
-   "id": "D4",
-   "file": "rumori/passi_corsa-1.mp4",
-   "db": -3.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Riprende a correre"
-  },
-  {
-   "car": 4258,
-   "car_fine": 4369,
-   "id": "D5",
-   "file": "rumori/catenaccio-1.mp4",
-   "db": -4.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.3,
-   "durata_min_s": 0.91,
-   "nome": "La tagliuola"
+   "durata_max_s": 0.96,
+   "durata_min_s": 0.96,
+   "nome": "Cade per terra"
   }
  ],
- "cinema": [
-  {
-   "car": 1746,
-   "car_fine": 2201,
-   "scena": "C1",
-   "titolo": "Il serpente",
-   "file": "cinema/c20-disteso.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 2201,
-   "car_fine": 2550,
-   "scena": "C1",
-   "titolo": "Il serpente",
-   "file": "cinema/c20-tre_ore.mp4",
-   "db": -10.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": 1.0,
-   "tace_ambiente": false
-  }
- ]
+ "cinema": []
 }

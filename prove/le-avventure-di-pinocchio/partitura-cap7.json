@@ -3,56 +3,91 @@
  "capitolo": 7,
  "titolo": "Capitolo VII",
  "caratteri": 5169,
- "versione": 22,
+ "versione": 23,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 327,
+   "titolo": "Gli occhi fra il sonno",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 327,
    "c1": 530,
-   "titolo": "Un sacco di mestoli",
+   "titolo": "Tutto lungo per terra",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 530,
+   "c1": 1091,
+   "titolo": "La porta in mezzo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 530,
+   "c0": 1091,
    "c1": 1271,
-   "titolo": "«Aprimi!»",
+   "titolo": "Dalla finestra",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 1271,
    "c1": 1642,
-   "titolo": "Senza piedi davvero",
+   "titolo": "Mille carezze",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 1642,
    "c1": 2834,
-   "titolo": "Una nottata d’inferno, tutta d’un fiato",
+   "titolo": "Una nottata d’inferno",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 2834,
-   "c1": 3781,
+   "c1": 3120,
    "titolo": "Tre pere",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 3781,
+   "c0": 3120,
+   "c1": 3620,
+   "titolo": "Le bucce no",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3620,
+   "c1": 4298,
+   "titolo": "Un coltellino e santa pazienza",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4298,
+   "c1": 4566,
+   "titolo": "Dell’altra fame",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4566,
    "c1": 4927,
-   "titolo": "I torsoli e le bucce",
+   "titolo": "Una dietro l’altra",
    "umore": "serena",
    "colore": "#C9A15B"
   },
@@ -60,13 +95,13 @@
    "c0": 4927,
    "c1": 5169,
    "titolo": "I casi son tanti",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
   {
-   "id": "c7-A1",
+   "id": "A1",
    "file": "rumori/c7-A1b-stanzina-mattina.mp4",
    "volume": [
     [
@@ -76,10 +111,6 @@
     [
      94,
      -21
-    ],
-    [
-     5168,
-     -99
     ]
    ]
   }
@@ -87,51 +118,100 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c7-T1-un-sacco-di-mestoli",
-   "file": "anelli/c7-T1-un-sacco-di-mestoli.mp4",
-   "battuta_s": 1.730769,
-   "db": -13
+   "anello": "c7-T1-senza-piedi",
+   "file": "anelli/c7-T1-senza-piedi.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.5
+  },
+  {
+   "car": 327,
+   "anello": "c7-T2-un-sacco-di-mestoli",
+   "file": "anelli/c7-T2-un-sacco-di-mestoli.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.5
   },
   {
    "car": 530,
-   "anello": "c7-T2-aprimi",
-   "file": "anelli/c7-T2-aprimi.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c7-T3-la-porta-in-mezzo",
+   "file": "anelli/c7-T3-la-porta-in-mezzo.mp4",
+   "battuta_s": 2.142857,
    "db": -13.5
   },
   {
+   "car": 1091,
+   "anello": "c7-T4-per-la-finestra",
+   "file": "anelli/c7-T4-per-la-finestra.mp4",
+   "battuta_s": 1.8,
+   "db": -12.5
+  },
+  {
    "car": 1271,
-   "anello": "c7-T3-senza-piedi",
-   "file": "anelli/c7-T3-senza-piedi.mp4",
-   "battuta_s": 3.461538,
-   "db": -7.5
+   "anello": "c7-T5-ha-tutto-e-lo-abbraccia",
+   "file": "anelli/c7-T5-ha-tutto-e-lo-abbraccia.mp4",
+   "battuta_s": 2.727273,
+   "db": -5.8
   },
   {
    "car": 1642,
-   "anello": "c7-T4-la-nottata-raccontata",
-   "file": "anelli/c7-T4-la-nottata-raccontata.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "anello": "c7-T6-senza-riprendere-fiato",
+   "file": "anelli/c7-T6-senza-riprendere-fiato.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
   },
   {
    "car": 2834,
-   "anello": "c7-T5-tre-pere",
-   "file": "anelli/c7-T5-tre-pere.mp4",
-   "battuta_s": 2.307692,
-   "db": -15
+   "anello": "c7-T7-tre-accordi-tre-pere",
+   "file": "anelli/c7-T7-tre-accordi-tre-pere.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.3
+  },
+  {
+   "car": 3120,
+   "anello": "c7-T8-boccuccia",
+   "file": "anelli/c7-T8-boccuccia.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
+  },
+  {
+   "car": 3620,
+   "anello": "c7-T9-la-chitarra-passa",
+   "file": "anelli/c7-T9-la-chitarra-passa.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
    "car": 3781,
-   "anello": "c7-T6-le-bucce",
-   "file": "anelli/c7-T6-le-bucce.mp4",
-   "battuta_s": 1.730769,
-   "db": -13
+   "anello": "c7-T10-sull-angolo-della-tavola",
+   "file": "anelli/c7-T10-sull-angolo-della-tavola.mp4",
+   "battuta_s": 2.045455,
+   "db": -12.5
+  },
+  {
+   "car": 4298,
+   "anello": "c7-T11-tre-note-vuote",
+   "file": "anelli/c7-T11-tre-note-vuote.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.5
+  },
+  {
+   "car": 4566,
+   "anello": "c7-T12-una-buccia",
+   "file": "anelli/c7-T12-una-buccia.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.5
+  },
+  {
+   "car": 4903,
+   "anello": "c7-T13-tutta-la-stanza-per-lui",
+   "file": "anelli/c7-T13-tutta-la-stanza-per-lui.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
   },
   {
    "car": 4927,
-   "anello": "c7-T7-i-casi-son-tanti",
-   "file": "anelli/c7-T7-i-casi-son-tanti.mp4",
-   "battuta_s": 1.875,
+   "anello": "c7-T14-la-voce-e-basta",
+   "file": "anelli/c7-T14-la-voce-e-basta.mp4",
+   "battuta_s": 2.5,
    "db": -16,
    "ripeti": false
   }
@@ -139,26 +219,26 @@
  "eventi": [
   {
    "car": 417,
-   "car_fine": 492,
+   "car_fine": 439,
    "id": "D1",
    "file": "rumori/c7-mestoli-1.mp4",
-   "db": -13,
+   "db": -15,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 3.11,
    "durata_min_s": 3.11,
    "nome": "Un sacco di mestoli"
   },
   {
    "car": 4840,
-   "car_fine": 4882,
-   "id": "D3",
+   "car_fine": 4871,
+   "id": "D2",
    "file": "rumori/c7-mani-1.mp4",
    "db": -9.5,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -6,
+   "spazio_db": -3,
    "durata_max_s": 0.96,
    "durata_min_s": 0.96,
    "nome": "Le mani di legno sul corpo"

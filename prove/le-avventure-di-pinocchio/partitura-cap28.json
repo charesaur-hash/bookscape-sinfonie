@@ -3,49 +3,112 @@
  "capitolo": 28,
  "titolo": "Capitolo XXVIII",
  "caratteri": 7850,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1098,
-   "titolo": "La vampa delle fiatate",
+   "c1": 555,
+   "titolo": "A un palmo",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 1098,
+   "c0": 555,
+   "c1": 961,
+   "titolo": "Un bellissimo salto",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 961,
+   "c1": 1591,
+   "titolo": "Un cane che non sa nuotare",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 1591,
+   "c1": 1868,
+   "titolo": "Una buona azione",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 1868,
    "c1": 2424,
-   "titolo": "Alidoro",
+   "titolo": "Quel che è fatto è reso",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 2424,
-   "c1": 3605,
-   "titolo": "La grotta",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 2832,
+   "titolo": "Un pennacchio di fumo",
+   "umore": "mare",
+   "colore": "#5E9BB5"
   },
   {
-   "c0": 3605,
-   "c1": 6574,
-   "titolo": "«Buone queste triglie!»",
+   "c0": 2832,
+   "c1": 3252,
+   "titolo": "Saliva, saliva",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3252,
+   "c1": 3866,
+   "titolo": "Il pescatore verde",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
+   "c0": 3866,
+   "c1": 4856,
+   "titolo": "Una gran padella",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4856,
+   "c1": 5600,
+   "titolo": "Che razza di pesce",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5600,
+   "c1": 6574,
+   "titolo": "I dovuti riguardi",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 6574,
+   "c1": 7078,
+   "titolo": "Come un salame",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7078,
+   "c1": 7426,
+   "titolo": "La farina",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7426,
    "c1": 7850,
-   "titolo": "Cinque o sei volte nella farina",
+   "titolo": "Con gli occhi",
    "umore": "pericolo",
    "colore": "#3E8580"
   }
@@ -53,7 +116,7 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_mare_costa-4.mp4",
+   "file": "rumori/L_mare_costa-3.mp4",
    "volume": [
     [
      0,
@@ -61,7 +124,11 @@
     ],
     [
      68,
-     -16.3
+     -20
+    ],
+    [
+     3836,
+     -20
     ],
     [
      3866,
@@ -78,8 +145,12 @@
      -99
     ],
     [
+     3836,
+     -99
+    ],
+    [
      3866,
-     -26.1
+     -25
     ]
    ]
   }
@@ -87,175 +158,164 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c28-M1-la-vampa-delle-fiatate",
-   "file": "anelli/c28-M1-la-vampa-delle-fiatate.mp4",
-   "battuta_s": 2.282609,
-   "db": -8
+   "anello": "c28-T1-a-un-palmo",
+   "file": "anelli/c28-T1-a-un-palmo.mp4",
+   "battuta_s": 1.428571,
+   "db": -7.8
   },
   {
-   "car": 1098,
-   "anello": "c28-M2-alidoro",
-   "file": "anelli/c28-M2-alidoro.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 555,
+   "anello": "c28-T2-un-gradino-alla-volta",
+   "file": "anelli/c28-T2-un-gradino-alla-volta.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.5
+  },
+  {
+   "car": 961,
+   "anello": "c28-T3-due-note-che-chiedono",
+   "file": "anelli/c28-T3-due-note-che-chiedono.mp4",
+   "battuta_s": 3.157895,
+   "db": -10.3
   },
   {
    "car": 1591,
-   "anello": "c28-M2-alidoro",
-   "file": "anelli/c28-M2-alidoro.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c28-T4-la-canzone-nuotando",
+   "file": "anelli/c28-T4-la-canzone-nuotando.mp4",
+   "battuta_s": 2.045455,
+   "db": -9.2
+  },
+  {
+   "car": 1868,
+   "anello": "c28-T5-quattro-battute-che-torneranno",
+   "file": "anelli/c28-T5-quattro-battute-che-torneranno.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.0
   },
   {
    "car": 2424,
-   "anello": "c28-M3-la-grotta",
-   "file": "anelli/c28-M3-la-grotta.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c28-T6-un-pennacchio",
+   "file": "anelli/c28-T6-un-pennacchio.mp4",
+   "battuta_s": 2.368421,
+   "db": -15.2
   },
   {
-   "car": 3605,
-   "anello": "c28-M4-buone-queste-triglie",
-   "file": "anelli/c28-M4-buone-queste-triglie.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 2832,
+   "anello": "c28-T7-sale-di-mezzo-tono",
+   "file": "anelli/c28-T7-sale-di-mezzo-tono.mp4",
+   "battuta_s": 2.5,
+   "db": -10.3
   },
   {
-   "car": 4696,
-   "anello": "c28-M4-buone-queste-triglie",
-   "file": "anelli/c28-M4-buone-queste-triglie.mp4",
-   "battuta_s": 1.551724,
-   "db": -9
+   "car": 3252,
+   "anello": "c28-T8-un-habanera",
+   "file": "anelli/c28-T8-un-habanera.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.5
   },
   {
-   "car": 5358,
-   "anello": "c28-M4-buone-queste-triglie",
-   "file": "anelli/c28-M4-buone-queste-triglie.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 3866,
+   "anello": "c28-T9-un-menu",
+   "file": "anelli/c28-T9-un-menu.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 4856,
+   "anello": "c28-T10-gira-il-pesce",
+   "file": "anelli/c28-T10-gira-il-pesce.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.0
+  },
+  {
+   "car": 5600,
+   "anello": "c28-T11-i-dovuti-riguardi",
+   "file": "anelli/c28-T11-i-dovuti-riguardi.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
   },
   {
    "car": 6574,
-   "anello": "c28-M5-cinque-o-sei-volte-nella-farina",
-   "file": "anelli/c28-M5-cinque-o-sei-volte-nella-farina.mp4",
-   "battuta_s": 2.02381,
-   "db": -9,
+   "anello": "c28-T12-canticchia",
+   "file": "anelli/c28-T12-canticchia.mp4",
+   "battuta_s": 3.0,
+   "db": -11.5
+  },
+  {
+   "car": 7078,
+   "anello": "c28-T13-due-battute-per-pesce",
+   "file": "anelli/c28-T13-due-battute-per-pesce.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.3
+  },
+  {
+   "car": 7426,
+   "anello": "c28-T14-con-gli-occhi",
+   "file": "anelli/c28-T14-con-gli-occhi.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.7
+  },
+  {
+   "car": 7592,
+   "anello": "c28-T15-infarinata-b",
+   "file": "anelli/c28-T15-infarinata-b.mp4",
+   "battuta_s": 2.857143,
+   "db": -5.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 663,
-   "car_fine": 960,
+   "car_fine": 696,
    "id": "D1",
    "file": "rumori/tuffo-2.mp4",
-   "db": -5.5,
+   "db": -13.5,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 1.95,
-   "durata_min_s": 1.36,
+   "durata_min_s": 1.95,
    "nome": "Il salto in mare"
   },
   {
    "car": 845,
-   "car_fine": 960,
+   "car_fine": 873,
    "id": "D2",
    "file": "rumori/annaspa-5.mp4",
-   "db": -3.9,
+   "db": -8.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
    "nome": "Alidoro annaspa"
   },
   {
-   "car": 1732,
-   "car_fine": 1867,
-   "id": "D3",
-   "file": "rumori/nuoto-f637957.mp4",
-   "db": -6.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Lo porta a riva"
-  },
-  {
-   "car": 3096,
-   "car_fine": 3251,
-   "id": "D4",
-   "file": "rumori/rete-1.mp4",
-   "db": -6.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "La rete"
-  },
-  {
    "car": 3967,
-   "car_fine": 4060,
-   "id": "D5",
+   "car_fine": 3992,
+   "id": "D3",
    "file": "rumori/frittura-1.mp4",
-   "db": -8.3,
+   "db": -12,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
+   "durata_max_s": 6,
+   "durata_min_s": 6,
    "nome": "La padella"
   },
   {
    "car": 7255,
-   "car_fine": 7591,
-   "id": "D6",
+   "car_fine": 7282,
+   "id": "D4",
    "file": "rumori/frittura-2.mp4",
-   "db": -0.0,
+   "db": -4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
+   "durata_max_s": 6,
+   "durata_min_s": 6,
    "nome": "I primi a ballare nell’olio"
   }
  ],
- "cinema": [
-  {
-   "car": 7078,
-   "car_fine": 7255,
-   "scena": "C1",
-   "titolo": "Tocca a lui",
-   "file": "cinema/c28-velo.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 7255,
-   "car_fine": 7592,
-   "scena": "C1",
-   "titolo": "Tocca a lui",
-   "file": "cinema/c28-elenco.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 7592,
-   "car_fine": 7849,
-   "scena": "C1",
-   "titolo": "Tocca a lui",
-   "file": "cinema/c28-occhi.mp4",
-   "db": -9.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -8
-  }
- ]
+ "cinema": []
 }

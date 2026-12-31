@@ -3,58 +3,72 @@
  "capitolo": 5,
  "titolo": "Capitolo V",
  "caratteri": 3696,
- "versione": 21,
+ "versione": 22,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 768,
+   "c1": 482,
    "titolo": "Un’uggiolina allo stomaco",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 768,
-   "c1": 1414,
-   "titolo": "Il gran nulla",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 1414,
-   "c1": 1663,
-   "titolo": "Se il babbo fosse qui",
+   "c0": 482,
+   "c1": 768,
+   "titolo": "La pentola dipinta",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 768,
+   "c1": 1122,
+   "titolo": "Proprio nulla",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1122,
+   "c1": 1663,
+   "titolo": "Sbadigli",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 1663,
+   "c1": 1881,
+   "titolo": "Qualche cosa di tondo",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1881,
    "c1": 2368,
-   "titolo": "Un uovo!",
+   "titolo": "Come cuocerlo",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 2368,
-   "c1": 2746,
-   "titolo": "Dentro il guscio",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 2612,
+   "titolo": "Il tegamino",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 2746,
+   "c0": 2612,
    "c1": 2983,
-   "titolo": "Mille grazie, signor Pinocchio",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Tanti saluti a casa",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 2983,
@@ -66,15 +80,15 @@
   {
    "c0": 3434,
    "c1": 3696,
-   "titolo": "Una scappata al paesello",
+   "titolo": "Fuori, a quest’ora",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   }
  ],
  "letti": [
   {
-   "id": "c5-A1",
-   "file": "rumori/c5-A1-stanzina-sera.mp4",
+   "id": "A1",
+   "file": "rumori/c9-A4-stanza-fredda.mp4",
    "volume": [
     [
      0,
@@ -82,33 +96,29 @@
     ],
     [
      117,
-     -20.5
-    ],
-    [
-     2368,
-     -99
-    ],
-    [
-     2983,
-     -20.5
-    ],
-    [
-     3527,
-     -99
+     -22
     ]
    ]
   },
   {
-   "id": "c5-A2",
-   "file": "rumori/c5-A2-caldano.mp4",
+   "id": "A2",
+   "file": "rumori/L_camino-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     2338,
+     -99
+    ],
+    [
      2368,
-     -17
+     -15
+    ],
+    [
+     2953,
+     -15
     ],
     [
      2983,
@@ -120,73 +130,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c5-T1-un-uggiolina",
-   "file": "anelli/c5-T1-un-uggiolina.mp4",
-   "battuta_s": 3.461538,
-   "db": -14
+   "anello": "c5-T1-un-buco-in-mezzo",
+   "file": "anelli/c5-T1-un-buco-in-mezzo.mp4",
+   "battuta_s": 2.727273,
+   "db": -16
+  },
+  {
+   "car": 482,
+   "anello": "c5-T2-le-bolle-si-fermano",
+   "file": "anelli/c5-T2-le-bolle-si-fermano.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.1
   },
   {
    "car": 768,
-   "anello": "c5-T2-il-gran-nulla",
-   "file": "anelli/c5-T2-il-gran-nulla.mp4",
-   "battuta_s": 2.307692,
-   "db": -11.5
+   "anello": "c5-T3-proprio-nulla",
+   "file": "anelli/c5-T3-proprio-nulla.mp4",
+   "battuta_s": 1.875,
+   "db": -12.8
   },
   {
-   "car": 1414,
-   "anello": "c5-T3-se-il-babbo-fosse-qui",
-   "file": "anelli/c5-T3-se-il-babbo-fosse-qui.mp4",
-   "battuta_s": 1.730769,
-   "db": -15
+   "car": 1122,
+   "anello": "c5-T4-un-ottava-che-cade",
+   "file": "anelli/c5-T4-un-ottava-che-cade.mp4",
+   "battuta_s": 3.103448,
+   "db": -14.5
   },
   {
    "car": 1663,
-   "anello": "c5-T4-un-uovo",
-   "file": "anelli/c5-T4-un-uovo.mp4",
-   "battuta_s": 1.730769,
-   "db": -9.5
+   "anello": "c5-T5-senza-il-buco",
+   "file": "anelli/c5-T5-senza-il-buco.mp4",
+   "battuta_s": 2.368421,
+   "db": -11.5
   },
   {
-   "car": 2077,
-   "anello": "c5-T4-un-uovo",
-   "file": "anelli/c5-T4-un-uovo.mp4",
-   "battuta_s": 1.730769,
-   "db": -11.0
+   "car": 1881,
+   "anello": "c5-T6-piena",
+   "file": "anelli/c5-T6-piena.mp4",
+   "battuta_s": 2.25,
+   "db": -10.3
   },
   {
    "car": 2368,
-   "anello": "c5-T5-il-tegamino",
-   "file": "anelli/c5-T5-il-tegamino.mp4",
-   "battuta_s": 1.730769,
-   "db": -13
+   "anello": "c5-T7-tac",
+   "file": "anelli/c5-T7-tac.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.5
   },
   {
-   "car": 2746,
-   "anello": "c5-T6-la-riverenza",
-   "file": "anelli/c5-T6-la-riverenza.mp4",
-   "battuta_s": 1.730769,
-   "db": -13
+   "car": 2612,
+   "anello": "c5-T8-riverenza",
+   "file": "anelli/c5-T8-riverenza.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
   },
   {
    "car": 2983,
-   "anello": "c5-T7-i-gusci-in-mano",
-   "file": "anelli/c5-T7-i-gusci-in-mano.mp4",
-   "battuta_s": 3.461538,
-   "db": -7.5
+   "anello": "c5-T9-i-piedi-nel-buco",
+   "file": "anelli/c5-T9-i-piedi-nel-buco.mp4",
+   "battuta_s": 2.142857,
+   "db": -6.1
   },
   {
    "car": 3434,
-   "anello": "c5-T8-il-paesello-vicino",
-   "file": "anelli/c5-T8-il-paesello-vicino.mp4",
-   "battuta_s": 1.875,
-   "db": -16,
+   "anello": "c5-T10-verso-il-paesello",
+   "file": "anelli/c5-T10-verso-il-paesello.mp4",
+   "battuta_s": 2.5,
+   "db": -13.3,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 812,
-   "car_fine": 872,
+   "car": 810,
+   "car_fine": 841,
    "id": "D1",
    "file": "rumori/c5-cassetti-1.mp4",
    "db": -14,
@@ -194,48 +211,22 @@
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.9,
-   "durata_min_s": 2.73,
+   "durata_min_s": 3.9,
    "nome": "Fruga nelle cassette vuote"
   },
   {
    "car": 2537,
-   "car_fine": 2575,
+   "car_fine": 2561,
    "id": "D2",
    "file": "rumori/c5-uovo-1.mp4",
-   "db": -5,
+   "db": -7,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 1.26,
    "durata_min_s": 1.26,
    "nome": "Tac! Il guscio dell’uovo"
   }
  ],
- "cinema": [
-  {
-   "car": 2368,
-   "car_fine": 2612,
-   "scena": "C1",
-   "titolo": "Dentro il guscio",
-   "file": "cinema/c5-guscio.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -7
-  },
-  {
-   "car": 2612,
-   "car_fine": 2746,
-   "scena": "C1",
-   "titolo": "Dentro il guscio",
-   "file": "cinema/c5-pulcino.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }

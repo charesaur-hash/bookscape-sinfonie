@@ -3,56 +3,91 @@
  "capitolo": 2,
  "titolo": "Capitolo II",
  "caratteri": 3827,
- "versione": 22,
+ "versione": 23,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1389,
+   "c1": 305,
+   "titolo": "Bussano alla bottega",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 305,
+   "c1": 1065,
    "titolo": "Compar Geppetto",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
+   "c0": 1065,
+   "c1": 1389,
+   "titolo": "Un’idea piovuta nel cervello",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
    "c0": 1389,
    "c1": 1803,
-   "titolo": "La solita vocina",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Chi è stato?",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
    "c0": 1803,
-   "c1": 2205,
-   "titolo": "La zuffa delle parrucche",
+   "c1": 2108,
+   "titolo": "Dalle parole ai fatti",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 2205,
-   "c1": 2861,
+   "c0": 2108,
+   "c1": 2534,
    "titolo": "La pace",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
+   "c0": 2534,
+   "c1": 2861,
+   "titolo": "Quel pezzo di legno",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
    "c0": 2861,
+   "c1": 3321,
+   "titolo": "Di chi è la colpa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3321,
    "c1": 3473,
-   "titolo": "Polendina, per la terza volta",
+   "titolo": "Un sacco e una sporta",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 3473,
+   "c1": 3708,
+   "titolo": "Buoni amici per tutta la vita",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3708,
    "c1": 3827,
-   "titolo": "A casa, col pezzo di legno",
+   "titolo": "Verso casa",
    "umore": "tenera",
    "colore": "#D08A6E"
   }
@@ -67,7 +102,15 @@
      -99
     ],
     [
+     158,
+     -99
+    ],
+    [
      188,
+     -19.5
+    ],
+    [
+     3678,
      -19.5
     ],
     [
@@ -85,8 +128,12 @@
      -99
     ],
     [
+     3678,
+     -99
+    ],
+    [
      3708,
-     -18
+     -23
     ]
    ]
   }
@@ -94,80 +141,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c2-T1-compar-geppetto",
-   "file": "anelli/c2-T1-compar-geppetto.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T1-ancora-per-terra",
+   "file": "anelli/c2-T1-ancora-per-terra.mp4",
+   "battuta_s": 2.142857,
+   "db": -14.5
+  },
+  {
+   "car": 305,
+   "anello": "c2-T2-due-canzoni",
+   "file": "anelli/c2-T2-due-canzoni.mp4",
+   "battuta_s": 2.142857,
    "db": -13.5
   },
   {
    "car": 717,
-   "anello": "c2-T1-compar-geppetto",
-   "file": "anelli/c2-T1-compar-geppetto.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T2-due-canzoni",
+   "file": "anelli/c2-T2-due-canzoni.mp4",
+   "battuta_s": 2.142857,
    "db": -16.0
   },
   {
-   "car": 1123,
-   "anello": "c2-T2-l-idea",
-   "file": "anelli/c2-T2-l-idea.mp4",
-   "battuta_s": 1.730769,
-   "db": -11
+   "car": 1065,
+   "anello": "c2-T3-girare-il-mondo",
+   "file": "anelli/c2-T3-girare-il-mondo.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.5
   },
   {
    "car": 1389,
-   "anello": "c2-T3-la-vocina",
-   "file": "anelli/c2-T3-la-vocina.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T4-no-si-no-si",
+   "file": "anelli/c2-T4-no-si-no-si.mp4",
+   "battuta_s": 2.142857,
    "db": -13.5
   },
   {
    "car": 1803,
-   "anello": "c2-T4-la-prima-zuffa",
-   "file": "anelli/c2-T4-la-prima-zuffa.mp4",
-   "battuta_s": 0.865385,
-   "db": -9
+   "anello": "c2-T5-una-contro-laltra",
+   "file": "anelli/c2-T5-una-contro-laltra.mp4",
+   "battuta_s": 1.428571,
+   "db": -8.7
+  },
+  {
+   "car": 2108,
+   "anello": "c2-T6-una-sopra-laltra",
+   "file": "anelli/c2-T6-una-sopra-laltra.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.5
+  },
+  {
+   "car": 2110,
+   "anello": "c2-T6-una-sopra-laltra",
+   "file": "anelli/c2-T6-una-sopra-laltra.mp4",
+   "battuta_s": 2.142857,
+   "db": -16.0
   },
   {
    "car": 2205,
-   "anello": "c2-T5-la-pace",
-   "file": "anelli/c2-T5-la-pace.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T6-una-sopra-laltra",
+   "file": "anelli/c2-T6-una-sopra-laltra.mp4",
+   "battuta_s": 2.142857,
    "db": -13.5
   },
   {
    "car": 2353,
-   "anello": "c2-T5-la-pace",
-   "file": "anelli/c2-T5-la-pace.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T6-una-sopra-laltra",
+   "file": "anelli/c2-T6-una-sopra-laltra.mp4",
+   "battuta_s": 2.142857,
    "db": -16.0
   },
   {
    "car": 2534,
-   "anello": "c2-T6-sul-banco",
-   "file": "anelli/c2-T6-sul-banco.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c2-T7-sul-banco",
+   "file": "anelli/c2-T7-sul-banco.mp4",
+   "battuta_s": 2.142857,
    "db": -13.5
   },
   {
    "car": 2861,
-   "anello": "c2-T7-di-chi-e-la-colpa",
-   "file": "anelli/c2-T7-di-chi-e-la-colpa.mp4",
-   "battuta_s": 1.153846,
-   "db": -11
+   "anello": "c2-T8-un-gradino-per-uno",
+   "file": "anelli/c2-T8-un-gradino-per-uno.mp4",
+   "battuta_s": 1.8,
+   "db": -11.5
   },
   {
    "car": 3321,
-   "anello": "c2-T8-un-sacco-e-una-sporta",
-   "file": "anelli/c2-T8-un-sacco-e-una-sporta.mp4",
-   "battuta_s": 1.730769,
-   "db": -10
+   "anello": "c2-T9-un-sacco-e-una-sporta",
+   "file": "anelli/c2-T9-un-sacco-e-una-sporta.mp4",
+   "battuta_s": 1.428571,
+   "db": -5.8
+  },
+  {
+   "car": 3473,
+   "anello": "c2-T10-pari",
+   "file": "anelli/c2-T10-pari.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.5
   },
   {
    "car": 3708,
-   "anello": "c2-T9-a-casa",
-   "file": "anelli/c2-T9-a-casa.mp4",
-   "battuta_s": 1.875,
-   "db": -15,
+   "anello": "c2-T11-zoppicando",
+   "file": "anelli/c2-T11-zoppicando.mp4",
+   "battuta_s": 2.25,
+   "db": -16,
    "ripeti": false
   }
  ],
@@ -177,7 +252,7 @@
    "car_fine": 223,
    "id": "D1",
    "file": "rumori/c2-bussata-1.mp4",
-   "db": -7,
+   "db": -8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -203,7 +278,7 @@
    "car_fine": 2824,
    "id": "D3",
    "file": "rumori/c2-legno-stinchi-1.mp4",
-   "db": -13,
+   "db": -17,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
@@ -212,31 +287,5 @@
    "nome": "Il legno negli stinchi"
   }
  ],
- "cinema": [
-  {
-   "car": 1389,
-   "car_fine": 1616,
-   "scena": "C1",
-   "titolo": "La solita vocina",
-   "file": "cinema/c2-rossore2.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -4
-  },
-  {
-   "car": 1616,
-   "car_fine": 1803,
-   "scena": "C1",
-   "titolo": "La solita vocina",
-   "file": "cinema/c2-no_si3.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -8
-  }
- ]
+ "cinema": []
 }

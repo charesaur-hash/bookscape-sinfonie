@@ -3,79 +3,149 @@
  "capitolo": 30,
  "titolo": "Capitolo XXX",
  "caratteri": 7062,
- "versione": 20,
+ "versione": 21,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 913,
+   "titolo": "Gl’inviti",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 913,
+   "c1": 1074,
+   "titolo": "Cantando e ballando",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1074,
    "c1": 1404,
-   "titolo": "Gli inviti",
+   "titolo": "I panini col burro",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 1404,
-   "c1": 2680,
+   "c1": 1721,
    "titolo": "Lucignolo",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 1721,
+   "c1": 2136,
+   "titolo": "Tre volte a casa sua",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2136,
+   "c1": 2795,
+   "titolo": "Sotto il portico",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2795,
+   "c1": 3620,
+   "titolo": "Sei giovedì e una domenica",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3620,
+   "c1": 4022,
+   "titolo": "No, e poi no",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 2680,
-   "c1": 4022,
-   "titolo": "Sei giovedì e una domenica",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
    "c0": 4022,
-   "c1": 5086,
-   "titolo": "«Altri due minuti»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 5086,
-   "c1": 5965,
-   "titolo": "«Mai, mai, mai»",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 5965,
-   "c1": 6488,
-   "titolo": "«Oramai ho fatto tardi»",
+   "c1": 4309,
+   "titolo": "Due minuti soli",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6488,
-   "c1": 7062,
-   "titolo": "Un lumicino in lontananza",
+   "c0": 4309,
+   "c1": 4675,
+   "titolo": "Più di cento ragazzi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4675,
+   "c1": 4865,
+   "titolo": "La Fata in pensiero",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4865,
+   "c1": 5392,
+   "titolo": "Che bel paese",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 5392,
+   "c1": 5594,
+   "titolo": "Saluti alle scuole",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5594,
+   "c1": 6103,
+   "titolo": "Due passi",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6103,
+   "c1": 6488,
+   "titolo": "Addio davvero",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6488,
+   "c1": 6811,
+   "titolo": "Un lumicino",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6811,
+   "c1": 7062,
+   "titolo": "Sì o no",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_casa-f511755.mp4",
+   "file": "rumori/c1-L_casa-piano.mp4",
    "volume": [
     [
      0,
-     -99
+     -14
     ],
     [
-     114,
-     -27.5
+     883,
+     -14
     ],
     [
      913,
@@ -92,8 +162,16 @@
      -99
     ],
     [
+     883,
+     -99
+    ],
+    [
      913,
-     -19.9
+     -20
+    ],
+    [
+     1984,
+     -20
     ],
     [
      2014,
@@ -110,8 +188,16 @@
      -99
     ],
     [
+     1984,
+     -99
+    ],
+    [
      2014,
-     -23.4
+     -20
+    ],
+    [
+     6458,
+     -20
     ],
     [
      6488,
@@ -128,8 +214,12 @@
      -99
     ],
     [
+     6458,
+     -99
+    ],
+    [
      6488,
-     -30.5
+     -24
     ]
    ]
   }
@@ -137,145 +227,165 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c30-M1-gli-inviti",
-   "file": "anelli/c30-M1-gli-inviti.mp4",
-   "battuta_s": 3.103448,
-   "db": -16
+   "anello": "c30-T1-un-tempo-prima",
+   "file": "anelli/c30-T1-un-tempo-prima.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
    "car": 913,
-   "anello": "c30-M1-gli-inviti",
-   "file": "anelli/c30-M1-gli-inviti.mp4",
-   "battuta_s": 3.103448,
-   "db": -13
+   "anello": "c30-T2-fuori-dalla-porta",
+   "file": "anelli/c30-T2-fuori-dalla-porta.mp4",
+   "battuta_s": 1.551724,
+   "db": -11.5
+  },
+  {
+   "car": 1074,
+   "anello": "c30-T3-per-farti-piacere",
+   "file": "anelli/c30-T3-per-farti-piacere.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.5
   },
   {
    "car": 1404,
-   "anello": "c30-M2-lucignolo",
-   "file": "anelli/c30-M2-lucignolo.mp4",
-   "battuta_s": 1.363636,
-   "db": -15
+   "anello": "c30-T4-secco-e-carissimo",
+   "file": "anelli/c30-T4-secco-e-carissimo.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 1721,
+   "anello": "c30-T5-tre-volte-la-stanza-vuota",
+   "file": "anelli/c30-T5-tre-volte-la-stanza-vuota.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.9
   },
   {
    "car": 2136,
-   "anello": "c30-M2-lucignolo",
-   "file": "anelli/c30-M2-lucignolo.mp4",
-   "battuta_s": 1.363636,
-   "db": -18
+   "anello": "c30-T6-due-notizie-insieme",
+   "file": "anelli/c30-T6-due-notizie-insieme.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.9
   },
   {
-   "car": 2680,
-   "anello": "c30-M3-sei-giovedi-e-una-domenica",
-   "file": "anelli/c30-M3-sei-giovedi-e-una-domenica.mp4",
-   "battuta_s": 1.363636,
-   "db": -14
+   "car": 2795,
+   "anello": "c30-T7-la-settima-si-apre",
+   "file": "anelli/c30-T7-la-settima-si-apre.mp4",
+   "battuta_s": 1.730769,
+   "db": -10.3
+  },
+  {
+   "car": 3620,
+   "anello": "c30-T8-primo-addio",
+   "file": "anelli/c30-T8-primo-addio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.8
   },
   {
    "car": 4022,
-   "anello": "c30-M4-altri-due-minuti",
-   "file": "anelli/c30-M4-altri-due-minuti.mp4",
-   "battuta_s": 1.5,
-   "db": -19
+   "anello": "c30-T9-altre-due-battute",
+   "file": "anelli/c30-T9-altre-due-battute.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.9
   },
   {
-   "car": 5086,
-   "anello": "c30-M5-mai-mai-mai",
-   "file": "anelli/c30-M5-mai-mai-mai.mp4",
-   "battuta_s": 1.428572,
-   "db": -14
+   "car": 4309,
+   "anello": "c30-T10-a-passo-di-ruota",
+   "file": "anelli/c30-T10-a-passo-di-ruota.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 5965,
-   "anello": "c30-M6-ormai-ho-fatto-tardi",
-   "file": "anelli/c30-M6-ormai-ho-fatto-tardi.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 4675,
+   "anello": "c30-T11-secondo-addio",
+   "file": "anelli/c30-T11-secondo-addio.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
+  },
+  {
+   "car": 4865,
+   "anello": "c30-T12-la-melodia-dell-altro",
+   "file": "anelli/c30-T12-la-melodia-dell-altro.mp4",
+   "battuta_s": 2.4,
+   "db": -5.8
+  },
+  {
+   "car": 5392,
+   "anello": "c30-T13-scolaresca-di-spalle",
+   "file": "anelli/c30-T13-scolaresca-di-spalle.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.5
+  },
+  {
+   "car": 5594,
+   "anello": "c30-T14-due-passi-e-si-volta",
+   "file": "anelli/c30-T14-due-passi-e-si-volta.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.1
+  },
+  {
+   "car": 6103,
+   "anello": "c30-T15-la-quarta-e-una-domanda",
+   "file": "anelli/c30-T15-la-quarta-e-una-domanda.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.1
   },
   {
    "car": 6488,
-   "anello": "c30-M7-un-lumicino-in-lontananza",
-   "file": "anelli/c30-M7-un-lumicino-in-lontananza.mp4",
-   "battuta_s": 3.82,
-   "db": -20,
+   "anello": "c30-T16-zanzara",
+   "file": "anelli/c30-T16-zanzara.mp4",
+   "battuta_s": 4.0,
+   "db": -16.6
+  },
+  {
+   "car": 6811,
+   "anello": "c30-T17-si-posa-altrove",
+   "file": "anelli/c30-T17-si-posa-altrove.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1022,
-   "car_fine": 1073,
+   "car": 1042,
+   "car_fine": 1072,
    "id": "D1",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -15.6,
+   "db": -16.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_min_s": 0.91,
    "nome": "Esce di casa"
   },
   {
-   "car": 1918,
-   "car_fine": 2013,
+   "car": 1842,
+   "car_fine": 1871,
    "id": "D2",
    "file": "rumori/bussa-2.mp4",
-   "db": -11.8,
+   "db": -20.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.42,
-   "durata_min_s": 0.99,
-   "nome": "Cerca Lucignolo"
+   "durata_min_s": 1.42,
+   "nome": "Bussa da Lucignolo"
   },
   {
    "car": 5618,
-   "car_fine": 5710,
+   "car_fine": 5653,
    "id": "D3",
    "file": "rumori/passi_ghiaia-1.mp4",
-   "db": -2.8,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Due passi, e si volta"
-  },
-  {
-   "car": 6599,
-   "car_fine": 6721,
-   "id": "D4",
-   "file": "rumori/bubboli-m475481-30-lontano.mp4",
-   "db": -16.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "I bubboli"
+   "durata_min_s": 5.0,
+   "nome": "Due passi"
   }
  ],
- "cinema": [
-  {
-   "car": 6533,
-   "car_fine": 6877,
-   "scena": "C1",
-   "titolo": "Un lumicino",
-   "file": "cinema/c30-lume.mp4",
-   "db": -15.0,
-   "entra_s": 1.2,
-   "ripeti": true,
-   "spazio_db": -5
-  },
-  {
-   "car": 6877,
-   "car_fine": 7061,
-   "scena": "C1",
-   "titolo": "Un lumicino",
-   "file": "cinema/c30-mai.mp4",
-   "db": -13.0,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }

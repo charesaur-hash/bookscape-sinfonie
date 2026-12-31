@@ -3,38 +3,107 @@
  "capitolo": 19,
  "titolo": "Capitolo XIX",
  "caratteri": 5508,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1388,
-   "titolo": "Tic, tac, tic, tac",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 1388,
-   "c1": 3288,
-   "titolo": "Il Pappagallo",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 3288,
-   "c1": 4602,
-   "titolo": "Il giudice Gorilla",
+   "c1": 445,
+   "titolo": "Tic tac",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 445,
+   "c1": 904,
+   "titolo": "Centomila",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 904,
+   "c1": 1388,
+   "titolo": "La piccola buca",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1388,
+   "c1": 1853,
+   "titolo": "Un grosso pappagallo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1853,
+   "c1": 2736,
+   "titolo": "Quei barbagianni",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2736,
+   "c1": 2998,
+   "titolo": "Come il vento",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2998,
+   "c1": 3444,
+   "titolo": "E scava, scava, scava",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3444,
+   "c1": 3746,
+   "titolo": "Il giudice",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 3746,
+   "c1": 4131,
+   "titolo": "Per filo e per segno",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4131,
+   "c1": 4602,
+   "titolo": "La sentenza",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
    "c0": 4602,
-   "c1": 5508,
-   "titolo": "«Sono un malandrino anch’io»",
+   "c1": 4745,
+   "titolo": "Quattro lunghissimi mesi",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4745,
+   "c1": 5105,
+   "titolo": "Grandi feste pubbliche",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 5105,
+   "c1": 5508,
+   "titolo": "Il carceriere",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -48,11 +117,39 @@
     ],
     [
      94,
-     -17.7
+     -21
+    ],
+    [
+     874,
+     -21
     ],
     [
      904,
      -99
+    ],
+    [
+     3258,
+     -99
+    ],
+    [
+     3288,
+     -21
+    ],
+    [
+     4572,
+     -21
+    ],
+    [
+     4602,
+     -99
+    ],
+    [
+     4715,
+     -99
+    ],
+    [
+     4745,
+     -22
     ]
    ]
   },
@@ -65,8 +162,16 @@
      -99
     ],
     [
+     874,
+     -99
+    ],
+    [
      904,
-     -20.0
+     -21
+    ],
+    [
+     3258,
+     -21
     ],
     [
      3288,
@@ -76,24 +181,6 @@
   },
   {
    "id": "A3",
-   "file": "rumori/L_paese-f690572.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     3288,
-     -15.0
-    ],
-    [
-     4602,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A4",
    "file": "rumori/L_prigione-2.mp4",
    "volume": [
     [
@@ -101,26 +188,20 @@
      -99
     ],
     [
+     4572,
+     -99
+    ],
+    [
      4602,
-     -7.2
+     -6
+    ],
+    [
+     4715,
+     -6
     ],
     [
      4745,
      -99
-    ]
-   ]
-  },
-  {
-   "id": "A5",
-   "file": "rumori/L_paese-f690572.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     4745,
-     -16.6
     ]
    ]
   }
@@ -128,141 +209,144 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c19-M1-tic-tac-tic-tac",
-   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "anello": "c19-T1-come-un-orologio-da-sala",
+   "file": "anelli/c19-T1-come-un-orologio-da-sala.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.5
   },
   {
    "car": 445,
-   "anello": "c19-M1-tic-tac-tic-tac",
-   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "anello": "c19-T2-un-tono-piu-su",
+   "file": "anelli/c19-T2-un-tono-piu-su.mp4",
+   "battuta_s": 1.666667,
+   "db": -11.5
   },
   {
    "car": 904,
-   "anello": "c19-M1-tic-tac-tic-tac",
-   "file": "anelli/c19-M1-tic-tac-tic-tac.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "anello": "c19-T3-tre-volte-nulla",
+   "file": "anelli/c19-T3-tre-volte-nulla.mp4",
+   "battuta_s": 4.0,
+   "db": -16
   },
   {
    "car": 1388,
-   "anello": "c19-M2-il-pappagallo",
-   "file": "anelli/c19-M2-il-pappagallo.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c19-T4-ride-a-scale",
+   "file": "anelli/c19-T4-ride-a-scale.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
-   "car": 1980,
-   "anello": "c19-M2-il-pappagallo",
-   "file": "anelli/c19-M2-il-pappagallo.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 1853,
+   "anello": "c19-T5-chi-ha-pagato",
+   "file": "anelli/c19-T5-chi-ha-pagato.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.5
   },
   {
-   "car": 3288,
-   "anello": "c19-M3-il-giudice-gorilla",
-   "file": "anelli/c19-M3-il-giudice-gorilla.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "car": 2736,
+   "anello": "c19-T6-da-destra-a-sinistra",
+   "file": "anelli/c19-T6-da-destra-a-sinistra.mp4",
+   "battuta_s": 2.0,
+   "db": -11.5
+  },
+  {
+   "car": 2998,
+   "anello": "c19-T7-non-trova-il-fondo",
+   "file": "anelli/c19-T7-non-trova-il-fondo.mp4",
+   "battuta_s": 2.068966,
+   "db": -8.7
+  },
+  {
+   "car": 3444,
+   "anello": "c19-T8-entra-come-un-re",
+   "file": "anelli/c19-T8-entra-come-un-re.mp4",
+   "battuta_s": 4.0,
+   "db": -10.3
+  },
+  {
+   "car": 3746,
+   "anello": "c19-T9-sembra-giustizia",
+   "file": "anelli/c19-T9-sembra-giustizia.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.5
+  },
+  {
+   "car": 4131,
+   "anello": "c19-T10-prima-la-cadenza",
+   "file": "anelli/c19-T10-prima-la-cadenza.mp4",
+   "battuta_s": 4.0,
+   "db": -5.8
   },
   {
    "car": 4602,
-   "anello": "c19-M4-un-malandrino-anch-io",
-   "file": "anelli/c19-M4-un-malandrino-anch-io.mp4",
-   "battuta_s": 1.160257,
-   "db": -9,
-   "ripeti": false
+   "anello": "c19-T11-una-nota-per-mese",
+   "file": "anelli/c19-T11-una-nota-per-mese.mp4",
+   "battuta_s": 4.8,
+   "db": -17
+  },
+  {
+   "car": 4745,
+   "anello": "c19-T12-luminarie",
+   "file": "anelli/c19-T12-luminarie.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.3
   },
   {
    "car": 5105,
-   "anello": "c19-M4-un-malandrino-anch-io",
-   "file": "anelli/c19-M4-un-malandrino-anch-io.mp4",
-   "battuta_s": 1.160257,
-   "db": -12,
+   "anello": "c19-T13-numero-chiuso",
+   "file": "anelli/c19-T13-numero-chiuso.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.5
+  },
+  {
+   "car": 5337,
+   "anello": "c19-T14-mille-ragioni-b",
+   "file": "anelli/c19-T14-mille-ragioni-b.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 205,
-   "car_fine": 263,
+   "car": 1403,
+   "car_fine": 1433,
    "id": "D1",
-   "file": "rumori/passi_ghiaia-3.mp4",
-   "db": -5.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Verso il Campo dei miracoli"
-  },
-  {
-   "car": 1409,
-   "car_fine": 1565,
-   "id": "D2",
    "file": "rumori/pappagallo-f845711.mp4",
-   "db": -9.4,
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_max_s": 3,
+   "durata_min_s": 3,
    "nome": "La risata del Pappagallo"
   },
   {
-   "car": 1742,
-   "car_fine": 1852,
-   "id": "D3",
-   "file": "rumori/acqua_spruzzo-4.mp4",
-   "db": -14.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "Annaffia di nuovo"
-  },
-  {
-   "car": 3160,
-   "car_fine": 3287,
-   "id": "D4",
-   "file": "rumori/scava-2.mp4",
-   "db": -13.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Scava con le unghie"
-  },
-  {
-   "car": 4093,
-   "car_fine": 4130,
-   "id": "D5",
+   "car": 4111,
+   "car_fine": 4129,
+   "id": "D2",
    "file": "rumori/campanello_mano-f438229.mp4",
-   "db": -17.5,
+   "db": -18,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
+   "durata_min_s": 2.5,
    "nome": "Il campanello del giudice"
   },
   {
    "car": 5453,
-   "car_fine": 5507,
-   "id": "D6",
+   "car_fine": 5485,
+   "id": "D3",
    "file": "rumori/porta_ferro-3.mp4",
-   "db": -4.6,
+   "db": -10,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 1.02,
-   "durata_min_s": 0.71,
+   "durata_min_s": 1.02,
    "nome": "Le porte della prigione"
   }
- ]
+ ],
+ "cinema": []
 }

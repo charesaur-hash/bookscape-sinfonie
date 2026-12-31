@@ -3,13 +3,13 @@
  "capitolo": 6,
  "titolo": "Capitolo VI",
  "caratteri": 2426,
- "versione": 22,
+ "versione": 23,
  "regole": {
   "distanza_minima_s": 1.2,
   "cinema": {
    "passaggio_s": 1.5,
    "esce_s": 1.8,
-   "sinfonia_esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
    "sinfonia_rientra_s": 0.5
   }
  },
@@ -17,49 +17,70 @@
   {
    "c0": 0,
    "c1": 378,
-   "titolo": "Una nottataccia d’inferno",
+   "titolo": "Una nottataccia",
    "umore": "tempesta",
    "colore": "#4A6491"
   },
   {
    "c0": 378,
    "c1": 649,
-   "titolo": "Un centinaio di salti",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "titolo": "La fame e la paura",
+   "umore": "tempesta",
+   "colore": "#4A6491"
   },
   {
    "c0": 649,
+   "c1": 816,
+   "titolo": "Le finestre chiuse",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 816,
    "c1": 990,
-   "titolo": "Il paese dei morti",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "titolo": "Il campanello",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 990,
-   "c1": 1749,
-   "titolo": "Il vecchino col berretto da notte",
+   "c1": 1549,
+   "titolo": "Il vecchio col berretto da notte",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1549,
+   "c1": 1749,
+   "titolo": "Dalla testa ai piedi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 1749,
    "c1": 2120,
    "titolo": "I piedi sul caldano",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
    "c0": 2120,
+   "c1": 2358,
+   "titolo": "Verso il giorno",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2358,
    "c1": 2426,
-   "titolo": "La voce di Geppetto",
+   "titolo": "Una voce dalla strada",
    "umore": "tenera",
    "colore": "#D08A6E"
   }
  ],
  "letti": [
   {
-   "id": "c6-A1",
+   "id": "A1",
    "file": "rumori/c6-A1-tempesta-secca.mp4",
    "volume": [
     [
@@ -71,13 +92,17 @@
      -11
     ],
     [
+     619,
+     -11
+    ],
+    [
      649,
      -99
     ]
    ]
   },
   {
-   "id": "c6-A2",
+   "id": "A2",
    "file": "rumori/c6-A2-paese-deserto.mp4",
    "volume": [
     [
@@ -85,7 +110,15 @@
      -99
     ],
     [
+     619,
+     -99
+    ],
+    [
      649,
+     -19.5
+    ],
+    [
+     1719,
      -19.5
     ],
     [
@@ -95,7 +128,7 @@
    ]
   },
   {
-   "id": "c6-A3",
+   "id": "A3",
    "file": "rumori/c6-A3b-caldano-vento.mp4",
    "volume": [
     [
@@ -103,8 +136,16 @@
      -99
     ],
     [
+     1719,
+     -99
+    ],
+    [
      1749,
-     -17
+     -21
+    ],
+    [
+     2090,
+     -21
     ],
     [
      2120,
@@ -113,20 +154,20 @@
    ]
   },
   {
-   "id": "c6-A4",
-   "file": "rumori/c6-A4b-alba.mp4",
+   "id": "A4",
+   "file": "rumori/c6-A4c-alba.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     2120,
-     -22
+     2090,
+     -99
     ],
     [
-     2425,
-     -99
+     2120,
+     -22
     ]
    ]
   }
@@ -134,58 +175,86 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c6-T1-la-nottataccia",
-   "file": "anelli/c6-T1-la-nottataccia.mp4",
-   "battuta_s": 2.307692,
-   "db": -11.5
+   "anello": "c6-T1-nottataccia",
+   "file": "anelli/c6-T1-nottataccia.mp4",
+   "battuta_s": 3.157895,
+   "db": -4.8
   },
   {
    "car": 378,
-   "anello": "c6-T2-la-carriera",
-   "file": "anelli/c6-T2-la-carriera.mp4",
-   "battuta_s": 1.730769,
-   "db": -7.5
+   "anello": "c6-T2-piu-forte-della-paura",
+   "file": "anelli/c6-T2-piu-forte-della-paura.mp4",
+   "battuta_s": 1.5,
+   "db": -8.2
   },
   {
    "car": 649,
-   "anello": "c6-T3-il-paese-dei-morti",
-   "file": "anelli/c6-T3-il-paese-dei-morti.mp4",
-   "battuta_s": 3.461538,
-   "db": -17
+   "anello": "c6-T3-nemmeno-un-cane",
+   "file": "anelli/c6-T3-nemmeno-un-cane.mp4",
+   "battuta_s": 4.285714,
+   "db": -18
+  },
+  {
+   "car": 816,
+   "anello": "c6-T4-a-distesa",
+   "file": "anelli/c6-T4-a-distesa.mp4",
+   "battuta_s": 1.730769,
+   "db": -12.5
   },
   {
    "car": 990,
-   "anello": "c6-T4-il-vecchino",
-   "file": "anelli/c6-T4-il-vecchino.mp4",
-   "battuta_s": 1.730769,
-   "db": -13
+   "anello": "c6-T5-col-berretto-da-notte",
+   "file": "anelli/c6-T5-col-berretto-da-notte.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 1549,
+   "anello": "c6-T6-viene-giu-l-accordo",
+   "file": "anelli/c6-T6-viene-giu-l-accordo.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.3
+  },
+  {
+   "car": 1749,
+   "anello": "c6-T7-la-piu-dolce",
+   "file": "anelli/c6-T7-la-piu-dolce.mp4",
+   "battuta_s": 3.103448,
+   "db": -14.5
   },
   {
    "car": 2120,
-   "anello": "c6-T5-la-voce-di-geppetto",
-   "file": "anelli/c6-T5-la-voce-di-geppetto.mp4",
-   "battuta_s": 1.875,
-   "db": -15,
+   "anello": "c6-T8-come-fossero-d-un-altro",
+   "file": "anelli/c6-T8-come-fossero-d-un-altro.mp4",
+   "battuta_s": 3.0,
+   "db": -16
+  },
+  {
+   "car": 2358,
+   "anello": "c6-T9-dalla-strada",
+   "file": "anelli/c6-T9-dalla-strada.mp4",
+   "battuta_s": 2.5,
+   "db": -14.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 147,
-   "car_fine": 270,
+   "car_fine": 165,
    "id": "D1",
    "file": "rumori/c6-tuono-1.mp4",
    "db": -13.6,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 8.21,
    "durata_min_s": 8.21,
    "nome": "Il tuono"
   },
   {
-   "car": 930,
-   "car_fine": 997,
+   "car": 912,
+   "car_fine": 939,
    "id": "D2",
    "file": "rumori/c6-campanello-1.mp4",
    "db": -17.3,
@@ -193,37 +262,22 @@
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.48,
-   "durata_min_s": 3.14,
+   "durata_min_s": 4.48,
    "nome": "Il campanello tirato a distesa"
   },
   {
-   "car": 1640,
-   "car_fine": 1688,
+   "car": 1613,
+   "car_fine": 1629,
    "id": "D3",
    "file": "rumori/c6-catinella-1.mp4",
-   "db": -12,
+   "db": -14,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
+   "priorita": 2,
+   "spazio_db": -3,
    "durata_max_s": 3.2,
    "durata_min_s": 3.2,
    "nome": "La catinellata"
   }
  ],
- "cinema": [
-  {
-   "car": 1749,
-   "car_fine": 2120,
-   "scena": "C1",
-   "titolo": "I piedi sul caldano",
-   "file": "cinema/c6-caldano.mp4",
-   "db": -10.5,
-   "entra_s": 0.12,
-   "ripeti": true,
-   "stacco_s": -1.15,
-   "tace_ambiente": false,
-   "esce_s": 1.2,
-   "ambiente_db": -5
-  }
- ]
+ "cinema": []
 }
