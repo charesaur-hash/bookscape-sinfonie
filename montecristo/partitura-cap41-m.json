@@ -3,55 +3,100 @@
  "capitolo": 41,
  "titolo": "Bertuccio",
  "caratteri": 9299,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1763,
-   "titolo": "Diecimila franchi l’uno",
+   "c1": 972,
+   "titolo": "Sei minuti di corsa",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 1763,
+   "c0": 972,
+   "c1": 2545,
+   "titolo": "Il mezzo cerchio",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2545,
    "c1": 3590,
-   "titolo": "E il notaro? È nel salotto",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Il notaro",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 3590,
-   "c1": 5439,
+   "c1": 4425,
    "titolo": "Auteuil",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 4425,
+   "c1": 5439,
+   "titolo": "Una graziosa proprietà",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 5439,
+   "c1": 6651,
+   "titolo": "La tara legale",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6651,
    "c1": 7447,
-   "titolo": "Una confessione da verificare",
+   "titolo": "Confessione o terrore",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 7447,
-   "c1": 9299,
-   "titolo": "I cavalli di S. E.!",
+   "c1": 7990,
+   "titolo": "No, eccellenza, no",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7990,
+   "c1": 8781,
+   "titolo": "Io andare ad Auteuil!",
    "umore": "paura",
    "colore": "#4F72A8"
+  },
+  {
+   "c0": 8781,
+   "c1": 9299,
+   "titolo": "Nel sedile davanti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_strada-1.mp4",
    "volume": [
     [
      0,
-     -19.9
+     -19.7
+    ],
+    [
+     944,
+     -19.7
     ],
     [
      972,
@@ -61,15 +106,23 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_giardino-2.mp4",
+   "file": "rumori/L_campagna-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     944,
+     -99
+    ],
+    [
      972,
-     -19.1
+     -25.1
+    ],
+    [
+     2247,
+     -25.1
     ],
     [
      2281,
@@ -79,15 +132,35 @@
   },
   {
    "id": "A3",
-   "file": "rumori/L_orologio-2.mp4",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     2247,
+     -99
+    ],
+    [
      2281,
-     -23.1
+     -19.8
+    ],
+    [
+     6623,
+     -19.8
+    ],
+    [
+     6651,
+     -14.8
+    ],
+    [
+     7413,
+     -14.8
+    ],
+    [
+     7447,
+     -19.8
     ]
    ]
   }
@@ -95,59 +168,73 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c41-M1-campi-elisi",
-   "file": "anelli/c41-M1-campi-elisi.mp4",
-   "battuta_s": 3.0,
-   "db": -7.5
+   "anello": "c41-T1-sei-minuti",
+   "file": "anelli/c41-T1-sei-minuti.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 1763,
-   "anello": "c41-M2-tre-scalini",
-   "file": "anelli/c41-M2-tre-scalini.mp4",
-   "battuta_s": 2.5,
-   "db": -12
+   "car": 972,
+   "anello": "c41-T2-le-quattro",
+   "file": "anelli/c41-T2-le-quattro.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 2281,
-   "anello": "c41-M2-tre-scalini",
-   "file": "anelli/c41-M2-tre-scalini.mp4",
-   "battuta_s": 2.5,
-   "db": -9
-  },
-  {
-   "car": 2857,
-   "anello": "c41-M2-tre-scalini",
-   "file": "anelli/c41-M2-tre-scalini.mp4",
-   "battuta_s": 2.5,
-   "db": -12
+   "car": 2545,
+   "anello": "c41-T3-il-notaro",
+   "file": "anelli/c41-T3-il-notaro.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 3590,
-   "anello": "c41-M3-la-casa-che-compra",
-   "file": "anelli/c41-M3-la-casa-che-compra.mp4",
-   "battuta_s": 3.0,
+   "anello": "c41-T4-auteuil",
+   "file": "anelli/c41-T4-auteuil.mp4",
+   "battuta_s": 2.857143,
    "db": -11
+  },
+  {
+   "car": 4425,
+   "anello": "c41-T5-una-graziosa-proprieta",
+   "file": "anelli/c41-T5-una-graziosa-proprieta.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 5439,
-   "anello": "c41-M4-fra-un-ora-sapro-tutto",
-   "file": "anelli/c41-M4-fra-un-ora-sapro-tutto.mp4",
-   "battuta_s": 3.0,
-   "db": -11
+   "anello": "c41-T6-la-tara-legale",
+   "file": "anelli/c41-T6-la-tara-legale.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 6436,
-   "anello": "c41-M4-fra-un-ora-sapro-tutto",
-   "file": "anelli/c41-M4-fra-un-ora-sapro-tutto.mp4",
-   "battuta_s": 3.0,
-   "db": -8
+   "car": 6651,
+   "anello": "c41-T7-una-chiavetta-al-collo",
+   "file": "anelli/c41-T7-una-chiavetta-al-collo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 7447,
-   "anello": "c41-M5-i-cavalli-di-s-e",
-   "file": "anelli/c41-M5-i-cavalli-di-s-e.mp4",
-   "battuta_s": 2.728986,
-   "db": -11,
+   "anello": "c41-T8-no-eccellenza-no",
+   "file": "anelli/c41-T8-no-eccellenza-no.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 7990,
+   "anello": "c41-T9-io-andare-ad-auteuil",
+   "file": "anelli/c41-T9-io-andare-ad-auteuil.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 8781,
+   "anello": "c41-T10-nel-sedile-davanti",
+   "file": "anelli/c41-T10-nel-sedile-davanti.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -157,7 +244,7 @@
    "car_fine": 971,
    "id": "D1",
    "file": "rumori/cavallo_galoppo-4-lontano.mp4",
-   "db": -6.2,
+   "db": -19.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -170,7 +257,7 @@
    "car_fine": 1356,
    "id": "D2",
    "file": "rumori/cancello-4.mp4",
-   "db": -4.1,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -183,7 +270,7 @@
    "car_fine": 1387,
    "id": "D3",
    "file": "rumori/carrozza_arriva-4.mp4",
-   "db": -2.6,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -192,24 +279,11 @@
    "nome": "carrozza arriva"
   },
   {
-   "car": 1711,
-   "car_fine": 1767,
-   "id": "D4",
-   "file": "rumori/passi_pietra-4.mp4",
-   "db": -8.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi pietra"
-  },
-  {
    "car": 2467,
    "car_fine": 2544,
    "id": "D5",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -2.6,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -218,24 +292,11 @@
    "nome": "porta apre"
   },
   {
-   "car": 3075,
-   "car_fine": 3212,
-   "id": "D6",
-   "file": "rumori/foglio-4.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "foglio"
-  },
-  {
    "car": 5282,
    "car_fine": 5438,
    "id": "D7",
    "file": "rumori/penna-4.mp4",
-   "db": -5.7,
+   "db": -12.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -244,24 +305,11 @@
    "nome": "penna"
   },
   {
-   "car": 5543,
-   "car_fine": 5699,
-   "id": "D8",
-   "file": "rumori/foglio-1.mp4",
-   "db": -1.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "foglio"
-  },
-  {
    "car": 6436,
    "car_fine": 6595,
    "id": "D9",
    "file": "rumori/porta_chiude-4.mp4",
-   "db": -6.9,
+   "db": -15.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -274,7 +322,7 @@
    "car_fine": 6841,
    "id": "D10",
    "file": "rumori/chiavi-1.mp4",
-   "db": 0,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -287,7 +335,7 @@
    "car_fine": 7446,
    "id": "D11",
    "file": "rumori/campanello-4.mp4",
-   "db": -14.5,
+   "db": -22.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -300,7 +348,7 @@
    "car_fine": 8686,
    "id": "D12",
    "file": "rumori/passi_corsa-1.mp4",
-   "db": -5.9,
+   "db": -8.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -309,24 +357,11 @@
    "nome": "passi corsa"
   },
   {
-   "car": 8687,
-   "car_fine": 8780,
-   "id": "D13",
-   "file": "rumori/penna-5.mp4",
-   "db": -7.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "penna"
-  },
-  {
    "car": 8781,
    "car_fine": 8844,
    "id": "D14",
    "file": "rumori/carrozza_arriva-5-lontano.mp4",
-   "db": -8.3,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -334,5 +369,6 @@
    "durata_min_s": 3.91,
    "nome": "carrozza arriva"
   }
- ]
+ ],
+ "cinema": []
 }

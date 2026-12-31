@@ -3,139 +3,248 @@
  "capitolo": 47,
  "titolo": "Ideologia",
  "caratteri": 23053,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1636,
-   "titolo": "La statua della legge",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c1": 1148,
+   "titolo": "La legge",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1636,
+   "c0": 1148,
    "c1": 3087,
-   "titolo": "Il ballo di un quarto d’ora",
+   "titolo": "Una fortezza",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 3087,
-   "c1": 4530,
-   "titolo": "Da Pietroburgo alla China",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 4530,
-   "c1": 6237,
-   "titolo": "Un dovere di riconoscenza",
+   "c1": 5241,
+   "titolo": "La visita",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5241,
+   "c1": 6237,
+   "titolo": "Una freddezza di gelo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
    "c0": 6237,
    "c1": 7682,
-   "titolo": "Vi occupate di geografia?",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "La carta geografica",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 7682,
-   "c1": 9296,
-   "titolo": "Credete di far qualche cosa?",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c1": 8562,
+   "titolo": "Un laido bruco",
+   "umore": "ira",
+   "colore": "#A8614F"
   },
   {
-   "c0": 9296,
-   "c1": 10685,
-   "titolo": "Tutti i codici della terra",
+   "c0": 8562,
+   "c1": 9692,
+   "titolo": "Il piede zoppo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 9692,
+   "c1": 10685,
+   "titolo": "Le leggi di tutti i paesi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
    "c0": 10685,
-   "c1": 12567,
-   "titolo": "Attila e l’angelo",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 11650,
+   "titolo": "Il martello di Dio",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   },
   {
-   "c0": 12567,
+   "c0": 11650,
+   "c1": 13258,
+   "titolo": "E perché no?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 13258,
    "c1": 14127,
-   "titolo": "Vi avviso ora",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 14127,
-   "c1": 15971,
-   "titolo": "Il mio regno è grande come il mondo",
+   "titolo": "Esseri invisibili",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
+   "c0": 14127,
+   "c1": 15971,
+   "titolo": "Il mio regno",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
    "c0": 15971,
-   "c1": 17699,
+   "c1": 17132,
    "titolo": "Sbaglio, o delitto",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "umore": "paura",
+   "colore": "#4F72A8"
   },
   {
-   "c0": 17699,
-   "c1": 19134,
-   "titolo": "Son solo in questo mondo",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 19134,
-   "c1": 20792,
-   "titolo": "Il sig. Noirtier",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 20792,
-   "c1": 22001,
-   "titolo": "La giustizia ha colpito un solo",
+   "c0": 17132,
+   "c1": 18425,
+   "titolo": "Al di sopra di tutti",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 22001,
-   "c1": 23053,
-   "titolo": "Un ruggito nel profondo del cuore",
+   "c0": 18425,
+   "c1": 18572,
+   "titolo": "Strumento della Provvidenza",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 18572,
+   "c1": 19134,
+   "titolo": "Son solo in questo mondo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 19134,
+   "c1": 21400,
+   "titolo": "Noirtier",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 21400,
+   "c1": 21751,
+   "titolo": "Due figli",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 21751,
+   "c1": 22753,
+   "titolo": "Un ruggito",
    "umore": "ira",
    "colore": "#A8614F"
+  },
+  {
+   "c0": 22753,
+   "c1": 23053,
+   "titolo": "L’antidoto",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_salotto-3.mp4",
-   "volume": [
-    [
-     0,
-     -26.5
-    ]
-   ]
-  },
-  {
    "id": "A2",
-   "file": "rumori/L_orologio-2.mp4",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     3057,
+     -99
+    ],
+    [
      3087,
-     -23.3
+     -17.7
+    ],
+    [
+     7644,
+     -17.7
+    ],
+    [
+     7682,
+     -20.7
+    ],
+    [
+     11615,
+     -20.7
+    ],
+    [
+     11650,
+     -14.7
+    ],
+    [
+     14068,
+     -14.7
+    ],
+    [
+     14106,
+     -20.7
+    ],
+    [
+     18394,
+     -20.7
+    ],
+    [
+     18425,
+     -13.7
+    ],
+    [
+     19100,
+     -13.7
+    ],
+    [
+     19134,
+     -19.7
+    ],
+    [
+     20760,
+     -19.7
+    ],
+    [
+     20792,
+     -15.7
+    ],
+    [
+     22762,
+     -15.7
+    ],
+    [
+     22782,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "AF",
+   "file": "rumori/L_finestra_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -23.1
+    ],
+    [
+     3057,
+     -23.1
+    ],
+    [
+     3087,
+     -99
     ]
    ]
   }
@@ -143,122 +252,164 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c47-M1-una-fortezza-inespugnabile",
-   "file": "anelli/c47-M1-una-fortezza-inespugnabile.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c47-T1-la-legge",
+   "file": "anelli/c47-T1-la-legge.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 1636,
-   "anello": "c47-M2-avversario-sordo-ma-accanito",
-   "file": "anelli/c47-M2-avversario-sordo-ma-accanito.mp4",
-   "battuta_s": 3.636364,
-   "db": -9
+   "car": 1148,
+   "anello": "c47-T2-una-fortezza",
+   "file": "anelli/c47-T2-una-fortezza.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 2589,
+   "anello": "c47-T3-whist",
+   "file": "anelli/c47-T3-whist.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 3087,
-   "anello": "c47-M3-una-linea-di-sangue",
-   "file": "anelli/c47-M3-una-linea-di-sangue.mp4",
+   "anello": "c47-T4-la-visita",
+   "file": "anelli/c47-T4-la-visita.mp4",
    "battuta_s": 2.857143,
-   "db": -8.5
+   "db": -11
   },
   {
    "car": 4530,
-   "anello": "c47-M4-il-colpo-sull-armatura",
-   "file": "anelli/c47-M4-il-colpo-sull-armatura.mp4",
-   "battuta_s": 2.045455,
-   "db": -11.5
+   "anello": "c47-T5-la-statua-vivente",
+   "file": "anelli/c47-T5-la-statua-vivente.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 5241,
+   "anello": "c47-T6-una-freddezza-di-gelo",
+   "file": "anelli/c47-T6-una-freddezza-di-gelo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 5741,
-   "anello": "c47-M4-il-colpo-sull-armatura",
-   "file": "anelli/c47-M4-il-colpo-sull-armatura.mp4",
-   "battuta_s": 2.045455,
-   "db": -8.5
-  },
-  {
-   "car": 6237,
-   "anello": "c47-M5-uno-studio-fisiologico",
-   "file": "anelli/c47-M5-uno-studio-fisiologico.mp4",
-   "battuta_s": 2.5,
-   "db": -12
+   "anello": "c47-T7-la-carta-geografica",
+   "file": "anelli/c47-T7-la-carta-geografica.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 7682,
-   "anello": "c47-M6-la-legge-del-taglione",
-   "file": "anelli/c47-M6-la-legge-del-taglione.mp4",
-   "battuta_s": 3.947368,
-   "db": -11.5
+   "anello": "c47-T8-un-laido-bruco",
+   "file": "anelli/c47-T8-un-laido-bruco.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 9296,
-   "anello": "c47-M7-voi-avete-fatto-ben-poco",
-   "file": "anelli/c47-M7-voi-avete-fatto-ben-poco.mp4",
-   "battuta_s": 2.222222,
-   "db": -12
+   "car": 8258,
+   "anello": "c47-T9-il-taglione",
+   "file": "anelli/c47-T9-il-taglione.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 10239,
-   "anello": "c47-M7-voi-avete-fatto-ben-poco",
-   "file": "anelli/c47-M7-voi-avete-fatto-ben-poco.mp4",
-   "battuta_s": 2.222222,
+   "car": 9692,
+   "anello": "c47-T10-leggi-di-tutti-i-paesi",
+   "file": "anelli/c47-T10-leggi-di-tutti-i-paesi.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 10605,
+   "anello": "c47-T11-il-martello-di-dio",
+   "file": "anelli/c47-T11-il-martello-di-dio.mp4",
+   "battuta_s": 2.857143,
    "db": -9
   },
   {
-   "car": 10685,
-   "anello": "c47-M8-il-martello-di-dio",
-   "file": "anelli/c47-M8-il-martello-di-dio.mp4",
-   "battuta_s": 4.137931,
-   "db": -11
+   "car": 11650,
+   "anello": "c47-T12-e-perche-no",
+   "file": "anelli/c47-T12-e-perche-no.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 12567,
-   "anello": "c47-M9-uno-specchio-d-acciaio",
-   "file": "anelli/c47-M9-uno-specchio-d-acciaio.mp4",
-   "battuta_s": 2.142857,
-   "db": -11.5
+   "anello": "c47-T13-uno-specchio-d-acciaio",
+   "file": "anelli/c47-T13-uno-specchio-d-acciaio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 14127,
-   "anello": "c47-M10-non-ho-che-due-avversarii",
-   "file": "anelli/c47-M10-non-ho-che-due-avversarii.mp4",
-   "battuta_s": 3.809524,
-   "db": -10
+   "car": 13258,
+   "anello": "c47-T14-sfere-superiori",
+   "file": "anelli/c47-T14-sfere-superiori.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 14106,
+   "anello": "c47-T15-cosmopolita",
+   "file": "anelli/c47-T15-cosmopolita.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 15120,
+   "anello": "c47-T16-la-distanza-e-il-tempo",
+   "file": "anelli/c47-T16-la-distanza-e-il-tempo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 15971,
-   "anello": "c47-M11-impenetrabile-ecco-tutto",
-   "file": "anelli/c47-M11-impenetrabile-ecco-tutto.mp4",
-   "battuta_s": 2.608696,
-   "db": -11.5
+   "anello": "c47-T17-sbaglio-o-delitto",
+   "file": "anelli/c47-T17-sbaglio-o-delitto.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 17699,
-   "anello": "c47-M12-strumento-della-provvidenza",
-   "file": "anelli/c47-M12-strumento-della-provvidenza.mp4",
-   "battuta_s": 2.608696,
-   "db": -11
+   "car": 17132,
+   "anello": "c47-T18-al-di-sopra-di-tutti",
+   "file": "anelli/c47-T18-al-di-sopra-di-tutti.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 18046,
+   "anello": "c47-T19-son-solo",
+   "file": "anelli/c47-T19-son-solo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 19134,
-   "anello": "c47-M13-scacco-matto",
-   "file": "anelli/c47-M13-scacco-matto.mp4",
-   "battuta_s": 4.0,
-   "db": -11
+   "anello": "c47-T20-noirtier",
+   "file": "anelli/c47-T20-noirtier.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
   },
   {
    "car": 20792,
-   "anello": "c47-M14-non-ha-percosso-che-lui",
-   "file": "anelli/c47-M14-non-ha-percosso-che-lui.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "anello": "c47-T21-due-figli",
+   "file": "anelli/c47-T21-due-figli.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 22001,
-   "anello": "c47-M15-andiamo-a-cercarne-l-antidoto",
-   "file": "anelli/c47-M15-andiamo-a-cercarne-l-antidoto.mp4",
-   "battuta_s": 3.266667,
-   "db": -7,
+   "car": 21697,
+   "anello": "c47-T22-un-ruggito",
+   "file": "anelli/c47-T22-un-ruggito.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 22753,
+   "anello": "c47-T23-l-antidoto",
+   "file": "anelli/c47-T23-l-antidoto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -268,7 +419,7 @@
    "car_fine": 3356,
    "id": "D1",
    "file": "rumori/carrozza_arriva-2-fuori.mp4",
-   "db": -9.5,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -280,169 +431,26 @@
    "car": 3379,
    "car_fine": 4529,
    "id": "D2",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -2.3,
+   "file": "rumori/passi_legno-1-domato-47.mp4",
+   "db": -6.7,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "passi legno"
-  },
-  {
-   "car": 6159,
-   "car_fine": 6236,
-   "id": "D3",
-   "file": "rumori/foglio-2.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "foglio"
-  },
-  {
-   "car": 6880,
-   "car_fine": 7681,
-   "id": "D4",
-   "file": "rumori/sedia-2.mp4",
-   "db": -21.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "sedia"
-  },
-  {
-   "car": 7173,
-   "car_fine": 7681,
-   "id": "D5",
-   "file": "rumori/foglio-3.mp4",
-   "db": -3.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "foglio"
-  },
-  {
-   "car": 9132,
-   "car_fine": 9295,
-   "id": "D6",
-   "file": "rumori/sedia-3.mp4",
-   "db": -12.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "sedia"
-  },
-  {
-   "car": 10685,
-   "car_fine": 11649,
-   "id": "D7",
-   "file": "rumori/abito-4.mp4",
-   "db": -3.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 13170,
-   "car_fine": 13257,
-   "id": "D8",
-   "file": "rumori/passi_legno-2.mp4",
-   "db": -4.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi legno"
-  },
-  {
-   "car": 15302,
-   "car_fine": 15970,
-   "id": "D9",
-   "file": "rumori/abito-5.mp4",
-   "db": -1.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "abito"
-  },
-  {
-   "car": 17132,
-   "car_fine": 17698,
-   "id": "D10",
-   "file": "rumori/sedia-4.mp4",
-   "db": -13.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
-   "nome": "sedia"
-  },
-  {
-   "car": 19017,
-   "car_fine": 19145,
-   "id": "D11",
-   "file": "rumori/orologio_batte-13.mp4",
-   "db": -16.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 8.0,
-   "nome": "orologio batte"
-  },
-  {
-   "car": 20792,
-   "car_fine": 21399,
-   "id": "D12",
-   "file": "rumori/abito-6.mp4",
-   "db": -12.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "abito"
-  },
-  {
-   "car": 22165,
-   "car_fine": 23052,
-   "id": "D13",
-   "file": "rumori/sedia-5.mp4",
-   "db": -10.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "sedia"
   },
   {
    "car": 22558,
    "car_fine": 23052,
    "id": "D14",
-   "file": "rumori/porta_chiude-2.mp4",
-   "db": -3.3,
+   "file": "rumori/porta_chiude-2-domato-47.mp4",
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 0.57,
-   "durata_min_s": 0.4,
+   "durata_min_s": 0.57,
    "nome": "porta chiude"
   },
   {
@@ -450,7 +458,7 @@
    "car_fine": 23052,
    "id": "D15",
    "file": "rumori/carrozza_parte-2-fuori.mp4",
-   "db": -7.8,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -463,7 +471,7 @@
    "car_fine": 23052,
    "id": "D16",
    "file": "rumori/campanello-2.mp4",
-   "db": -6.5,
+   "db": -20.6,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
@@ -471,5 +479,6 @@
    "durata_min_s": 0.85,
    "nome": "campanello"
   }
- ]
+ ],
+ "cinema": []
 }

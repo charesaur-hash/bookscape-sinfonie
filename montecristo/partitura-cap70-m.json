@@ -3,55 +3,148 @@
  "capitolo": 70,
  "titolo": "Il pane ed il sale",
  "caratteri": 7246,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1378,
-   "titolo": "Sotto la volta di tigli",
+   "c1": 489,
+   "titolo": "Sotto i tigli",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 489,
+   "c1": 1034,
+   "titolo": "In fondo al viale",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1034,
+   "c1": 1617,
+   "titolo": "L’uva moscatella",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 1378,
-   "c1": 2920,
-   "titolo": "Il grappolo, la pesca, il sale",
+   "c0": 1617,
+   "c1": 2000,
+   "titolo": "La pesca",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2000,
+   "c1": 2352,
+   "titolo": "Il pane ed il sale",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 2920,
-   "c1": 4445,
-   "titolo": "Quando ritornai era maritata",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "c0": 2352,
+   "c1": 2874,
+   "titolo": "Siamo amici?",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 4445,
-   "c1": 5866,
-   "titolo": "Le avete perdonato?",
+   "c0": 2874,
+   "c1": 3252,
+   "titolo": "Dieci minuti in silenzio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3252,
+   "c1": 3760,
+   "titolo": "Vivo solo",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 3760,
+   "c1": 4318,
+   "titolo": "A Malta",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 4318,
+   "c1": 4717,
+   "titolo": "Una sola volta",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 4717,
+   "c1": 5071,
+   "titolo": "Inflessibile",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5071,
+   "c1": 5866,
+   "titolo": "Una gran disgrazia",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
    "c0": 5866,
+   "c1": 6643,
+   "titolo": "Tre mani",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6643,
    "c1": 7246,
-   "titolo": "Due mani in una",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Un gradino prima",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_notte_giardino-1.mp4",
+   "file": "rumori/L_foglie-1.mp4",
    "volume": [
     [
      0,
-     -20.7
+     -14.6
+    ],
+    [
+     1830,
+     -14.6
+    ],
+    [
+     1863,
+     -18.6
+    ],
+    [
+     1971,
+     -18.6
+    ],
+    [
+     2000,
+     -14.6
+    ],
+    [
+     7071,
+     -14.6
+    ],
+    [
+     7098,
+     -99
     ]
    ]
   }
@@ -59,59 +152,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c70-M1-la-mano-tremava",
-   "file": "anelli/c70-M1-la-mano-tremava.mp4",
-   "battuta_s": 2.727273,
+   "anello": "c70-T1-sotto-i-tigli",
+   "file": "anelli/c70-T1-sotto-i-tigli.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 489,
+   "anello": "c70-T2-in-fondo-al-viale",
+   "file": "anelli/c70-T2-in-fondo-al-viale.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 1034,
+   "anello": "c70-T3-l-uva",
+   "file": "anelli/c70-T3-l-uva.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 682,
-   "anello": "c70-M1-la-mano-tremava",
-   "file": "anelli/c70-M1-la-mano-tremava.mp4",
-   "battuta_s": 2.727273,
-   "db": -8
+   "car": 1617,
+   "anello": "c70-T4-la-pesca",
+   "file": "anelli/c70-T4-la-pesca.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 1378,
-   "anello": "c70-M2-non-mangio-mai-moscatello",
-   "file": "anelli/c70-M2-non-mangio-mai-moscatello.mp4",
-   "battuta_s": 3.103448,
-   "db": -7
+   "car": 2000,
+   "anello": "c70-T5-un-costume-d-arabia",
+   "file": "anelli/c70-T5-un-costume-d-arabia.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 1863,
-   "anello": "c70-M2-non-mangio-mai-moscatello",
-   "file": "anelli/c70-M2-non-mangio-mai-moscatello.mp4",
-   "battuta_s": 3.103448,
-   "db": -10
+   "car": 2352,
+   "anello": "c70-T6-amici",
+   "file": "anelli/c70-T6-amici.mp4",
+   "battuta_s": 2.857143,
+   "db": -6
   },
   {
-   "car": 2920,
-   "anello": "c70-M3-a-malta-amavo-una-giovinetta",
-   "file": "anelli/c70-M3-a-malta-amavo-una-giovinetta.mp4",
-   "battuta_s": 3.103448,
+   "car": 2874,
+   "anello": "c70-T7-dieci-minuti",
+   "file": "anelli/c70-T7-dieci-minuti.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 3252,
+   "anello": "c70-T8-vivo-solo",
+   "file": "anelli/c70-T8-vivo-solo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 3760,
+   "anello": "c70-T9-a-malta",
+   "file": "anelli/c70-T9-a-malta.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
+  },
+  {
+   "car": 4318,
+   "anello": "c70-T10-una-sola-volta",
+   "file": "anelli/c70-T10-una-sola-volta.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 4717,
+   "anello": "c70-T11-un-resto-del-grappolo",
+   "file": "anelli/c70-T11-un-resto-del-grappolo.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
+  },
+  {
+   "car": 5071,
+   "anello": "c70-T12-una-gran-disgrazia",
+   "file": "anelli/c70-T12-una-gran-disgrazia.mp4",
+   "battuta_s": 2.142857,
    "db": -9
   },
   {
-   "car": 4445,
-   "anello": "c70-M4-inflessibile",
-   "file": "anelli/c70-M4-inflessibile.mp4",
-   "battuta_s": 4.0,
-   "db": -7.5
-  },
-  {
-   "car": 5106,
-   "anello": "c70-M4-inflessibile",
-   "file": "anelli/c70-M4-inflessibile.mp4",
-   "battuta_s": 4.0,
-   "db": -10.5
-  },
-  {
    "car": 5866,
-   "anello": "c70-M5-siamo-amici",
-   "file": "anelli/c70-M5-siamo-amici.mp4",
-   "battuta_s": 3.589744,
-   "db": -10,
+   "anello": "c70-T13-tre-mani",
+   "file": "anelli/c70-T13-tre-mani.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 6643,
+   "anello": "c70-T14-un-gradino-prima",
+   "file": "anelli/c70-T14-un-gradino-prima.mp4",
+   "battuta_s": 2.857143,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -121,7 +256,7 @@
    "car_fine": 135,
    "id": "D1",
    "file": "rumori/passi_ghiaia-1-lontano.mp4",
-   "db": 0,
+   "db": 2.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -134,7 +269,7 @@
    "car_fine": 1377,
    "id": "D2",
    "file": "rumori/ramo-1.mp4",
-   "db": 0,
+   "db": -1.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -147,7 +282,7 @@
    "car_fine": 2950,
    "id": "D3",
    "file": "rumori/passi_ghiaia-2.mp4",
-   "db": -3.8,
+   "db": -10.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -160,7 +295,7 @@
    "car_fine": 4985,
    "id": "D4",
    "file": "rumori/ramo-3.mp4",
-   "db": 0,
+   "db": -5.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -173,7 +308,7 @@
    "car_fine": 5112,
    "id": "D5",
    "file": "rumori/passi_corsa-1-arriva.mp4",
-   "db": 0,
+   "db": 4.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -181,5 +316,6 @@
    "durata_min_s": 2.45,
    "nome": "passi corsa"
   }
- ]
+ ],
+ "cinema": []
 }

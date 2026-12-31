@@ -3,139 +3,213 @@
  "capitolo": 53,
  "titolo": "Alto e basso dei fondi",
  "caratteri": 20850,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1387,
-   "titolo": "Affare concluso",
+   "c1": 1257,
+   "titolo": "Due curiosità in visita",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1387,
-   "c1": 2863,
-   "titolo": "Le cose camminano da sé",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 1257,
+   "c1": 2348,
+   "titolo": "Affar concluso",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 2863,
-   "c1": 4129,
-   "titolo": "Una nobile spada",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 2348,
+   "c1": 3853,
+   "titolo": "Madamigella Eugenia",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 4129,
-   "c1": 5484,
-   "titolo": "Un occhio prudente e sicuro",
+   "c0": 3853,
+   "c1": 5730,
+   "titolo": "Altre cose",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5730,
+   "c1": 6121,
+   "titolo": "Si voltò",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 5484,
-   "c1": 6771,
-   "titolo": "Uno schizzo nel genere di Poussin",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 6771,
-   "c1": 8114,
-   "titolo": "Guadagnare e perdere in un giorno",
+   "c0": 6121,
+   "c1": 8604,
+   "titolo": "Da 206 a 409",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 8114,
-   "c1": 9620,
-   "titolo": "Una notizia falsa",
+   "c0": 8604,
+   "c1": 9580,
+   "titolo": "Non capisco",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9580,
+   "c1": 12304,
+   "titolo": "Apertamente",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12304,
+   "c1": 13487,
+   "titolo": "L’aria del mare",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 13487,
+   "c1": 14399,
+   "titolo": "In piccola brigata",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 14399,
+   "c1": 15377,
+   "titolo": "Una prova",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 9620,
-   "c1": 11366,
-   "titolo": "Vostra madre mi prenderà in orrore",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 11366,
-   "c1": 12984,
-   "titolo": "L’aria del mare",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 12984,
-   "c1": 14399,
-   "titolo": "Mia madre ve ne saprà grado",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 14399,
-   "c1": 15715,
-   "titolo": "Ed io vi do subito la prova",
+   "c0": 15377,
+   "c1": 17104,
+   "titolo": "Una casa di cristallo",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 15715,
-   "c1": 17104,
-   "titolo": "Il maggiore Cavalcanti",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
    "c0": 17104,
-   "c1": 18480,
+   "c1": 18165,
    "titolo": "Notizie di Franz",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 18480,
+   "c0": 18165,
    "c1": 19626,
-   "titolo": "Se trovaste una donna molto ricca",
+   "titolo": "Voi ridete?",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 19626,
    "c1": 20850,
-   "titolo": "Lucullo pranza da Lucullo",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "titolo": "La camera rossa",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_salotto-3.mp4",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
-     -27.7
+     -16.5
+    ],
+    [
+     6088,
+     -16.5
+    ],
+    [
+     6121,
+     -99
+    ],
+    [
+     9542,
+     -99
+    ],
+    [
+     9580,
+     -17.5
+    ],
+    [
+     12259,
+     -17.5
+    ],
+    [
+     12304,
+     -99
+    ],
+    [
+     14598,
+     -99
+    ],
+    [
+     14629,
+     -16.5
+    ],
+    [
+     19593,
+     -16.5
+    ],
+    [
+     19626,
+     -14.5
     ]
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_orologio-2.mp4",
+   "id": "AF",
+   "file": "rumori/L_finestra_notte-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     14399,
-     -24.3
+     6088,
+     -99
+    ],
+    [
+     6121,
+     -20.4
+    ],
+    [
+     9542,
+     -20.4
+    ],
+    [
+     9580,
+     -99
+    ],
+    [
+     12259,
+     -99
+    ],
+    [
+     12304,
+     -20.4
+    ],
+    [
+     14598,
+     -20.4
+    ],
+    [
+     14629,
+     -99
     ]
    ]
   }
@@ -143,159 +217,153 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c53-M1-gli-occhi-della-baronessa",
-   "file": "anelli/c53-M1-gli-occhi-della-baronessa.mp4",
-   "battuta_s": 1.730769,
-   "db": -9
+   "anello": "c53-T1-due-curiosita",
+   "file": "anelli/c53-T1-due-curiosita.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 1387,
-   "anello": "c53-M2-una-politico-commerciale",
-   "file": "anelli/c53-M2-una-politico-commerciale.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "car": 1257,
+   "anello": "c53-T2-affar-concluso",
+   "file": "anelli/c53-T2-affar-concluso.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 1721,
-   "anello": "c53-M2-una-politico-commerciale",
-   "file": "anelli/c53-M2-una-politico-commerciale.mp4",
-   "battuta_s": 2.727273,
-   "db": -12
+   "car": 2348,
+   "anello": "c53-T3-madamigella-eugenia",
+   "file": "anelli/c53-T3-madamigella-eugenia.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 2863,
-   "anello": "c53-M3-troppo-ricca-per-me",
-   "file": "anelli/c53-M3-troppo-ricca-per-me.mp4",
-   "battuta_s": 2.5,
-   "db": -12
+   "car": 3264,
+   "anello": "c53-T4-baiardo-e-duguesclin",
+   "file": "anelli/c53-T4-baiardo-e-duguesclin.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 4129,
-   "anello": "c53-M4-l-occhio-di-mia-madre",
-   "file": "anelli/c53-M4-l-occhio-di-mia-madre.mp4",
-   "battuta_s": 2.5,
-   "db": -11.5
+   "car": 3853,
+   "anello": "c53-T5-altre-cose",
+   "file": "anelli/c53-T5-altre-cose.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 5484,
-   "anello": "c53-M5-ed-allora-non-la-sposate",
-   "file": "anelli/c53-M5-ed-allora-non-la-sposate.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "car": 4755,
+   "anello": "c53-T6-ventun-anni",
+   "file": "anelli/c53-T6-ventun-anni.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 6771,
-   "anello": "c53-M6-haiti-a-quattrocentocinque",
-   "file": "anelli/c53-M6-haiti-a-quattrocentocinque.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "car": 5730,
+   "anello": "c53-T7-si-volto",
+   "file": "anelli/c53-T7-si-volto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 8114,
-   "anello": "c53-M7-una-buona-lezione",
-   "file": "anelli/c53-M7-una-buona-lezione.mp4",
-   "battuta_s": 2.727273,
-   "db": -11.5
-  },
-  {
-   "car": 9057,
-   "anello": "c53-M7-una-buona-lezione",
-   "file": "anelli/c53-M7-una-buona-lezione.mp4",
-   "battuta_s": 2.727273,
-   "db": -8.5
-  },
-  {
-   "car": 9620,
-   "anello": "c53-M8-un-convegno-matrimoniale",
-   "file": "anelli/c53-M8-un-convegno-matrimoniale.mp4",
-   "battuta_s": 3.157895,
-   "db": -12
-  },
-  {
-   "car": 11366,
-   "anello": "c53-M9-domani-a-treport",
-   "file": "anelli/c53-M9-domani-a-treport.mp4",
-   "battuta_s": 3.272727,
-   "db": -11.5
-  },
-  {
-   "car": 11731,
-   "anello": "c53-M9-domani-a-treport",
-   "file": "anelli/c53-M9-domani-a-treport.mp4",
-   "battuta_s": 3.272727,
-   "db": -8.5
-  },
-  {
-   "car": 12304,
-   "anello": "c53-M9-domani-a-treport",
-   "file": "anelli/c53-M9-domani-a-treport.mp4",
-   "battuta_s": 3.272727,
-   "db": -11.5
-  },
-  {
-   "car": 12984,
-   "anello": "c53-M10-venite-a-pranzo-con-me",
-   "file": "anelli/c53-M10-venite-a-pranzo-con-me.mp4",
-   "battuta_s": 2.608696,
+   "car": 6121,
+   "anello": "c53-T8-da-206-a-409",
+   "file": "anelli/c53-T8-da-206-a-409.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 14399,
-   "anello": "c53-M11-una-casa-di-cristallo",
-   "file": "anelli/c53-M11-una-casa-di-cristallo.mp4",
-   "battuta_s": 2.608696,
-   "db": -12
+   "car": 6771,
+   "anello": "c53-T9-l-ecarte",
+   "file": "anelli/c53-T9-l-ecarte.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
-   "car": 15715,
-   "anello": "c53-M12-dante-ne-fu-l-hozier",
-   "file": "anelli/c53-M12-dante-ne-fu-l-hozier.mp4",
-   "battuta_s": 2.4,
-   "db": -11.5
+   "car": 7776,
+   "anello": "c53-T10-una-buona-lezione",
+   "file": "anelli/c53-T10-una-buona-lezione.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 8604,
+   "anello": "c53-T11-non-capisco",
+   "file": "anelli/c53-T11-non-capisco.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 9580,
+   "anello": "c53-T12-apertamente",
+   "file": "anelli/c53-T12-apertamente.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 11119,
+   "anello": "c53-T13-ne-sono-sicuro",
+   "file": "anelli/c53-T13-ne-sono-sicuro.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 12304,
+   "anello": "c53-T14-treport",
+   "file": "anelli/c53-T14-treport.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 13487,
+   "anello": "c53-T15-in-piccola-brigata",
+   "file": "anelli/c53-T15-in-piccola-brigata.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 14399,
+   "anello": "c53-T16-una-prova",
+   "file": "anelli/c53-T16-una-prova.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 15377,
+   "anello": "c53-T17-una-casa-di-cristallo",
+   "file": "anelli/c53-T17-una-casa-di-cristallo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 17104,
-   "anello": "c53-M13-il-sole-di-roma",
-   "file": "anelli/c53-M13-il-sole-di-roma.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c53-T18-notizie-di-franz",
+   "file": "anelli/c53-T18-notizie-di-franz.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 18480,
-   "anello": "c53-M14-celibe-altri-dieci-anni",
-   "file": "anelli/c53-M14-celibe-altri-dieci-anni.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 18165,
+   "anello": "c53-T19-voi-ridete",
+   "file": "anelli/c53-T19-voi-ridete.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 19626,
-   "anello": "c53-M15-la-camera-di-damasco-rosso",
-   "file": "anelli/c53-M15-la-camera-di-damasco-rosso.mp4",
-   "battuta_s": 3.14359,
-   "db": -10.5,
+   "anello": "c53-T20-la-camera-rossa",
+   "file": "anelli/c53-T20-la-camera-rossa.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1664,
-   "car_fine": 1720,
-   "id": "D1",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -3.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi legno"
-  },
-  {
    "car": 2512,
    "car_fine": 2633,
    "id": "D2",
    "file": "rumori/foglio-4.mp4",
-   "db": -9.7,
+   "db": -9.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -304,50 +372,11 @@
    "nome": "foglio"
   },
   {
-   "car": 4129,
-   "car_fine": 4275,
-   "id": "D3",
-   "file": "rumori/abito-4.mp4",
-   "db": -3.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 5857,
-   "car_fine": 5963,
-   "id": "D4",
-   "file": "rumori/penna-5.mp4",
-   "db": -8.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "penna"
-  },
-  {
-   "car": 7776,
-   "car_fine": 8113,
-   "id": "D5",
-   "file": "rumori/sedia-6.mp4",
-   "db": -14.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "sedia"
-  },
-  {
    "car": 9452,
    "car_fine": 9579,
    "id": "D6",
    "file": "rumori/porta_chiude-4.mp4",
-   "db": -7.2,
+   "db": -15.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -356,37 +385,11 @@
    "nome": "porta chiude"
   },
   {
-   "car": 11119,
-   "car_fine": 11365,
-   "id": "D7",
-   "file": "rumori/abito-5.mp4",
-   "db": -4.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "abito"
-  },
-  {
-   "car": 12922,
-   "car_fine": 12983,
-   "id": "D8",
-   "file": "rumori/sedia-7.mp4",
-   "db": -16.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "sedia"
-  },
-  {
    "car": 14659,
    "car_fine": 14683,
    "id": "D9",
    "file": "rumori/campanello-5.mp4",
-   "db": -16.5,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -398,47 +401,21 @@
    "car": 14861,
    "car_fine": 14913,
    "id": "D10",
-   "file": "rumori/porta_apre-4.mp4",
-   "db": -5.4,
+   "file": "rumori/porta_apre-4-domato-53.mp4",
+   "db": -7.9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 0.89,
-   "durata_min_s": 0.62,
+   "durata_min_s": 0.89,
    "nome": "porta apre"
-  },
-  {
-   "car": 16325,
-   "car_fine": 17103,
-   "id": "D11",
-   "file": "rumori/abito-6.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "abito"
-  },
-  {
-   "car": 18443,
-   "car_fine": 18469,
-   "id": "D12",
-   "file": "rumori/sedia-1.mp4",
-   "db": -16.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "sedia"
   },
   {
    "car": 19655,
    "car_fine": 19807,
    "id": "D13",
    "file": "rumori/porta_chiude-1.mp4",
-   "db": -11.0,
+   "db": -18.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -450,14 +427,15 @@
    "car": 19678,
    "car_fine": 19807,
    "id": "D14",
-   "file": "rumori/campanello-1.mp4",
-   "db": -10.6,
+   "file": "rumori/colpi-campanello-tre.mp4",
+   "db": -15.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
+   "durata_max_s": 3.0,
+   "durata_min_s": 3.0,
    "nome": "campanello"
   }
- ]
+ ],
+ "cinema": []
 }

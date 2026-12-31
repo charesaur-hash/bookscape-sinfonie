@@ -3,38 +3,86 @@
  "capitolo": 69,
  "titolo": "La festa di ballo",
  "caratteri": 17370,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1753,
-   "titolo": "Gli ultimi vapori di un uragano",
+   "c1": 445,
+   "titolo": "Dietro le persiane",
    "umore": "estate",
    "colore": "#C48B3F"
   },
   {
-   "c0": 1753,
-   "c1": 3193,
-   "titolo": "Sarebbe importante che vi ci vedessero",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 3193,
-   "c1": 4636,
-   "titolo": "Avremo l’uomo alla moda",
+   "c0": 445,
+   "c1": 1753,
+   "titolo": "Le sale",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 4636,
-   "c1": 6726,
-   "titolo": "Una notizia alla volta",
+   "c0": 1753,
+   "c1": 2535,
+   "titolo": "Dai finestrini",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2535,
+   "c1": 3239,
+   "titolo": "Camelie e miosotis",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3239,
+   "c1": 3624,
+   "titolo": "Diciassette",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3624,
+   "c1": 4203,
+   "titolo": "La cachucha",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4203,
+   "c1": 4840,
+   "titolo": "La signora di Villefort",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4840,
+   "c1": 5640,
+   "titolo": "Un altro nome",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5640,
+   "c1": 6070,
+   "titolo": "Troppo ricco",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 6070,
+   "c1": 6726,
+   "titolo": "Il capitano Morrel",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 6726,
@@ -45,48 +93,104 @@
   },
   {
    "c0": 7640,
-   "c1": 9251,
+   "c1": 8550,
    "titolo": "Entra il conte",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 9251,
-   "c1": 10684,
-   "titolo": "Il grande e secco",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 10684,
-   "c1": 12129,
-   "titolo": "E per questo è dell’accademia?",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 12129,
-   "c1": 13795,
-   "titolo": "Frank e Poulmann di Francfort",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 13795,
-   "c1": 15063,
-   "titolo": "Egli rifiutò",
+   "c0": 8550,
+   "c1": 9251,
+   "titolo": "Davanti al caminetto",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 15063,
-   "c1": 16667,
-   "titolo": "I gelsomini e le clematidi",
+   "c0": 9251,
+   "c1": 10265,
+   "titolo": "Una vertebra di più",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 10265,
+   "c1": 11198,
+   "titolo": "L’abito blu",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11198,
+   "c1": 12129,
+   "titolo": "Un collega del conte",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 12129,
+   "c1": 12613,
+   "titolo": "Sempre milionario",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 12613,
+   "c1": 13392,
+   "titolo": "Frank e Poulmann",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 13392,
+   "c1": 13795,
+   "titolo": "Per un momento solo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 13795,
+   "c1": 14244,
+   "titolo": "Il caldo",
    "umore": "estate",
    "colore": "#C48B3F"
   },
   {
-   "c0": 16667,
+   "c0": 14244,
+   "c1": 14783,
+   "titolo": "Avete osservato?",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 14783,
+   "c1": 15105,
+   "titolo": "Ha rifiutato",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 15105,
+   "c1": 15802,
+   "titolo": "Un grano di melagrana",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 15802,
+   "c1": 16378,
+   "titolo": "Le persiane si aprono",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 16378,
+   "c1": 16715,
+   "titolo": "Nel giardino",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 16715,
    "c1": 17370,
    "titolo": "Il braccio",
    "umore": "amore",
@@ -100,43 +204,57 @@
    "volume": [
     [
      0,
-     -16.9
+     -21.3
     ],
     [
-     1753,
+     411,
+     -21.3
+    ],
+    [
+     445,
      -99
+    ],
+    [
+     15767,
+     -99
+    ],
+    [
+     15802,
+     -22.3
+    ],
+    [
+     16680,
+     -22.3
+    ],
+    [
+     16715,
+     -20.3
     ]
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_salotto-1.mp4",
+   "id": "AF",
+   "file": "rumori/L_finestra_notte-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     2353,
-     -28.2
+     411,
+     -99
+    ],
+    [
+     445,
+     -17.3
+    ],
+    [
+     15767,
+     -17.3
     ],
     [
      15802,
      -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
-   "file": "rumori/L_notte_giardino-2.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     15802,
-     -15.3
     ]
    ]
   }
@@ -144,131 +262,195 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c69-M1-stelle-d-oro",
-   "file": "anelli/c69-M1-stelle-d-oro.mp4",
-   "battuta_s": 1.5,
+   "anello": "c69-T1-dietro-le-persiane",
+   "file": "anelli/c69-T1-dietro-le-persiane.mp4",
+   "battuta_s": 1.428571,
+   "db": -13.4
+  },
+  {
+   "car": 445,
+   "anello": "c69-T2-le-sale",
+   "file": "anelli/c69-T2-le-sale.mp4",
+   "battuta_s": 1.428571,
    "db": -9
   },
   {
    "car": 1753,
-   "anello": "c69-M2-due-carrozze",
-   "file": "anelli/c69-M2-due-carrozze.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c69-T3-dai-finestrelli",
+   "file": "anelli/c69-T3-dai-finestrelli.mp4",
+   "battuta_s": 1.428571,
+   "db": -13.4
+  },
+  {
+   "car": 2535,
+   "anello": "c69-T4-vestite-di-bianco",
+   "file": "anelli/c69-T4-vestite-di-bianco.mp4",
+   "battuta_s": 1.428571,
+   "db": -11
+  },
+  {
+   "car": 3239,
+   "anello": "c69-T5-diciassette",
+   "file": "anelli/c69-T5-diciassette.mp4",
+   "battuta_s": 1.428571,
+   "db": -11
+  },
+  {
+   "car": 3624,
+   "anello": "c69-T6-la-cachucha",
+   "file": "anelli/c69-T6-la-cachucha.mp4",
+   "battuta_s": 2.142857,
    "db": -9
   },
   {
-   "car": 2151,
-   "anello": "c69-M2-due-carrozze",
-   "file": "anelli/c69-M2-due-carrozze.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 4203,
+   "anello": "c69-T7-non-e-di-lui",
+   "file": "anelli/c69-T7-non-e-di-lui.mp4",
+   "battuta_s": 1.428571,
+   "db": -13.4
   },
   {
-   "car": 3193,
-   "anello": "c69-M3-la-diciassettesima",
-   "file": "anelli/c69-M3-la-diciassettesima.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "car": 4840,
+   "anello": "c69-T8-un-altro-nome",
+   "file": "anelli/c69-T8-un-altro-nome.mp4",
+   "battuta_s": 1.428571,
+   "db": -13.4
   },
   {
-   "car": 4636,
-   "anello": "c69-M4-si-chiama-zaccone",
-   "file": "anelli/c69-M4-si-chiama-zaccone.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 5640,
+   "anello": "c69-T9-troppo-ricco",
+   "file": "anelli/c69-T9-troppo-ricco.mp4",
+   "battuta_s": 1.428571,
+   "db": -11
+  },
+  {
+   "car": 6070,
+   "anello": "c69-T10-un-bel-giovine",
+   "file": "anelli/c69-T10-un-bel-giovine.mp4",
+   "battuta_s": 1.428571,
+   "db": -11
   },
   {
    "car": 6726,
-   "anello": "c69-M5-il-mazzetto-di-miosotis",
-   "file": "anelli/c69-M5-il-mazzetto-di-miosotis.mp4",
-   "battuta_s": 3.214286,
-   "db": -9
+   "anello": "c69-T11-due-statue-viventi",
+   "file": "anelli/c69-T11-due-statue-viventi.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 7640,
-   "anello": "c69-M6-un-abito-nero",
-   "file": "anelli/c69-M6-un-abito-nero.mp4",
-   "battuta_s": 1.875,
-   "db": -8
+   "anello": "c69-T12-non-balla",
+   "file": "anelli/c69-T12-non-balla.mp4",
+   "battuta_s": 1.428571,
+   "db": -7.2
+  },
+  {
+   "car": 8550,
+   "anello": "c69-T13-restarono-muti",
+   "file": "anelli/c69-T13-restarono-muti.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 9251,
-   "anello": "c69-M7-una-vertebra-di-piu",
-   "file": "anelli/c69-M7-una-vertebra-di-piu.mp4",
-   "battuta_s": 2.4,
-   "db": -12
+   "anello": "c69-T14-una-vertebra-di-piu",
+   "file": "anelli/c69-T14-una-vertebra-di-piu.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
-   "car": 10684,
-   "anello": "c69-M8-spiritoso-cicerone",
-   "file": "anelli/c69-M8-spiritoso-cicerone.mp4",
-   "battuta_s": 2.068966,
-   "db": -12
+   "car": 10265,
+   "anello": "c69-T15-l-abito-blu",
+   "file": "anelli/c69-T15-l-abito-blu.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 11198,
+   "anello": "c69-T16-un-collega",
+   "file": "anelli/c69-T16-un-collega.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
    "car": 12129,
-   "anello": "c69-M9-un-milionario-non-e-a-vita",
-   "file": "anelli/c69-M9-un-milionario-non-e-a-vita.mp4",
-   "battuta_s": 1.5,
-   "db": -11.5
+   "anello": "c69-T17-milionario",
+   "file": "anelli/c69-T17-milionario.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
+  },
+  {
+   "car": 12613,
+   "anello": "c69-T18-sulla-mia-parola",
+   "file": "anelli/c69-T18-sulla-mia-parola.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 13392,
+   "anello": "c69-T19-per-un-momento-solo",
+   "file": "anelli/c69-T19-per-un-momento-solo.mp4",
+   "battuta_s": 1.428571,
+   "db": -13.4
   },
   {
    "car": 13795,
-   "anello": "c69-M10-un-grano-di-melagranata",
-   "file": "anelli/c69-M10-un-grano-di-melagranata.mp4",
-   "battuta_s": 2.857143,
-   "db": -8
+   "anello": "c69-T20-il-caldo",
+   "file": "anelli/c69-T20-il-caldo.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
    "car": 14244,
-   "anello": "c69-M10-un-grano-di-melagranata",
-   "file": "anelli/c69-M10-un-grano-di-melagranata.mp4",
-   "battuta_s": 2.857143,
+   "anello": "c69-T21-avete-osservato",
+   "file": "anelli/c69-T21-avete-osservato.mp4",
+   "battuta_s": 2.142857,
    "db": -11
   },
   {
-   "car": 15063,
-   "anello": "c69-M11-si-aprirono-le-persiane",
-   "file": "anelli/c69-M11-si-aprirono-le-persiane.mp4",
-   "battuta_s": 1.956522,
+   "car": 14783,
+   "anello": "c69-T22-ha-rifiutato",
+   "file": "anelli/c69-T22-ha-rifiutato.mp4",
+   "battuta_s": 2.142857,
    "db": -11
+  },
+  {
+   "car": 15105,
+   "anello": "c69-T23-un-solo-grano",
+   "file": "anelli/c69-T23-un-solo-grano.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
    "car": 15802,
-   "anello": "c69-M11-si-aprirono-le-persiane",
-   "file": "anelli/c69-M11-si-aprirono-le-persiane.mp4",
-   "battuta_s": 1.956522,
-   "db": -8
+   "anello": "c69-T24-le-persiane",
+   "file": "anelli/c69-T24-le-persiane.mp4",
+   "battuta_s": 1.428571,
+   "db": -6
   },
   {
-   "car": 16667,
-   "anello": "c69-M12-fatemi-l-onore",
-   "file": "anelli/c69-M12-fatemi-l-onore.mp4",
-   "battuta_s": 3.342857,
-   "db": -7,
+   "car": 16378,
+   "anello": "c69-T25-nel-giardino",
+   "file": "anelli/c69-T25-nel-giardino.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 16715,
+   "anello": "c69-T26-il-braccio",
+   "file": "anelli/c69-T26-il-braccio.mp4",
+   "battuta_s": 2.857143,
+   "db": -9,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 356,
-   "car_fine": 445,
-   "id": "D1",
-   "file": "rumori/tuono-3-lontano.mp4",
-   "db": -8.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "tuono"
-  },
-  {
    "car": 1924,
    "car_fine": 2150,
    "id": "D2",
    "file": "rumori/carrozza_passa-3.mp4",
-   "db": -3.4,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -277,105 +459,27 @@
    "nome": "carrozza passa"
   },
   {
-   "car": 3241,
-   "car_fine": 3293,
-   "id": "D3",
-   "file": "rumori/risate-1-lontano.mp4",
-   "db": -19.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "risate"
-  },
-  {
-   "car": 5277,
-   "car_fine": 5422,
-   "id": "D4",
-   "file": "rumori/bicchiere-3.mp4",
-   "db": -9.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.56,
-   "durata_min_s": 0.39,
-   "nome": "bicchiere"
-  },
-  {
-   "car": 7477,
-   "car_fine": 7639,
-   "id": "D5",
-   "file": "rumori/abito-4.mp4",
-   "db": -0.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 9293,
-   "car_fine": 9626,
-   "id": "D6",
-   "file": "rumori/risate-2-lontano.mp4",
-   "db": -16.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "risate"
-  },
-  {
    "car": 11319,
    "car_fine": 11410,
    "id": "D7",
    "file": "rumori/risate-3-lontano.mp4",
-   "db": -14.4,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 3.0,
    "durata_min_s": 2.1,
    "nome": "risate"
-  },
-  {
-   "car": 13846,
-   "car_fine": 14086,
-   "id": "D8",
-   "file": "rumori/bicchiere-4.mp4",
-   "db": -4.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
-   "nome": "bicchiere"
-  },
-  {
-   "car": 14854,
-   "car_fine": 15062,
-   "id": "D9",
-   "file": "rumori/bicchiere-5.mp4",
-   "db": -5.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.43,
-   "durata_min_s": 0.3,
-   "nome": "bicchiere"
   },
   {
    "car": 15802,
    "car_fine": 16377,
    "id": "D10",
    "file": "rumori/finestra-4.mp4",
-   "db": 0,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 1.21,
    "durata_min_s": 0.85,
    "nome": "finestra"
@@ -385,7 +489,7 @@
    "car_fine": 17369,
    "id": "D11",
    "file": "rumori/passi_pietra-3.mp4",
-   "db": -4.1,
+   "db": -4.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -398,7 +502,7 @@
    "car_fine": 17369,
    "id": "D12",
    "file": "rumori/passi_ghiaia-3-lontano.mp4",
-   "db": -7.3,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -406,5 +510,6 @@
    "durata_min_s": 3.5,
    "nome": "passi ghiaia"
   }
- ]
+ ],
+ "cinema": []
 }

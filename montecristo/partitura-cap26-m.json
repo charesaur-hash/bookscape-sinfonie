@@ -3,120 +3,182 @@
  "capitolo": 26,
  "titolo": "L'albergo del ponte di Gard",
  "caratteri": 26506,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 2342,
-   "titolo": "Un’insegna che stride a ogni vento",
-   "umore": "estate",
-   "colore": "#C48B3F"
+   "titolo": "Un gran girasole",
+   "umore": "natura",
+   "colore": "#8FAE8A"
   },
   {
    "c0": 2342,
-   "c1": 4374,
-   "titolo": "Un’antica nostra conoscenza",
+   "c1": 3331,
+   "titolo": "Sul limitare della porta",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 4374,
+   "c0": 3331,
+   "c1": 4248,
+   "titolo": "Una febbre sorda",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4248,
    "c1": 6394,
-   "titolo": "La cintura a mille colori",
+   "titolo": "Le fibbie d'argento",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
    "c0": 6394,
-   "c1": 7714,
-   "titolo": "Un cavaliere vestito di nero",
+   "c1": 7348,
+   "titolo": "Un trotto molto regolato",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 7714,
-   "c1": 9486,
-   "titolo": "Abbaia, ma non morde",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 9486,
-   "c1": 11758,
-   "titolo": "Un onesto uomo",
+   "c0": 7348,
+   "c1": 8188,
+   "titolo": "Il cane nero",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 11758,
+   "c0": 8188,
+   "c1": 8576,
+   "titolo": "Eccomi!",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8576,
+   "c1": 10264,
+   "titolo": "Due o tre secondi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10264,
+   "c1": 11221,
+   "titolo": "Una mano sul petto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11221,
+   "c1": 12393,
+   "titolo": "Quali prove?",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 12393,
    "c1": 13385,
-   "titolo": "Il povero Edmondo",
+   "titolo": "Una lagrima",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 13385,
-   "c1": 15089,
-   "titolo": "Al letto di morte",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "c1": 14451,
+   "titolo": "Gli ultimi uffici",
+   "umore": "morte",
+   "colore": "#66788F"
   },
   {
-   "c0": 15089,
-   "c1": 16334,
-   "titolo": "Una scatolina di marocchino nero",
+   "c0": 14451,
+   "c1": 15290,
+   "titolo": "Un ricco inglese",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 16334,
+   "c0": 15290,
+   "c1": 16112,
+   "titolo": "Marrocchino nero",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 16112,
+   "c1": 16917,
+   "titolo": "I buoni amici",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16917,
    "c1": 17603,
-   "titolo": "Mercedès, soggiunse Caderousse",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Una bottiglia d'acqua",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 17603,
-   "c1": 18934,
-   "titolo": "Morto di fame",
+   "c1": 18548,
+   "titolo": "La quinta parte",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 18934,
-   "c1": 20480,
-   "titolo": "Chi ti dice con quali intenzioni?",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c0": 18548,
+   "c1": 18934,
+   "titolo": "Impossibile!",
+   "umore": "ira",
+   "colore": "#A8614F"
   },
   {
-   "c0": 20480,
+   "c0": 18934,
+   "c1": 20297,
+   "titolo": "Una voce dalle scale",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 20297,
    "c1": 22121,
-   "titolo": "Ho più paura dei morti che dei vivi",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Qualche sorso",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 22121,
-   "c1": 23565,
-   "titolo": "Una semplice formalità",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 23565,
-   "c1": 24943,
-   "titolo": "Il diamante sarebbe tutto nostro",
+   "c1": 22731,
+   "titolo": "Con un gesto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 24943,
+   "c0": 22731,
+   "c1": 24315,
+   "titolo": "Il bel gioiello",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 24315,
+   "c1": 25597,
+   "titolo": "Per intero",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 25597,
    "c1": 26506,
-   "titolo": "L’abate nell’ombra, l’oste in piena luce",
+   "titolo": "Nell'ombra",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -128,7 +190,11 @@
    "volume": [
     [
      0,
-     -26.7
+     -28.4
+    ],
+    [
+     7683,
+     -28.4
     ],
     [
      7714,
@@ -138,15 +204,19 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_vento_interno-1.mp4",
+   "file": "rumori/L_cicale-3.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     7683,
+     -99
+    ],
+    [
      7714,
-     -26.9
+     -25.9
     ]
    ]
   }
@@ -154,157 +224,213 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c26-M1-la-tavola-che-stride",
-   "file": "anelli/c26-M1-la-tavola-che-stride.mp4",
+   "anello": "c26-T1-un-girasole",
+   "file": "anelli/c26-T1-un-girasole.mp4",
    "battuta_s": 3.809524,
-   "db": -8.5
+   "db": -15.7
+  },
+  {
+   "car": 1163,
+   "anello": "c26-T2-un-lago-di-polvere",
+   "file": "anelli/c26-T2-un-lago-di-polvere.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 2342,
-   "anello": "c26-M2-gaspero-caderousse",
-   "file": "anelli/c26-M2-gaspero-caderousse.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c26-T3-caderousse",
+   "file": "anelli/c26-T3-caderousse.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 4374,
-   "anello": "c26-M3-nei-tempi-di-prosperita",
-   "file": "anelli/c26-M3-nei-tempi-di-prosperita.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "car": 3331,
+   "anello": "c26-T4-la-carconta",
+   "file": "anelli/c26-T4-la-carconta.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 6394,
-   "anello": "c26-M4-un-prete-a-cavallo",
-   "file": "anelli/c26-M4-un-prete-a-cavallo.mp4",
-   "battuta_s": 3.333333,
-   "db": -9
-  },
-  {
-   "car": 7714,
-   "anello": "c26-M5-eccomi-tutto-maravigliato",
-   "file": "anelli/c26-M5-eccomi-tutto-maravigliato.mp4",
-   "battuta_s": 2.727273,
-   "db": -9.5
-  },
-  {
-   "car": 8188,
-   "anello": "c26-M5-eccomi-tutto-maravigliato",
-   "file": "anelli/c26-M5-eccomi-tutto-maravigliato.mp4",
-   "battuta_s": 2.727273,
-   "db": -12.5
-  },
-  {
-   "car": 8576,
-   "anello": "c26-M5-eccomi-tutto-maravigliato",
-   "file": "anelli/c26-M5-eccomi-tutto-maravigliato.mp4",
-   "battuta_s": 2.727273,
-   "db": -9.5
-  },
-  {
-   "car": 8967,
-   "anello": "c26-M5-eccomi-tutto-maravigliato",
-   "file": "anelli/c26-M5-eccomi-tutto-maravigliato.mp4",
-   "battuta_s": 2.727273,
-   "db": -12.5
-  },
-  {
-   "car": 9486,
-   "anello": "c26-M6-una-bottiglia-di-cahors",
-   "file": "anelli/c26-M6-una-bottiglia-di-cahors.mp4",
-   "battuta_s": 2.368421,
-   "db": -12
-  },
-  {
-   "car": 11758,
-   "anello": "c26-M7-avete-conosciuto-dantes",
-   "file": "anelli/c26-M7-avete-conosciuto-dantes.mp4",
-   "battuta_s": 3.913043,
-   "db": -11.5
-  },
-  {
-   "car": 12512,
-   "anello": "c26-M7-avete-conosciuto-dantes",
-   "file": "anelli/c26-M7-avete-conosciuto-dantes.mp4",
-   "battuta_s": 3.913043,
-   "db": -8.5
-  },
-  {
-   "car": 13385,
-   "anello": "c26-M8-mi-ha-giurato",
-   "file": "anelli/c26-M8-mi-ha-giurato.mp4",
-   "battuta_s": 3.636364,
-   "db": -12
-  },
-  {
-   "car": 15089,
-   "anello": "c26-M9-la-sfavillante-meraviglia",
-   "file": "anelli/c26-M9-la-sfavillante-meraviglia.mp4",
-   "battuta_s": 3.157895,
-   "db": -11.5
-  },
-  {
-   "car": 16334,
-   "anello": "c26-M10-tre-buoni-amici",
-   "file": "anelli/c26-M10-tre-buoni-amici.mp4",
-   "battuta_s": 2.727273,
-   "db": -11.5
-  },
-  {
-   "car": 17603,
-   "anello": "c26-M11-morto-di-fame",
-   "file": "anelli/c26-M11-morto-di-fame.mp4",
-   "battuta_s": 3.214286,
+   "car": 4248,
+   "anello": "c26-T5-passato-splendore",
+   "file": "anelli/c26-T5-passato-splendore.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 18934,
-   "anello": "c26-M12-una-testa-tra-le-sbarre",
-   "file": "anelli/c26-M12-una-testa-tra-le-sbarre.mp4",
-   "battuta_s": 3.0,
-   "db": -12
+   "car": 5868,
+   "anello": "c26-T6-le-galline",
+   "file": "anelli/c26-T6-le-galline.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5
   },
   {
-   "car": 20012,
-   "anello": "c26-M12-una-testa-tra-le-sbarre",
-   "file": "anelli/c26-M12-una-testa-tra-le-sbarre.mp4",
-   "battuta_s": 3.0,
+   "car": 6394,
+   "anello": "c26-T7-un-cavaliere",
+   "file": "anelli/c26-T7-un-cavaliere.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 7348,
+   "anello": "c26-T8-margotin",
+   "file": "anelli/c26-T8-margotin.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 8188,
+   "anello": "c26-T9-eccomi",
+   "file": "anelli/c26-T9-eccomi.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 8576,
+   "anello": "c26-T10-le-domande",
+   "file": "anelli/c26-T10-le-domande.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 9634,
+   "anello": "c26-T11-il-vino-di-cahors",
+   "file": "anelli/c26-T11-il-vino-di-cahors.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 10264,
+   "anello": "c26-T12-un-onesto-uomo",
+   "file": "anelli/c26-T12-un-onesto-uomo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 11221,
+   "anello": "c26-T13-il-povero-edmondo",
+   "file": "anelli/c26-T13-il-povero-edmondo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 12393,
+   "anello": "c26-T14-un-ora-di-fuoco",
+   "file": "anelli/c26-T14-un-ora-di-fuoco.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 13112,
+   "anello": "c26-T15-gli-ultimi-uffici",
+   "file": "anelli/c26-T15-gli-ultimi-uffici.mp4",
+   "battuta_s": 3.809524,
+   "db": -17.5
+  },
+  {
+   "car": 14451,
+   "anello": "c26-T16-un-ricco-inglese",
+   "file": "anelli/c26-T16-un-ricco-inglese.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 15290,
+   "anello": "c26-T17-il-diamante",
+   "file": "anelli/c26-T17-il-diamante.mp4",
+   "battuta_s": 2.857143,
    "db": -9
   },
   {
-   "car": 20480,
-   "anello": "c26-M13-la-maledizione-dei-morti",
-   "file": "anelli/c26-M13-la-maledizione-dei-morti.mp4",
-   "battuta_s": 3.157895,
-   "db": -12
+   "car": 16112,
+   "anello": "c26-T18-tre-buoni-amici",
+   "file": "anelli/c26-T18-tre-buoni-amici.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 16917,
+   "anello": "c26-T19-la-fidanzata",
+   "file": "anelli/c26-T19-la-fidanzata.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 17603,
+   "anello": "c26-T20-porta-a-porta",
+   "file": "anelli/c26-T20-porta-a-porta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 18531,
+   "anello": "c26-T21-morto-di-fame",
+   "file": "anelli/c26-T21-morto-di-fame.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
+  },
+  {
+   "car": 18934,
+   "anello": "c26-T22-tu-hai-torto",
+   "file": "anelli/c26-T22-tu-hai-torto.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 20297,
+   "anello": "c26-T23-il-cuore-d-oro",
+   "file": "anelli/c26-T23-il-cuore-d-oro.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 21188,
+   "anello": "c26-T24-i-morti",
+   "file": "anelli/c26-T24-i-morti.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 22121,
-   "anello": "c26-M14-una-semplice-formalita",
-   "file": "anelli/c26-M14-una-semplice-formalita.mp4",
-   "battuta_s": 2.142857,
-   "db": -11.5
+   "anello": "c26-T25-con-un-gesto",
+   "file": "anelli/c26-T25-con-un-gesto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 22731,
+   "anello": "c26-T26-una-seconda-volta",
+   "file": "anelli/c26-T26-una-seconda-volta.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 23565,
-   "anello": "c26-M15-sarebbe-tutto-nostro",
-   "file": "anelli/c26-M15-sarebbe-tutto-nostro.mp4",
-   "battuta_s": 3.0,
-   "db": -11.5
+   "anello": "c26-T27-il-bel-gioiello",
+   "file": "anelli/c26-T27-il-bel-gioiello.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 24315,
-   "anello": "c26-M15-sarebbe-tutto-nostro",
-   "file": "anelli/c26-M15-sarebbe-tutto-nostro.mp4",
-   "battuta_s": 3.0,
-   "db": -8.5
+   "anello": "c26-T28-tutto-nostro",
+   "file": "anelli/c26-T28-tutto-nostro.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
   },
   {
-   "car": 24943,
-   "anello": "c26-M16-una-luce-sul-viso",
-   "file": "anelli/c26-M16-una-luce-sul-viso.mp4",
-   "battuta_s": 3.871429,
-   "db": -11.5,
+   "car": 24911,
+   "anello": "c26-T29-risoluto",
+   "file": "anelli/c26-T29-risoluto.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 25866,
+   "anello": "c26-T30-la-sbarra",
+   "file": "anelli/c26-T30-la-sbarra.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5,
    "ripeti": false
   }
  ],
@@ -314,7 +440,7 @@
    "car_fine": 2341,
    "id": "D1",
    "file": "rumori/legno_scricchiola-4-lontano.mp4",
-   "db": -13.3,
+   "db": -18.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -327,7 +453,7 @@
    "car_fine": 2341,
    "id": "D2",
    "file": "rumori/cane-4-lontano.mp4",
-   "db": -5.0,
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -336,37 +462,11 @@
    "nome": "cane"
   },
   {
-   "car": 3853,
-   "car_fine": 4207,
-   "id": "D3",
-   "file": "rumori/sedia-2-lontano.mp4",
-   "db": -20.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "sedia"
-  },
-  {
-   "car": 5078,
-   "car_fine": 6393,
-   "id": "D4",
-   "file": "rumori/campane_festa-4-lontano.mp4",
-   "db": -20.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 12.0,
-   "durata_min_s": 8.4,
-   "nome": "campane festa"
-  },
-  {
    "car": 6238,
    "car_fine": 6393,
    "id": "D5",
    "file": "rumori/scale-1.mp4",
-   "db": -1.3,
+   "db": -10.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -379,7 +479,7 @@
    "car_fine": 7176,
    "id": "D6",
    "file": "rumori/cavallo_trotto-4-arriva.mp4",
-   "db": -2.1,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -392,7 +492,7 @@
    "car_fine": 7806,
    "id": "D7",
    "file": "rumori/cavallo_sbuffa-3.mp4",
-   "db": -9.0,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -404,13 +504,13 @@
    "car": 7714,
    "car_fine": 7806,
    "id": "D8",
-   "file": "rumori/bussa_forte-4.mp4",
-   "db": 0,
+   "file": "rumori/colpi-porta-tre.mp4",
+   "db": -9.6,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
-   "durata_max_s": 3.36,
-   "durata_min_s": 2.35,
+   "durata_max_s": 1.7,
+   "durata_min_s": 1.7,
    "nome": "bussa forte"
   },
   {
@@ -418,7 +518,7 @@
    "car_fine": 8187,
    "id": "D9",
    "file": "rumori/cane-5.mp4",
-   "db": -11.0,
+   "db": -14.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -431,7 +531,7 @@
    "car_fine": 8187,
    "id": "D10",
    "file": "rumori/scale-2.mp4",
-   "db": 0,
+   "db": -9.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -444,7 +544,7 @@
    "car_fine": 10263,
    "id": "D11",
    "file": "rumori/scale_pietra-1-lontano.mp4",
-   "db": -7.1,
+   "db": -10.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -457,7 +557,7 @@
    "car_fine": 10366,
    "id": "D12",
    "file": "rumori/vino-4.mp4",
-   "db": -9.3,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -466,37 +566,11 @@
    "nome": "vino"
   },
   {
-   "car": 12604,
-   "car_fine": 13111,
-   "id": "D13",
-   "file": "rumori/sedia-3.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "sedia"
-  },
-  {
-   "car": 13326,
-   "car_fine": 13384,
-   "id": "D14",
-   "file": "rumori/tavolo_colpo-3.mp4",
-   "db": -1.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.39,
-   "durata_min_s": 0.27,
-   "nome": "tavolo colpo"
-  },
-  {
    "car": 15543,
    "car_fine": 15744,
    "id": "D15",
    "file": "rumori/cassetto-4.mp4",
-   "db": -9.0,
+   "db": -8.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -505,29 +579,16 @@
    "nome": "cassetto"
   },
   {
-   "car": 17136,
-   "car_fine": 17521,
-   "id": "D16",
-   "file": "rumori/vino-5.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "vino"
-  },
-  {
    "car": 18573,
    "car_fine": 18881,
    "id": "D17",
-   "file": "rumori/sedia-4.mp4",
-   "db": -9.8,
+   "file": "rumori/sedia-4-domato-26.mp4",
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
+   "durata_min_s": 1.98,
    "nome": "sedia"
   },
   {
@@ -535,7 +596,7 @@
    "car_fine": 19225,
    "id": "D18",
    "file": "rumori/legno_scricchiola-5.mp4",
-   "db": -8.9,
+   "db": -5.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -544,63 +605,24 @@
    "nome": "legno scricchiola"
   },
   {
-   "car": 20305,
-   "car_fine": 20479,
-   "id": "D19",
-   "file": "rumori/bicchiere-4.mp4",
-   "db": -7.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
-   "nome": "bicchiere"
-  },
-  {
-   "car": 20832,
-   "car_fine": 21479,
-   "id": "D20",
-   "file": "rumori/legno_scricchiola-1-lontano.mp4",
-   "db": -18.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.56,
-   "durata_min_s": 1.79,
-   "nome": "legno scricchiola"
-  },
-  {
    "car": 23237,
    "car_fine": 23324,
    "id": "D21",
-   "file": "rumori/scale-3.mp4",
-   "db": -6.7,
+   "file": "rumori/scale-3-domato-26.mp4",
+   "db": -7.6,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "scale"
-  },
-  {
-   "car": 24438,
-   "car_fine": 24910,
-   "id": "D22",
-   "file": "rumori/cavallo_sbuffa-4-fuori.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.8,
-   "durata_min_s": 1.26,
-   "nome": "cavallo sbuffa"
   },
   {
    "car": 25019,
    "car_fine": 25157,
    "id": "D23",
    "file": "rumori/passi_legno-1-lontano.mp4",
-   "db": -7.3,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -613,7 +635,7 @@
    "car_fine": 26166,
    "id": "D24",
    "file": "rumori/catenaccio-4.mp4",
-   "db": 0,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -626,7 +648,7 @@
    "car_fine": 26233,
    "id": "D25",
    "file": "rumori/sedia-5.mp4",
-   "db": -15.1,
+   "db": -19.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -634,5 +656,6 @@
    "durata_min_s": 1.86,
    "nome": "sedia"
   }
- ]
+ ],
+ "cinema": []
 }

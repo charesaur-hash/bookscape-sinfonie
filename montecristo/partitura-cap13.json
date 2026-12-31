@@ -3,92 +3,133 @@
  "capitolo": 13,
  "titolo": "I cento giorni",
  "caratteri": 19081,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1343,
-   "titolo": "Un ritorno miracoloso",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c1": 479,
+   "titolo": "Il ritorno",
+   "umore": "tempesta",
+   "colore": "#4A6491"
   },
   {
-   "c0": 1343,
-   "c1": 3139,
-   "titolo": "La tabacchiera del Re, ancora aperta",
+   "c0": 479,
+   "c1": 1777,
+   "titolo": "La croce nascosta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1777,
+   "c1": 3236,
+   "titolo": "Voltata di bordo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3139,
-   "c1": 4681,
-   "titolo": "Tranquillo, fermo, gentile",
+   "c0": 3236,
+   "c1": 4872,
+   "titolo": "Morrel sulla soglia",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 4681,
+   "c0": 4872,
    "c1": 5624,
-   "titolo": "Che avvenne di lui?",
+   "titolo": "La giustizia della sua causa",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 5624,
-   "c1": 7820,
+   "c1": 8020,
    "titolo": "Un grosso registro",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 7820,
-   "c1": 10334,
-   "titolo": "Portato via",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 10334,
+   "c0": 8020,
+   "c1": 10623,
+   "titolo": "Portato via",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10623,
    "c1": 12526,
    "titolo": "La petizione",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
    "c0": 12526,
+   "c1": 12733,
+   "titolo": "Una speranza",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 12733,
+   "c1": 13606,
+   "titolo": "Un cassetto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 13606,
    "c1": 13870,
-   "titolo": "Nel profondo non si sente niente",
+   "titolo": "La battaglia",
    "umore": "morte",
    "colore": "#66788F"
   },
   {
    "c0": 13870,
-   "c1": 15249,
-   "titolo": "Chi ha paura parte per Madrid",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 15249,
-   "c1": 17020,
-   "titolo": "Fratello mio, non mi lasciate",
+   "c1": 14331,
+   "titolo": "A Tolosa",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 17020,
-   "c1": 18257,
-   "titolo": "Il mare immenso per orizzonte",
+   "c0": 14331,
+   "c1": 15249,
+   "titolo": "La paura",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 15249,
+   "c1": 16249,
+   "titolo": "La punta del capo",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 16249,
+   "c1": 17417,
+   "titolo": "L’ultimo bando",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 17417,
+   "c1": 18257,
+   "titolo": "Eterno come il suo dolore",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
    "c0": 18257,
    "c1": 19081,
-   "titolo": "L’ultimo sospiro del vecchio",
+   "titolo": "Il quarto piano",
    "umore": "morte",
    "colore": "#66788F"
   }
@@ -100,10 +141,14 @@
    "volume": [
     [
      0,
-     -22.2
+     -27.2
     ],
     [
-     3139,
+     3206,
+     -27.2
+    ],
+    [
+     3236,
      -99
     ]
    ]
@@ -117,8 +162,16 @@
      -99
     ],
     [
-     3139,
-     -2.5
+     3206,
+     -99
+    ],
+    [
+     3236,
+     -13.6
+    ],
+    [
+     12496,
+     -13.6
     ],
     [
      12526,
@@ -128,33 +181,49 @@
   },
   {
    "id": "A3",
-   "file": "rumori/L_prigione-2.mp4",
+   "file": "rumori/L_prigione-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     13064,
-     -7.3
+     13034,
+     -99
     ],
     [
-     13369,
+     13064,
+     -18.1
+    ],
+    [
+     13242,
+     -18.1
+    ],
+    [
+     13272,
      -99
     ]
    ]
   },
   {
    "id": "A4",
-   "file": "rumori/L_mare_costa-4.mp4",
+   "file": "rumori/L_porto-onde.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     15640,
-     -16.7
+     15543,
+     -99
+    ],
+    [
+     15573,
+     -23.2
+    ],
+    [
+     16219,
+     -23.2
     ],
     [
      16249,
@@ -164,18 +233,52 @@
   },
   {
    "id": "A5",
-   "file": "rumori/L_mare_costa-4.mp4",
+   "file": "rumori/L_porto-onde.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     17417,
-     -18.0
+     16990,
+     -99
+    ],
+    [
+     17020,
+     -17.2
+    ],
+    [
+     18227,
+     -17.2
     ],
     [
      18257,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "AF",
+   "file": "rumori/L_finestra_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     13242,
+     -99
+    ],
+    [
+     13272,
+     -19.3
+    ],
+    [
+     15543,
+     -19.3
+    ],
+    [
+     15573,
      -99
     ]
    ]
@@ -184,94 +287,157 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c13-M1-un-ritorno-miracoloso",
-   "file": "anelli/c13-M1-un-ritorno-miracoloso.mp4",
+   "anello": "c13-T1-il-ritorno",
+   "file": "anelli/c13-T1-il-ritorno.mp4",
    "battuta_s": 2.857143,
-   "db": -8.5
-  },
-  {
-   "car": 1343,
-   "anello": "c13-M2-la-tabacchiera-del-re",
-   "file": "anelli/c13-M2-la-tabacchiera-del-re.mp4",
-   "battuta_s": 1.875,
    "db": -9
   },
   {
-   "car": 3139,
-   "anello": "c13-M3-l-anticamera",
-   "file": "anelli/c13-M3-l-anticamera.mp4",
-   "battuta_s": 2.368421,
-   "db": -9
+   "car": 479,
+   "anello": "c13-T2-la-croce-nascosta",
+   "file": "anelli/c13-T2-la-croce-nascosta.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5
   },
   {
-   "car": 4681,
-   "anello": "c13-M4-io-vengo-a-domandarvi",
-   "file": "anelli/c13-M4-io-vengo-a-domandarvi.mp4",
-   "battuta_s": 3.0,
-   "db": -9
+   "car": 1777,
+   "anello": "c13-T3-voltata-di-bordo",
+   "file": "anelli/c13-T3-voltata-di-bordo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 3236,
+   "anello": "c13-T4-credo",
+   "file": "anelli/c13-T4-credo.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 4872,
+   "anello": "c13-T5-la-sua-causa",
+   "file": "anelli/c13-T5-la-sua-causa.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 5624,
-   "anello": "c13-M5-un-grosso-registro",
-   "file": "anelli/c13-M5-un-grosso-registro.mp4",
-   "battuta_s": 3.636364,
-   "db": -9
+   "anello": "c13-T6-un-grosso-registro",
+   "file": "anelli/c13-T6-un-grosso-registro.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 6937,
-   "anello": "c13-M5-un-grosso-registro",
-   "file": "anelli/c13-M5-un-grosso-registro.mp4",
-   "battuta_s": 3.636364,
-   "db": -12
+   "anello": "c13-T7-il-genio-ha-vinto",
+   "file": "anelli/c13-T7-il-genio-ha-vinto.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 7820,
-   "anello": "c13-M6-portato-via",
-   "file": "anelli/c13-M6-portato-via.mp4",
-   "battuta_s": 3.333333,
-   "db": -12
+   "car": 8020,
+   "anello": "c13-T8-portato-via",
+   "file": "anelli/c13-T8-portato-via.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 10334,
-   "anello": "c13-M7-la-petizione",
-   "file": "anelli/c13-M7-la-petizione.mp4",
-   "battuta_s": 3.636364,
-   "db": -12
+   "car": 8910,
+   "anello": "c13-T9-la-macchina",
+   "file": "anelli/c13-T9-la-macchina.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 10623,
+   "anello": "c13-T10-la-petizione",
+   "file": "anelli/c13-T10-la-petizione.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 12526,
-   "anello": "c13-M8-non-intese-il-rumore",
-   "file": "anelli/c13-M8-non-intese-il-rumore.mp4",
-   "battuta_s": 4.137931,
-   "db": -8.5
+   "anello": "c13-T11-rivedere-suo-figlio",
+   "file": "anelli/c13-T11-rivedere-suo-figlio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 12733,
+   "anello": "c13-T12-non-intese",
+   "file": "anelli/c13-T12-non-intese.mp4",
+   "battuta_s": 3.809524,
+   "db": -17.5
+  },
+  {
+   "car": 13369,
+   "anello": "c13-T13-tre-volte",
+   "file": "anelli/c13-T13-tre-volte.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 13606,
+   "anello": "c13-T14-cade",
+   "file": "anelli/c13-T14-cade.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
   },
   {
    "car": 13870,
-   "anello": "c13-M9-danglars-ebbe-paura",
-   "file": "anelli/c13-M9-danglars-ebbe-paura.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c13-T15-a-tolosa",
+   "file": "anelli/c13-T15-a-tolosa.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 14331,
+   "anello": "c13-T16-per-madrid",
+   "file": "anelli/c13-T16-per-madrid.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 15249,
-   "anello": "c13-M10-un-uccello-da-preda",
-   "file": "anelli/c13-M10-un-uccello-da-preda.mp4",
-   "battuta_s": 3.478261,
-   "db": -9
+   "anello": "c13-T17-capo-pharo",
+   "file": "anelli/c13-T17-capo-pharo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 16249,
+   "anello": "c13-T18-l-ultimo-bando",
+   "file": "anelli/c13-T18-l-ultimo-bando.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 17020,
-   "anello": "c13-M11-il-mare-immenso",
-   "file": "anelli/c13-M11-il-mare-immenso.mp4",
-   "battuta_s": 3.214286,
-   "db": -11.5
+   "anello": "c13-T19-fratello-mio",
+   "file": "anelli/c13-T19-fratello-mio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 17417,
+   "anello": "c13-T20-eterno",
+   "file": "anelli/c13-T20-eterno.mp4",
+   "battuta_s": 2.857143,
+   "db": -6
   },
   {
    "car": 18257,
-   "anello": "c13-M12-l-ultimo-sospiro",
-   "file": "anelli/c13-M12-l-ultimo-sospiro.mp4",
-   "battuta_s": 3.919048,
-   "db": -9,
+   "anello": "c13-T21-la-chitarra",
+   "file": "anelli/c13-T21-la-chitarra.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5
+  },
+  {
+   "car": 18738,
+   "anello": "c13-T22-la-sepoltura",
+   "file": "anelli/c13-T22-la-sepoltura.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7,
    "ripeti": false
   }
  ],
@@ -281,7 +447,7 @@
    "car_fine": 5623,
    "id": "D1",
    "file": "rumori/tamburo_militare-4-lontano.mp4",
-   "db": -13.0,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -294,7 +460,7 @@
    "car_fine": 5623,
    "id": "D2",
    "file": "rumori/folla_grido-2-lontano.mp4",
-   "db": -17.7,
+   "db": -22.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -307,7 +473,7 @@
    "car_fine": 5623,
    "id": "D3",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -0.5,
+   "db": -9.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -316,37 +482,11 @@
    "nome": "porta apre"
   },
   {
-   "car": 4162,
-   "car_fine": 5623,
-   "id": "D4",
-   "file": "rumori/passi_legno-1-fuori.mp4",
-   "db": -7.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi legno"
-  },
-  {
-   "car": 4537,
-   "car_fine": 5623,
-   "id": "D5",
-   "file": "rumori/sedia-5.mp4",
-   "db": -14.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "sedia"
-  },
-  {
    "car": 6179,
    "car_fine": 6936,
    "id": "D6",
    "file": "rumori/cassetto-5.mp4",
-   "db": -7.1,
+   "db": -20.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -355,24 +495,11 @@
    "nome": "cassetto"
   },
   {
-   "car": 6203,
-   "car_fine": 6936,
-   "id": "D7",
-   "file": "rumori/foglio-4.mp4",
-   "db": -6.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "foglio"
-  },
-  {
    "car": 7859,
    "car_fine": 10229,
    "id": "D8",
    "file": "rumori/foglio-1.mp4",
-   "db": -1.7,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -381,37 +508,11 @@
    "nome": "foglio"
   },
   {
-   "car": 8687,
-   "car_fine": 10229,
-   "id": "D9",
-   "file": "rumori/catene-1-lontano.mp4",
-   "db": -9.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "catene"
-  },
-  {
-   "car": 9879,
-   "car_fine": 10229,
-   "id": "D10",
-   "file": "rumori/porta_ferro-5-lontano.mp4",
-   "db": -14.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
-   "nome": "porta ferro"
-  },
-  {
    "car": 11619,
    "car_fine": 11806,
    "id": "D11",
    "file": "rumori/penna-5.mp4",
-   "db": -6.5,
+   "db": -9.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -424,7 +525,7 @@
    "car_fine": 12525,
    "id": "D12",
    "file": "rumori/penna-oca-1.mp4",
-   "db": -15.5,
+   "db": -15.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -437,104 +538,14 @@
    "car_fine": 13869,
    "id": "D13",
    "file": "rumori/porta_chiude-4.mp4",
-   "db": -6.9,
+   "db": -14.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.18,
    "durata_min_s": 1.53,
    "nome": "porta chiude"
-  },
-  {
-   "car": 13624,
-   "car_fine": 13869,
-   "id": "D14",
-   "file": "rumori/cannone-5-lontano.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.09,
-   "durata_min_s": 0.76,
-   "nome": "cannone"
-  },
-  {
-   "car": 14111,
-   "car_fine": 16248,
-   "id": "D15",
-   "file": "rumori/campana-5-lontano.mp4",
-   "db": -11.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "campana"
-  },
-  {
-   "car": 14794,
-   "car_fine": 16248,
-   "id": "D16",
-   "file": "rumori/passi_pietra-5-lontano.mp4",
-   "db": -8.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi pietra"
-  },
-  {
-   "car": 15799,
-   "car_fine": 16248,
-   "id": "D17",
-   "file": "rumori/gabbiani-1-lontano.mp4",
-   "db": -12.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "gabbiani"
-  },
-  {
-   "car": 16319,
-   "car_fine": 17019,
-   "id": "D18",
-   "file": "rumori/tamburo_militare-1-lontano.mp4",
-   "db": -8.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "tamburo militare"
-  },
-  {
-   "car": 18693,
-   "car_fine": 19080,
-   "id": "D19",
-   "file": "rumori/respiro_malato-5.mp4",
-   "db": -14.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "respiro malato"
-  },
-  {
-   "car": 18762,
-   "car_fine": 19080,
-   "id": "D20",
-   "file": "rumori/campana-1-lontano.mp4",
-   "db": -15.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "campana"
   }
- ]
+ ],
+ "cinema": []
 }

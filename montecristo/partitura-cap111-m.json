@@ -3,57 +3,112 @@
  "capitolo": 111,
  "titolo": "La partenza",
  "caratteri": 9228,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1325,
+   "c1": 435,
    "titolo": "Tre catastrofi",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 1325,
-   "c1": 2540,
-   "titolo": "Risuonò il campanello",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 2540,
-   "c1": 3813,
-   "titolo": "Riconducetelo guarito",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 3813,
-   "c1": 5233,
-   "titolo": "Non mi dimenticate",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 5233,
-   "c1": 6648,
-   "titolo": "Addormentatevi in pace",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 6648,
-   "c1": 8146,
-   "titolo": "La salita di Villejuif",
+   "c0": 435,
+   "c1": 1325,
+   "titolo": "Le cattive fate",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 1325,
+   "c1": 1790,
+   "titolo": "Un angelo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 1790,
+   "c1": 2698,
+   "titolo": "Sulla soglia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2698,
+   "c1": 3403,
+   "titolo": "Addio, addio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3403,
+   "c1": 4306,
+   "titolo": "Neppure un’ora",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4306,
+   "c1": 4980,
+   "titolo": "Debole e vanitoso",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4980,
+   "c1": 5906,
+   "titolo": "Un uomo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 5906,
+   "c1": 6181,
+   "titolo": "Il Marinaro",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6181,
+   "c1": 6970,
+   "titolo": "Dal vecchio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6970,
+   "c1": 7361,
+   "titolo": "Polvere e scintille",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7361,
+   "c1": 8146,
+   "titolo": "I lumi",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
    "c0": 8146,
-   "c1": 9228,
+   "c1": 8668,
    "titolo": "Gran città",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8668,
+   "c1": 9228,
+   "titolo": "Addio, Parigi",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   }
@@ -61,11 +116,15 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_salotto-1.mp4",
+   "file": "rumori/L_finestra_notte-1.mp4",
    "volume": [
     [
      0,
-     -27.6
+     -19.7
+    ],
+    [
+     5679,
+     -19.7
     ],
     [
      5708,
@@ -75,24 +134,6 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_giardino-4.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     5708,
-     -20.8
-    ],
-    [
-     7195,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
    "file": "rumori/L_notte_giardino-2.mp4",
    "volume": [
     [
@@ -100,8 +141,12 @@
      -99
     ],
     [
-     7195,
-     -16.8
+     6151,
+     -99
+    ],
+    [
+     6181,
+     -25.1
     ]
    ]
   }
@@ -109,66 +154,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c111-M1-il-genio-cattivo",
-   "file": "anelli/c111-M1-il-genio-cattivo.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c111-T1-tre-catastrofi",
+   "file": "anelli/c111-T1-tre-catastrofi.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 435,
-   "anello": "c111-M1-il-genio-cattivo",
-   "file": "anelli/c111-M1-il-genio-cattivo.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "anello": "c111-T2-le-cattive-fate",
+   "file": "anelli/c111-T2-le-cattive-fate.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 1325,
-   "anello": "c111-M2-sono-uscito-da-un-sogno",
-   "file": "anelli/c111-M2-sono-uscito-da-un-sogno.mp4",
-   "battuta_s": 3.809524,
-   "db": -11.5
+   "anello": "c111-T3-un-angelo",
+   "file": "anelli/c111-T3-un-angelo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 1790,
-   "anello": "c111-M2-sono-uscito-da-un-sogno",
-   "file": "anelli/c111-M2-sono-uscito-da-un-sogno.mp4",
-   "battuta_s": 3.809524,
-   "db": -8.5
+   "anello": "c111-T4-sulla-soglia",
+   "file": "anelli/c111-T4-sulla-soglia.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 2540,
-   "anello": "c111-M3-da-prima-a-marsiglia",
-   "file": "anelli/c111-M3-da-prima-a-marsiglia.mp4",
-   "battuta_s": 4.090909,
-   "db": -11.5
+   "car": 2698,
+   "anello": "c111-T5-addio-addio",
+   "file": "anelli/c111-T5-addio-addio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 3813,
-   "anello": "c111-M4-un-uomo-debole-e-vanitoso",
-   "file": "anelli/c111-M4-un-uomo-debole-e-vanitoso.mp4",
-   "battuta_s": 4.444444,
+   "car": 3403,
+   "anello": "c111-T6-neppure-un-ora",
+   "file": "anelli/c111-T6-neppure-un-ora.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 4306,
+   "anello": "c111-T7-debole-e-vanitoso",
+   "file": "anelli/c111-T7-debole-e-vanitoso.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 5233,
-   "anello": "c111-M5-sindbad-il-marinaro",
-   "file": "anelli/c111-M5-sindbad-il-marinaro.mp4",
-   "battuta_s": 3.913043,
+   "car": 4980,
+   "anello": "c111-T8-un-uomo",
+   "file": "anelli/c111-T8-un-uomo.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 6648,
-   "anello": "c111-M6-un-mare-di-lumi",
-   "file": "anelli/c111-M6-un-mare-di-lumi.mp4",
-   "battuta_s": 3.6,
-   "db": -7.5
+   "car": 5906,
+   "anello": "c111-T9-il-marinaro",
+   "file": "anelli/c111-T9-il-marinaro.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 6181,
+   "anello": "c111-T10-dal-vecchio",
+   "file": "anelli/c111-T10-dal-vecchio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 6970,
+   "anello": "c111-T11-polvere-e-scintille",
+   "file": "anelli/c111-T11-polvere-e-scintille.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 7361,
+   "anello": "c111-T12-i-lumi",
+   "file": "anelli/c111-T12-i-lumi.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 8146,
-   "anello": "c111-M7-addio-parigi",
-   "file": "anelli/c111-M7-addio-parigi.mp4",
-   "battuta_s": 4.159259,
-   "db": -9.5,
+   "anello": "c111-T13-gran-citta",
+   "file": "anelli/c111-T13-gran-citta.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 8668,
+   "anello": "c111-T14-addio-parigi",
+   "file": "anelli/c111-T14-addio-parigi.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -178,10 +258,10 @@
    "car_fine": 2304,
    "id": "D1",
    "file": "rumori/campanello-4.mp4",
-   "db": -17.6,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 0.82,
    "durata_min_s": 0.57,
    "nome": "campanello"
@@ -191,7 +271,7 @@
    "car_fine": 2304,
    "id": "D2",
    "file": "rumori/porta_apre-2.mp4",
-   "db": -4.7,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -200,66 +280,14 @@
    "nome": "porta apre"
   },
   {
-   "car": 2480,
-   "car_fine": 2539,
-   "id": "D3",
-   "file": "rumori/sedia-5.mp4",
-   "db": -13.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "sedia"
-  },
-  {
-   "car": 2741,
-   "car_fine": 2795,
-   "id": "D4",
-   "file": "rumori/abito-4.mp4",
-   "db": -2.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 3046,
-   "car_fine": 3133,
-   "id": "D5",
-   "file": "rumori/sedia-6.mp4",
-   "db": -12.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "sedia"
-  },
-  {
-   "car": 5028,
-   "car_fine": 5232,
-   "id": "D6",
-   "file": "rumori/singhiozzo-2.mp4",
-   "db": -16.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "singhiozzo"
-  },
-  {
    "car": 6294,
    "car_fine": 6647,
    "id": "D7",
    "file": "rumori/cavallo_sbuffa-2.mp4",
-   "db": -9.4,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 0.72,
    "durata_min_s": 0.5,
    "nome": "cavallo sbuffa"
@@ -269,10 +297,10 @@
    "car_fine": 8145,
    "id": "D8",
    "file": "rumori/carrozza_parte-4.mp4",
-   "db": -17.4,
+   "db": -13.3,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 9.0,
    "durata_min_s": 6.3,
    "nome": "carrozza parte"
@@ -282,7 +310,7 @@
    "car_fine": 8145,
    "id": "D9",
    "file": "rumori/campanello-5.mp4",
-   "db": -14.4,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -294,13 +322,13 @@
    "car": 7776,
    "car_fine": 8145,
    "id": "D10",
-   "file": "rumori/passi_ghiaia-4.mp4",
-   "db": 0,
+   "file": "rumori/passi_ghiaia-4-domato-111.mp4",
+   "db": -1.9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -8,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "passi ghiaia"
   },
   {
@@ -308,7 +336,7 @@
    "car_fine": 9227,
    "id": "D11",
    "file": "rumori/carrozza_parte-5.mp4",
-   "db": -3.0,
+   "db": -15.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -316,5 +344,6 @@
    "durata_min_s": 6.3,
    "nome": "carrozza parte"
   }
- ]
+ ],
+ "cinema": []
 }

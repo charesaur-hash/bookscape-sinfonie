@@ -3,83 +3,215 @@
  "capitolo": 79,
  "titolo": "L'accusa",
  "caratteri": 12054,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1302,
-   "titolo": "La morte batte alla vostra porta",
+   "c1": 641,
+   "titolo": "La morte nella casa",
    "umore": "morte",
    "colore": "#66788F"
   },
   {
-   "c0": 1302,
-   "c1": 2513,
-   "titolo": "Questo fiore d’innocenza",
+   "c0": 641,
+   "c1": 932,
+   "titolo": "Siate uomo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 932,
+   "c1": 1350,
+   "titolo": "Di camera in camera",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2513,
-   "c1": 3654,
-   "titolo": "Era Noirtier che doveva morire",
+   "c0": 1350,
+   "c1": 2133,
+   "titolo": "Giovani e belle",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 2133,
+   "c1": 2797,
+   "titolo": "A chi è vantaggioso",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3654,
-   "c1": 5040,
-   "titolo": "Guarda a chi è vantaggioso",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 5040,
-   "c1": 6355,
-   "titolo": "Fate il vostro dovere!",
-   "umore": "morte",
-   "colore": "#66788F"
-  },
-  {
-   "c0": 6355,
-   "c1": 7584,
-   "titolo": "Tre agonie, tre cadaveri",
+   "c0": 2797,
+   "c1": 3217,
+   "titolo": "La formica",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
+   "c0": 3217,
+   "c1": 3654,
+   "titolo": "Per accidente",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 3654,
+   "c1": 4155,
+   "titolo": "Una sera nel giardino",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4155,
+   "c1": 5070,
+   "titolo": "Seguitate la traccia",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 5070,
+   "c1": 5320,
+   "titolo": "Una missione sacra",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5320,
+   "c1": 5585,
+   "titolo": "Grazia",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5585,
+   "c1": 6255,
+   "titolo": "Flagrante",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 6255,
+   "c1": 7284,
+   "titolo": "Un secondo delitto",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 7284,
+   "c1": 7584,
+   "titolo": "Tre agonie",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
    "c0": 7584,
-   "c1": 9002,
-   "titolo": "E se voi v’ingannaste?",
+   "c1": 8123,
+   "titolo": "In ginocchio",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 8123,
+   "c1": 9002,
+   "titolo": "Ascoltatemi!",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
    "c0": 9002,
-   "c1": 10299,
-   "titolo": "La vostra casa odiosa e fatale",
+   "c1": 9555,
+   "titolo": "Aspetterò",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9555,
+   "c1": 10129,
+   "titolo": "Addio, signore",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 10299,
-   "c1": 12054,
-   "titolo": "La morte è entrata nella casa",
+   "c0": 10129,
+   "c1": 11071,
+   "titolo": "Ad alta voce",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11071,
+   "c1": 11753,
+   "titolo": "Vogliamo andarcene",
    "umore": "malinconica",
    "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11753,
+   "c1": 12054,
+   "titolo": "Cosa strana",
+   "umore": "paura",
+   "colore": "#4F72A8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_orologio-2.mp4",
+   "file": "rumori/L_orologio-1.mp4",
    "volume": [
     [
      0,
-     -22.3
+     -11.8
+    ],
+    [
+     5555,
+     -11.8
+    ],
+    [
+     5585,
+     -99
+    ],
+    [
+     7554,
+     -99
+    ],
+    [
+     7584,
+     -11.8
+    ],
+    [
+     10099,
+     -11.8
+    ],
+    [
+     10129,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_finestra_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11041,
+     -99
+    ],
+    [
+     11071,
+     -17.4
     ]
    ]
   }
@@ -87,137 +219,160 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c79-M1-dite-pure-il-delitto",
-   "file": "anelli/c79-M1-dite-pure-il-delitto.mp4",
-   "battuta_s": 4.444444,
-   "db": -10.5
-  },
-  {
-   "car": 1302,
-   "anello": "c79-M2-locusta-e-agrippina",
-   "file": "anelli/c79-M2-locusta-e-agrippina.mp4",
-   "battuta_s": 2.727273,
-   "db": -10.5
-  },
-  {
-   "car": 2133,
-   "anello": "c79-M2-locusta-e-agrippina",
-   "file": "anelli/c79-M2-locusta-e-agrippina.mp4",
-   "battuta_s": 2.727273,
-   "db": -7.5
-  },
-  {
-   "car": 2513,
-   "anello": "c79-M3-l-uomo-formica",
-   "file": "anelli/c79-M3-l-uomo-formica.mp4",
-   "battuta_s": 2.727273,
+   "anello": "c79-T1-un-secondo-cadavere",
+   "file": "anelli/c79-T1-un-secondo-cadavere.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 3654,
-   "anello": "c79-M4-seguitate-la-traccia",
-   "file": "anelli/c79-M4-seguitate-la-traccia.mp4",
+   "car": 641,
+   "anello": "c79-T2-in-casa-mia",
+   "file": "anelli/c79-T2-in-casa-mia.mp4",
    "battuta_s": 2.857143,
-   "db": -10
+   "db": -11
   },
   {
-   "car": 5040,
-   "anello": "c79-M5-nessuna-grazia",
-   "file": "anelli/c79-M5-nessuna-grazia.mp4",
-   "battuta_s": 4.0,
-   "db": -10
+   "car": 932,
+   "anello": "c79-T3-di-camera-in-camera",
+   "file": "anelli/c79-T3-di-camera-in-camera.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
   },
   {
-   "car": 6355,
-   "anello": "c79-M6-al-patibolo",
-   "file": "anelli/c79-M6-al-patibolo.mp4",
-   "battuta_s": 1.8,
-   "db": -10.5
+   "car": 1350,
+   "anello": "c79-T4-giovani-e-belle",
+   "file": "anelli/c79-T4-giovani-e-belle.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 2133,
+   "anello": "c79-T5-a-chi-e-vantaggioso",
+   "file": "anelli/c79-T5-a-chi-e-vantaggioso.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 2797,
+   "anello": "c79-T6-la-formica",
+   "file": "anelli/c79-T6-la-formica.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 3217,
+   "anello": "c79-T7-per-un-altro",
+   "file": "anelli/c79-T7-per-un-altro.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 3654,
+   "anello": "c79-T8-una-sera-nel-giardino",
+   "file": "anelli/c79-T8-una-sera-nel-giardino.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 4155,
+   "anello": "c79-T9-la-traccia",
+   "file": "anelli/c79-T9-la-traccia.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
+  },
+  {
+   "car": 5070,
+   "anello": "c79-T10-missione-sacra",
+   "file": "anelli/c79-T10-missione-sacra.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 5320,
+   "anello": "c79-T11-un-giglio",
+   "file": "anelli/c79-T11-un-giglio.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 5585,
+   "anello": "c79-T12-vi-denunzio",
+   "file": "anelli/c79-T12-vi-denunzio.mp4",
+   "battuta_s": 2.857143,
+   "db": -6
+  },
+  {
+   "car": 6255,
+   "anello": "c79-T13-avvertitela",
+   "file": "anelli/c79-T13-avvertitela.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 7284,
+   "anello": "c79-T14-al-patibolo",
+   "file": "anelli/c79-T14-al-patibolo.mp4",
+   "battuta_s": 2.857143,
+   "db": -5
   },
   {
    "car": 7584,
-   "anello": "c79-M7-no-mia-figlia",
-   "file": "anelli/c79-M7-no-mia-figlia.mp4",
-   "battuta_s": 3.636364,
-   "db": -6.5
+   "anello": "c79-T15-figlio-di-donna",
+   "file": "anelli/c79-T15-figlio-di-donna.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 7922,
-   "anello": "c79-M7-no-mia-figlia",
-   "file": "anelli/c79-M7-no-mia-figlia.mp4",
-   "battuta_s": 3.636364,
-   "db": -9.5
+   "car": 8123,
+   "anello": "c79-T16-no-mia-figlia",
+   "file": "anelli/c79-T16-no-mia-figlia.mp4",
+   "battuta_s": 2.857143,
+   "db": -6
   },
   {
    "car": 9002,
-   "anello": "c79-M8-non-verro-piu",
-   "file": "anelli/c79-M8-non-verro-piu.mp4",
-   "battuta_s": 3.214286,
-   "db": -10.5
+   "anello": "c79-T17-aspettero",
+   "file": "anelli/c79-T17-aspettero.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.7
   },
   {
-   "car": 10299,
-   "anello": "c79-M9-un-sorriso-fuggitivo",
-   "file": "anelli/c79-M9-un-sorriso-fuggitivo.mp4",
-   "battuta_s": 3.439216,
-   "db": -10.5,
-   "ripeti": false
+   "car": 9555,
+   "anello": "c79-T18-mi-abbandonate",
+   "file": "anelli/c79-T18-mi-abbandonate.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 10129,
+   "anello": "c79-T19-ad-alta-voce",
+   "file": "anelli/c79-T19-ad-alta-voce.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 11071,
+   "anello": "c79-T20-la-sera-stessa",
+   "file": "anelli/c79-T20-la-sera-stessa.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 11753,
-   "anello": "c79-M9-un-sorriso-fuggitivo",
-   "file": "anelli/c79-M9-un-sorriso-fuggitivo.mp4",
-   "battuta_s": 3.439216,
-   "db": -7.5,
+   "anello": "c79-T21-un-sorriso",
+   "file": "anelli/c79-T21-un-sorriso.mp4",
+   "battuta_s": 2.857143,
+   "db": -11,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 2336,
-   "car_fine": 2512,
-   "id": "D1",
-   "file": "rumori/abito-4.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 3654,
-   "car_fine": 4099,
-   "id": "D2",
-   "file": "rumori/sedia-7.mp4",
-   "db": -13.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "sedia"
-  },
-  {
-   "car": 5585,
-   "car_fine": 6254,
-   "id": "D3",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -4.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi legno"
-  },
-  {
    "car": 7584,
    "car_fine": 7921,
    "id": "D4",
    "file": "rumori/caduta-2.mp4",
-   "db": 0,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -230,10 +385,10 @@
    "car_fine": 10298,
    "id": "D5",
    "file": "rumori/porta_apre-2.mp4",
-   "db": -6.3,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 0.76,
    "durata_min_s": 0.53,
    "nome": "porta apre"
@@ -243,7 +398,7 @@
    "car_fine": 11752,
    "id": "D6",
    "file": "rumori/scale-1-lontano.mp4",
-   "db": -8.9,
+   "db": -8.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -256,26 +411,14 @@
    "car_fine": 11752,
    "id": "D7",
    "file": "rumori/porta_chiude-2-lontano.mp4",
-   "db": -7.4,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.57,
    "durata_min_s": 0.4,
    "nome": "porta chiude"
-  },
-  {
-   "car": 12020,
-   "car_fine": 12110,
-   "id": "D8",
-   "file": "rumori/tuono-3-lontano.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "tuono"
   }
- ]
+ ],
+ "cinema": []
 }

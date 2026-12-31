@@ -3,129 +3,159 @@
  "capitolo": 6,
  "titolo": "Il sostituto del procuratore del Re",
  "caratteri": 20675,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1493,
-   "titolo": "Un altro pranzo di sponsali",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 1493,
-   "c1": 3308,
-   "titolo": "Alla salute di Luigi XVIII",
+   "c1": 846,
+   "titolo": "Via gran Corso",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 3308,
-   "c1": 4876,
-   "titolo": "Un angolo fertile e ridente",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 4876,
-   "c1": 6663,
-   "titolo": "Il tronco e il ramo",
+   "c0": 846,
+   "c1": 1493,
+   "titolo": "L’uomo dell’isola",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 6663,
-   "c1": 8116,
-   "titolo": "Siate inflessibile",
+   "c0": 1493,
+   "c1": 2702,
+   "titolo": "Alla salute del Re",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 2702,
+   "c1": 3767,
+   "titolo": "I due fidanzati",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 3767,
+   "c1": 4876,
+   "titolo": "Politica a tavola",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4876,
+   "c1": 5805,
+   "titolo": "Il nome del padre",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 8116,
+   "c0": 5805,
+   "c1": 7732,
+   "titolo": "Un velo sul passato",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7732,
    "c1": 9479,
    "titolo": "Un’isola a duemila leghe",
-   "umore": "mare",
-   "colore": "#5E9BB5"
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
    "c0": 9479,
-   "c1": 11280,
-   "titolo": "Uno spettacolo curioso",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c1": 10675,
+   "titolo": "Un dramma vero",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 11280,
-   "c1": 12874,
-   "titolo": "Quella testa si abbassa, dunque cadrà",
+   "c0": 10675,
+   "c1": 12261,
+   "titolo": "Io lotto contro di lui",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 12874,
-   "c1": 14375,
+   "c0": 12261,
+   "c1": 13365,
+   "titolo": "Gl’infelici",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 13365,
+   "c1": 14155,
    "titolo": "L’angelo sterminatore",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 14375,
-   "c1": 16075,
-   "titolo": "Il Re ha detto",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "c0": 14155,
+   "c1": 15870,
+   "titolo": "Il Re ha detto questo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 16075,
+   "c0": 15870,
+   "c1": 16378,
+   "titolo": "Dei ladroncelli",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 16378,
    "c1": 17657,
-   "titolo": "Un malato agli estremi",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Una parola all’orecchio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
    "c0": 17657,
    "c1": 19038,
-   "titolo": "La lettera letta a voce alta",
+   "titolo": "La lettera di denunzia",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 19038,
+   "c1": 19478,
+   "titolo": "Il giorno degli sponsali",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 19478,
+   "c1": 20180,
+   "titolo": "Tagliare",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 19038,
+   "c0": 20180,
    "c1": 20675,
-   "titolo": "L’erba da tagliare",
+   "titolo": "Uno sguardo di nascosto",
    "umore": "amore",
    "colore": "#C97B84"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_fontana-1.mp4",
-   "volume": [
-    [
-     0,
-     -19.3
-    ],
-    [
-     705,
-     -99
-    ]
-   ]
-  },
-  {
    "id": "A2",
    "file": "rumori/L_salotto-1.mp4",
    "volume": [
     [
      0,
-     -99
-    ],
-    [
-     705,
-     -29.1
+     -28.4
     ]
    ]
   }
@@ -133,101 +163,157 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c6-M1-un-altro-pranzo",
-   "file": "anelli/c6-M1-un-altro-pranzo.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c6-T1-il-gran-corso",
+   "file": "anelli/c6-T1-il-gran-corso.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 846,
+   "anello": "c6-T2-un-uomo-perduto",
+   "file": "anelli/c6-T2-un-uomo-perduto.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 1493,
-   "anello": "c6-M2-alla-salute-di-luigi",
-   "file": "anelli/c6-M2-alla-salute-di-luigi.mp4",
+   "anello": "c6-T3-luigi-diciottesimo",
+   "file": "anelli/c6-T3-luigi-diciottesimo.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 2702,
+   "anello": "c6-T4-non-era-attento",
+   "file": "anelli/c6-T4-non-era-attento.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
+  },
+  {
+   "car": 3767,
+   "anello": "c6-T5-due-colonne",
+   "file": "anelli/c6-T5-due-colonne.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 4876,
+   "anello": "c6-T6-un-girondino",
+   "file": "anelli/c6-T6-un-girondino.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 5805,
+   "anello": "c6-T7-mi-chiamo-villefort",
+   "file": "anelli/c6-T7-mi-chiamo-villefort.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 6663,
+   "anello": "c6-T8-gli-occhi-aperti",
+   "file": "anelli/c6-T8-gli-occhi-aperti.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 7764,
+   "anello": "c6-T9-duemila-leghe",
+   "file": "anelli/c6-T9-duemila-leghe.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 9479,
+   "anello": "c6-T10-un-dramma-vero",
+   "file": "anelli/c6-T10-un-dramma-vero.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 10675,
+   "anello": "c6-T11-io-lotto",
+   "file": "anelli/c6-T11-io-lotto.mp4",
+   "battuta_s": 2.142857,
+   "db": -7.2
+  },
+  {
+   "car": 12261,
+   "anello": "c6-T12-gl-infelici",
+   "file": "anelli/c6-T12-gl-infelici.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
+  },
+  {
+   "car": 13365,
+   "anello": "c6-T13-un-medico",
+   "file": "anelli/c6-T13-un-medico.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 14155,
+   "anello": "c6-T14-il-re-ha-detto",
+   "file": "anelli/c6-T14-il-re-ha-detto.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 15681,
+   "anello": "c6-T15-dei-ladroncelli",
+   "file": "anelli/c6-T15-dei-ladroncelli.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 16378,
+   "anello": "c6-T16-all-orecchio",
+   "file": "anelli/c6-T16-all-orecchio.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
+  },
+  {
+   "car": 16947,
+   "anello": "c6-T17-un-malato",
+   "file": "anelli/c6-T17-un-malato.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 17657,
+   "anello": "c6-T18-la-lettera",
+   "file": "anelli/c6-T18-la-lettera.mp4",
    "battuta_s": 2.857143,
    "db": -9
   },
   {
-   "car": 2702,
-   "anello": "c6-M2-alla-salute-di-luigi",
-   "file": "anelli/c6-M2-alla-salute-di-luigi.mp4",
-   "battuta_s": 2.857143,
-   "db": -12
-  },
-  {
-   "car": 3308,
-   "anello": "c6-M3-un-angolo-fertile",
-   "file": "anelli/c6-M3-un-angolo-fertile.mp4",
-   "battuta_s": 1.956522,
-   "db": -12.5
-  },
-  {
-   "car": 4876,
-   "anello": "c6-M4-il-tronco-e-il-ramo",
-   "file": "anelli/c6-M4-il-tronco-e-il-ramo.mp4",
-   "battuta_s": 3.636364,
-   "db": -12.5
-  },
-  {
-   "car": 6663,
-   "anello": "c6-M5-siate-inflessibile",
-   "file": "anelli/c6-M5-siate-inflessibile.mp4",
+   "car": 18339,
+   "anello": "c6-T19-che-mi-aspetta",
+   "file": "anelli/c6-T19-che-mi-aspetta.mp4",
    "battuta_s": 2.142857,
-   "db": -12.5
-  },
-  {
-   "car": 8116,
-   "anello": "c6-M6-un-isola-lontana",
-   "file": "anelli/c6-M6-un-isola-lontana.mp4",
-   "battuta_s": 3.6,
-   "db": -12.5
-  },
-  {
-   "car": 9479,
-   "anello": "c6-M7-uno-spettacolo-curioso",
-   "file": "anelli/c6-M7-uno-spettacolo-curioso.mp4",
-   "battuta_s": 2.25,
-   "db": -12
-  },
-  {
-   "car": 11280,
-   "anello": "c6-M8-quella-testa-cadra",
-   "file": "anelli/c6-M8-quella-testa-cadra.mp4",
-   "battuta_s": 2.5,
-   "db": -11.5
-  },
-  {
-   "car": 12874,
-   "anello": "c6-M9-l-angelo-sterminatore",
-   "file": "anelli/c6-M9-l-angelo-sterminatore.mp4",
-   "battuta_s": 2.368421,
-   "db": -12.5
-  },
-  {
-   "car": 14375,
-   "anello": "c6-M10-il-re-ha-detto",
-   "file": "anelli/c6-M10-il-re-ha-detto.mp4",
-   "battuta_s": 3.0,
-   "db": -12
-  },
-  {
-   "car": 16075,
-   "anello": "c6-M11-un-malato-agli-estremi",
-   "file": "anelli/c6-M11-un-malato-agli-estremi.mp4",
-   "battuta_s": 2.045455,
-   "db": -12.5
-  },
-  {
-   "car": 17657,
-   "anello": "c6-M12-la-lettera-letta",
-   "file": "anelli/c6-M12-la-lettera-letta.mp4",
-   "battuta_s": 3.636364,
-   "db": -12
+   "db": -15.7
   },
   {
    "car": 19038,
-   "anello": "c6-M13-l-erba-da-tagliare",
-   "file": "anelli/c6-M13-l-erba-da-tagliare.mp4",
-   "battuta_s": 3.048148,
-   "db": -12,
+   "anello": "c6-T20-tagliare",
+   "file": "anelli/c6-T20-tagliare.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 19585,
+   "anello": "c6-T21-tristi-auspici",
+   "file": "anelli/c6-T21-tristi-auspici.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
+  },
+  {
+   "car": 20180,
+   "anello": "c6-T22-il-paradiso-nel-cuore",
+   "file": "anelli/c6-T22-il-paradiso-nel-cuore.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -237,7 +323,7 @@
    "car_fine": 2701,
    "id": "D1",
    "file": "rumori/posate-4.mp4",
-   "db": -5.6,
+   "db": -10.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,7 +336,7 @@
    "car_fine": 2701,
    "id": "D2",
    "file": "rumori/sedia-5.mp4",
-   "db": -11.8,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,24 +345,11 @@
    "nome": "sedia"
   },
   {
-   "car": 1751,
-   "car_fine": 2701,
-   "id": "D3",
-   "file": "rumori/brindisi-1.mp4",
-   "db": -12.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.57,
-   "durata_min_s": 0.4,
-   "nome": "brindisi"
-  },
-  {
    "car": 3310,
    "car_fine": 3766,
    "id": "D4",
    "file": "rumori/risate-1-lontano.mp4",
-   "db": -22.8,
+   "db": -25.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -285,24 +358,11 @@
    "nome": "risate"
   },
   {
-   "car": 4729,
-   "car_fine": 4875,
-   "id": "D5",
-   "file": "rumori/posate-5.mp4",
-   "db": -13.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "posate"
-  },
-  {
    "car": 6175,
    "car_fine": 6662,
    "id": "D6",
    "file": "rumori/vino-4.mp4",
-   "db": -11.1,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -311,37 +371,11 @@
    "nome": "vino"
   },
   {
-   "car": 7236,
-   "car_fine": 7448,
-   "id": "D7",
-   "file": "rumori/abito-1.mp4",
-   "db": -0.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "abito"
-  },
-  {
-   "car": 8214,
-   "car_fine": 8267,
-   "id": "D8",
-   "file": "rumori/sedia-6.mp4",
-   "db": -14.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "sedia"
-  },
-  {
    "car": 9829,
    "car_fine": 10289,
    "id": "D9",
    "file": "rumori/posate-1.mp4",
-   "db": -7.4,
+   "db": -19.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -350,63 +384,11 @@
    "nome": "posate"
   },
   {
-   "car": 12128,
-   "car_fine": 12260,
-   "id": "D10",
-   "file": "rumori/tavolo_colpo-3.mp4",
-   "db": -3.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.39,
-   "durata_min_s": 0.27,
-   "nome": "tavolo colpo"
-  },
-  {
-   "car": 12203,
-   "car_fine": 12282,
-   "id": "D11",
-   "file": "rumori/applausi-4-fuori.mp4",
-   "db": -16.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "applausi"
-  },
-  {
-   "car": 13330,
-   "car_fine": 13364,
-   "id": "D12",
-   "file": "rumori/abito-2.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 15311,
-   "car_fine": 15363,
-   "id": "D13",
-   "file": "rumori/brindisi-2.mp4",
-   "db": -15.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.8,
-   "durata_min_s": 1.26,
-   "nome": "brindisi"
-  },
-  {
    "car": 16469,
    "car_fine": 16946,
    "id": "D14",
    "file": "rumori/porta_apre-3.mp4",
-   "db": -19.6,
+   "db": -25.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -419,7 +401,7 @@
    "car_fine": 16581,
    "id": "D15",
    "file": "rumori/passi_legno-1.mp4",
-   "db": -6.0,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -431,13 +413,13 @@
    "car": 17659,
    "car_fine": 17723,
    "id": "D16",
-   "file": "rumori/lettera_apre-3.mp4",
-   "db": -8.5,
+   "file": "rumori/lettera_apre-3-domato-6.mp4",
+   "db": -6.0,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "lettera apre"
   },
   {
@@ -445,7 +427,7 @@
    "car_fine": 19283,
    "id": "D17",
    "file": "rumori/passi_legno-2.mp4",
-   "db": -3.3,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -454,24 +436,11 @@
    "nome": "passi legno"
   },
   {
-   "car": 19694,
-   "car_fine": 19880,
-   "id": "D18",
-   "file": "rumori/abito-3.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.15,
-   "durata_min_s": 1.5,
-   "nome": "abito"
-  },
-  {
    "car": 20631,
    "car_fine": 20674,
    "id": "D19",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -15.4,
+   "db": -18.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -479,5 +448,6 @@
    "durata_min_s": 0.64,
    "nome": "porta chiude"
   }
- ]
+ ],
+ "cinema": []
 }

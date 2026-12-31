@@ -3,48 +3,105 @@
  "capitolo": 48,
  "titolo": "Haydée",
  "caratteri": 6267,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1395,
-   "titolo": "Un’ora per salire da Haydée",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 1395,
-   "c1": 3306,
-   "titolo": "La bella greca",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
-   "c0": 3306,
-   "c1": 4570,
-   "titolo": "Libera di far che?",
+   "c1": 622,
+   "titolo": "Una luce di paradiso",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 4570,
-   "c1": 6267,
-   "titolo": "La malinconia, l’amore, la riconoscenza",
+   "c0": 622,
+   "c1": 1395,
+   "titolo": "Tappeti di Turchia",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 1395,
+   "c1": 2955,
+   "titolo": "Il fumo nell’acqua",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 2955,
+   "c1": 3306,
+   "titolo": "Grandi occhi neri",
    "umore": "amore",
    "colore": "#C97B84"
+  },
+  {
+   "c0": 3306,
+   "c1": 4027,
+   "titolo": "Perché mi domandi il permesso?",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4027,
+   "c1": 4570,
+   "titolo": "Sei libera",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 4570,
+   "c1": 5109,
+   "titolo": "Un segreto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5109,
+   "c1": 5877,
+   "titolo": "Tre sentimenti",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 5877,
+   "c1": 6267,
+   "titolo": "Versi di Pindaro",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_vento_interno-1.mp4",
+   "file": "rumori/L_grotta-1.mp4",
    "volume": [
     [
      0,
-     -23.5
+     -99
+    ],
+    [
+     593,
+     -99
+    ],
+    [
+     622,
+     -27.9
+    ],
+    [
+     6006,
+     -27.9
+    ],
+    [
+     6037,
+     -99
     ]
    ]
   }
@@ -52,74 +109,76 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c48-M1-luce-di-paradiso",
-   "file": "anelli/c48-M1-luce-di-paradiso.mp4",
+   "anello": "c48-T1-una-luce-di-paradiso",
+   "file": "anelli/c48-T1-una-luce-di-paradiso.mp4",
    "battuta_s": 3.333333,
-   "db": -8
+   "db": -13.4
+  },
+  {
+   "car": 622,
+   "anello": "c48-T2-tappeti-di-turchia",
+   "file": "anelli/c48-T2-tappeti-di-turchia.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.7
   },
   {
    "car": 1395,
-   "anello": "c48-M2-una-rosa-color-porpora",
-   "file": "anelli/c48-M2-una-rosa-color-porpora.mp4",
-   "battuta_s": 3.5,
-   "db": -7
+   "anello": "c48-T3-una-pipa-turca",
+   "file": "anelli/c48-T3-una-pipa-turca.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.4
+  },
+  {
+   "car": 2955,
+   "anello": "c48-T4-grandi-occhi-neri",
+   "file": "anelli/c48-T4-grandi-occhi-neri.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.4
   },
   {
    "car": 3306,
-   "anello": "c48-M3-perche-non-mi-dici-tu",
-   "file": "anelli/c48-M3-perche-non-mi-dici-tu.mp4",
-   "battuta_s": 3.157895,
-   "db": -8
+   "anello": "c48-T5-perche-mi-domandi",
+   "file": "anelli/c48-T5-perche-mi-domandi.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.4
   },
   {
-   "car": 3860,
-   "anello": "c48-M3-perche-non-mi-dici-tu",
-   "file": "anelli/c48-M3-perche-non-mi-dici-tu.mp4",
-   "battuta_s": 3.157895,
+   "car": 4027,
+   "anello": "c48-T6-sei-libera",
+   "file": "anelli/c48-T6-sei-libera.mp4",
+   "battuta_s": 3.333333,
    "db": -11
   },
   {
    "car": 4570,
-   "anello": "c48-M4-tre-sentimenti",
-   "file": "anelli/c48-M4-tre-sentimenti.mp4",
-   "battuta_s": 3.411765,
-   "db": -10,
+   "anello": "c48-T7-un-segreto",
+   "file": "anelli/c48-T7-un-segreto.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.4
+  },
+  {
+   "car": 5109,
+   "anello": "c48-T8-tre-sentimenti",
+   "file": "anelli/c48-T8-tre-sentimenti.mp4",
+   "battuta_s": 3.333333,
+   "db": -11
+  },
+  {
+   "car": 5877,
+   "anello": "c48-T9-versi-di-pindaro",
+   "file": "anelli/c48-T9-versi-di-pindaro.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.4,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1110,
-   "car_fine": 2954,
-   "id": "D1",
-   "file": "rumori/campanello-5-lontano.mp4",
-   "db": -15.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
-   "nome": "campanello"
-  },
-  {
-   "car": 2224,
-   "car_fine": 2954,
-   "id": "D2",
-   "file": "rumori/abito-1.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "abito"
-  },
-  {
    "car": 3453,
    "car_fine": 3800,
    "id": "D3",
    "file": "rumori/tenda-1.mp4",
-   "db": -10.6,
+   "db": -19.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -128,24 +187,11 @@
    "nome": "tenda"
   },
   {
-   "car": 3506,
-   "car_fine": 3800,
-   "id": "D4",
-   "file": "rumori/abito-2.mp4",
-   "db": -4.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
    "car": 6188,
    "car_fine": 6267,
    "id": "D5",
    "file": "rumori/carrozza_parte-5-fuori.mp4",
-   "db": -9.1,
+   "db": -14.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -153,5 +199,6 @@
    "durata_min_s": 6.3,
    "nome": "carrozza parte"
   }
- ]
+ ],
+ "cinema": []
 }

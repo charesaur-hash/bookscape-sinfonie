@@ -3,66 +3,79 @@
  "capitolo": 10,
  "titolo": "Il piccolo gabinetto delle Tuglierie",
  "caratteri": 11805,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1468,
-   "titolo": "Le postille a Orazio",
+   "c1": 1318,
+   "titolo": "Le postille di Orazio",
    "umore": "calma",
    "colore": "#7DA67A"
   },
   {
-   "c0": 1468,
-   "c1": 3298,
-   "titolo": "Pazzo, o saggio",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 3298,
-   "c1": 4876,
-   "titolo": "Se non c’è, fatene uno",
+   "c0": 1318,
+   "c1": 2253,
+   "titolo": "Horrida bella",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4876,
-   "c1": 6362,
-   "titolo": "Sacrificherà tutto, anche suo padre",
+   "c0": 2253,
+   "c1": 3298,
+   "titolo": "I sassi nell’acqua",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3298,
+   "c1": 5661,
+   "titolo": "Un gran pericolo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6362,
+   "c0": 5661,
+   "c1": 6482,
+   "titolo": "Un nome conosciuto",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6482,
    "c1": 8170,
    "titolo": "L’abito polveroso",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 8170,
    "c1": 9488,
-   "titolo": "Una tempesta che minaccia il trono",
-   "umore": "tempesta",
-   "colore": "#4A6491"
+   "titolo": "Un rapporto fedele",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   },
   {
    "c0": 9488,
-   "c1": 10479,
-   "titolo": "Un uomo venduto in tre frasi",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c1": 10744,
+   "titolo": "Quest’uomo di Marsiglia",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 10479,
+   "c0": 10744,
    "c1": 11805,
-   "titolo": "Il ministro sulla soglia",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "titolo": "Gli occhi aperti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   }
  ],
  "letti": [
@@ -72,7 +85,7 @@
    "volume": [
     [
      0,
-     -3.3
+     -13.8
     ]
    ]
   }
@@ -80,59 +93,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c10-M1-le-postille-a-orazio",
-   "file": "anelli/c10-M1-le-postille-a-orazio.mp4",
-   "battuta_s": 2.857143,
-   "db": -9
+   "anello": "c10-T1-orazio",
+   "file": "anelli/c10-T1-orazio.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 1468,
-   "anello": "c10-M2-i-sassi-nel-mare",
-   "file": "anelli/c10-M2-i-sassi-nel-mare.mp4",
-   "battuta_s": 3.913043,
-   "db": -12
+   "car": 1318,
+   "anello": "c10-T2-horrida-bella",
+   "file": "anelli/c10-T2-horrida-bella.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
+  },
+  {
+   "car": 2253,
+   "anello": "c10-T3-sassi-nell-acqua",
+   "file": "anelli/c10-T3-sassi-nell-acqua.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 3298,
-   "anello": "c10-M3-se-non-c-e-fatene-uno",
-   "file": "anelli/c10-M3-se-non-c-e-fatene-uno.mp4",
-   "battuta_s": 2.5,
-   "db": -12.5
+   "anello": "c10-T4-un-gradino",
+   "file": "anelli/c10-T4-un-gradino.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
-   "car": 4876,
-   "anello": "c10-M4-anche-suo-padre",
-   "file": "anelli/c10-M4-anche-suo-padre.mp4",
-   "battuta_s": 3.157895,
-   "db": -12
+   "car": 4298,
+   "anello": "c10-T5-i-telegrafi",
+   "file": "anelli/c10-T5-i-telegrafi.mp4",
+   "battuta_s": 2.142857,
+   "db": -17.5
   },
   {
-   "car": 6362,
-   "anello": "c10-M5-l-abito-polveroso",
-   "file": "anelli/c10-M5-l-abito-polveroso.mp4",
-   "battuta_s": 1.8,
-   "db": -9
+   "car": 5661,
+   "anello": "c10-T6-anche-suo-padre",
+   "file": "anelli/c10-T6-anche-suo-padre.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 6482,
+   "anello": "c10-T7-impolverato",
+   "file": "anelli/c10-T7-impolverato.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 7360,
+   "anello": "c10-T8-io-amo-l-ordine",
+   "file": "anelli/c10-T8-io-amo-l-ordine.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 8170,
-   "anello": "c10-M6-una-tempesta",
-   "file": "anelli/c10-M6-una-tempesta.mp4",
-   "battuta_s": 3.0,
-   "db": -11.5
+   "anello": "c10-T9-tre-vascelli",
+   "file": "anelli/c10-T9-tre-vascelli.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
    "car": 9488,
-   "anello": "c10-M7-un-uomo-venduto",
-   "file": "anelli/c10-M7-un-uomo-venduto.mp4",
-   "battuta_s": 3.913043,
-   "db": -12
+   "anello": "c10-T10-un-marinaro-turbolento",
+   "file": "anelli/c10-T10-un-marinaro-turbolento.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 10479,
-   "anello": "c10-M8-il-ministro-sulla-soglia",
-   "file": "anelli/c10-M8-il-ministro-sulla-soglia.mp4",
-   "battuta_s": 3.520513,
-   "db": -11.5,
+   "car": 11401,
+   "anello": "c10-T11-sulla-soglia",
+   "file": "anelli/c10-T11-sulla-soglia.mp4",
+   "battuta_s": 2.142857,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -142,7 +176,7 @@
    "car_fine": 1467,
    "id": "D1",
    "file": "rumori/foglio-3.mp4",
-   "db": 0,
+   "db": -7.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -155,7 +189,7 @@
    "car_fine": 1467,
    "id": "D2",
    "file": "rumori/penna-oca-1.mp4",
-   "db": -12.6,
+   "db": -23.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -168,7 +202,7 @@
    "car_fine": 2014,
    "id": "D3",
    "file": "rumori/porta_apre-3.mp4",
-   "db": -18.7,
+   "db": -25.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,37 +211,11 @@
    "nome": "porta apre"
   },
   {
-   "car": 2740,
-   "car_fine": 2815,
-   "id": "D4",
-   "file": "rumori/sassi_acqua-1.mp4",
-   "db": -8.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "sassi acqua"
-  },
-  {
-   "car": 3201,
-   "car_fine": 3296,
-   "id": "D5",
-   "file": "rumori/foglio-4.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "foglio"
-  },
-  {
    "car": 4834,
    "car_fine": 5860,
    "id": "D6",
    "file": "rumori/passi_legno-1-parte.mp4",
-   "db": -9.1,
+   "db": -17.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,29 +224,16 @@
    "nome": "passi legno"
   },
   {
-   "car": 5460,
-   "car_fine": 5860,
-   "id": "D7",
-   "file": "rumori/orologio_batte-13-lontano.mp4",
-   "db": -21.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 8.0,
-   "nome": "orologio batte"
-  },
-  {
    "car": 6362,
    "car_fine": 6416,
    "id": "D8",
-   "file": "rumori/scale-1-parte.mp4",
-   "db": -4.9,
+   "file": "rumori/scale-1-parte-domato-10.mp4",
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "scale"
   },
   {
@@ -246,7 +241,7 @@
    "car_fine": 6599,
    "id": "D9",
    "file": "rumori/foglio-1.mp4",
-   "db": -0.2,
+   "db": -6.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,7 +254,7 @@
    "car_fine": 6656,
    "id": "D10",
    "file": "rumori/scale-3-arriva.mp4",
-   "db": 0,
+   "db": -8.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -272,7 +267,7 @@
    "car_fine": 8169,
    "id": "D11",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -0.5,
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -285,7 +280,7 @@
    "car_fine": 8169,
    "id": "D12",
    "file": "rumori/passi_legno-2.mp4",
-   "db": -2.0,
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -294,43 +289,18 @@
    "nome": "passi legno"
   },
   {
-   "car": 8787,
-   "car_fine": 9487,
-   "id": "D13",
-   "file": "rumori/tuono-1-lontano.mp4",
-   "db": -2.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "tuono"
-  },
-  {
-   "car": 10106,
-   "car_fine": 11804,
-   "id": "D14",
-   "file": "rumori/catene-1-lontano.mp4",
-   "db": -8.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "catene"
-  },
-  {
    "car": 11596,
    "car_fine": 11804,
    "id": "D15",
-   "file": "rumori/porta_apre-1.mp4",
-   "db": -0.5,
+   "file": "rumori/porta_apre-1-domato-10.mp4",
+   "db": 0.9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 0.65,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.65,
    "nome": "porta apre"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,80 +3,163 @@
  "capitolo": 1,
  "titolo": "Marsiglia – L'arrivo",
  "caratteri": 17240,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2419,
-   "titolo": "I · Il Faraone",
+   "c1": 885,
+   "titolo": "Il Faraone",
    "umore": "mare",
    "colore": "#5E9BB5"
   },
   {
-   "c0": 2419,
-   "c1": 4621,
-   "titolo": "II · Una gran disgrazia",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 4621,
-   "c1": 5677,
-   "titolo": "III · Alle vele",
-   "umore": "mare",
-   "colore": "#5E9BB5"
-  },
-  {
-   "c0": 5677,
-   "c1": 8344,
-   "titolo": "IV · Lo scrivano",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 8344,
-   "c1": 10293,
-   "titolo": "V · L'isola dell'Imperatore",
+   "c0": 885,
+   "c1": 1304,
+   "titolo": "Tanto lentamente",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 1304,
+   "c1": 2294,
+   "titolo": "Il giovinotto in piedi",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2294,
+   "c1": 2998,
+   "titolo": "Una gran disgrazia",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2998,
+   "c1": 3402,
+   "titolo": "Olà eh!",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 3402,
+   "c1": 4174,
+   "titolo": "Il capitano Leclerc",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 4174,
+   "c1": 4621,
+   "titolo": "I vecchi e i giovani",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4621,
+   "c1": 5596,
+   "titolo": "Lesti alle vele",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 5596,
+   "c1": 7362,
+   "titolo": "Lo scrivano",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7362,
+   "c1": 7807,
+   "titolo": "La bandiera a mezz’asta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 7807,
+   "c1": 8176,
+   "titolo": "Una nube",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8176,
+   "c1": 9468,
+   "titolo": "L’isola d’Elba",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 9468,
+   "c1": 10293,
+   "titolo": "Mio zio",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 10293,
    "c1": 11404,
-   "titolo": "VI · La porta socchiusa",
+   "titolo": "La porta socchiusa",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 11404,
-   "c1": 14255,
-   "titolo": "VII · Mio padre, e Mercedès",
+   "c1": 12491,
+   "titolo": "Mio padre",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 12491,
+   "c1": 13070,
+   "titolo": "Ai Catalani",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
+   "c0": 13070,
+   "c1": 14255,
+   "titolo": "Un giovinotto regolato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 14255,
    "c1": 15124,
-   "titolo": "VIII · Senza il suo Capitano!",
+   "titolo": "Senza il suo Capitano!",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 15124,
    "c1": 16160,
-   "titolo": "IX · L'isola di Monte-Cristo",
+   "titolo": "L’isola di Monte-Cristo",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 16160,
-   "c1": 17240,
-   "titolo": "X · La Cannebière",
+   "c1": 16974,
+   "titolo": "La Cannebière",
    "umore": "estate",
    "colore": "#C48B3F"
+  },
+  {
+   "c0": 16974,
+   "c1": 17240,
+   "titolo": "Il doppio sguardo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   }
  ],
  "letti": [
@@ -86,7 +169,11 @@
    "volume": [
     [
      0,
-     -12
+     -18
+    ],
+    [
+     4539,
+     -18
     ],
     [
      4569,
@@ -96,15 +183,23 @@
   },
   {
    "id": "A2",
-   "file": "rumori/c1-A2-sul-ponte-in-porto.mp4",
+   "file": "rumori/c1-A2-onde-dal-ponte.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     4539,
+     -99
+    ],
+    [
      4569,
-     -16
+     -14.7
+    ],
+    [
+     16136,
+     -14.7
     ],
     [
      16160,
@@ -114,19 +209,27 @@
   },
   {
    "id": "A3",
-   "file": "rumori/c1-A3-fra-le-barche.mp4",
+   "file": "rumori/c1-A3-onde-dalla-lancia.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     16136,
+     -99
+    ],
+    [
      16160,
-     -16
+     -12.2
+    ],
+    [
+     16942,
+     -12.2
     ],
     [
      16974,
-     -18
+     -14.2
     ]
    ]
   }
@@ -134,108 +237,199 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c1-M1-il-faraone",
-   "file": "anelli/c1-M1-il-faraone.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
-  },
-  {
-   "car": 885,
-   "anello": "c1-M1b-tanto-lentamente",
-   "file": "anelli/c1-M1b-tanto-lentamente.mp4",
-   "battuta_s": 3.050847,
-   "db": -10
-  },
-  {
-   "car": 1304,
-   "anello": "c1-M1c-il-giovinotto",
-   "file": "anelli/c1-M1c-il-giovinotto.mp4",
-   "battuta_s": 2.307692,
-   "db": -9.5
-  },
-  {
-   "car": 2419,
-   "anello": "c1-M2-il-capitano-leclerc",
-   "file": "anelli/c1-M2-il-capitano-leclerc.mp4",
-   "battuta_s": 4.137931,
-   "db": -13
-  },
-  {
-   "car": 4621,
-   "anello": "c1-M3-lesti-alle-vele",
-   "file": "anelli/c1-M3-lesti-alle-vele.mp4",
-   "battuta_s": 1.2,
-   "db": -11.5
-  },
-  {
-   "car": 5677,
-   "anello": "c1-M4-l-inchino",
-   "file": "anelli/c1-M4-l-inchino.mp4",
-   "battuta_s": 3.0,
-   "db": -12.5
-  },
-  {
-   "car": 8344,
-   "anello": "c1-M5-l-isola-dell-imperatore",
-   "file": "anelli/c1-M5-l-isola-dell-imperatore.mp4",
-   "battuta_s": 3.529412,
-   "db": -13
-  },
-  {
-   "car": 10293,
-   "anello": "c1-M6-la-porta-socchiusa",
-   "file": "anelli/c1-M6-la-porta-socchiusa.mp4",
-   "battuta_s": 2.307692,
-   "db": -12.5
-  },
-  {
-   "car": 11043,
-   "anello": "c1-M6-la-porta-socchiusa",
-   "file": "anelli/c1-M6-la-porta-socchiusa.mp4",
-   "battuta_s": 2.307692,
-   "db": -9.5
-  },
-  {
-   "car": 11404,
-   "anello": "c1-M7-mio-padre",
-   "file": "anelli/c1-M7-mio-padre.mp4",
-   "battuta_s": 2.368421,
-   "db": -13.5
-  },
-  {
-   "car": 12491,
-   "anello": "c1-M7b-ai-catalani",
-   "file": "anelli/c1-M7b-ai-catalani.mp4",
-   "battuta_s": 2.25,
-   "db": -13
-  },
-  {
-   "car": 14255,
-   "anello": "c1-M8-senza-il-suo-capitano",
-   "file": "anelli/c1-M8-senza-il-suo-capitano.mp4",
-   "battuta_s": 1.978022,
+   "anello": "c1-T1-il-porto-aspetta",
+   "file": "anelli/c1-T1-il-porto-aspetta.mp4",
+   "battuta_s": 2.857143,
    "db": -10.5
   },
   {
-   "car": 15124,
-   "anello": "c1-M9-siete-contento-di-lui",
-   "file": "anelli/c1-M9-siete-contento-di-lui.mp4",
-   "battuta_s": 3.870968,
+   "car": 885,
+   "anello": "c1-T2-tanto-lentamente",
+   "file": "anelli/c1-T2-tanto-lentamente.mp4",
+   "battuta_s": 2.857143,
+   "db": -12
+  },
+  {
+   "car": 1304,
+   "anello": "c1-T3-il-giovinotto",
+   "file": "anelli/c1-T3-il-giovinotto.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.5
+  },
+  {
+   "car": 2294,
+   "anello": "c1-T4-una-gran-disgrazia",
+   "file": "anelli/c1-T4-una-gran-disgrazia.mp4",
+   "battuta_s": 2.857143,
+   "db": -14
+  },
+  {
+   "car": 2998,
+   "anello": "c1-T5-ola-eh",
+   "file": "anelli/c1-T5-ola-eh.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 3402,
+   "anello": "c1-T6-come-e-morto",
+   "file": "anelli/c1-T6-come-e-morto.mp4",
+   "battuta_s": 2.857143,
+   "db": -15
+  },
+  {
+   "car": 4174,
+   "anello": "c1-T7-l-armatore-si-consola",
+   "file": "anelli/c1-T7-l-armatore-si-consola.mp4",
+   "battuta_s": 2.857143,
    "db": -13.5
   },
   {
+   "car": 4621,
+   "anello": "c1-T8-giu-le-vele",
+   "file": "anelli/c1-T8-giu-le-vele.mp4",
+   "battuta_s": 2.857143,
+   "db": -10
+  },
+  {
+   "car": 5596,
+   "anello": "c1-T9-lo-scrivano",
+   "file": "anelli/c1-T9-lo-scrivano.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 6312,
+   "anello": "c1-T10-occhi-chiari",
+   "file": "anelli/c1-T10-occhi-chiari.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 6648,
+   "anello": "c1-T11-occhi-scuri",
+   "file": "anelli/c1-T11-occhi-scuri.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 7362,
+   "anello": "c1-T12-date-fondo",
+   "file": "anelli/c1-T12-date-fondo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 7807,
+   "anello": "c1-T13-la-nube",
+   "file": "anelli/c1-T13-la-nube.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 8176,
+   "anello": "c1-T14-l-isola-d-elba",
+   "file": "anelli/c1-T14-l-isola-d-elba.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 8886,
+   "anello": "c1-T15-parlo-a-me",
+   "file": "anelli/c1-T15-parlo-a-me.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 9468,
+   "anello": "c1-T16-mio-zio",
+   "file": "anelli/c1-T16-mio-zio.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 10293,
+   "anello": "c1-T17-la-porta-socchiusa",
+   "file": "anelli/c1-T17-la-porta-socchiusa.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 11404,
+   "anello": "c1-T18-siete-libero",
+   "file": "anelli/c1-T18-siete-libero.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 12010,
+   "anello": "c1-T19-mio-padre",
+   "file": "anelli/c1-T19-mio-padre.mp4",
+   "battuta_s": 2.857143,
+   "db": -14
+  },
+  {
+   "car": 12491,
+   "anello": "c1-T20-ai-catalani",
+   "file": "anelli/c1-T20-ai-catalani.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 13070,
+   "anello": "c1-T21-anch-io-ho-un-figlio",
+   "file": "anelli/c1-T21-anch-io-ho-un-figlio.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 13639,
+   "anello": "c1-T22-sei-settimane",
+   "file": "anelli/c1-T22-sei-settimane.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 14255,
+   "anello": "c1-T23-capitano",
+   "file": "anelli/c1-T23-capitano.mp4",
+   "battuta_s": 2.857143,
+   "db": -4.5
+  },
+  {
+   "car": 15124,
+   "anello": "c1-T24-i-conti",
+   "file": "anelli/c1-T24-i-conti.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.5
+  },
+  {
+   "car": 15428,
+   "anello": "c1-T25-l-isola",
+   "file": "anelli/c1-T25-l-isola.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 15559,
+   "anello": "c1-T26-o-secondo",
+   "file": "anelli/c1-T26-o-secondo.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
    "car": 16160,
-   "anello": "c1-M10-la-cannebiere",
-   "file": "anelli/c1-M10-la-cannebiere.mp4",
-   "battuta_s": 1.022727,
-   "db": -8.5
+   "anello": "c1-T27-la-cannebiere",
+   "file": "anelli/c1-T27-la-cannebiere.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.5
   },
   {
    "car": 16974,
-   "anello": "c1-M11-due-sguardi",
-   "file": "anelli/c1-M11-due-sguardi.mp4",
-   "battuta_s": 3.636364,
-   "db": -9,
+   "anello": "c1-T28-doppio-sguardo",
+   "file": "anelli/c1-T28-doppio-sguardo.mp4",
+   "battuta_s": 2.857143,
+   "db": -12,
    "ripeti": false
   }
  ],
@@ -373,19 +567,6 @@
    "durata_min_s": 0.56
   },
   {
-   "car": 15467,
-   "car_fine": 15585,
-   "id": "F1",
-   "file": "anelli/c1-F1-monte-cristo.mp4",
-   "db": -12,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -9,
-   "durata_max_s": 13.5,
-   "durata_min_s": 10.8,
-   "musica": true
-  },
-  {
    "car": 16180,
    "car_fine": 16359,
    "id": "D6",
@@ -397,5 +578,6 @@
    "durata_max_s": 10.01,
    "durata_min_s": 7.01
   }
- ]
+ ],
+ "cinema": []
 }

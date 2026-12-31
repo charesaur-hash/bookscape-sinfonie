@@ -3,57 +3,98 @@
  "capitolo": 2,
  "titolo": "Il padre ed il figlio",
  "caratteri": 13427,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2440,
+   "c1": 673,
    "titolo": "Quattro piani di scale",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 673,
+   "c1": 1704,
+   "titolo": "I nasturzi alla finestra",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 1704,
+   "c1": 2440,
+   "titolo": "Capitano a vent’anni",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
    "c0": 2440,
-   "c1": 5066,
-   "titolo": "Sessanta franchi",
+   "c1": 3056,
+   "titolo": "Gli armadi",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 5066,
-   "c1": 7169,
-   "titolo": "Il vicino Caderousse",
+   "c0": 3056,
+   "c1": 3825,
+   "titolo": "Sessanta franchi",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3825,
+   "c1": 4988,
+   "titolo": "Padre mio, perdonatemi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4988,
+   "c1": 7822,
+   "titolo": "Il vicino",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 7169,
+   "c0": 7822,
    "c1": 8924,
    "titolo": "Il pranzo rifiutato",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 8924,
-   "c1": 10721,
-   "titolo": "Una bella giovinetta",
+   "c1": 9273,
+   "titolo": "Dio benedica te",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
-   "c0": 10721,
-   "c1": 12979,
-   "titolo": "All’angolo della strada",
+   "c0": 9273,
+   "c1": 10721,
+   "titolo": "Le belle proposte",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 12979,
+   "c0": 10721,
+   "c1": 12715,
+   "titolo": "All’angolo della strada",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 12715,
    "c1": 13427,
-   "titolo": "I primi giorni della primavera",
+   "titolo": "Alla Réserve",
    "umore": "natura",
    "colore": "#8FAE8A"
   }
@@ -65,7 +106,19 @@
    "volume": [
     [
      0,
-     -24.9
+     -99
+    ],
+    [
+     299,
+     -99
+    ],
+    [
+     330,
+     -23.4
+    ],
+    [
+     10595,
+     -23.4
     ],
     [
      10627,
@@ -82,8 +135,16 @@
      -99
     ],
     [
+     10595,
+     -99
+    ],
+    [
      10627,
-     -18.4
+     -18.0
+    ],
+    [
+     13150,
+     -18.0
     ],
     [
      13181,
@@ -100,8 +161,12 @@
      -99
     ],
     [
+     13150,
+     -99
+    ],
+    [
      13181,
-     -20.4
+     -24.1
     ]
    ]
   }
@@ -109,66 +174,136 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c2-M1-quattro-piani",
-   "file": "anelli/c2-M1-quattro-piani.mp4",
-   "battuta_s": 2.142857,
-   "db": -9.5
+   "anello": "c2-T1-quattro-piani",
+   "file": "anelli/c2-T1-quattro-piani.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 1079,
-   "anello": "c2-M1-quattro-piani",
-   "file": "anelli/c2-M1-quattro-piani.mp4",
-   "battuta_s": 2.142857,
-   "db": -12.5
+   "car": 537,
+   "anello": "c2-T2-i-nasturzi",
+   "file": "anelli/c2-T2-i-nasturzi.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5
+  },
+  {
+   "car": 833,
+   "anello": "c2-T3-due-braccia",
+   "file": "anelli/c2-T3-due-braccia.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 1704,
+   "anello": "c2-T4-capitano-a-vent-anni",
+   "file": "anelli/c2-T4-capitano-a-vent-anni.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
   },
   {
    "car": 2440,
-   "anello": "c2-M2-sessanta-franchi",
-   "file": "anelli/c2-M2-sessanta-franchi.mp4",
-   "battuta_s": 4.0,
-   "db": -13
+   "anello": "c2-T5-gli-armadi",
+   "file": "anelli/c2-T5-gli-armadi.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.5
   },
   {
-   "car": 5066,
-   "anello": "c2-M3-caderousse",
-   "file": "anelli/c2-M3-caderousse.mp4",
-   "battuta_s": 2.608696,
-   "db": -12.5
+   "car": 3056,
+   "anello": "c2-T6-sessanta-franchi",
+   "file": "anelli/c2-T6-sessanta-franchi.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 7169,
-   "anello": "c2-M4-il-pranzo-rifiutato",
-   "file": "anelli/c2-M4-il-pranzo-rifiutato.mp4",
-   "battuta_s": 3.0,
-   "db": -10
+   "car": 3825,
+   "anello": "c2-T7-perdonatemi",
+   "file": "anelli/c2-T7-perdonatemi.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
   },
   {
-   "car": 7550,
-   "anello": "c2-M4-il-pranzo-rifiutato",
-   "file": "anelli/c2-M4-il-pranzo-rifiutato.mp4",
-   "battuta_s": 3.0,
-   "db": -13
+   "car": 4072,
+   "anello": "c2-T8-la-borsa",
+   "file": "anelli/c2-T8-la-borsa.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 4988,
+   "anello": "c2-T9-il-vicino",
+   "file": "anelli/c2-T9-il-vicino.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 6157,
+   "anello": "c2-T10-passato-e-passato",
+   "file": "anelli/c2-T10-passato-e-passato.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 6848,
+   "anello": "c2-T11-il-lampo",
+   "file": "anelli/c2-T11-il-lampo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 7822,
+   "anello": "c2-T12-il-pranzo-rifiutato",
+   "file": "anelli/c2-T12-il-pranzo-rifiutato.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 8924,
-   "anello": "c2-M5-una-bella-giovinetta",
-   "file": "anelli/c2-M5-una-bella-giovinetta.mp4",
-   "battuta_s": 2.368421,
-   "db": -13
+   "anello": "c2-T13-dio-benedica",
+   "file": "anelli/c2-T13-dio-benedica.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 9273,
+   "anello": "c2-T14-eh-eh",
+   "file": "anelli/c2-T14-eh-eh.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 10450,
+   "anello": "c2-T15-vi-vado",
+   "file": "anelli/c2-T15-vi-vado.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 10721,
-   "anello": "c2-M6-all-angolo-della-strada",
-   "file": "anelli/c2-M6-all-angolo-della-strada.mp4",
-   "battuta_s": 3.333333,
-   "db": -12.5
+   "anello": "c2-T16-all-angolo",
+   "file": "anelli/c2-T16-all-angolo.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 12979,
-   "anello": "c2-M7-i-primi-giorni-di-primavera",
-   "file": "anelli/c2-M7-i-primi-giorni-di-primavera.mp4",
-   "battuta_s": 3.16,
-   "db": -12,
+   "car": 11419,
+   "anello": "c2-T17-ancor-meno",
+   "file": "anelli/c2-T17-ancor-meno.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 11984,
+   "anello": "c2-T18-occhi-neri",
+   "file": "anelli/c2-T18-occhi-neri.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 12875,
+   "anello": "c2-T19-la-reserve",
+   "file": "anelli/c2-T19-la-reserve.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -178,7 +313,7 @@
    "car_fine": 410,
    "id": "D1",
    "file": "rumori/scale-1.mp4",
-   "db": -0.4,
+   "db": -5.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -191,7 +326,7 @@
    "car_fine": 2538,
    "id": "D2",
    "file": "rumori/caduta-3-fuori.mp4",
-   "db": -11.2,
+   "db": -17.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -204,7 +339,7 @@
    "car_fine": 2801,
    "id": "D3",
    "file": "rumori/porta_apre-3.mp4",
-   "db": -19.7,
+   "db": -24.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -217,7 +352,7 @@
    "car_fine": 4353,
    "id": "D4",
    "file": "rumori/monete-3.mp4",
-   "db": -8.0,
+   "db": -8.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -230,7 +365,7 @@
    "car_fine": 5014,
    "id": "D5",
    "file": "rumori/passi_legno-1-fuori.mp4",
-   "db": -10.8,
+   "db": -13.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -239,24 +374,11 @@
    "nome": "passi legno"
   },
   {
-   "car": 6390,
-   "car_fine": 6480,
-   "id": "D6",
-   "file": "rumori/gabbiani-1-lontano.mp4",
-   "db": -16.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "gabbiani"
-  },
-  {
    "car": 7388,
    "car_fine": 7438,
    "id": "D7",
    "file": "rumori/monete_conta-1.mp4",
-   "db": -3.7,
+   "db": -5.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -265,24 +387,11 @@
    "nome": "monete conta"
   },
   {
-   "car": 8023,
-   "car_fine": 8117,
-   "id": "D8",
-   "file": "rumori/campana-2-lontano.mp4",
-   "db": -21.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "campana"
-  },
-  {
    "car": 10544,
    "car_fine": 10595,
    "id": "D9",
    "file": "rumori/passi_legno-2-parte.mp4",
-   "db": -4.0,
+   "db": -8.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -295,7 +404,7 @@
    "car_fine": 10683,
    "id": "D10",
    "file": "rumori/scale-2-parte.mp4",
-   "db": 0,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -308,26 +417,14 @@
    "car_fine": 13119,
    "id": "D11",
    "file": "rumori/passi_ghiaia-2.mp4",
-   "db": -5.4,
+   "db": -8.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
    "durata_min_s": 3.5,
    "nome": "passi ghiaia"
-  },
-  {
-   "car": 13135,
-   "car_fine": 13181,
-   "id": "D12",
-   "file": "rumori/bicchiere-2.mp4",
-   "db": -8.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "bicchiere"
   }
- ]
+ ],
+ "cinema": []
 }

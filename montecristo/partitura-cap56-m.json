@@ -3,136 +3,289 @@
  "capitolo": 56,
  "titolo": "Il recinto a trifoglio",
  "caratteri": 20938,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1697,
-   "titolo": "Un salice e un pioppo",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "Due ombre",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 1697,
+   "c1": 2601,
+   "titolo": "Ella veniva pian piano",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 2601,
    "c1": 3282,
-   "titolo": "Buon giorno Valentina",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "Quello che amo",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 3282,
+   "c1": 4302,
+   "titolo": "Idee ingiuste",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4302,
    "c1": 4992,
-   "titolo": "Senza essere amiche intime",
+   "titolo": "Una vita libera",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 4992,
-   "c1": 6181,
+   "c1": 5783,
    "titolo": "Una povera amica",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 6181,
+   "c0": 5783,
+   "c1": 6509,
+   "titolo": "Una lettera di Franz",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6509,
+   "c1": 6926,
+   "titolo": "Dovrò adorarla",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6926,
    "c1": 8029,
-   "titolo": "Quelle lagrime senza lamenti",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "Il povero nonno",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 8029,
    "c1": 9520,
    "titolo": "Troppo ricca",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 9520,
-   "c1": 10816,
-   "titolo": "Una rimembranza che si risvegli",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
-   "c0": 10816,
-   "c1": 12087,
-   "titolo": "Come in casa sua",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 12087,
-   "c1": 13616,
-   "titolo": "Vi ha egli sorriso?",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 13616,
-   "c1": 14905,
-   "titolo": "Sono cattiva",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 14905,
-   "c1": 16540,
-   "titolo": "Una strana confidenza",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 16540,
-   "c1": 18222,
-   "titolo": "Sol per voi",
+   "c1": 11235,
+   "titolo": "Una rimembranza",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 18222,
+   "c0": 11235,
+   "c1": 12087,
+   "titolo": "Non è mio amico",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 12087,
+   "c1": 12818,
+   "titolo": "Il suo sorriso",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12818,
+   "c1": 14725,
+   "titolo": "Mi guarda appena",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 14725,
+   "c1": 15877,
+   "titolo": "Il sole",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 15877,
+   "c1": 16540,
+   "titolo": "Sentite un esempio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 16540,
+   "c1": 17462,
+   "titolo": "Un cadavere, un’ombra",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 17462,
+   "c1": 18334,
+   "titolo": "La palla",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 18334,
    "c1": 19720,
-   "titolo": "Il cavallo mi aveva guardato teneramente",
+   "titolo": "Médéah",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 19720,
+   "c1": 20518,
+   "titolo": "La notte ai Campi Elisi",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 19720,
+   "c0": 20518,
    "c1": 20938,
-   "titolo": "La notte ai Campi-Elisi",
-   "umore": "natura",
-   "colore": "#8FAE8A"
+   "titolo": "Due voci, due ombre",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_giardino-1.mp4",
+   "file": "rumori/L_foglie-1.mp4",
    "volume": [
     [
      0,
-     -22.9
+     -16.2
     ],
     [
-     14905,
+     3238,
+     -16.2
+    ],
+    [
+     3282,
      -99
+    ],
+    [
+     4961,
+     -99
+    ],
+    [
+     4992,
+     -18.2
+    ],
+    [
+     9496,
+     -18.2
+    ],
+    [
+     9520,
+     -99
+    ],
+    [
+     14688,
+     -99
+    ],
+    [
+     14725,
+     -16.2
+    ],
+    [
+     17429,
+     -16.2
+    ],
+    [
+     17462,
+     -99
+    ],
+    [
+     20483,
+     -99
+    ],
+    [
+     20518,
+     -17.2
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_foglie-1.mp4",
+   "file": "rumori/L_notte_giardino-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     14905,
-     -16.2
+     19679,
+     -99
+    ],
+    [
+     19720,
+     -20.2
+    ],
+    [
+     20483,
+     -20.2
+    ],
+    [
+     20518,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "AF",
+   "file": "rumori/L_finestra_giardino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9496,
+     -99
+    ],
+    [
+     9520,
+     -19.6
+    ],
+    [
+     14688,
+     -19.6
+    ],
+    [
+     14725,
+     -99
+    ],
+    [
+     17429,
+     -99
+    ],
+    [
+     17462,
+     -19.6
+    ],
+    [
+     19679,
+     -19.6
+    ],
+    [
+     19720,
+     -99
     ]
    ]
   }
@@ -140,108 +293,164 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c56-M1-la-bionda-e-la-bruna",
-   "file": "anelli/c56-M1-la-bionda-e-la-bruna.mp4",
-   "battuta_s": 2.368421,
-   "db": -8
+   "anello": "c56-T1-due-ombre",
+   "file": "anelli/c56-T1-due-ombre.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 1697,
-   "anello": "c56-M2-vi-ho-fatto-attendere",
-   "file": "anelli/c56-M2-vi-ho-fatto-attendere.mp4",
-   "battuta_s": 3.478261,
-   "db": -8
+   "anello": "c56-T2-ella-veniva-pian-piano",
+   "file": "anelli/c56-T2-ella-veniva-pian-piano.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 2317,
-   "anello": "c56-M2-vi-ho-fatto-attendere",
-   "file": "anelli/c56-M2-vi-ho-fatto-attendere.mp4",
-   "battuta_s": 3.478261,
-   "db": -11
+   "car": 2601,
+   "anello": "c56-T3-quello-che-amo",
+   "file": "anelli/c56-T3-quello-che-amo.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 3282,
-   "anello": "c56-M3-una-vita-libera",
-   "file": "anelli/c56-M3-una-vita-libera.mp4",
-   "battuta_s": 2.222222,
-   "db": -12
+   "anello": "c56-T4-idee-ingiuste",
+   "file": "anelli/c56-T4-idee-ingiuste.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
+  },
+  {
+   "car": 4302,
+   "anello": "c56-T5-una-vita-libera",
+   "file": "anelli/c56-T5-una-vita-libera.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 4992,
-   "anello": "c56-M4-ch-essi-se-la-prendan-tutta",
-   "file": "anelli/c56-M4-ch-essi-se-la-prendan-tutta.mp4",
-   "battuta_s": 3.636364,
+   "anello": "c56-T6-una-povera-amica",
+   "file": "anelli/c56-T6-una-povera-amica.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 5783,
+   "anello": "c56-T7-una-lettera-di-franz",
+   "file": "anelli/c56-T7-una-lettera-di-franz.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 6181,
-   "anello": "c56-M5-gli-occhi-del-nonno",
-   "file": "anelli/c56-M5-gli-occhi-del-nonno.mp4",
-   "battuta_s": 4.137931,
-   "db": -10.5
+   "car": 6509,
+   "anello": "c56-T8-dovro-adorarla",
+   "file": "anelli/c56-T8-dovro-adorarla.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 6926,
+   "anello": "c56-T9-il-povero-nonno",
+   "file": "anelli/c56-T9-il-povero-nonno.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 8029,
-   "anello": "c56-M6-per-suo-figlio",
-   "file": "anelli/c56-M6-per-suo-figlio.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c56-T10-troppo-ricca",
+   "file": "anelli/c56-T10-troppo-ricca.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 9520,
-   "anello": "c56-M7-un-mondo-anteriore",
-   "file": "anelli/c56-M7-un-mondo-anteriore.mp4",
-   "battuta_s": 5.0,
-   "db": -10.5
+   "anello": "c56-T11-una-rimembranza",
+   "file": "anelli/c56-T11-una-rimembranza.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 10816,
-   "anello": "c56-M8-non-e-mio-amico",
-   "file": "anelli/c56-M8-non-e-mio-amico.mp4",
-   "battuta_s": 2.727273,
-   "db": -12
+   "car": 10369,
+   "anello": "c56-T12-una-mano-possente",
+   "file": "anelli/c56-T12-una-mano-possente.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 11235,
+   "anello": "c56-T13-non-e-mio-amico",
+   "file": "anelli/c56-T13-non-e-mio-amico.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 12087,
-   "anello": "c56-M9-uno-dei-suoi-raggi",
-   "file": "anelli/c56-M9-uno-dei-suoi-raggi.mp4",
-   "battuta_s": 3.333333,
+   "anello": "c56-T14-il-suo-sorriso",
+   "file": "anelli/c56-T14-il-suo-sorriso.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 13616,
-   "anello": "c56-M10-non-ne-parliamo-piu",
-   "file": "anelli/c56-M10-non-ne-parliamo-piu.mp4",
+   "car": 12818,
+   "anello": "c56-T15-mi-guarda-appena",
+   "file": "anelli/c56-T15-mi-guarda-appena.mp4",
    "battuta_s": 2.857143,
-   "db": -11.5
+   "db": -11
   },
   {
-   "car": 14905,
-   "anello": "c56-M11-il-sole-mi-ha-forse-fatto",
-   "file": "anelli/c56-M11-il-sole-mi-ha-forse-fatto.mp4",
-   "battuta_s": 3.461538,
-   "db": -10.5
+   "car": 13660,
+   "anello": "c56-T16-sono-cattiva",
+   "file": "anelli/c56-T16-sono-cattiva.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 14725,
+   "anello": "c56-T17-il-sole",
+   "file": "anelli/c56-T17-il-sole.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 15877,
+   "anello": "c56-T18-sentite-un-esempio",
+   "file": "anelli/c56-T18-sentite-un-esempio.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
    "car": 16540,
-   "anello": "c56-M12-un-cadavere-e-un-ombra",
-   "file": "anelli/c56-M12-un-cadavere-e-un-ombra.mp4",
-   "battuta_s": 4.0,
-   "db": -11.5
+   "anello": "c56-T19-un-cadavere-un-ombra",
+   "file": "anelli/c56-T19-un-cadavere-un-ombra.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 18222,
-   "anello": "c56-M13-medeah",
-   "file": "anelli/c56-M13-medeah.mp4",
-   "battuta_s": 1.904762,
-   "db": -11.5
+   "car": 17462,
+   "anello": "c56-T20-la-palla",
+   "file": "anelli/c56-T20-la-palla.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 18334,
+   "anello": "c56-T21-medeah",
+   "file": "anelli/c56-T21-medeah.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 19720,
-   "anello": "c56-M14-due-voci-due-ombre",
-   "file": "anelli/c56-M14-due-voci-due-ombre.mp4",
-   "battuta_s": 3.615152,
-   "db": -11,
+   "anello": "c56-T22-la-notte-ai-campi-elisi",
+   "file": "anelli/c56-T22-la-notte-ai-campi-elisi.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 20518,
+   "anello": "c56-T23-due-voci-due-ombre",
+   "file": "anelli/c56-T23-due-voci-due-ombre.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -250,13 +459,13 @@
    "car": 454,
    "car_fine": 1696,
    "id": "D1",
-   "file": "rumori/passi_donna-1-lontano.mp4",
-   "db": -0.9,
+   "file": "rumori/passi_donna-1-lontano-domato-56.mp4",
+   "db": -9.9,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -6,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "passi donna"
   },
   {
@@ -264,7 +473,7 @@
    "car_fine": 2316,
    "id": "D2",
    "file": "rumori/passi_corsa-1-arriva.mp4",
-   "db": 0,
+   "db": -7.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -273,24 +482,11 @@
    "nome": "passi corsa"
   },
   {
-   "car": 3096,
-   "car_fine": 3281,
-   "id": "D3",
-   "file": "rumori/usignolo-4-lontano.mp4",
-   "db": -21.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "usignolo"
-  },
-  {
    "car": 6203,
    "car_fine": 6240,
    "id": "D4",
    "file": "rumori/legno_scricchiola-4.mp4",
-   "db": -13.0,
+   "db": -11.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -299,76 +495,11 @@
    "nome": "legno scricchiola"
   },
   {
-   "car": 8029,
-   "car_fine": 8354,
-   "id": "D5",
-   "file": "rumori/abito-1.mp4",
-   "db": -0.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "abito"
-  },
-  {
-   "car": 9612,
-   "car_fine": 9749,
-   "id": "D6",
-   "file": "rumori/ramo-1-lontano.mp4",
-   "db": -4.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.78,
-   "durata_min_s": 0.55,
-   "nome": "ramo"
-  },
-  {
-   "car": 12087,
-   "car_fine": 12817,
-   "id": "D7",
-   "file": "rumori/ramo-2.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.75,
-   "durata_min_s": 0.52,
-   "nome": "ramo"
-  },
-  {
-   "car": 14633,
-   "car_fine": 14724,
-   "id": "D8",
-   "file": "rumori/passi_erba-1.mp4",
-   "db": -6.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi erba"
-  },
-  {
-   "car": 16540,
-   "car_fine": 17183,
-   "id": "D9",
-   "file": "rumori/abito-2.mp4",
-   "db": -8.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
    "car": 18368,
    "car_fine": 18439,
    "id": "D10",
    "file": "rumori/cavallo_sbuffa-1-lontano.mp4",
-   "db": -16.1,
+   "db": -19.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -381,7 +512,7 @@
    "car_fine": 20517,
    "id": "D11",
    "file": "rumori/campanello-4-lontano.mp4",
-   "db": -19.5,
+   "db": -15.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -394,7 +525,7 @@
    "car_fine": 20517,
    "id": "D12",
    "file": "rumori/cavallo_trotto-4-lontano.mp4",
-   "db": -7.3,
+   "db": -5.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -402,5 +533,6 @@
    "durata_min_s": 4.2,
    "nome": "cavallo trotto"
   }
- ]
+ ],
+ "cinema": []
 }

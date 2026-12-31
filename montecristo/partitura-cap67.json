@@ -3,101 +3,214 @@
  "capitolo": 67,
  "titolo": "Un ballo in estate",
  "caratteri": 13054,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1296,
-   "titolo": "Siate il ben venuto",
+   "c1": 522,
+   "titolo": "Da Tréport",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 522,
+   "c1": 1043,
+   "titolo": "Un muro",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1043,
+   "c1": 1533,
+   "titolo": "Che novità?",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1296,
+   "c0": 1533,
+   "c1": 1991,
+   "titolo": "La scossa elettrica",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1991,
    "c1": 2755,
-   "titolo": "Una sensazione simpatica",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 2755,
-   "c1": 3999,
-   "titolo": "Allora vi detestate?",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 3999,
-   "c1": 5466,
-   "titolo": "Vostro padre è stato molto felice?",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 5466,
-   "c1": 6981,
-   "titolo": "Quattro lettere a Franz",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 6981,
-   "c1": 8546,
-   "titolo": "Il colpo di mannaia e la spilla",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 8546,
-   "c1": 10322,
-   "titolo": "I balli in estate sono alla moda",
+   "titolo": "Si dà il titolo di conte",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 10322,
-   "c1": 11782,
-   "titolo": "La contessa de Morcerf?",
+   "c0": 2755,
+   "c1": 3356,
+   "titolo": "Non una parola",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3356,
+   "c1": 3828,
+   "titolo": "Madamigella Danglars",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3828,
+   "c1": 4189,
+   "titolo": "Il conte impallidisce",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 11782,
-   "c1": 13054,
-   "titolo": "Un’ora e mezzo al palazzo",
+   "c0": 4189,
+   "c1": 4722,
+   "titolo": "Un angiolo del cielo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4722,
+   "c1": 5466,
+   "titolo": "Il diamante",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5466,
+   "c1": 6101,
+   "titolo": "Franz l’eccentrico",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6101,
+   "c1": 6507,
+   "titolo": "Tutto il mondo",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 6507,
+   "c1": 7224,
+   "titolo": "Padri di giovanette",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7224,
+   "c1": 7945,
+   "titolo": "Prendete un sigaro",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7945,
+   "c1": 8813,
+   "titolo": "La spilla",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 8813,
+   "c1": 9526,
+   "titolo": "Una festa di ballo",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9526,
+   "c1": 10064,
+   "titolo": "Non lo conosco",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10064,
+   "c1": 10694,
+   "titolo": "Mia madre ve ne prega",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 10694,
+   "c1": 11316,
+   "titolo": "Un problema vivente",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11316,
+   "c1": 11782,
+   "titolo": "Ballate, caro conte?",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 11782,
+   "c1": 12397,
+   "titolo": "Sulla scalinata",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12397,
+   "c1": 13054,
+   "titolo": "Una piccola terra in Normandia",
+   "umore": "mare",
+   "colore": "#5E9BB5"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_strada-1.mp4",
    "volume": [
     [
      0,
-     -21.9
+     -14.9
     ],
     [
-     463,
+     492,
+     -14.9
+    ],
+    [
+     522,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_giardino-4.mp4",
+   "file": "rumori/L_foglie-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     492,
+     -99
+    ],
+    [
      522,
-     -23.3
+     -18.5
+    ],
+    [
+     12367,
+     -18.5
+    ],
+    [
+     12397,
+     -16.5
     ]
    ]
   }
@@ -105,73 +218,157 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c67-M1-un-muro",
-   "file": "anelli/c67-M1-un-muro.mp4",
-   "battuta_s": 2.222222,
-   "db": -9
+   "anello": "c67-T1-aria-di-mare",
+   "file": "anelli/c67-T1-aria-di-mare.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
-   "car": 1296,
-   "anello": "c67-M2-scossa-elettrica",
-   "file": "anelli/c67-M2-scossa-elettrica.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 522,
+   "anello": "c67-T2-il-muro",
+   "file": "anelli/c67-T2-il-muro.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
+  },
+  {
+   "car": 1043,
+   "anello": "c67-T3-il-ben-venuto",
+   "file": "anelli/c67-T3-il-ben-venuto.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 1533,
+   "anello": "c67-T4-la-scossa-elettrica",
+   "file": "anelli/c67-T4-la-scossa-elettrica.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 1991,
+   "anello": "c67-T5-si-da",
+   "file": "anelli/c67-T5-si-da.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
    "car": 2755,
-   "anello": "c67-M3-commovente-simpatia",
-   "file": "anelli/c67-M3-commovente-simpatia.mp4",
-   "battuta_s": 2.307692,
-   "db": -12
+   "anello": "c67-T6-non-una-parola",
+   "file": "anelli/c67-T6-non-una-parola.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
-   "car": 3999,
-   "anello": "c67-M4-un-angiolo-del-cielo",
-   "file": "anelli/c67-M4-un-angiolo-del-cielo.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "car": 3356,
+   "anello": "c67-T7-il-martirio",
+   "file": "anelli/c67-T7-il-martirio.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 3828,
+   "anello": "c67-T8-impallidi",
+   "file": "anelli/c67-T8-impallidi.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 4189,
+   "anello": "c67-T9-un-angiolo-del-cielo",
+   "file": "anelli/c67-T9-un-angiolo-del-cielo.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 4722,
+   "anello": "c67-T10-il-diamante",
+   "file": "anelli/c67-T10-il-diamante.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
    "car": 5466,
-   "anello": "c67-M5-eccentrico-ma-non-tanto",
-   "file": "anelli/c67-M5-eccentrico-ma-non-tanto.mp4",
-   "battuta_s": 2.727273,
+   "anello": "c67-T11-la-mia-parola",
+   "file": "anelli/c67-T11-la-mia-parola.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 6101,
+   "anello": "c67-T12-tutto-il-mondo",
+   "file": "anelli/c67-T12-tutto-il-mondo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
+  },
+  {
+   "car": 6507,
+   "anello": "c67-T13-padri",
+   "file": "anelli/c67-T13-padri.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 7224,
+   "anello": "c67-T14-prendete-un-sigaro",
+   "file": "anelli/c67-T14-prendete-un-sigaro.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 7945,
+   "anello": "c67-T15-la-spilla",
+   "file": "anelli/c67-T15-la-spilla.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 8813,
+   "anello": "c67-T16-una-festa-di-ballo",
+   "file": "anelli/c67-T16-una-festa-di-ballo.mp4",
+   "battuta_s": 2.142857,
    "db": -9
   },
   {
-   "car": 5858,
-   "anello": "c67-M5-eccentrico-ma-non-tanto",
-   "file": "anelli/c67-M5-eccentrico-ma-non-tanto.mp4",
-   "battuta_s": 2.727273,
-   "db": -12
+   "car": 9526,
+   "anello": "c67-T17-non-lo-conosco",
+   "file": "anelli/c67-T17-non-lo-conosco.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
-   "car": 6981,
-   "anello": "c67-M6-una-spilla",
-   "file": "anelli/c67-M6-una-spilla.mp4",
-   "battuta_s": 1.5,
-   "db": -11.5
+   "car": 10064,
+   "anello": "c67-T18-mia-madre-ve-ne-prega",
+   "file": "anelli/c67-T18-mia-madre-ve-ne-prega.mp4",
+   "battuta_s": 2.142857,
+   "db": -9
   },
   {
-   "car": 8546,
-   "anello": "c67-M7-un-ballo-di-sangue-purissimo",
-   "file": "anelli/c67-M7-un-ballo-di-sangue-purissimo.mp4",
-   "battuta_s": 1.607143,
-   "db": -12
+   "car": 10694,
+   "anello": "c67-T19-un-problema-vivente",
+   "file": "anelli/c67-T19-un-problema-vivente.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
   },
   {
-   "car": 10322,
-   "anello": "c67-M8-mia-madre-ve-ne-prega",
-   "file": "anelli/c67-M8-mia-madre-ve-ne-prega.mp4",
-   "battuta_s": 2.5,
-   "db": -11.5
+   "car": 11316,
+   "anello": "c67-T20-ballate-caro-conte",
+   "file": "anelli/c67-T20-ballate-caro-conte.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
    "car": 11782,
-   "anello": "c67-M9-una-piccola-terra-in-normandia",
-   "file": "anelli/c67-M9-una-piccola-terra-in-normandia.mp4",
-   "battuta_s": 2.824444,
-   "db": -12,
+   "anello": "c67-T21-sulla-scalinata",
+   "file": "anelli/c67-T21-sulla-scalinata.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4
+  },
+  {
+   "car": 12397,
+   "anello": "c67-T22-una-piccola-terra",
+   "file": "anelli/c67-T22-una-piccola-terra.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -181,7 +378,7 @@
    "car_fine": 521,
    "id": "D1",
    "file": "rumori/carrozza_arriva-2.mp4",
-   "db": -6.2,
+   "db": -10.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -194,7 +391,7 @@
    "car_fine": 521,
    "id": "D2",
    "file": "rumori/porta_apre-2.mp4",
-   "db": -5.1,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -207,7 +404,7 @@
    "car_fine": 564,
    "id": "D3",
    "file": "rumori/carrozza_passa-2-lontano.mp4",
-   "db": -10.0,
+   "db": -11.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,24 +413,11 @@
    "nome": "carrozza passa"
   },
   {
-   "car": 2266,
-   "car_fine": 2322,
-   "id": "D4",
-   "file": "rumori/passi_ghiaia-2.mp4",
-   "db": -6.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi ghiaia"
-  },
-  {
    "car": 4084,
    "car_fine": 4133,
    "id": "D5",
    "file": "rumori/serratura-2.mp4",
-   "db": -2.8,
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -242,66 +426,14 @@
    "nome": "serratura"
   },
   {
-   "car": 5858,
-   "car_fine": 5999,
-   "id": "D6",
-   "file": "rumori/abito-4.mp4",
-   "db": -5.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "abito"
-  },
-  {
-   "car": 7803,
-   "car_fine": 7944,
-   "id": "D7",
-   "file": "rumori/ramo-1.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.78,
-   "durata_min_s": 0.55,
-   "nome": "ramo"
-  },
-  {
-   "car": 10322,
-   "car_fine": 10378,
-   "id": "D8",
-   "file": "rumori/passi_ghiaia-3.mp4",
-   "db": -6.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi ghiaia"
-  },
-  {
-   "car": 11705,
-   "car_fine": 11781,
-   "id": "D9",
-   "file": "rumori/sedia-6.mp4",
-   "db": -11.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "sedia"
-  },
-  {
    "car": 12504,
    "car_fine": 12610,
    "id": "D10",
    "file": "rumori/carrozza_parte-2-lontano.mp4",
-   "db": -12.2,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
-   "spazio_db": -3,
+   "spazio_db": -1,
    "durata_max_s": 9.0,
    "durata_min_s": 6.3,
    "nome": "carrozza parte"
@@ -311,7 +443,7 @@
    "car_fine": 13096,
    "id": "D11",
    "file": "rumori/cavallo_trotto-2-parte.mp4",
-   "db": -7.7,
+   "db": -11.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -319,5 +451,6 @@
    "durata_min_s": 4.2,
    "nome": "cavallo trotto"
   }
- ]
+ ],
+ "cinema": []
 }

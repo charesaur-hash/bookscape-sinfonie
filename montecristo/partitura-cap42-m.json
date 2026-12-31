@@ -3,64 +3,112 @@
  "capitolo": 42,
  "titolo": "La casa d'Auteuil",
  "caratteri": 13756,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1669,
-   "titolo": "Una croce nell’aria",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c1": 1051,
+   "titolo": "Strada della Fontana",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 1669,
-   "c1": 3413,
-   "titolo": "Un antico padrone",
+   "c0": 1051,
+   "c1": 2256,
+   "titolo": "Una nube nera",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 2256,
+   "c1": 3413,
+   "titolo": "Il marchese di Saint-Méran",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
    "c0": 3413,
-   "c1": 5010,
-   "titolo": "Fatemi lume, Bertuccio",
+   "c1": 4512,
+   "titolo": "Un fanale",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4512,
+   "c1": 5464,
+   "titolo": "Non andrò più avanti",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 5010,
-   "c1": 6776,
-   "titolo": "Precisamente ad Auteuil, precisamente qui",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c0": 5464,
+   "c1": 6373,
+   "titolo": "Un mare di nubi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 6776,
+   "c0": 6373,
+   "c1": 6962,
+   "titolo": "Sul luogo ov’egli cadde",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 6962,
    "c1": 8756,
-   "titolo": "Il diavolo più ostinato è un segreto",
+   "titolo": "Un segreto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 8756,
+   "c1": 9728,
+   "titolo": "Fedelmente",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9728,
    "c1": 10574,
-   "titolo": "Fu una vendetta",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "Una vendetta",
+   "umore": "ira",
+   "colore": "#A8614F"
   },
   {
    "c0": 10574,
-   "c1": 12185,
-   "titolo": "La fossa del fanciullo",
+   "c1": 11248,
+   "titolo": "Fatalità",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 11248,
+   "c1": 12913,
+   "titolo": "Sotto il platano",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 12185,
+   "c0": 12913,
+   "c1": 13488,
+   "titolo": "Un infame",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 13488,
    "c1": 13756,
-   "titolo": "Era un infame",
+   "titolo": "Una piccola aria",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -68,11 +116,15 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_viaggio-1.mp4",
+   "file": "rumori/L_carrozza-1.mp4",
    "volume": [
     [
      0,
-     -9.4
+     -20.6
+    ],
+    [
+     1247,
+     -20.6
     ],
     [
      1284,
@@ -89,44 +141,38 @@
      -99
     ],
     [
+     1247,
+     -99
+    ],
+    [
      1284,
-     -12.6
+     -19.3
+    ],
+    [
+     3883,
+     -19.3
     ],
     [
      3923,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
-   "file": "rumori/L_vento_interno-1.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     3923,
-     -25.7
-    ],
-    [
-     5746,
      -99
     ]
    ]
   },
   {
    "id": "A4",
-   "file": "rumori/L_notte_giardino-1.mp4",
+   "file": "rumori/L_notte_giardino-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     5715,
+     -99
+    ],
+    [
      5746,
-     -21.9
+     -24.9
     ]
    ]
   }
@@ -134,66 +180,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c42-M1-col-pollice-al-modo-dei-corsi",
-   "file": "anelli/c42-M1-col-pollice-al-modo-dei-corsi.mp4",
+   "anello": "c42-T1-strada-della-fontana",
+   "file": "anelli/c42-T1-strada-della-fontana.mp4",
    "battuta_s": 2.857143,
-   "db": -7.5
+   "db": -13.4
   },
   {
-   "car": 1669,
-   "anello": "c42-M2-il-marchese-di-saint-meran",
-   "file": "anelli/c42-M2-il-marchese-di-saint-meran.mp4",
-   "battuta_s": 2.25,
-   "db": -11.5
+   "car": 1051,
+   "anello": "c42-T2-picchiate",
+   "file": "anelli/c42-T2-picchiate.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 2256,
+   "anello": "c42-T3-saint-meran",
+   "file": "anelli/c42-T3-saint-meran.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.7
   },
   {
    "car": 3413,
-   "anello": "c42-M3-una-scala-secreta",
-   "file": "anelli/c42-M3-una-scala-secreta.mp4",
-   "battuta_s": 4.166667,
-   "db": -8
+   "anello": "c42-T4-un-fanale",
+   "file": "anelli/c42-T4-un-fanale.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.7
   },
   {
-   "car": 4244,
-   "anello": "c42-M3-una-scala-secreta",
-   "file": "anelli/c42-M3-una-scala-secreta.mp4",
-   "battuta_s": 4.166667,
+   "car": 4512,
+   "anello": "c42-T5-assassinio",
+   "file": "anelli/c42-T5-assassinio.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 5010,
-   "anello": "c42-M4-non-andro-piu-avanti",
-   "file": "anelli/c42-M4-non-andro-piu-avanti.mp4",
-   "battuta_s": 2.727273,
-   "db": -10
+   "car": 5464,
+   "anello": "c42-T6-a-sinistra-a-dritta",
+   "file": "anelli/c42-T6-a-sinistra-a-dritta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
-   "car": 6776,
-   "anello": "c42-M5-il-diavolo-piu-ostinato",
-   "file": "anelli/c42-M5-il-diavolo-piu-ostinato.mp4",
-   "battuta_s": 3.157895,
-   "db": -11.5
+   "car": 6373,
+   "anello": "c42-T7-sul-luogo",
+   "file": "anelli/c42-T7-sul-luogo.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.2
+  },
+  {
+   "car": 6962,
+   "anello": "c42-T8-un-segreto",
+   "file": "anelli/c42-T8-un-segreto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
   },
   {
    "car": 8756,
-   "anello": "c42-M6-una-semplice-vendetta",
-   "file": "anelli/c42-M6-una-semplice-vendetta.mp4",
-   "battuta_s": 2.884615,
+   "anello": "c42-T9-fedelmente",
+   "file": "anelli/c42-T9-fedelmente.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.4
+  },
+  {
+   "car": 9728,
+   "anello": "c42-T10-fatalita",
+   "file": "anelli/c42-T10-fatalita.mp4",
+   "battuta_s": 2.857143,
+   "db": -9
+  },
+  {
+   "car": 11248,
+   "anello": "c42-T11-sotto-il-platano",
+   "file": "anelli/c42-T11-sotto-il-platano.mp4",
+   "battuta_s": 2.857143,
    "db": -11
   },
   {
-   "car": 10574,
-   "anello": "c42-M7-a-due-passi-da-quest-albero",
-   "file": "anelli/c42-M7-a-due-passi-da-quest-albero.mp4",
-   "battuta_s": 3.636364,
-   "db": -10.5
+   "car": 12913,
+   "anello": "c42-T12-un-infame",
+   "file": "anelli/c42-T12-un-infame.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
-   "car": 12185,
-   "anello": "c42-M8-una-piccola-aria-della-lucia",
-   "file": "anelli/c42-M8-una-piccola-aria-della-lucia.mp4",
-   "battuta_s": 4.066667,
-   "db": -10.5,
+   "car": 13488,
+   "anello": "c42-T13-una-piccola-aria",
+   "file": "anelli/c42-T13-una-piccola-aria.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -203,7 +277,7 @@
    "car_fine": 1668,
    "id": "D1",
    "file": "rumori/tuono-2-lontano.mp4",
-   "db": -6.9,
+   "db": -17.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,7 +290,7 @@
    "car_fine": 1727,
    "id": "D2",
    "file": "rumori/bussa-3.mp4",
-   "db": 0,
+   "db": -11.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -225,24 +299,11 @@
    "nome": "bussa"
   },
   {
-   "car": 1705,
-   "car_fine": 1727,
-   "id": "D3",
-   "file": "rumori/porta_apre-3.mp4",
-   "db": -17.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
-   "nome": "porta apre"
-  },
-  {
    "car": 3457,
    "car_fine": 3695,
    "id": "D4",
    "file": "rumori/monete-3.mp4",
-   "db": -4.8,
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -255,7 +316,7 @@
    "car_fine": 4243,
    "id": "D5",
    "file": "rumori/passi_legno-1.mp4",
-   "db": -0.9,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -268,7 +329,7 @@
    "car_fine": 4511,
    "id": "D6",
    "file": "rumori/scale-1.mp4",
-   "db": -2.0,
+   "db": -8.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -277,24 +338,11 @@
    "nome": "scale"
   },
   {
-   "car": 4470,
-   "car_fine": 4511,
-   "id": "D7",
-   "file": "rumori/legno_scricchiola-2.mp4",
-   "db": -12.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "legno scricchiola"
-  },
-  {
    "car": 5746,
    "car_fine": 6372,
    "id": "D8",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -0.3,
+   "db": -9.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -303,37 +351,11 @@
    "nome": "porta apre"
   },
   {
-   "car": 6120,
-   "car_fine": 6372,
-   "id": "D9",
-   "file": "rumori/passi_erba-3.mp4",
-   "db": -7.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi erba"
-  },
-  {
-   "car": 6412,
-   "car_fine": 6499,
-   "id": "D10",
-   "file": "rumori/ramo-1.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.78,
-   "durata_min_s": 0.55,
-   "nome": "ramo"
-  },
-  {
    "car": 7251,
    "car_fine": 7300,
    "id": "D11",
    "file": "rumori/civetta-3-lontano.mp4",
-   "db": -18.8,
+   "db": -19.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -342,37 +364,11 @@
    "nome": "civetta"
   },
   {
-   "car": 9801,
-   "car_fine": 9891,
-   "id": "D12",
-   "file": "rumori/passi_erba-4.mp4",
-   "db": -5.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "passi erba"
-  },
-  {
-   "car": 10925,
-   "car_fine": 11049,
-   "id": "D13",
-   "file": "rumori/ramo-2-lontano.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.75,
-   "durata_min_s": 0.52,
-   "nome": "ramo"
-  },
-  {
    "car": 12734,
    "car_fine": 12912,
    "id": "D14",
    "file": "rumori/tuono-3-lontano.mp4",
-   "db": -10.2,
+   "db": -14.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -380,5 +376,6 @@
    "durata_min_s": 5.6,
    "nome": "tuono"
   }
- ]
+ ],
+ "cinema": []
 }
