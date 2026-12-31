@@ -3,164 +3,255 @@
  "capitolo": 39,
  "titolo": "Parte sesta, capitolo VIII",
  "caratteri": 21034,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1194,
-   "titolo": "Due donne ad aspettare",
+   "titolo": "Due donne",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 1194,
-   "c1": 2172,
-   "titolo": "Il muro spoglio",
+   "c1": 1882,
+   "titolo": "Rimasta sola",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1882,
+   "c1": 2248,
+   "titolo": "Il muro di fronte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2248,
+   "c1": 3554,
+   "titolo": "Eccomi!",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 2172,
-   "c1": 3750,
-   "titolo": "«Vengo per le tue croci»",
+   "c0": 3554,
+   "c1": 4750,
+   "titolo": "Le croci",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 3750,
-   "c1": 5150,
-   "titolo": "Cipresso e rame",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "c0": 4750,
+   "c1": 5574,
+   "titolo": "Una preghiera",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 5150,
-   "c1": 6500,
-   "titolo": "L’aveva dimenticata",
+   "c0": 5574,
+   "c1": 6896,
+   "titolo": "Senza salutare",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6500,
-   "c1": 8000,
-   "titolo": "Lungo il canale",
+   "c0": 6896,
+   "c1": 8198,
+   "titolo": "La lettera A",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 8000,
-   "c1": 8986,
+   "c0": 8198,
+   "c1": 8980,
    "titolo": "Il Mercato del Fieno",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 8986,
+   "c0": 8980,
    "c1": 9733,
    "titolo": "Il crocicchio",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 9733,
-   "c1": 10680,
-   "titolo": "Per l’eternità",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
-   "c0": 10680,
-   "c1": 12241,
-   "titolo": "La scala tortuosa",
+   "c0": 9733,
+   "c1": 10267,
+   "titolo": "Va in Terrasanta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10267,
+   "c1": 10833,
+   "titolo": "Cinquanta passi più in là",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 10833,
+   "c1": 11936,
+   "titolo": "La stessa scala",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 12241,
-   "c1": 15300,
-   "titolo": "Il luogotenente Polvere",
+   "c0": 11936,
+   "c1": 12412,
+   "titolo": "Poca gente",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 12412,
+   "c1": 14231,
+   "titolo": "Polvere",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 15300,
-   "c1": 17900,
-   "titolo": "Chiacchiere",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c0": 14231,
+   "c1": 15877,
+   "titolo": "Un pallone gonfiato",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 17900,
-   "c1": 19437,
-   "titolo": "«Svidrigailov si è ucciso?»",
+   "c0": 15877,
+   "c1": 17273,
+   "titolo": "L'uomo e il cittadino",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 17273,
+   "c1": 18155,
+   "titolo": "La sete d'istruzione",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 18155,
+   "c1": 19336,
+   "titolo": "Un taccuino",
    "umore": "morte",
    "colore": "#66788F"
   },
   {
-   "c0": 19437,
+   "c0": 19336,
    "c1": 19951,
-   "titolo": "Sonia nel cortile",
+   "titolo": "Nel cortile",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 19951,
+   "c1": 20485,
+   "titolo": "Di nuovo?",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 20485,
    "c1": 21034,
-   "titolo": "«Sono io»",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Con voce chiara",
+   "umore": "amore",
+   "colore": "#C97B84"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_fiume-1.mp4",
    "volume": [
     [
      0,
-     -17.9
+     -16.3
     ],
     [
-     6153,
+     6866,
+     -16.3
+    ],
+    [
+     6896,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     6153,
-     -21.6
+     6866,
+     -99
     ],
     [
-     10680,
+     6896,
+     -18.5
+    ],
+    [
+     10803,
+     -18.5
+    ],
+    [
+     10833,
      -99
     ]
    ]
   },
   {
    "id": "A3",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     10680,
-     -18.3
+     10803,
+     -99
     ],
     [
-     12099,
+     10833,
+     -27.8
+    ],
+    [
+     11906,
+     -27.8
+    ],
+    [
+     11936,
+     -99
+    ],
+    [
+     19306,
+     -99
+    ],
+    [
+     19336,
+     -27.8
+    ],
+    [
+     19921,
+     -27.8
+    ],
+    [
+     19951,
      -99
     ]
    ]
@@ -174,8 +265,28 @@
      -99
     ],
     [
-     12099,
-     -23.7
+     11906,
+     -99
+    ],
+    [
+     11936,
+     -27.5
+    ],
+    [
+     19306,
+     -27.5
+    ],
+    [
+     19336,
+     -99
+    ],
+    [
+     19921,
+     -99
+    ],
+    [
+     19951,
+     -27.5
     ]
    ]
   }
@@ -183,249 +294,198 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c39-M1-due-donne-ad-aspettare",
-   "file": "anelli/c39-M1-due-donne-ad-aspettare.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c39-T1-due-donne",
+   "file": "anelli/c39-T1-due-donne.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
   },
   {
    "car": 1194,
-   "anello": "c39-M2-il-muro-spoglio",
-   "file": "anelli/c39-M2-il-muro-spoglio.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c39-T2-rimasta-sola",
+   "file": "anelli/c39-T2-rimasta-sola.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
-   "car": 2172,
-   "anello": "c39-M3-le-tue-croci",
-   "file": "anelli/c39-M3-le-tue-croci.mp4",
-   "battuta_s": 3.75,
-   "db": -12
+   "car": 1882,
+   "anello": "c39-T3-il-muro-di-fronte",
+   "file": "anelli/c39-T3-il-muro-di-fronte.mp4",
+   "battuta_s": 2.142857,
+   "db": -17
   },
   {
-   "car": 3750,
-   "anello": "c39-M4-cipresso-e-rame",
-   "file": "anelli/c39-M4-cipresso-e-rame.mp4",
-   "battuta_s": 2.0,
+   "car": 2248,
+   "anello": "c39-T4-eccomi",
+   "file": "anelli/c39-T4-eccomi.mp4",
+   "battuta_s": 1.5,
    "db": -10
   },
   {
-   "car": 5150,
-   "anello": "c39-M5-l-aveva-dimenticata",
-   "file": "anelli/c39-M5-l-aveva-dimenticata.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "car": 3554,
+   "anello": "c39-T5-due-crocette",
+   "file": "anelli/c39-T5-due-crocette.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
+  },
+  {
+   "car": 4750,
+   "anello": "c39-T6-una-preghiera-una-sola",
+   "file": "anelli/c39-T6-una-preghiera-una-sola.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
   },
   {
    "car": 5574,
-   "anello": "c39-M5-l-aveva-dimenticata",
-   "file": "anelli/c39-M5-l-aveva-dimenticata.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "anello": "c39-T7-perche-da-lei",
+   "file": "anelli/c39-T7-perche-da-lei.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.3
   },
   {
-   "car": 5971,
-   "anello": "c39-M5-l-aveva-dimenticata",
-   "file": "anelli/c39-M5-l-aveva-dimenticata.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "car": 6896,
+   "anello": "c39-T8-la-lettera-a",
+   "file": "anelli/c39-T8-la-lettera-a.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
-   "car": 6500,
-   "anello": "c39-M6-lungo-il-canale",
-   "file": "anelli/c39-M6-lungo-il-canale.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
+   "car": 8198,
+   "anello": "c39-T9-il-mercato-del-fieno",
+   "file": "anelli/c39-T9-il-mercato-del-fieno.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.3
   },
   {
-   "car": 8000,
-   "anello": "c39-M7-il-mercato-del-fieno",
-   "file": "anelli/c39-M7-il-mercato-del-fieno.mp4",
-   "battuta_s": 2.586207,
-   "db": -9
-  },
-  {
-   "car": 8986,
-   "anello": "c39-M8-il-crocicchio",
-   "file": "anelli/c39-M8-il-crocicchio.mp4",
-   "battuta_s": 2.0,
-   "db": -6
+   "car": 8980,
+   "anello": "c39-T10-il-crocevia",
+   "file": "anelli/c39-T10-il-crocevia.mp4",
+   "battuta_s": 2.142857,
+   "db": -4.8
   },
   {
    "car": 9733,
-   "anello": "c39-M9-gli-ha-preso-bene-la-sbornia",
-   "file": "anelli/c39-M9-gli-ha-preso-bene-la-sbornia.mp4",
-   "battuta_s": 1.666667,
-   "db": -11
+   "anello": "c39-T11-la-sbornia",
+   "file": "anelli/c39-T11-la-sbornia.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
   },
   {
-   "car": 10049,
-   "anello": "c39-M9-gli-ha-preso-bene-la-sbornia",
-   "file": "anelli/c39-M9-gli-ha-preso-bene-la-sbornia.mp4",
-   "battuta_s": 1.666667,
-   "db": -8
+   "car": 10267,
+   "anello": "c39-T12-dietro-una-baracca",
+   "file": "anelli/c39-T12-dietro-una-baracca.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
-   "car": 10680,
-   "anello": "c39-M10-la-scala-tortuosa",
-   "file": "anelli/c39-M10-la-scala-tortuosa.mp4",
-   "battuta_s": 1.73913,
-   "db": -9
+   "car": 10833,
+   "anello": "c39-T13-la-stessa-scala",
+   "file": "anelli/c39-T13-la-stessa-scala.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
   },
   {
-   "car": 12241,
-   "anello": "c39-M11-il-luogotenente-polvere",
-   "file": "anelli/c39-M11-il-luogotenente-polvere.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "car": 11936,
+   "anello": "c39-T14-poca-gente",
+   "file": "anelli/c39-T14-poca-gente.mp4",
+   "battuta_s": 2.4,
+   "db": -15.5
   },
   {
-   "car": 15300,
-   "anello": "c39-M12-levatrici-e-ricerche",
-   "file": "anelli/c39-M12-levatrici-e-ricerche.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 12412,
+   "anello": "c39-T15-polvere",
+   "file": "anelli/c39-T15-polvere.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
   },
   {
-   "car": 16949,
-   "anello": "c39-M12-levatrici-e-ricerche",
-   "file": "anelli/c39-M12-levatrici-e-ricerche.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "car": 14231,
+   "anello": "c39-T16-frati-e-anacoreti",
+   "file": "anelli/c39-T16-frati-e-anacoreti.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 15877,
+   "anello": "c39-T17-uomo-e-cittadino",
+   "file": "anelli/c39-T17-uomo-e-cittadino.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
   },
   {
    "car": 17273,
-   "anello": "c39-M12-levatrici-e-ricerche",
-   "file": "anelli/c39-M12-levatrici-e-ricerche.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
-  },
-  {
-   "car": 17900,
-   "anello": "c39-M13-svidrigailov-si-e-ucciso",
-   "file": "anelli/c39-M13-svidrigailov-si-e-ucciso.mp4",
-   "battuta_s": 6.0,
-   "db": -11
-  },
-  {
-   "car": 19437,
-   "anello": "c39-M14-sonia-nel-cortile",
-   "file": "anelli/c39-M14-sonia-nel-cortile.mp4",
+   "anello": "c39-T18-levatrici",
+   "file": "anelli/c39-T18-levatrici.mp4",
    "battuta_s": 2.142857,
-   "db": -7
+   "db": -10
+  },
+  {
+   "car": 18155,
+   "anello": "c39-T19-senza-pianoforte",
+   "file": "anelli/c39-T19-senza-pianoforte.mp4",
+   "battuta_s": 2.142857,
+   "db": -18
+  },
+  {
+   "car": 19336,
+   "anello": "c39-T20-nel-cortile",
+   "file": "anelli/c39-T20-nel-cortile.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
    "car": 19951,
-   "anello": "c39-M15-sono-io",
-   "file": "anelli/c39-M15-sono-io.mp4",
-   "battuta_s": 2.003703,
-   "db": -7,
+   "anello": "c39-T21-una-sedia",
+   "file": "anelli/c39-T21-una-sedia.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 20485,
+   "anello": "c39-T22-sono-io",
+   "file": "anelli/c39-T22-sono-io.mp4",
+   "battuta_s": 2.142857,
+   "db": -6.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 151,
-   "car_fine": 1060,
-   "id": "D1",
-   "file": "rumori/abito-6.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Un fruscio di vesti"
-  },
-  {
-   "car": 1934,
-   "car_fine": 2171,
-   "id": "D2",
-   "file": "rumori/legno_scricchiola-1.mp4",
-   "db": -12.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.56,
-   "durata_min_s": 1.79,
-   "nome": "Il pavimento di Sonia"
-  },
-  {
    "car": 3756,
    "car_fine": 3949,
    "id": "D3",
    "file": "rumori/cassetto-3.mp4",
-   "db": -10.1,
+   "db": -16.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.4,
-   "durata_min_s": 0.98,
+   "durata_min_s": 1.4,
    "nome": "Le croci nel cassetto"
-  },
-  {
-   "car": 4805,
-   "car_fine": 4947,
-   "id": "D4",
-   "file": "rumori/singhiozzo-4.mp4",
-   "db": -14.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Sonia piange"
-  },
-  {
-   "car": 5237,
-   "car_fine": 5573,
-   "id": "D5",
-   "file": "rumori/abito-2.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Lo scialle verde"
   },
   {
    "car": 5860,
    "car_fine": 5970,
    "id": "D6",
    "file": "rumori/scale_pietra-1-parte.mp4",
-   "db": -6.2,
+   "db": -4.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Giù per le scale"
-  },
-  {
-   "car": 6896,
-   "car_fine": 7040,
-   "id": "D7",
-   "file": "rumori/passi_pietra-3.mp4",
-   "db": -7.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi lungo il canale"
   },
   {
    "car": 8040,
    "car_fine": 8127,
    "id": "D8",
    "file": "rumori/monete-2.mp4",
-   "db": -1.1,
+   "db": -7.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
+   "durata_min_s": 1.68,
    "nome": "Cinque copechi"
   },
   {
@@ -433,12 +493,12 @@
    "car_fine": 8979,
    "id": "D9",
    "file": "rumori/risate-1.mp4",
-   "db": -16.3,
+   "db": -13.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Una risata"
   },
   {
@@ -446,12 +506,12 @@
    "car_fine": 11935,
    "id": "D10",
    "file": "rumori/scale_pietra-2.mp4",
-   "db": -2.8,
+   "db": -4.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "La scala dell’ufficio"
   },
   {
@@ -459,90 +519,38 @@
    "car_fine": 12342,
    "id": "D11",
    "file": "rumori/penna-3.mp4",
-   "db": -12.8,
+   "db": -15.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "La penna dello scrivano"
-  },
-  {
-   "car": 12701,
-   "car_fine": 12926,
-   "id": "D12",
-   "file": "rumori/sedia-6.mp4",
-   "db": -12.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "Una sedia per l’ospite"
-  },
-  {
-   "car": 15495,
-   "car_fine": 15644,
-   "id": "D13",
-   "file": "rumori/penna-2-lontano.mp4",
-   "db": -14.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "La penna, di là"
-  },
-  {
-   "car": 16495,
-   "car_fine": 16948,
-   "id": "D14",
-   "file": "rumori/foglio-2.mp4",
-   "db": -2.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Le carte sul tavolo"
   },
   {
    "car": 17628,
    "car_fine": 17665,
    "id": "D15",
    "file": "rumori/risate-2.mp4",
-   "db": -15.0,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Ride il luogotenente"
-  },
-  {
-   "car": 18890,
-   "car_fine": 18944,
-   "id": "D16",
-   "file": "rumori/piedi_strascicati-3.mp4",
-   "db": -7.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Si trascina verso la porta"
   },
   {
    "car": 19550,
    "car_fine": 19950,
    "id": "D17",
    "file": "rumori/cane-3.mp4",
-   "db": -3.3,
+   "db": -15.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.11,
-   "durata_min_s": 2.18,
+   "durata_max_s": 3.1,
+   "durata_min_s": 3.1,
    "nome": "Un cane abbaia"
   },
   {
@@ -550,12 +558,12 @@
    "car_fine": 20127,
    "id": "D18",
    "file": "rumori/foglio-2.mp4",
-   "db": 0,
+   "db": -1.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "Le scartoffie"
   },
   {
@@ -563,26 +571,14 @@
    "car_fine": 20484,
    "id": "D19",
    "file": "rumori/sedia-2.mp4",
-   "db": -16.7,
+   "db": -21.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "Una sedia, presto"
-  },
-  {
-   "car": 20629,
-   "car_fine": 20647,
-   "id": "D20",
-   "file": "rumori/bicchiere-3.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.56,
-   "durata_min_s": 0.39,
-   "nome": "Il bicchiere d’acqua"
   }
- ]
+ ],
+ "cinema": []
 }

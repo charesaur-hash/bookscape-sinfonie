@@ -3,97 +3,117 @@
  "capitolo": 4,
  "titolo": "Parte prima, capitolo IV",
  "caratteri": 25402,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2609,
-   "titolo": "Questo matrimonio non si farà",
+   "c1": 1411,
+   "titolo": "Finché sarò vivo",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 2609,
+   "c0": 1411,
+   "c1": 2468,
+   "titolo": "Mamma, mamma",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2468,
    "c1": 5700,
-   "titolo": "L’uomo d’affari",
+   "titolo": "Contente come una Pasqua",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 5700,
-   "c1": 8849,
-   "titolo": "«Ti conosco, Dunia»",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "c1": 8739,
+   "titolo": "Ti conosco io",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 8849,
+   "c0": 8739,
    "c1": 10227,
-   "titolo": "L’eterna Sonia",
+   "titolo": "L’eterna Sònia",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 10227,
-   "c1": 11929,
-   "titolo": "«Che cosa farai tu?»",
+   "c1": 11203,
+   "titolo": "E con quale diritto?",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11203,
+   "c1": 13233,
+   "titolo": "Una decisione",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 11929,
-   "c1": 12986,
-   "titolo": "«Oppure…»",
-   "umore": "paura",
-   "colore": "#4F72A8"
-  },
-  {
-   "c0": 12986,
-   "c1": 15472,
-   "titolo": "La ragazza sulla panchina",
+   "c0": 13233,
+   "c1": 14616,
+   "titolo": "Una ragazzina",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 15472,
-   "c1": 17543,
-   "titolo": "Il signore col frustino",
+   "c0": 14616,
+   "c1": 15963,
+   "titolo": "A quindici passi",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 17543,
+   "c0": 15963,
    "c1": 20350,
-   "titolo": "La guardia",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "Una guardia coi baffi bianchi",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 20350,
+   "c1": 21175,
+   "titolo": "Lasciate che si diverta",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 21175,
    "c1": 22991,
-   "titolo": "«Lasciate che si diverta»",
-   "umore": "morte",
-   "colore": "#66788F"
+   "titolo": "La percentuale",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 22991,
    "c1": 25402,
    "titolo": "Rasumihin",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
-     -17.3
+     -18.4
     ]
    ]
   }
@@ -101,161 +121,165 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c4-M1-questo-matrimonio",
-   "file": "anelli/c4-M1-questo-matrimonio.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c4-T1-finche-saro-vivo",
+   "file": "anelli/c4-T1-finche-saro-vivo.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
   },
   {
-   "car": 2609,
-   "anello": "c4-M2-l-uomo-d-affari",
-   "file": "anelli/c4-M2-l-uomo-d-affari.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 1411,
+   "anello": "c4-T2-tutto-per-noi",
+   "file": "anelli/c4-T2-tutto-per-noi.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
+  },
+  {
+   "car": 2468,
+   "anello": "c4-T3-contente-tutte-e-due",
+   "file": "anelli/c4-T3-contente-tutte-e-due.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 4031,
+   "anello": "c4-T4-le-penne-del-pavone",
+   "file": "anelli/c4-T4-le-penne-del-pavone.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
    "car": 5700,
-   "anello": "c4-M3-ti-conosco-dunia",
-   "file": "anelli/c4-M3-ti-conosco-dunia.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "anello": "c4-T5-puo-sopportare-molto",
+   "file": "anelli/c4-T5-puo-sopportare-molto.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
-   "car": 8849,
-   "anello": "c4-M4-l-eterna-sonia",
-   "file": "anelli/c4-M4-l-eterna-sonia.mp4",
-   "battuta_s": 2.0,
-   "db": -12
+   "car": 7602,
+   "anello": "c4-T6-per-un-altro",
+   "file": "anelli/c4-T6-per-un-altro.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
+  },
+  {
+   "car": 8739,
+   "anello": "c4-T7-l-eterna-sonia",
+   "file": "anelli/c4-T7-l-eterna-sonia.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 9741,
+   "anello": "c4-T8-mai",
+   "file": "anelli/c4-T8-mai.mp4",
+   "battuta_s": 1.956522,
+   "db": -4.8
   },
   {
    "car": 10227,
-   "anello": "c4-M5-che-cosa-farai-tu",
-   "file": "anelli/c4-M5-che-cosa-farai-tu.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "anello": "c4-T9-quale-diritto",
+   "file": "anelli/c4-T9-quale-diritto.mp4",
+   "battuta_s": 1.956522,
+   "db": -17
   },
   {
    "car": 11203,
-   "anello": "c4-M5-che-cosa-farai-tu",
-   "file": "anelli/c4-M5-che-cosa-farai-tu.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c4-T10-matura",
+   "file": "anelli/c4-T10-matura.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
   },
   {
-   "car": 11929,
-   "anello": "c4-M6-oppure",
-   "file": "anelli/c4-M6-oppure.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "car": 12156,
+   "anello": "c4-T11-via-d-uscita",
+   "file": "anelli/c4-T11-via-d-uscita.mp4",
+   "battuta_s": 1.956522,
+   "db": -17
   },
   {
-   "car": 12986,
-   "anello": "c4-M7-la-ragazza",
-   "file": "anelli/c4-M7-la-ragazza.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
+   "car": 13233,
+   "anello": "c4-T12-una-ragazzina",
+   "file": "anelli/c4-T12-una-ragazzina.mp4",
+   "battuta_s": 1.956522,
+   "db": -17
+  },
+  {
+   "car": 14616,
+   "anello": "c4-T13-a-quindici-passi",
+   "file": "anelli/c4-T13-a-quindici-passi.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
    "car": 15472,
-   "anello": "c4-M8-il-bellimbusto",
-   "file": "anelli/c4-M8-il-bellimbusto.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "anello": "c4-T14-dico-a-voi",
+   "file": "anelli/c4-T14-dico-a-voi.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.3
+  },
+  {
+   "car": 15963,
+   "anello": "c4-T15-una-guardia",
+   "file": "anelli/c4-T15-una-guardia.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
    "car": 17543,
-   "anello": "c4-M9-la-guardia",
-   "file": "anelli/c4-M9-la-guardia.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c4-T16-povera-creatura",
+   "file": "anelli/c4-T16-povera-creatura.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
-   "car": 19209,
-   "anello": "c4-M9-la-guardia",
-   "file": "anelli/c4-M9-la-guardia.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 19364,
+   "anello": "c4-T17-un-altro-viale",
+   "file": "anelli/c4-T17-un-altro-viale.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
    "car": 20350,
-   "anello": "c4-M10-lasciate-che-si-diverta",
-   "file": "anelli/c4-M10-lasciate-che-si-diverta.mp4",
-   "battuta_s": 2.068966,
-   "db": -12
+   "anello": "c4-T18-una-puntura",
+   "file": "anelli/c4-T18-una-puntura.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
+  },
+  {
+   "car": 21175,
+   "anello": "c4-T19-la-percentuale",
+   "file": "anelli/c4-T19-la-percentuale.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
    "car": 22991,
-   "anello": "c4-M11-rasumihin",
-   "file": "anelli/c4-M11-rasumihin.mp4",
-   "battuta_s": 1.217172,
-   "db": -9,
+   "anello": "c4-T20-un-vecchio-compagno",
+   "file": "anelli/c4-T20-un-vecchio-compagno.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 25169,
+   "anello": "c4-T21-tirato-dritto",
+   "file": "anelli/c4-T21-tirato-dritto.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 857,
-   "car_fine": 1410,
-   "id": "D1",
-   "file": "rumori/punta_piedi-4-lontano.mp4",
-   "db": -4.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Dunia, di notte, nella camera"
-  },
-  {
-   "car": 3058,
-   "car_fine": 5699,
-   "id": "D2",
-   "file": "rumori/carretto-1-lontano.mp4",
-   "db": -13.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il carretto con la stuoia"
-  },
-  {
-   "car": 4555,
-   "car_fine": 5699,
-   "id": "D3",
-   "file": "rumori/monete_conta-1-lontano.mp4",
-   "db": -5.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.5,
-   "durata_min_s": 3.15,
-   "nome": "I conti della pensione"
-  },
-  {
-   "car": 7057,
-   "car_fine": 10226,
-   "id": "D4",
-   "file": "rumori/carrozza_passa-3-lontano.mp4",
-   "db": -9.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza di passaggio"
-  },
-  {
    "car": 10227,
    "car_fine": 10283,
    "id": "D5",
    "file": "rumori/passi_pietra-3.mp4",
-   "db": -9.6,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Si ferma sul marciapiede"
   },
   {
@@ -263,38 +287,25 @@
    "car_fine": 13232,
    "id": "D6",
    "file": "rumori/passi_pietra-2.mp4",
-   "db": -1.4,
+   "db": -13.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Verso la panchina"
-  },
-  {
-   "car": 13883,
-   "car_fine": 14615,
-   "id": "D7",
-   "file": "rumori/piedi_strascicati-3-fuori.mp4",
-   "db": -7.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Il passo incerto della ragazza"
   },
   {
    "car": 15764,
    "car_fine": 15962,
    "id": "D8",
    "file": "rumori/frusta-2.mp4",
-   "db": -7.7,
+   "db": -8.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.75,
-   "durata_min_s": 0.52,
+   "durata_max_s": 0.76,
+   "durata_min_s": 0.76,
    "nome": "Il frustino"
   },
   {
@@ -302,12 +313,12 @@
    "car_fine": 18410,
    "id": "D9",
    "file": "rumori/monete-1.mp4",
-   "db": -11.7,
+   "db": -13.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.22,
-   "durata_min_s": 0.85,
+   "durata_max_s": 1.23,
+   "durata_min_s": 1.23,
    "nome": "I venti copechi"
   },
   {
@@ -315,12 +326,12 @@
    "car_fine": 20221,
    "id": "D10",
    "file": "rumori/passi_donna-1-parte.mp4",
-   "db": -3.9,
+   "db": -8.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "La ragazza se ne va"
   },
   {
@@ -328,26 +339,14 @@
    "car_fine": 21174,
    "id": "D11",
    "file": "rumori/carrozza_passa-2-lontano.mp4",
-   "db": -14.2,
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
+   "durata_max_s": 8.99,
+   "durata_min_s": 8.99,
    "nome": "Una carrozza lontana"
-  },
-  {
-   "car": 24310,
-   "car_fine": 25401,
-   "id": "D12",
-   "file": "rumori/tonfo-3-lontano.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.33,
-   "durata_min_s": 0.23,
-   "nome": "La guardia stesa con un pugno"
   }
- ]
+ ],
+ "cinema": []
 }

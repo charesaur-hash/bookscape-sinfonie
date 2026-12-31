@@ -3,97 +3,135 @@
  "capitolo": 12,
  "titolo": "Parte seconda, capitolo V",
  "caratteri": 22809,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2412,
-   "titolo": "Pietro Petrovic Lugin",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 2412,
-   "c1": 5516,
-   "titolo": "Una pausa",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 5516,
-   "c1": 7502,
-   "titolo": "Il cappello lucido",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 7502,
-   "c1": 9344,
-   "titolo": "Camere ammobiliate",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 9344,
-   "c1": 11907,
-   "titolo": "Le idee nuove",
+   "c1": 1891,
+   "titolo": "Dove mai sono capitato",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 11907,
-   "c1": 14555,
-   "titolo": "Il mantello diviso",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 14555,
-   "c1": 16461,
-   "titolo": "Il primo passo",
+   "c0": 1891,
+   "c1": 3258,
+   "titolo": "Pietro Petrovic",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 16461,
-   "c1": 18218,
-   "titolo": "Nelle classi elevate",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c0": 3258,
+   "c1": 5293,
+   "titolo": "Infilatevi!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 18218,
-   "c1": 19520,
-   "titolo": "«Si può scannare la gente»",
+   "c0": 5293,
+   "c1": 7406,
+   "titolo": "Nuovo di zecca",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7406,
+   "c1": 9626,
+   "titolo": "Camere ammobiliate",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 9626,
+   "c1": 11598,
+   "titolo": "La grande fucina",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11598,
+   "c1": 13166,
+   "titolo": "Il mantello",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 13166,
+   "c1": 14302,
+   "titolo": "Basta così",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 19520,
+   "c0": 14302,
+   "c1": 16091,
+   "titolo": "Tutti i clienti",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16091,
+   "c1": 18218,
+   "titolo": "Una buona impressione",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 18218,
+   "c1": 18797,
+   "titolo": "La vostra teoria",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 18797,
    "c1": 21019,
-   "titolo": "Giù per le scale",
+   "titolo": "Sapete una cosa?",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 21019,
+   "c1": 21453,
+   "titolo": "Solo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 21453,
+   "c1": 22551,
+   "titolo": "Sulle scale",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 22551,
    "c1": 22809,
-   "titolo": "Un’idea fissa",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Verso il muro",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -20.4
+     -27.6
+    ],
+    [
+     22800,
+     -27.6
     ]
    ]
   }
@@ -101,129 +139,171 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c12-M1-pietro-petrovic",
-   "file": "anelli/c12-M1-pietro-petrovic.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c12-T1-compassato",
+   "file": "anelli/c12-T1-compassato.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 1544,
-   "anello": "c12-M1-pietro-petrovic",
-   "file": "anelli/c12-M1-pietro-petrovic.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 1168,
+   "anello": "c12-T2-uno-sbadiglio",
+   "file": "anelli/c12-T2-uno-sbadiglio.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
    "car": 1891,
-   "anello": "c12-M1-pietro-petrovic",
-   "file": "anelli/c12-M1-pietro-petrovic.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c12-T3-uno-sguardo-vuoto",
+   "file": "anelli/c12-T3-uno-sguardo-vuoto.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 2412,
-   "anello": "c12-M2-una-pausa",
-   "file": "anelli/c12-M2-una-pausa.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 3258,
+   "anello": "c12-T4-infilatevi",
+   "file": "anelli/c12-T4-infilatevi.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
-   "car": 3148,
-   "anello": "c12-M2-una-pausa",
-   "file": "anelli/c12-M2-una-pausa.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 4215,
+   "anello": "c12-T5-la-signora-mamma",
+   "file": "anelli/c12-T5-la-signora-mamma.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 3494,
-   "anello": "c12-M2-una-pausa",
-   "file": "anelli/c12-M2-una-pausa.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 5293,
+   "anello": "c12-T6-nuovo-di-zecca",
+   "file": "anelli/c12-T6-nuovo-di-zecca.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 3847,
-   "anello": "c12-M2-una-pausa",
-   "file": "anelli/c12-M2-una-pausa.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 6697,
+   "anello": "c12-T7-basette-nere",
+   "file": "anelli/c12-T7-basette-nere.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 5169,
-   "anello": "c12-M2-una-pausa",
-   "file": "anelli/c12-M2-una-pausa.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 7406,
+   "anello": "c12-T8-camere-ammobiliate",
+   "file": "anelli/c12-T8-camere-ammobiliate.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 5516,
-   "anello": "c12-M3-il-cappello-lucido",
-   "file": "anelli/c12-M3-il-cappello-lucido.mp4",
-   "battuta_s": 1.8,
-   "db": -9
+   "car": 8637,
+   "anello": "c12-T9-un-nome",
+   "file": "anelli/c12-T9-un-nome.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 7502,
-   "anello": "c12-M4-camere-ammobiliate",
-   "file": "anelli/c12-M4-camere-ammobiliate.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 9626,
+   "anello": "c12-T10-la-grande-fucina",
+   "file": "anelli/c12-T10-la-grande-fucina.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
-   "car": 9344,
-   "anello": "c12-M5-le-idee-nuove",
-   "file": "anelli/c12-M5-le-idee-nuove.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 10673,
+   "anello": "c12-T11-un-gran-passo",
+   "file": "anelli/c12-T11-un-gran-passo.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 11907,
-   "anello": "c12-M6-il-mantello-diviso",
-   "file": "anelli/c12-M6-il-mantello-diviso.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 11598,
+   "anello": "c12-T12-il-mantello",
+   "file": "anelli/c12-T12-il-mantello.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 14555,
-   "anello": "c12-M7-il-primo-passo",
-   "file": "anelli/c12-M7-il-primo-passo.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "car": 12519,
+   "anello": "c12-T13-mantelli-interi",
+   "file": "anelli/c12-T13-mantelli-interi.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
   },
   {
-   "car": 16461,
-   "anello": "c12-M8-le-classi-elevate",
-   "file": "anelli/c12-M8-le-classi-elevate.mp4",
-   "battuta_s": 3.125,
-   "db": -12
+   "car": 13166,
+   "anello": "c12-T14-basta-cosi",
+   "file": "anelli/c12-T14-basta-cosi.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
+  },
+  {
+   "car": 14302,
+   "anello": "c12-T15-tutti-i-clienti",
+   "file": "anelli/c12-T15-tutti-i-clienti.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
+  },
+  {
+   "car": 15101,
+   "anello": "c12-T16-il-primo-passo",
+   "file": "anelli/c12-T16-il-primo-passo.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
+  },
+  {
+   "car": 16091,
+   "anello": "c12-T17-una-buona-impressione",
+   "file": "anelli/c12-T17-una-buona-impressione.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
+  },
+  {
+   "car": 17550,
+   "anello": "c12-T18-in-tasca-la-luna",
+   "file": "anelli/c12-T18-in-tasca-la-luna.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 18218,
-   "anello": "c12-M9-scannare-la-gente",
-   "file": "anelli/c12-M9-scannare-la-gente.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "anello": "c12-T19-la-vostra-teoria",
+   "file": "anelli/c12-T19-la-vostra-teoria.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 19520,
-   "anello": "c12-M10-giu-per-le-scale",
-   "file": "anelli/c12-M10-giu-per-le-scale.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
+   "car": 18797,
+   "anello": "c12-T20-povera",
+   "file": "anelli/c12-T20-povera.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.3
   },
   {
-   "car": 20594,
-   "anello": "c12-M10-giu-per-le-scale",
-   "file": "anelli/c12-M10-giu-per-le-scale.mp4",
-   "battuta_s": 0.952381,
-   "db": -9
+   "car": 19803,
+   "anello": "c12-T21-giu-per-le-scale",
+   "file": "anelli/c12-T21-giu-per-le-scale.mp4",
+   "battuta_s": 2.608696,
+   "db": -4.8
   },
   {
    "car": 21019,
-   "anello": "c12-M11-un-idea-fissa",
-   "file": "anelli/c12-M11-un-idea-fissa.mp4",
-   "battuta_s": 1.753921,
-   "db": -12,
+   "anello": "c12-T22-solo-solo-solo",
+   "file": "anelli/c12-T22-solo-solo-solo.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
+  },
+  {
+   "car": 21453,
+   "anello": "c12-T23-un-idea-fissa",
+   "file": "anelli/c12-T23-un-idea-fissa.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
+  },
+  {
+   "car": 22551,
+   "anello": "c12-T24-voglio-dormire",
+   "file": "anelli/c12-T24-voglio-dormire.mp4",
+   "battuta_s": 2.608696,
+   "db": -18,
    "ripeti": false
   }
  ],
@@ -233,103 +313,51 @@
    "car_fine": 3846,
    "id": "D1",
    "file": "rumori/sedia-2.mp4",
-   "db": -19.0,
+   "db": -20.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "La sedia si scosta"
   },
   {
    "car": 3803,
-   "car_fine": 3846,
-   "id": "D2",
-   "file": "rumori/sedia-2.mp4",
-   "db": -19.0,
+   "car_fine": 4503,
+   "id": "N1",
+   "file": "rumori/sedia-6.mp4",
+   "db": -12.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.46,
    "nome": "Lugin si siede"
   },
   {
-   "car": 4845,
-   "car_fine": 5055,
-   "id": "D3",
-   "file": "rumori/foglio-3.mp4",
-   "db": -1.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "Il foglio sul tavolo"
-  },
-  {
-   "car": 7611,
-   "car_fine": 7962,
-   "id": "D4",
-   "file": "rumori/carrozza_passa-2-lontano.mp4",
-   "db": -13.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza, in strada"
-  },
-  {
-   "car": 10639,
-   "car_fine": 10740,
-   "id": "D5",
-   "file": "rumori/carrozza_passa-3-fuori.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza, in strada"
-  },
-  {
-   "car": 14228,
-   "car_fine": 14301,
-   "id": "D6",
+   "car": 14531,
+   "car_fine": 15231,
+   "id": "N2",
    "file": "rumori/sedia-3.mp4",
-   "db": -12.0,
+   "db": -16.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Lugin si agita sulla sedia"
-  },
-  {
-   "car": 17015,
-   "car_fine": 17549,
-   "id": "D7",
-   "file": "rumori/tazza-3.mp4",
-   "db": -9.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.37,
-   "durata_min_s": 0.26,
-   "nome": "Una tazza posata"
+   "durata_max_s": 2.66,
+   "durata_min_s": 2.66,
+   "nome": "Lugin fa per alzarsi"
   },
   {
    "car": 19868,
    "car_fine": 19929,
    "id": "D8",
    "file": "rumori/letto_sposta-2.mp4",
-   "db": -19.1,
+   "db": -15.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Si solleva sui cuscini"
   },
   {
@@ -337,52 +365,40 @@
    "car_fine": 21018,
    "id": "D9",
    "file": "rumori/porta_chiude-1.mp4",
-   "db": -9.2,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
+   "durata_min_s": 0.67,
    "nome": "Lugin se ne va"
   },
   {
    "car": 21435,
    "car_fine": 21491,
    "id": "D10",
-   "file": "rumori/scale-1-parte.mp4",
-   "db": -5.6,
+   "file": "rumori/scale_pietra-1-parte.mp4",
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Rasumihin scende di corsa"
-  },
-  {
-   "car": 22624,
-   "car_fine": 22680,
-   "id": "D11",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -4.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Nastasia esce"
   },
   {
    "car": 22742,
    "car_fine": 22793,
    "id": "D12",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -14.8,
+   "db": -21.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_min_s": 0.91,
    "nome": "Nastasia chiude la porta"
   }
- ]
+ ],
+ "cinema": []
 }

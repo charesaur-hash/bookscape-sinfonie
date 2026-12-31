@@ -3,122 +3,150 @@
  "capitolo": 34,
  "titolo": "Parte sesta, capitolo III",
  "caratteri": 19936,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1427,
-   "titolo": "Verso Svidrigailov",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 1427,
-   "c1": 2700,
-   "titolo": "Un filo di paglia",
+   "c1": 2320,
+   "titolo": "Il Mercato del Fieno",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 2700,
-   "c1": 4100,
-   "titolo": "Il segreto come arma",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c0": 2320,
+   "c1": 4216,
+   "titolo": "Un'arma",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 4100,
-   "c1": 5803,
-   "titolo": "La trattoria dalle finestre spalancate",
+   "c0": 4216,
+   "c1": 5708,
+   "titolo": "Alla finestra",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 5803,
-   "c1": 7648,
-   "titolo": "Catia e l’organetto",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 5708,
+   "c1": 6440,
+   "titolo": "Una canzone popolaresca",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 7648,
+   "c0": 6440,
    "c1": 9139,
-   "titolo": "Un puro caso",
+   "titolo": "A piccoli sorsi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 9139,
-   "c1": 11391,
-   "titolo": "Città di mezzi matti",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "c1": 10684,
+   "titolo": "Mezzi matti",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 11391,
-   "c1": 13900,
-   "titolo": "Un viso come una maschera",
+   "c0": 10684,
+   "c1": 11971,
+   "titolo": "Allo specchio",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 13900,
-   "c1": 15700,
+   "c0": 11971,
+   "c1": 12813,
+   "titolo": "La mia parola è sacra",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 12813,
+   "c1": 14053,
+   "titolo": "Due epuloni",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 14053,
+   "c1": 15328,
    "titolo": "Una noia mortale",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 15700,
-   "c1": 17335,
-   "titolo": "Una malattia come un’altra",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 15328,
+   "c1": 17453,
+   "titolo": "Una biografia",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 17335,
+   "c0": 17453,
    "c1": 18160,
-   "titolo": "La morte mi fa paura",
+   "titolo": "Un po' di misticismo",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 18160,
-   "c1": 19936,
-   "titolo": "Ancora un momento",
+   "c1": 19374,
+   "titolo": "Uno Schiller",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 19374,
+   "c1": 19936,
+   "titolo": "Una storiella",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
-     -14.1
+     -21.5
     ],
     [
-     5700,
+     5736,
+     -21.5
+    ],
+    [
+     5766,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_locanda-1.mp4",
+   "file": "rumori/L_locanda-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     5700,
-     -26.5
+     5736,
+     -99
+    ],
+    [
+     5766,
+     -27.0
     ]
    ]
   }
@@ -126,161 +154,171 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c34-M1-verso-svidrigailov",
-   "file": "anelli/c34-M1-verso-svidrigailov.mp4",
-   "battuta_s": 4.285714,
-   "db": -9
+   "anello": "c34-T1-che-cosa-sperava",
+   "file": "anelli/c34-T1-che-cosa-sperava.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 1427,
-   "anello": "c34-M2-un-filo-di-paglia",
-   "file": "anelli/c34-M2-un-filo-di-paglia.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "car": 1141,
+   "anello": "c34-T2-un-filo-di-paglia",
+   "file": "anelli/c34-T2-un-filo-di-paglia.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
   },
   {
-   "car": 2700,
-   "anello": "c34-M3-il-segreto-come-arma",
-   "file": "anelli/c34-M3-il-segreto-come-arma.mp4",
-   "battuta_s": 1.578947,
-   "db": -8
+   "car": 2320,
+   "anello": "c34-T3-un-arma",
+   "file": "anelli/c34-T3-un-arma.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 4100,
-   "anello": "c34-M4-la-trattoria",
-   "file": "anelli/c34-M4-la-trattoria.mp4",
-   "battuta_s": 1.0,
-   "db": -9
+   "car": 3754,
+   "anello": "c34-T4-con-fredda-disperazione",
+   "file": "anelli/c34-T4-con-fredda-disperazione.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.3
   },
   {
-   "car": 5803,
-   "anello": "c34-M5-catia-e-l-organetto",
-   "file": "anelli/c34-M5-catia-e-l-organetto.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "car": 4216,
+   "anello": "c34-T5-alla-finestra",
+   "file": "anelli/c34-T5-alla-finestra.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
+  },
+  {
+   "car": 5708,
+   "anello": "c34-T6-una-canzone-popolaresca",
+   "file": "anelli/c34-T6-una-canzone-popolaresca.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
+  },
+  {
+   "car": 6440,
+   "anello": "c34-T7-basta-cosi",
+   "file": "anelli/c34-T7-basta-cosi.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
   },
   {
    "car": 7648,
-   "anello": "c34-M6-un-puro-caso",
-   "file": "anelli/c34-M6-un-puro-caso.mp4",
-   "battuta_s": 4.285714,
-   "db": -12
+   "anello": "c34-T8-un-puro-caso",
+   "file": "anelli/c34-T8-un-puro-caso.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
+  },
+  {
+   "car": 8504,
+   "anello": "c34-T9-un-appuntamento",
+   "file": "anelli/c34-T9-un-appuntamento.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
    "car": 9139,
-   "anello": "c34-M7-citta-di-mezzi-matti",
-   "file": "anelli/c34-M7-citta-di-mezzi-matti.mp4",
-   "battuta_s": 2.368421,
-   "db": -12
+   "anello": "c34-T10-mezzi-matti",
+   "file": "anelli/c34-T10-mezzi-matti.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
+  },
+  {
+   "car": 10684,
+   "anello": "c34-T11-allo-specchio",
+   "file": "anelli/c34-T11-allo-specchio.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
    "car": 11391,
-   "anello": "c34-M8-un-viso-come-una-maschera",
-   "file": "anelli/c34-M8-un-viso-come-una-maschera.mp4",
-   "battuta_s": 5.714286,
-   "db": -9
+   "anello": "c34-T12-una-maschera",
+   "file": "anelli/c34-T12-una-maschera.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
   },
   {
    "car": 11971,
-   "anello": "c34-M8-un-viso-come-una-maschera",
-   "file": "anelli/c34-M8-un-viso-come-una-maschera.mp4",
-   "battuta_s": 5.714286,
-   "db": -12
+   "anello": "c34-T13-che-fretta-avete",
+   "file": "anelli/c34-T13-che-fretta-avete.mp4",
+   "battuta_s": 2.608696,
+   "db": -6.5
   },
   {
-   "car": 13900,
-   "anello": "c34-M9-una-noia-mortale",
-   "file": "anelli/c34-M9-una-noia-mortale.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "car": 12813,
+   "anello": "c34-T14-due-epuloni",
+   "file": "anelli/c34-T14-due-epuloni.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 15700,
-   "anello": "c34-M10-una-malattia-come-un-altra",
-   "file": "anelli/c34-M10-una-malattia-come-un-altra.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 14053,
+   "anello": "c34-T15-una-noia-mortale",
+   "file": "anelli/c34-T15-una-noia-mortale.mp4",
+   "battuta_s": 2.608696,
+   "db": -18
   },
   {
-   "car": 17335,
-   "anello": "c34-M11-la-morte-mi-fa-paura",
-   "file": "anelli/c34-M11-la-morte-mi-fa-paura.mp4",
-   "battuta_s": 6.0,
-   "db": -11
+   "car": 15328,
+   "anello": "c34-T16-una-biografia",
+   "file": "anelli/c34-T16-una-biografia.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
+  },
+  {
+   "car": 16253,
+   "anello": "c34-T17-un-carbone",
+   "file": "anelli/c34-T17-un-carbone.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
+  },
+  {
+   "car": 17453,
+   "anello": "c34-T18-misticismo",
+   "file": "anelli/c34-T18-misticismo.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
   },
   {
    "car": 18160,
-   "anello": "c34-M12-ancora-un-momento",
-   "file": "anelli/c34-M12-ancora-un-momento.mp4",
-   "battuta_s": 3.480392,
-   "db": -12,
+   "anello": "c34-T19-uno-schiller",
+   "file": "anelli/c34-T19-uno-schiller.mp4",
+   "battuta_s": 2.608696,
+   "db": -10
+  },
+  {
+   "car": 19374,
+   "anello": "c34-T20-una-storiella",
+   "file": "anelli/c34-T20-una-storiella.mp4",
+   "battuta_s": 1.956522,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 150,
-   "car_fine": 264,
-   "id": "D1",
-   "file": "rumori/carrozza_passa-3.mp4",
-   "db": -3.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza"
-  },
-  {
    "car": 1442,
    "car_fine": 2319,
    "id": "D2",
    "file": "rumori/passi_pietra-3.mp4",
-   "db": -4.5,
+   "db": -11.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Passi in fretta"
-  },
-  {
-   "car": 3202,
-   "car_fine": 3753,
-   "id": "D3",
-   "file": "rumori/carri_alba-3-lontano.mp4",
-   "db": -10.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "Un carro sul selciato"
-  },
-  {
-   "car": 4548,
-   "car_fine": 5707,
-   "id": "D4",
-   "file": "rumori/folla_grido-1-lontano.mp4",
-   "db": -17.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Vociare dalla trattoria"
   },
   {
    "car": 5690,
    "car_fine": 5723,
    "id": "D5",
    "file": "rumori/risate-1.mp4",
-   "db": -16.0,
+   "db": -17.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Svidrigailov ride"
   },
   {
@@ -288,12 +326,12 @@
    "car_fine": 6439,
    "id": "D6",
    "file": "rumori/biliardo-3-fuori.mp4",
-   "db": -7.4,
+   "db": -7.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
+   "durata_max_s": 2.5100000000000002,
+   "durata_min_s": 2.5100000000000002,
    "nome": "Le palle da biliardo"
   },
   {
@@ -301,130 +339,27 @@
    "car_fine": 7647,
    "id": "D7",
    "file": "rumori/vino-3.mp4",
-   "db": -12.7,
+   "db": -22.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Un bicchiere per Catia"
   },
   {
-   "car": 7477,
-   "car_fine": 7647,
-   "id": "D8",
-   "file": "rumori/porta_apre-3.mp4",
-   "db": -15.8,
+   "car": 19190,
+   "car_fine": 19890,
+   "id": "N2",
+   "file": "rumori/sedia-2.mp4",
+   "db": -17.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
-   "nome": "La porta della sala"
-  },
-  {
-   "car": 8545,
-   "car_fine": 8590,
-   "id": "D9",
-   "file": "rumori/bicchiere-3.mp4",
-   "db": -8.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.56,
-   "durata_min_s": 0.39,
-   "nome": "Il bicchiere"
-  },
-  {
-   "car": 10128,
-   "car_fine": 10683,
-   "id": "D10",
-   "file": "rumori/biliardo-2-fuori.mp4",
-   "db": -15.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Il biliardo, di là"
-  },
-  {
-   "car": 11403,
-   "car_fine": 11970,
-   "id": "D11",
-   "file": "rumori/legno_scricchiola-1.mp4",
-   "db": -12.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.56,
-   "durata_min_s": 1.79,
-   "nome": "Il tavolo scricchiola"
-  },
-  {
-   "car": 13378,
-   "car_fine": 14052,
-   "id": "D12",
-   "file": "rumori/risate-2-fuori.mp4",
-   "db": -15.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Ridono nell’altra sala"
-  },
-  {
-   "car": 14482,
-   "car_fine": 15327,
-   "id": "D13",
-   "file": "rumori/posate-3.mp4",
-   "db": -18.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Un piatto di stagno"
-  },
-  {
-   "car": 15166,
-   "car_fine": 15327,
-   "id": "D14",
-   "file": "rumori/monete-3-fuori.mp4",
-   "db": -13.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.29,
-   "durata_min_s": 0.9,
-   "nome": "Monete sul banco"
-  },
-  {
-   "car": 17335,
-   "car_fine": 17452,
-   "id": "D15",
-   "file": "rumori/bicchiere-2.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "Il bicchiere posato"
-  },
-  {
-   "car": 19409,
-   "car_fine": 19771,
-   "id": "D16",
-   "file": "rumori/tazza-1.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Il tè"
+   "durata_max_s": 1.5,
+   "durata_min_s": 1.5,
+   "nome": "Rascolnicov fa per alzarsi"
   }
- ]
+ ],
+ "cinema": []
 }

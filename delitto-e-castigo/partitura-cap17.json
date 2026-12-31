@@ -3,104 +3,131 @@
  "capitolo": 17,
  "titolo": "Parte terza, capitolo III",
  "caratteri": 24121,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2100,
-   "titolo": "Quasi guarito",
+   "c1": 871,
+   "titolo": "Sta benone",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 871,
+   "c1": 1917,
+   "titolo": "Un lampo",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 2100,
+   "c0": 1917,
    "c1": 4884,
    "titolo": "Le cause prime",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 4884,
-   "c1": 7441,
-   "titolo": "Come una lezione",
+   "c1": 6953,
+   "titolo": "Una stretta di mano",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 7441,
-   "c1": 10692,
-   "titolo": "«Che sangue?»",
+   "c0": 6953,
+   "c1": 9166,
+   "titolo": "Quel sangue",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 10692,
-   "c1": 12748,
-   "titolo": "«È morta Marta Petrovna»",
+   "c0": 9166,
+   "c1": 10314,
+   "titolo": "Una vedova",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10314,
+   "c1": 12361,
+   "titolo": "Marta Petrovna",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 12748,
-   "c1": 14080,
-   "titolo": "Il freddo mortale",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c0": 12361,
+   "c1": 13428,
+   "titolo": "Avremo tempo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 14080,
+   "c0": 13428,
    "c1": 15027,
-   "titolo": "Che bell’orologio",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "Chiacchieriamo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 15027,
-   "c1": 16346,
+   "c1": 15954,
    "titolo": "Un delirio primaverile",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 16346,
-   "c1": 18908,
-   "titolo": "«Uno solo è anche troppo»",
+   "c0": 15954,
+   "c1": 17042,
+   "titolo": "Mille verste",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 17042,
+   "c1": 19641,
+   "titolo": "Due mali",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 18908,
-   "c1": 19960,
-   "titolo": "«Non ho ammazzato nessuno»",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c0": 19641,
+   "c1": 20614,
+   "titolo": "Buonanotte",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 19960,
-   "c1": 22700,
-   "titolo": "La lettera sgrammaticata",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 22700,
-   "c1": 24121,
-   "titolo": "Alle otto",
+   "c0": 20614,
+   "c1": 23453,
+   "titolo": "La lettera",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 23453,
+   "c1": 24121,
+   "titolo": "Alle otto",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -20.5
+     -28.4
     ]
    ]
   }
@@ -108,263 +135,226 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c17-M1-quasi-guarito",
-   "file": "anelli/c17-M1-quasi-guarito.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c17-T1-sta-benone",
+   "file": "anelli/c17-T1-sta-benone.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
   },
   {
-   "car": 1669,
-   "anello": "c17-M1-quasi-guarito",
-   "file": "anelli/c17-M1-quasi-guarito.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 871,
+   "anello": "c17-T2-un-lampo",
+   "file": "anelli/c17-T2-un-lampo.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
-   "car": 2100,
-   "anello": "c17-M2-le-cause-prime",
-   "file": "anelli/c17-M2-le-cause-prime.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "car": 1917,
+   "anello": "c17-T3-le-cause-prime",
+   "file": "anelli/c17-T3-le-cause-prime.mp4",
+   "battuta_s": 2.045455,
+   "db": -15.5
   },
   {
    "car": 3322,
-   "anello": "c17-M2-le-cause-prime",
-   "file": "anelli/c17-M2-le-cause-prime.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
-  },
-  {
-   "car": 3656,
-   "anello": "c17-M2-le-cause-prime",
-   "file": "anelli/c17-M2-le-cause-prime.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c17-T4-mi-pesano",
+   "file": "anelli/c17-T4-mi-pesano.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
    "car": 4884,
-   "anello": "c17-M3-come-una-lezione",
-   "file": "anelli/c17-M3-come-una-lezione.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
-  },
-  {
-   "car": 5386,
-   "anello": "c17-M3-come-una-lezione",
-   "file": "anelli/c17-M3-come-una-lezione.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
-  },
-  {
-   "car": 7441,
-   "anello": "c17-M4-che-sangue",
-   "file": "anelli/c17-M4-che-sangue.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
-  },
-  {
-   "car": 10692,
-   "anello": "c17-M5-morta-marta-petrovna",
-   "file": "anelli/c17-M5-morta-marta-petrovna.mp4",
-   "battuta_s": 4.5,
-   "db": -12
-  },
-  {
-   "car": 12748,
-   "anello": "c17-M6-il-freddo-mortale",
-   "file": "anelli/c17-M6-il-freddo-mortale.mp4",
+   "anello": "c17-T5-a-memoria",
+   "file": "anelli/c17-T5-a-memoria.mp4",
    "battuta_s": 2.142857,
-   "db": -8
+   "db": -11.8
+  },
+  {
+   "car": 5487,
+   "anello": "c17-T6-che-occhi",
+   "file": "anelli/c17-T6-che-occhi.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
+  },
+  {
+   "car": 6953,
+   "anello": "c17-T7-quel-sangue",
+   "file": "anelli/c17-T7-quel-sangue.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
+  },
+  {
+   "car": 8347,
+   "anello": "c17-T8-un-po-piu-pazzi",
+   "file": "anelli/c17-T8-un-po-piu-pazzi.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
+  },
+  {
+   "car": 9166,
+   "anello": "c17-T9-crevez-chiens",
+   "file": "anelli/c17-T9-crevez-chiens.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 10314,
+   "anello": "c17-T10-marta-petrovna",
+   "file": "anelli/c17-T10-marta-petrovna.mp4",
+   "battuta_s": 2.142857,
+   "db": -17
+  },
+  {
+   "car": 11459,
+   "anello": "c17-T11-con-appetito",
+   "file": "anelli/c17-T11-con-appetito.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
+  },
+  {
+   "car": 12361,
+   "anello": "c17-T12-un-freddo-mortale",
+   "file": "anelli/c17-T12-un-freddo-mortale.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
   },
   {
    "car": 13428,
-   "anello": "c17-M6-il-freddo-mortale",
-   "file": "anelli/c17-M6-il-freddo-mortale.mp4",
-   "battuta_s": 2.142857,
-   "db": -11
-  },
-  {
-   "car": 14080,
-   "anello": "c17-M7-che-bell-orologio",
-   "file": "anelli/c17-M7-che-bell-orologio.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "anello": "c17-T13-chiacchieriamo",
+   "file": "anelli/c17-T13-chiacchieriamo.mp4",
+   "battuta_s": 2.045455,
+   "db": -11.8
   },
   {
    "car": 15027,
-   "anello": "c17-M8-delirio-primaverile",
-   "file": "anelli/c17-M8-delirio-primaverile.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "anello": "c17-T14-un-delirio-primaverile",
+   "file": "anelli/c17-T14-un-delirio-primaverile.mp4",
+   "battuta_s": 2.142857,
+   "db": -15.5
   },
   {
-   "car": 16346,
-   "anello": "c17-M9-uno-solo-e-anche-troppo",
-   "file": "anelli/c17-M9-uno-solo-e-anche-troppo.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
-  },
-  {
-   "car": 16649,
-   "anello": "c17-M9-uno-solo-e-anche-troppo",
-   "file": "anelli/c17-M9-uno-solo-e-anche-troppo.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "car": 15954,
+   "anello": "c17-T15-mille-verste",
+   "file": "anelli/c17-T15-mille-verste.mp4",
+   "battuta_s": 2.142857,
+   "db": -17
   },
   {
    "car": 17042,
-   "anello": "c17-M9-uno-solo-e-anche-troppo",
-   "file": "anelli/c17-M9-uno-solo-e-anche-troppo.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c17-T16-due-mali",
+   "file": "anelli/c17-T16-due-mali.mp4",
+   "battuta_s": 2.142857,
+   "db": -10
+  },
+  {
+   "car": 18207,
+   "anello": "c17-T17-tu-menti",
+   "file": "anelli/c17-T17-tu-menti.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.3
   },
   {
    "car": 18908,
-   "anello": "c17-M10-ho-ammazzato-qualcuno",
-   "file": "anelli/c17-M10-ho-ammazzato-qualcuno.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
+   "anello": "c17-T18-ho-forse-ammazzato",
+   "file": "anelli/c17-T18-ho-forse-ammazzato.mp4",
+   "battuta_s": 2.142857,
+   "db": -4.8
   },
   {
-   "car": 19960,
-   "anello": "c17-M11-la-lettera-sgrammaticata",
-   "file": "anelli/c17-M11-la-lettera-sgrammaticata.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "car": 19641,
+   "anello": "c17-T19-sposa-chi-ti-pare",
+   "file": "anelli/c17-T19-sposa-chi-ti-pare.mp4",
+   "battuta_s": 2.142857,
+   "db": -17
   },
   {
    "car": 20614,
-   "anello": "c17-M11-la-lettera-sgrammaticata",
-   "file": "anelli/c17-M11-la-lettera-sgrammaticata.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c17-T20-stile-burocratico",
+   "file": "anelli/c17-T20-stile-burocratico.mp4",
+   "battuta_s": 2.142857,
+   "db": -13.7
   },
   {
-   "car": 22700,
-   "anello": "c17-M12-alle-otto",
-   "file": "anelli/c17-M12-alle-otto.mp4",
-   "battuta_s": 1.126984,
-   "db": -12,
+   "car": 22235,
+   "anello": "c17-T21-una-calunnia",
+   "file": "anelli/c17-T21-una-calunnia.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 23453,
+   "anello": "c17-T22-verro",
+   "file": "anelli/c17-T22-verro.mp4",
+   "battuta_s": 2.142857,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 955,
-   "car_fine": 1668,
-   "id": "D1",
-   "file": "rumori/sedia-3.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Le sedie si avvicinano"
-  },
-  {
    "car": 5440,
    "car_fine": 5486,
    "id": "D2",
    "file": "rumori/sedia-2.mp4",
-   "db": -21.8,
+   "db": -20.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "Rasumihin si agita"
-  },
-  {
-   "car": 9132,
-   "car_fine": 9171,
-   "id": "D3",
-   "file": "rumori/letto_sposta-2.mp4",
-   "db": -19.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Si agita sul divano"
-  },
-  {
-   "car": 11832,
-   "car_fine": 11875,
-   "id": "D4",
-   "file": "rumori/tuffo-2-lontano.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.95,
-   "durata_min_s": 1.36,
-   "nome": "Il bagno freddo"
   },
   {
    "car": 13176,
    "car_fine": 13262,
    "id": "D5",
    "file": "rumori/sedia-5.mp4",
-   "db": -10.8,
+   "db": -17.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
+   "durata_min_s": 2.66,
    "nome": "Si alza di scatto"
+  },
+  {
+   "car": 13981,
+   "car_fine": 14681,
+   "id": "N1",
+   "file": "rumori/porta_cauta.mp4",
+   "db": -10.3,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
+   "nome": "Il dottore esce"
   },
   {
    "car": 14408,
    "car_fine": 14431,
    "id": "D6",
    "file": "rumori/sedia-2.mp4",
-   "db": -21.9,
+   "db": -19.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "Rasumihin si alza"
-  },
-  {
-   "car": 15860,
-   "car_fine": 15916,
-   "id": "D7",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -5.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Va dalla madre"
   },
   {
    "car": 19969,
    "car_fine": 20004,
    "id": "D8",
-   "file": "rumori/foglio-4.mp4",
-   "db": -5.7,
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "La lettera di Lugin"
-  },
-  {
-   "car": 22290,
-   "car_fine": 23108,
-   "id": "D9",
-   "file": "rumori/foglio-3.mp4",
-   "db": -1.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "La lettera ripiegata"
   }
- ]
+ ],
+ "cinema": []
 }

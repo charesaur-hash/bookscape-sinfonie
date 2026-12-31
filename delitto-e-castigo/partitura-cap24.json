@@ -3,328 +3,443 @@
  "capitolo": 24,
  "titolo": "Parte quarta, capitolo IV",
  "caratteri": 30040,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 916,
-   "titolo": "La casa verde sul canale",
+   "c1": 761,
+   "titolo": "La casa sul canale",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 916,
-   "c1": 2773,
-   "titolo": "La camera sghemba",
+   "c0": 761,
+   "c1": 1364,
+   "titolo": "La candela",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1364,
+   "c1": 2600,
+   "titolo": "Una rimessa",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 2773,
-   "c1": 4604,
-   "titolo": "L’orologio ha battuto",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c0": 2600,
+   "c1": 3487,
+   "titolo": "Le undici",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 4604,
-   "c1": 6762,
+   "c0": 3487,
+   "c1": 5157,
+   "titolo": "Brava gente",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5157,
+   "c1": 7703,
    "titolo": "Come una bambina",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 6762,
+   "c0": 7703,
    "c1": 8781,
-   "titolo": "Le scarpette",
+   "titolo": "Scarpette",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 8781,
-   "c1": 10318,
-   "titolo": "I colletti ricamati",
+   "c1": 10256,
+   "titolo": "I colletti",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 10318,
-   "c1": 11907,
-   "titolo": "«E i bambini?»",
+   "c0": 10256,
+   "c1": 12259,
+   "titolo": "No, no, no",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 11907,
-   "c1": 12565,
-   "titolo": "«Dio non lo permetterà!»",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "c0": 12259,
+   "c1": 12969,
+   "titolo": "Uno sguardo arido",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 12565,
-   "c1": 14345,
-   "titolo": "Tutto il dolore umano",
+   "c0": 12969,
+   "c1": 14158,
+   "titolo": "In ginocchio",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
-   "c0": 14345,
-   "c1": 16640,
+   "c0": 14158,
+   "c1": 15717,
+   "titolo": "Quei poveretti",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 15717,
+   "c1": 16720,
    "titolo": "Tre strade",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 16640,
-   "c1": 17989,
-   "titolo": "«Che cosa farei senza Dio?»",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 17989,
-   "c1": 19468,
-   "titolo": "«Dov’è che si parla di Lazzaro?»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 19468,
-   "c1": 21029,
-   "titolo": "Come una corda troppo tesa",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 21029,
-   "c1": 23588,
-   "titolo": "La lettura",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
-   "c0": 23588,
-   "c1": 24667,
-   "titolo": "Lazzaro, vieni fuori",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 24667,
-   "c1": 25027,
-   "titolo": "La candela morente",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 25027,
-   "c1": 27521,
-   "titolo": "«Andremo insieme»",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 27521,
-   "c1": 29095,
-   "titolo": "Chi ha ucciso Lisabetta",
+   "c0": 16720,
+   "c1": 17645,
+   "titolo": "Che cosa farei",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 17645,
+   "c1": 19353,
+   "titolo": "Un libro vecchio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 19353,
+   "c1": 21029,
+   "titolo": "Due volte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 21029,
+   "c1": 22651,
+   "titolo": "La lettura",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 22651,
+   "c1": 23588,
+   "titolo": "A memoria",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 23588,
+   "c1": 24625,
+   "titolo": "Lazzaro",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 24625,
+   "c1": 25071,
+   "titolo": "Gli ultimi guizzi",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 25071,
+   "c1": 27496,
+   "titolo": "Soltanto te",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 27496,
+   "c1": 28184,
+   "titolo": "Il viatico",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 28184,
+   "c1": 29085,
+   "titolo": "A domani",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 29095,
+   "c0": 29085,
    "c1": 30040,
-   "titolo": "La sedia dietro la porta",
+   "titolo": "La porta di destra",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_fiume-1.mp4",
+   "volume": [
+    [
+     0,
+     -18.6
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c24-M1-la-casa-verde",
-   "file": "anelli/c24-M1-la-casa-verde.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c24-T1-a-tentoni",
+   "file": "anelli/c24-T1-a-tentoni.mp4",
+   "battuta_s": 2.727273,
+   "db": -17
   },
   {
-   "car": 529,
-   "anello": "c24-M1-la-casa-verde",
-   "file": "anelli/c24-M1-la-casa-verde.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 761,
+   "anello": "c24-T2-la-candela",
+   "file": "anelli/c24-T2-la-candela.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
-   "car": 916,
-   "anello": "c24-M2-la-camera-sghemba",
-   "file": "anelli/c24-M2-la-camera-sghemba.mp4",
-   "battuta_s": 4.166667,
-   "db": -9
+   "car": 1364,
+   "anello": "c24-T3-una-rimessa",
+   "file": "anelli/c24-T3-una-rimessa.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
   },
   {
-   "car": 2773,
-   "anello": "c24-M3-le-undici",
-   "file": "anelli/c24-M3-le-undici.mp4",
-   "battuta_s": 2.0,
-   "db": -12
+   "car": 2600,
+   "anello": "c24-T4-le-undici",
+   "file": "anelli/c24-T4-le-undici.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
+  },
+  {
+   "car": 3487,
+   "anello": "c24-T5-brava-gente",
+   "file": "anelli/c24-T5-brava-gente.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
    "car": 4604,
-   "anello": "c24-M4-come-una-bambina",
-   "file": "anelli/c24-M4-come-una-bambina.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c24-T6-alle-dieci",
+   "file": "anelli/c24-T6-alle-dieci.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
   },
   {
-   "car": 6762,
-   "anello": "c24-M5-le-scarpette",
-   "file": "anelli/c24-M5-le-scarpette.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "car": 5157,
+   "anello": "c24-T7-come-una-bambina",
+   "file": "anelli/c24-T7-come-una-bambina.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
+  },
+  {
+   "car": 6251,
+   "anello": "c24-T8-una-sola-famiglia",
+   "file": "anelli/c24-T8-una-sola-famiglia.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
+  },
+  {
+   "car": 7703,
+   "anello": "c24-T9-scarpette",
+   "file": "anelli/c24-T9-scarpette.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
+  },
+  {
+   "car": 8252,
+   "anello": "c24-T10-voi-crudele",
+   "file": "anelli/c24-T10-voi-crudele.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
    "car": 8781,
-   "anello": "c24-M6-i-colletti-ricamati",
-   "file": "anelli/c24-M6-i-colletti-ricamati.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c24-T11-i-colletti",
+   "file": "anelli/c24-T11-i-colletti.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
-   "car": 10318,
-   "anello": "c24-M7-e-i-bambini",
-   "file": "anelli/c24-M7-e-i-bambini.mp4",
-   "battuta_s": 1.5,
-   "db": -12
-  },
-  {
-   "car": 11907,
-   "anello": "c24-M8-dio-non-lo-permettera",
-   "file": "anelli/c24-M8-dio-non-lo-permettera.mp4",
-   "battuta_s": 2.0,
-   "db": -11
-  },
-  {
-   "car": 12565,
-   "anello": "c24-M9-tutto-il-dolore-umano",
-   "file": "anelli/c24-M9-tutto-il-dolore-umano.mp4",
-   "battuta_s": 2.222222,
+   "car": 10256,
+   "anello": "c24-T12-no-no-no",
+   "file": "anelli/c24-T12-no-no-no.mp4",
+   "battuta_s": 2.727273,
    "db": -10
   },
   {
-   "car": 14345,
-   "anello": "c24-M10-tre-strade",
-   "file": "anelli/c24-M10-tre-strade.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 11466,
+   "anello": "c24-T13-su-e-giu",
+   "file": "anelli/c24-T13-su-e-giu.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
   },
   {
-   "car": 16640,
-   "anello": "c24-M11-che-cosa-farei-senza-dio",
-   "file": "anelli/c24-M11-che-cosa-farei-senza-dio.mp4",
-   "battuta_s": 2.0,
-   "db": -11
+   "car": 12259,
+   "anello": "c24-T14-uno-sguardo-arido",
+   "file": "anelli/c24-T14-uno-sguardo-arido.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
   },
   {
-   "car": 17289,
-   "anello": "c24-M11-che-cosa-farei-senza-dio",
-   "file": "anelli/c24-M11-che-cosa-farei-senza-dio.mp4",
-   "battuta_s": 2.0,
-   "db": -8
+   "car": 12969,
+   "anello": "c24-T15-in-ginocchio",
+   "file": "anelli/c24-T15-in-ginocchio.mp4",
+   "battuta_s": 2.727273,
+   "db": -6.5
   },
   {
-   "car": 17989,
-   "anello": "c24-M12-dov-e-lazzaro",
-   "file": "anelli/c24-M12-dov-e-lazzaro.mp4",
-   "battuta_s": 4.545455,
-   "db": -12
+   "car": 14158,
+   "anello": "c24-T16-quei-poveretti",
+   "file": "anelli/c24-T16-quei-poveretti.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
   },
   {
-   "car": 19468,
-   "anello": "c24-M13-come-una-corda-troppo-tesa",
-   "file": "anelli/c24-M13-come-una-corda-troppo-tesa.mp4",
-   "battuta_s": 2.222222,
-   "db": -12
+   "car": 15717,
+   "anello": "c24-T17-tre-strade",
+   "file": "anelli/c24-T17-tre-strade.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
+  },
+  {
+   "car": 16720,
+   "anello": "c24-T18-senza-dio",
+   "file": "anelli/c24-T18-senza-dio.mp4",
+   "battuta_s": 2.727273,
+   "db": -10
+  },
+  {
+   "car": 17645,
+   "anello": "c24-T19-un-libro-vecchio",
+   "file": "anelli/c24-T19-un-libro-vecchio.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
+  },
+  {
+   "car": 18448,
+   "anello": "c24-T20-per-lisabetta",
+   "file": "anelli/c24-T20-per-lisabetta.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
+  },
+  {
+   "car": 19353,
+   "anello": "c24-T21-due-volte",
+   "file": "anelli/c24-T21-due-volte.mp4",
+   "battuta_s": 2.727273,
+   "db": -17
   },
   {
    "car": 20023,
-   "anello": "c24-M13-come-una-corda-troppo-tesa",
-   "file": "anelli/c24-M13-come-una-corda-troppo-tesa.mp4",
-   "battuta_s": 2.222222,
-   "db": -9
+   "anello": "c24-T22-proprio-a-lui",
+   "file": "anelli/c24-T22-proprio-a-lui.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
    "car": 21029,
-   "anello": "c24-M14-la-lettura",
-   "file": "anelli/c24-M14-la-lettura.mp4",
-   "battuta_s": 2.222222,
-   "db": -11
+   "anello": "c24-T23-marta-e-maria",
+   "file": "anelli/c24-T23-marta-e-maria.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
    "car": 21740,
-   "anello": "c24-M14-la-lettura",
-   "file": "anelli/c24-M14-la-lettura.mp4",
-   "battuta_s": 2.222222,
-   "db": -8
-  },
-  {
-   "car": 22124,
-   "anello": "c24-M14-la-lettura",
-   "file": "anelli/c24-M14-la-lettura.mp4",
-   "battuta_s": 2.222222,
-   "db": -11
-  },
-  {
-   "car": 22651,
-   "anello": "c24-M14-la-lettura",
-   "file": "anelli/c24-M14-la-lettura.mp4",
-   "battuta_s": 2.222222,
-   "db": -8
-  },
-  {
-   "car": 23588,
-   "anello": "c24-M15-lazzaro-vieni-fuori",
-   "file": "anelli/c24-M15-lazzaro-vieni-fuori.mp4",
-   "battuta_s": 2.142857,
+   "anello": "c24-T24-ma-si-signore",
+   "file": "anelli/c24-T24-ma-si-signore.mp4",
+   "battuta_s": 2.727273,
    "db": -10
   },
   {
-   "car": 24667,
-   "anello": "c24-M16-la-candela-morente",
-   "file": "anelli/c24-M16-la-candela-morente.mp4",
-   "battuta_s": 2.5,
-   "db": -11
+   "car": 22124,
+   "anello": "c24-T25-lagrimo",
+   "file": "anelli/c24-T25-lagrimo.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
   },
   {
-   "car": 25027,
-   "anello": "c24-M17-andremo-insieme",
-   "file": "anelli/c24-M17-andremo-insieme.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "car": 22651,
+   "anello": "c24-T26-a-memoria",
+   "file": "anelli/c24-T26-a-memoria.mp4",
+   "battuta_s": 2.727273,
+   "db": -8.3
   },
   {
-   "car": 27521,
-   "anello": "c24-M18-chi-ha-ucciso-lisabetta",
-   "file": "anelli/c24-M18-chi-ha-ucciso-lisabetta.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "car": 23588,
+   "anello": "c24-T27-lazzaro",
+   "file": "anelli/c24-T27-lazzaro.mp4",
+   "battuta_s": 2.727273,
+   "db": -3
   },
   {
-   "car": 28523,
-   "anello": "c24-M18-chi-ha-ucciso-lisabetta",
-   "file": "anelli/c24-M18-chi-ha-ucciso-lisabetta.mp4",
-   "battuta_s": 1.904762,
-   "db": -9
+   "car": 24625,
+   "anello": "c24-T28-ultimi-guizzi",
+   "file": "anelli/c24-T28-ultimi-guizzi.mp4",
+   "battuta_s": 2.727273,
+   "db": -17
   },
   {
-   "car": 29095,
-   "anello": "c24-M19-la-sedia-dietro-la-porta",
-   "file": "anelli/c24-M19-la-sedia-dietro-la-porta.mp4",
-   "battuta_s": 6.293333,
-   "db": -9,
+   "car": 25071,
+   "anello": "c24-T29-soltanto-te",
+   "file": "anelli/c24-T29-soltanto-te.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.7
+  },
+  {
+   "car": 25996,
+   "anello": "c24-T30-un-unica-strada",
+   "file": "anelli/c24-T30-un-unica-strada.mp4",
+   "battuta_s": 2.727273,
+   "db": -10
+  },
+  {
+   "car": 26562,
+   "anello": "c24-T31-i-bambini",
+   "file": "anelli/c24-T31-i-bambini.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
+  },
+  {
+   "car": 27496,
+   "anello": "c24-T32-il-potere",
+   "file": "anelli/c24-T32-il-potere.mp4",
+   "battuta_s": 2.727273,
+   "db": -8.3
+  },
+  {
+   "car": 28184,
+   "anello": "c24-T33-ho-scelto-te",
+   "file": "anelli/c24-T33-ho-scelto-te.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.5
+  },
+  {
+   "car": 29085,
+   "anello": "c24-T34-la-porta-di-destra",
+   "file": "anelli/c24-T34-la-porta-di-destra.mp4",
+   "battuta_s": 2.727273,
+   "db": -17
+  },
+  {
+   "car": 29577,
+   "anello": "c24-T35-una-sedia",
+   "file": "anelli/c24-T35-una-sedia.mp4",
+   "battuta_s": 2.727273,
+   "db": -17,
    "ripeti": false
   }
  ],
@@ -334,12 +449,12 @@
    "car_fine": 528,
    "id": "D1",
    "file": "rumori/scale_pietra-2.mp4",
-   "db": -2.3,
+   "db": -11.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "A tentoni sulle scale"
   },
   {
@@ -347,12 +462,12 @@
    "car_fine": 1363,
    "id": "D2",
    "file": "rumori/sedia-3.mp4",
-   "db": -8.5,
+   "db": -14.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
+   "durata_max_s": 2.66,
+   "durata_min_s": 2.66,
    "nome": "Si siede"
   },
   {
@@ -360,116 +475,51 @@
    "car_fine": 3421,
    "id": "D3",
    "file": "rumori/orologio_batte-11-fuori.mp4",
-   "db": -21.6,
+   "db": -22.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 29.65,
-   "durata_min_s": 29.65,
+   "durata_max_s": 29.639999999999997,
+   "durata_min_s": 29.639999999999997,
    "nome": "L’orologio dei vicini batte le undici"
-  },
-  {
-   "car": 4259,
-   "car_fine": 4292,
-   "id": "D4",
-   "file": "rumori/legno_scricchiola-3-fuori.mp4",
-   "db": -0.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Qualcuno, di là dal muro"
-  },
-  {
-   "car": 8012,
-   "car_fine": 8251,
-   "id": "D5",
-   "file": "rumori/monete_conta-1-lontano.mp4",
-   "db": -4.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.5,
-   "durata_min_s": 3.15,
-   "nome": "I soldi non bastano"
-  },
-  {
-   "car": 8886,
-   "car_fine": 10255,
-   "id": "D6",
-   "file": "rumori/foglio-1-lontano.mp4",
-   "db": -15.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Un libro"
   },
   {
    "car": 11488,
    "car_fine": 11616,
    "id": "D7",
    "file": "rumori/passi_legno-1.mp4",
-   "db": -4.6,
+   "db": -6.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Cammina avanti e indietro"
-  },
-  {
-   "car": 12598,
-   "car_fine": 12643,
-   "id": "D8",
-   "file": "rumori/singhiozzo-1.mp4",
-   "db": -17.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Sonia piange"
   },
   {
    "car": 12988,
    "car_fine": 13062,
    "id": "D9",
    "file": "rumori/caduta-3.mp4",
-   "db": -4.9,
+   "db": -6.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_max_s": 0.8,
+   "durata_min_s": 0.8,
    "nome": "In ginocchio"
-  },
-  {
-   "car": 15675,
-   "car_fine": 15716,
-   "id": "D10",
-   "file": "rumori/legno_scricchiola-2-fuori.mp4",
-   "db": -13.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Uno scricchiolio, dietro la porta di destra"
   },
   {
    "car": 17645,
    "car_fine": 17810,
    "id": "D11",
    "file": "rumori/passi_legno-2.mp4",
-   "db": 0,
+   "db": -11.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Su e giù per la camera"
   },
   {
@@ -477,51 +527,38 @@
    "car_fine": 18012,
    "id": "D12",
    "file": "rumori/foglio-2.mp4",
-   "db": 0,
+   "db": -6.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "Le pagine del Vangelo"
   },
   {
    "car": 19694,
    "car_fine": 19836,
    "id": "D13",
-   "file": "rumori/foglio-3.mp4",
-   "db": -1.8,
+   "file": "rumori/foglio-2.mp4",
+   "db": -8.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "Il libro si apre"
-  },
-  {
-   "car": 22685,
-   "car_fine": 23587,
-   "id": "D14",
-   "file": "rumori/legno_scricchiola-2-fuori.mp4",
-   "db": -16.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Ancora quello scricchiolio"
   },
   {
    "car": 24657,
    "car_fine": 24693,
    "id": "D15",
-   "file": "rumori/foglio-4.mp4",
-   "db": -7.2,
+   "file": "rumori/foglio-2.mp4",
+   "db": -6.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "Chiude il libro"
   },
   {
@@ -529,12 +566,12 @@
    "car_fine": 27579,
    "id": "D16",
    "file": "rumori/singhiozzo-2.mp4",
-   "db": -15.8,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "Sonia singhiozza"
   },
   {
@@ -542,13 +579,14 @@
    "car_fine": 30039,
    "id": "D17",
    "file": "rumori/sedia-4-fuori.mp4",
-   "db": -10.9,
+   "db": -19.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
+   "durata_min_s": 1.98,
    "nome": "La sedia dietro la porta"
   }
- ]
+ ],
+ "cinema": []
 }

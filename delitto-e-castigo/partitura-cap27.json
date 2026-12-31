@@ -3,113 +3,140 @@
  "capitolo": 27,
  "titolo": "Parte quinta, capitolo I",
  "caratteri": 35413,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1924,
-   "titolo": "La nera serpe",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "c1": 3368,
+   "titolo": "Allo specchio",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1924,
+   "c0": 3368,
    "c1": 4741,
-   "titolo": "L’idea di Lugin",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Seta e piume",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 4741,
    "c1": 7574,
-   "titolo": "Gli smascheratori",
+   "titolo": "Misteriose adunanze",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 7574,
    "c1": 10140,
-   "titolo": "Basette a costoletta",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Un omiciattolo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 10140,
-   "c1": 12000,
-   "titolo": "I biglietti contati",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 11098,
+   "titolo": "I numeri e la serie",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 12000,
-   "c1": 16161,
-   "titolo": "Una protesta è una protesta",
+   "c0": 11098,
+   "c1": 14152,
+   "titolo": "Bugie, calunnie!",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 16161,
-   "c1": 17891,
-   "titolo": "Che cosa si dice di Sonia",
+   "c0": 14152,
+   "c1": 16266,
+   "titolo": "Una protesta",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 16266,
+   "c1": 17410,
+   "titolo": "Quella magrolina",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 17891,
-   "c1": 21764,
-   "titolo": "La Comune",
+   "c0": 17410,
+   "c1": 19012,
+   "titolo": "L'ambiente è tutto",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 21764,
-   "c1": 23180,
+   "c0": 19012,
+   "c1": 21415,
+   "titolo": "Al contrario",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 21415,
+   "c1": 24403,
    "titolo": "I pozzi neri",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 23180,
-   "c1": 24403,
-   "titolo": "«Fatela venire»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
    "c0": 24403,
-   "c1": 26560,
-   "titolo": "Sonia davanti al denaro",
+   "c1": 27388,
+   "titolo": "Sulla soglia",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 26560,
-   "c1": 30200,
-   "titolo": "La pensione",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c0": 27388,
+   "c1": 28102,
+   "titolo": "Più semplicemente",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 30200,
-   "c1": 31751,
-   "titolo": "Dieci rubli piegati",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 28102,
+   "c1": 29063,
+   "titolo": "Tutta fede",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 31751,
-   "c1": 34000,
-   "titolo": "Un atto nobilissimo",
+   "c0": 29063,
+   "c1": 30938,
+   "titolo": "Una lotteria",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 30938,
+   "c1": 31574,
+   "titolo": "Dieci rubli",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 31574,
+   "c1": 34854,
+   "titolo": "Nobilissimo",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 34000,
+   "c0": 34854,
    "c1": 35413,
-   "titolo": "Si fregava le mani",
+   "titolo": "Ad altro",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -117,11 +144,11 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -20.4
+     -28.2
     ]
    ]
   }
@@ -129,295 +156,273 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c27-M1-la-nera-serpe",
-   "file": "anelli/c27-M1-la-nera-serpe.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c27-T1-la-nera-serpe",
+   "file": "anelli/c27-T1-la-nera-serpe.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
+  },
+  {
+   "car": 1181,
+   "anello": "c27-T2-un-tedesco-testardo",
+   "file": "anelli/c27-T2-un-tedesco-testardo.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
    "car": 1924,
-   "anello": "c27-M2-l-idea-di-lugin",
-   "file": "anelli/c27-M2-l-idea-di-lugin.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c27-T3-un-diploma",
+   "file": "anelli/c27-T3-un-diploma.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
-   "car": 3277,
-   "anello": "c27-M2-l-idea-di-lugin",
-   "file": "anelli/c27-M2-l-idea-di-lugin.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 3368,
+   "anello": "c27-T4-seta-e-piume",
+   "file": "anelli/c27-T4-seta-e-piume.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
    "car": 4741,
-   "anello": "c27-M3-gli-smascheratori",
-   "file": "anelli/c27-M3-gli-smascheratori.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c27-T5-misteriose-adunanze",
+   "file": "anelli/c27-T5-misteriose-adunanze.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
+  },
+  {
+   "car": 6101,
+   "anello": "c27-T6-due-personaggi",
+   "file": "anelli/c27-T6-due-personaggi.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
    "car": 7574,
-   "anello": "c27-M4-basette-a-costoletta",
-   "file": "anelli/c27-M4-basette-a-costoletta.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "anello": "c27-T7-un-omiciattolo",
+   "file": "anelli/c27-T7-un-omiciattolo.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
+  },
+  {
+   "car": 8553,
+   "anello": "c27-T8-fourier-e-darwin",
+   "file": "anelli/c27-T8-fourier-e-darwin.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
    "car": 10140,
-   "anello": "c27-M5-i-biglietti-contati",
-   "file": "anelli/c27-M5-i-biglietti-contati.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "anello": "c27-T9-i-numeri-e-la-serie",
+   "file": "anelli/c27-T9-i-numeri-e-la-serie.mp4",
+   "battuta_s": 2.5,
+   "db": -17
   },
   {
    "car": 11098,
-   "anello": "c27-M5-i-biglietti-contati",
-   "file": "anelli/c27-M5-i-biglietti-contati.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c27-T10-che-vini",
+   "file": "anelli/c27-T10-che-vini.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 12000,
-   "anello": "c27-M6-una-protesta",
-   "file": "anelli/c27-M6-una-protesta.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "car": 12539,
+   "anello": "c27-T11-bugie-calunnie",
+   "file": "anelli/c27-T11-bugie-calunnie.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 16161,
-   "anello": "c27-M7-che-si-dice-di-sonia",
-   "file": "anelli/c27-M7-che-si-dice-di-sonia.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 14152,
+   "anello": "c27-T12-un-seme",
+   "file": "anelli/c27-T12-un-seme.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
-   "car": 17891,
-   "anello": "c27-M8-la-comune",
-   "file": "anelli/c27-M8-la-comune.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
+   "car": 15163,
+   "anello": "c27-T13-ogni-bene",
+   "file": "anelli/c27-T13-ogni-bene.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 21764,
-   "anello": "c27-M9-i-pozzi-neri",
-   "file": "anelli/c27-M9-i-pozzi-neri.mp4",
-   "battuta_s": 2.777778,
-   "db": -12
+   "car": 16266,
+   "anello": "c27-T14-quella-magrolina",
+   "file": "anelli/c27-T14-quella-magrolina.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
   },
   {
-   "car": 23180,
-   "anello": "c27-M10-fatela-venire",
-   "file": "anelli/c27-M10-fatela-venire.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 17410,
+   "anello": "c27-T15-l-ambiente-e-tutto",
+   "file": "anelli/c27-T15-l-ambiente-e-tutto.mp4",
+   "battuta_s": 2.5,
+   "db": -8.3
+  },
+  {
+   "car": 19012,
+   "anello": "c27-T16-al-contrario",
+   "file": "anelli/c27-T16-al-contrario.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
+  },
+  {
+   "car": 20196,
+   "anello": "c27-T17-non-legge-piu",
+   "file": "anelli/c27-T17-non-legge-piu.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
+  },
+  {
+   "car": 21415,
+   "anello": "c27-T18-i-pozzi-neri",
+   "file": "anelli/c27-T18-i-pozzi-neri.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
+  },
+  {
+   "car": 23004,
+   "anello": "c27-T19-la-pancia",
+   "file": "anelli/c27-T19-la-pancia.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
    "car": 24403,
-   "anello": "c27-M11-sonia-davanti-al-denaro",
-   "file": "anelli/c27-M11-sonia-davanti-al-denaro.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c27-T20-sulla-soglia",
+   "file": "anelli/c27-T20-sulla-soglia.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
   },
   {
    "car": 25221,
-   "anello": "c27-M11-sonia-davanti-al-denaro",
-   "file": "anelli/c27-M11-sonia-davanti-al-denaro.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c27-T21-le-banconote",
+   "file": "anelli/c27-T21-le-banconote.mp4",
+   "battuta_s": 2.5,
+   "db": -17
   },
   {
-   "car": 26560,
-   "anello": "c27-M12-la-pensione",
-   "file": "anelli/c27-M12-la-pensione.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "car": 27388,
+   "anello": "c27-T22-piu-semplicemente",
+   "file": "anelli/c27-T22-piu-semplicemente.mp4",
+   "battuta_s": 2.5,
+   "db": -15.5
   },
   {
-   "car": 26869,
-   "anello": "c27-M12-la-pensione",
-   "file": "anelli/c27-M12-la-pensione.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "car": 28102,
+   "anello": "c27-T23-tutta-fede",
+   "file": "anelli/c27-T23-tutta-fede.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
-   "car": 27443,
-   "anello": "c27-M12-la-pensione",
-   "file": "anelli/c27-M12-la-pensione.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "car": 29063,
+   "anello": "c27-T24-una-lotteria",
+   "file": "anelli/c27-T24-una-lotteria.mp4",
+   "battuta_s": 2.5,
+   "db": -13.7
   },
   {
-   "car": 30200,
-   "anello": "c27-M13-dieci-rubli-piegati",
-   "file": "anelli/c27-M13-dieci-rubli-piegati.mp4",
-   "battuta_s": 1.666667,
-   "db": -11
+   "car": 29739,
+   "anello": "c27-T25-una-volta-sola",
+   "file": "anelli/c27-T25-una-volta-sola.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 31228,
-   "anello": "c27-M13-dieci-rubli-piegati",
-   "file": "anelli/c27-M13-dieci-rubli-piegati.mp4",
-   "battuta_s": 1.666667,
-   "db": -8
+   "car": 30938,
+   "anello": "c27-T26-dieci-rubli",
+   "file": "anelli/c27-T26-dieci-rubli.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 31751,
-   "anello": "c27-M14-un-atto-nobilissimo",
-   "file": "anelli/c27-M14-un-atto-nobilissimo.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "car": 31574,
+   "anello": "c27-T27-nobilissimo",
+   "file": "anelli/c27-T27-nobilissimo.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
-   "car": 34000,
-   "anello": "c27-M15-si-fregava-le-mani",
-   "file": "anelli/c27-M15-si-fregava-le-mani.mp4",
-   "battuta_s": 1.384313,
-   "db": -12,
+   "car": 32971,
+   "anello": "c27-T28-le-corna",
+   "file": "anelli/c27-T28-le-corna.mp4",
+   "battuta_s": 2.5,
+   "db": -8.3
+  },
+  {
+   "car": 34854,
+   "anello": "c27-T29-ad-altro",
+   "file": "anelli/c27-T29-ad-altro.mp4",
+   "battuta_s": 2.5,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 438,
-   "car_fine": 1923,
-   "id": "D1",
-   "file": "rumori/stivali-2.mp4",
-   "db": -16.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Lugin allo specchio"
-  },
-  {
-   "car": 4393,
-   "car_fine": 4740,
-   "id": "D2",
-   "file": "rumori/abito-4-fuori.mp4",
-   "db": -7.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La padrona in seta"
-  },
-  {
-   "car": 7051,
-   "car_fine": 7573,
-   "id": "D3",
-   "file": "rumori/carrozza_passa-2-lontano.mp4",
-   "db": -10.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza, in strada"
-  },
-  {
-   "car": 9428,
-   "car_fine": 10139,
-   "id": "D4",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -2.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Su e giù per la stanza"
-  },
-  {
    "car": 10252,
    "car_fine": 11097,
    "id": "D5",
-   "file": "rumori/foglio-4.mp4",
-   "db": -6.1,
+   "file": "rumori/foglio-2.mp4",
+   "db": -7.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "I biglietti contati"
   },
   {
-   "car": 12799,
-   "car_fine": 13091,
-   "id": "D6",
-   "file": "rumori/posate-2-fuori.mp4",
-   "db": -15.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Di là apparecchiano"
-  },
-  {
-   "car": 13967,
-   "car_fine": 14151,
-   "id": "D7",
-   "file": "rumori/foglio-2.mp4",
-   "db": -1.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Ancora i biglietti"
-  },
-  {
-   "car": 18381,
-   "car_fine": 19011,
-   "id": "D8",
-   "file": "rumori/monete_conta-1.mp4",
-   "db": -4.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.5,
-   "durata_min_s": 3.15,
-   "nome": "Le monete del resto"
-  },
-  {
-   "car": 20510,
-   "car_fine": 21414,
-   "id": "D9",
+   "car": 10345,
+   "car_fine": 11045,
+   "id": "N1",
    "file": "rumori/passi_legno-2.mp4",
-   "db": -2.9,
+   "db": -15.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Cammina e perora"
+   "durata_min_s": 5.0,
+   "nome": "Su e giù per la camera"
   },
   {
    "car": 23010,
    "car_fine": 23328,
    "id": "D10",
    "file": "rumori/risate-1.mp4",
-   "db": -19.3,
+   "db": -16.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Lugin ride"
+  },
+  {
+   "car": 23876,
+   "car_fine": 24576,
+   "id": "N2",
+   "file": "rumori/posate-2-fuori.mp4",
+   "db": -14.0,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4.0,
+   "durata_min_s": 4.0,
+   "nome": "Di là si apparecchia"
   },
   {
    "car": 24258,
    "car_fine": 24402,
    "id": "D11",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -7.3,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "Lebesiatnicov va a chiamarla"
   },
   {
@@ -425,51 +430,25 @@
    "car_fine": 25220,
    "id": "D12",
    "file": "rumori/sedia-3.mp4",
-   "db": -8.9,
+   "db": -15.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
+   "durata_max_s": 2.66,
+   "durata_min_s": 2.66,
    "nome": "Sonia si siede"
-  },
-  {
-   "car": 26920,
-   "car_fine": 27387,
-   "id": "D13",
-   "file": "rumori/foglio-3.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "I biglietti sul tavolo"
-  },
-  {
-   "car": 30375,
-   "car_fine": 30642,
-   "id": "D14",
-   "file": "rumori/bicchiere-2-fuori.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "Bicchieri, di là"
   },
   {
    "car": 31282,
    "car_fine": 31332,
    "id": "D15",
-   "file": "rumori/foglio-4.mp4",
-   "db": -4.9,
+   "file": "rumori/foglio-2.mp4",
+   "db": -2.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "Un biglietto piegato"
   },
   {
@@ -477,26 +456,14 @@
    "car_fine": 31573,
    "id": "D16",
    "file": "rumori/porta_chiude-2.mp4",
-   "db": -3.5,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.57,
-   "durata_min_s": 0.4,
+   "durata_min_s": 0.57,
    "nome": "Sonia scappa via"
-  },
-  {
-   "car": 34366,
-   "car_fine": 35204,
-   "id": "D17",
-   "file": "rumori/posate-2-fuori.mp4",
-   "db": -15.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Di là si mettono a tavola"
   }
- ]
+ ],
+ "cinema": []
 }

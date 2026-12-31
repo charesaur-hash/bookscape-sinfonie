@@ -3,314 +3,338 @@
  "capitolo": 21,
  "titolo": "Parte quarta, capitolo I",
  "caratteri": 24116,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2100,
-   "titolo": "Un visitatore inatteso",
+   "c1": 2108,
+   "titolo": "Due motivi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2100,
-   "c1": 5382,
-   "titolo": "Due frustate",
+   "c0": 2108,
+   "c1": 4334,
+   "titolo": "Tutto in regola",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4334,
+   "c1": 5511,
+   "titolo": "In treno",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5511,
+   "c1": 7710,
+   "titolo": "A zonzo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7710,
+   "c1": 8796,
+   "titolo": "Trentamila sicli",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 5382,
-   "c1": 7742,
-   "titolo": "Mi annoio a morte",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 7742,
-   "c1": 8855,
-   "titolo": "Trentamila sicli d’argento",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 8855,
-   "c1": 10490,
+   "c0": 8796,
+   "c1": 10723,
    "titolo": "Il golfo di Napoli",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "umore": "mare",
+   "colore": "#5E9BB5"
   },
   {
-   "c0": 10490,
-   "c1": 12103,
-   "titolo": "«Credete alle apparizioni?»",
+   "c0": 10723,
+   "c1": 15020,
+   "titolo": "Visite",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 12103,
-   "c1": 14204,
-   "titolo": "Marta Petrovna con lo strascico",
+   "c0": 15020,
+   "c1": 16159,
+   "titolo": "Schegge",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 14204,
-   "c1": 15000,
-   "titolo": "«Filca, da fumare!»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 15000,
-   "c1": 16283,
-   "titolo": "Schegge di altri mondi",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
-   "c0": 16283,
-   "c1": 17199,
-   "titolo": "Lo stanzino coi ragni",
+   "c0": 16159,
+   "c1": 16970,
+   "titolo": "Uno stanzino",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 17199,
-   "c1": 22300,
-   "titolo": "Diecimila rubli",
+   "c0": 16970,
+   "c1": 19387,
+   "titolo": "Della stessa pasta",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 22300,
-   "c1": 24116,
+   "c0": 19387,
+   "c1": 20410,
    "titolo": "Un certo viaggio",
    "umore": "malinconica",
    "colore": "#9F8BBF"
+  },
+  {
+   "c0": 20410,
+   "c1": 22211,
+   "titolo": "Diecimila rubli",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 22211,
+   "c1": 23491,
+   "titolo": "Almeno una volta",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 23491,
+   "c1": 24116,
+   "titolo": "Servo vostro",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_cortile_sotto.mp4",
+   "volume": [
+    [
+     0,
+     -27.8
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c21-M1-un-visitatore",
-   "file": "anelli/c21-M1-un-visitatore.mp4",
-   "battuta_s": 5.0,
-   "db": -12
+   "anello": "c21-T1-due-motivi",
+   "file": "anelli/c21-T1-due-motivi.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 2100,
-   "anello": "c21-M2-due-frustate",
-   "file": "anelli/c21-M2-due-frustate.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 820,
+   "anello": "c21-T2-un-mostro-o-una-vittima",
+   "file": "anelli/c21-T2-un-mostro-o-una-vittima.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
-   "car": 5382,
-   "anello": "c21-M3-mi-annoio",
-   "file": "anelli/c21-M3-mi-annoio.mp4",
-   "battuta_s": 5.454545,
-   "db": -12
+   "car": 2108,
+   "anello": "c21-T3-a-stomaco-pieno",
+   "file": "anelli/c21-T3-a-stomaco-pieno.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
-   "car": 7742,
-   "anello": "c21-M4-trentamila-sicli",
-   "file": "anelli/c21-M4-trentamila-sicli.mp4",
-   "battuta_s": 3.409091,
-   "db": -12
+   "car": 3299,
+   "anello": "c21-T4-due-frustate",
+   "file": "anelli/c21-T4-due-frustate.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
   },
   {
-   "car": 8855,
-   "anello": "c21-M5-il-golfo-di-napoli",
-   "file": "anelli/c21-M5-il-golfo-di-napoli.mp4",
-   "battuta_s": 6.0,
-   "db": -11
+   "car": 4334,
+   "anello": "c21-T5-una-tedesca-in-treno",
+   "file": "anelli/c21-T5-una-tedesca-in-treno.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
-   "car": 10490,
-   "anello": "c21-M6-credete-alle-apparizioni",
-   "file": "anelli/c21-M6-credete-alle-apparizioni.mp4",
-   "battuta_s": 3.947368,
-   "db": -12
+   "car": 5511,
+   "anello": "c21-T6-mi-annoio-a-morte",
+   "file": "anelli/c21-T6-mi-annoio-a-morte.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 12103,
-   "anello": "c21-M7-lo-strascico",
-   "file": "anelli/c21-M7-lo-strascico.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "car": 6835,
+   "anello": "c21-T7-che-citta",
+   "file": "anelli/c21-T7-che-citta.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
-   "car": 14204,
-   "anello": "c21-M8-filca-da-fumare",
-   "file": "anelli/c21-M8-filca-da-fumare.mp4",
-   "battuta_s": 4.347826,
-   "db": -12
+   "car": 7710,
+   "anello": "c21-T8-una-banda",
+   "file": "anelli/c21-T8-una-banda.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
   },
   {
-   "car": 15000,
-   "anello": "c21-M9-schegge-di-altri-mondi",
-   "file": "anelli/c21-M9-schegge-di-altri-mondi.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "car": 8796,
+   "anello": "c21-T9-il-golfo-di-napoli",
+   "file": "anelli/c21-T9-il-golfo-di-napoli.mp4",
+   "battuta_s": 1.956522,
+   "db": -10
   },
   {
-   "car": 16283,
-   "anello": "c21-M10-lo-stanzino-coi-ragni",
-   "file": "anelli/c21-M10-lo-stanzino-coi-ragni.mp4",
-   "battuta_s": 2.222222,
-   "db": -11
+   "car": 9825,
+   "anello": "c21-T10-l-onomastico",
+   "file": "anelli/c21-T10-l-onomastico.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 17199,
-   "anello": "c21-M11-diecimila-rubli",
-   "file": "anelli/c21-M11-diecimila-rubli.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "car": 10723,
+   "anello": "c21-T11-sempre-per-la-porta",
+   "file": "anelli/c21-T11-sempre-per-la-porta.mp4",
+   "battuta_s": 1.956522,
+   "db": -17
   },
   {
-   "car": 22300,
-   "anello": "c21-M12-un-certo-viaggio",
-   "file": "anelli/c21-M12-un-certo-viaggio.mp4",
-   "battuta_s": 6.722222,
-   "db": -12,
+   "car": 11991,
+   "anello": "c21-T12-il-mazzo-di-carte",
+   "file": "anelli/c21-T12-il-mazzo-di-carte.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
+  },
+  {
+   "car": 13027,
+   "anello": "c21-T13-lo-strascico",
+   "file": "anelli/c21-T13-lo-strascico.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
+  },
+  {
+   "car": 13993,
+   "anello": "c21-T14-filca-da-fumare",
+   "file": "anelli/c21-T14-filca-da-fumare.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
+  },
+  {
+   "car": 15020,
+   "anello": "c21-T15-schegge-di-altri-mondi",
+   "file": "anelli/c21-T15-schegge-di-altri-mondi.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 16159,
+   "anello": "c21-T16-l-eternita",
+   "file": "anelli/c21-T16-l-eternita.mp4",
+   "battuta_s": 1.956522,
+   "db": -18
+  },
+  {
+   "car": 16970,
+   "anello": "c21-T17-della-stessa-pasta",
+   "file": "anelli/c21-T17-della-stessa-pasta.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 18278,
+   "anello": "c21-T18-un-fuoco-di-paglia",
+   "file": "anelli/c21-T18-un-fuoco-di-paglia.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
+  },
+  {
+   "car": 19387,
+   "anello": "c21-T19-un-certo-viaggio",
+   "file": "anelli/c21-T19-un-certo-viaggio.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
+  },
+  {
+   "car": 20410,
+   "anello": "c21-T20-diecimila-rubli",
+   "file": "anelli/c21-T20-diecimila-rubli.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.3
+  },
+  {
+   "car": 22211,
+   "anello": "c21-T21-almeno-una-volta",
+   "file": "anelli/c21-T21-almeno-una-volta.mp4",
+   "battuta_s": 1.956522,
+   "db": -6.5
+  },
+  {
+   "car": 23491,
+   "anello": "c21-T22-servo-vostro",
+   "file": "anelli/c21-T22-servo-vostro.mp4",
+   "battuta_s": 1.956522,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1840,
-   "car_fine": 1952,
-   "id": "D1",
-   "file": "rumori/sedia-1.mp4",
-   "db": -13.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "La sedia del visitatore"
-  },
-  {
    "car": 2121,
    "car_fine": 2154,
    "id": "D2",
    "file": "rumori/risate-1.mp4",
-   "db": -18.7,
+   "db": -18.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Ride forte"
-  },
-  {
-   "car": 3738,
-   "car_fine": 4164,
-   "id": "D3",
-   "file": "rumori/mosche-4-lontano.mp4",
-   "db": -15.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Una mosca"
-  },
-  {
-   "car": 5382,
-   "car_fine": 5510,
-   "id": "D4",
-   "file": "rumori/risate-2.mp4",
-   "db": -14.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Svidrigailov ride"
   },
   {
    "car": 9427,
    "car_fine": 9708,
    "id": "D5",
    "file": "rumori/mosche-2-lontano.mp4",
-   "db": 0,
+   "db": -7.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.29,
-   "durata_min_s": 3.0,
+   "durata_max_s": 4.28,
+   "durata_min_s": 4.28,
    "nome": "La mosca contro il vetro"
-  },
-  {
-   "car": 11300,
-   "car_fine": 11358,
-   "id": "D6",
-   "file": "rumori/porta_chiude-4-lontano.mp4",
-   "db": -13.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.18,
-   "durata_min_s": 1.53,
-   "nome": "La morta esce dalla porta"
-  },
-  {
-   "car": 13899,
-   "car_fine": 13992,
-   "id": "D7",
-   "file": "rumori/abito-4.mp4",
-   "db": -2.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Lo strascico di seta"
   },
   {
    "car": 16942,
    "car_fine": 16975,
    "id": "D8",
    "file": "rumori/risate-2.mp4",
-   "db": -15.0,
+   "db": -20.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Ride ancora"
-  },
-  {
-   "car": 20650,
-   "car_fine": 21776,
-   "id": "D9",
-   "file": "rumori/mosche-3-lontano.mp4",
-   "db": -11.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "La mosca"
   },
   {
    "car": 24041,
    "car_fine": 24115,
    "id": "D10",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -7.2,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -16.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "La porta"
   }
- ]
+ ],
+ "cinema": []
 }

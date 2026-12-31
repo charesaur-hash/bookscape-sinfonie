@@ -3,113 +3,147 @@
  "capitolo": 28,
  "titolo": "Parte quinta, capitolo II",
  "caratteri": 28381,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 2154,
-   "titolo": "L’orgoglio dei poveri",
+   "titolo": "L'orgoglio dei poveri",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 2154,
-   "c1": 4960,
-   "titolo": "La tavola apparecchiata",
+   "c1": 4355,
+   "titolo": "Illustrissima signora",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 4960,
-   "c1": 7500,
-   "titolo": "La cuffia della padrona",
+   "c0": 4355,
+   "c1": 7457,
+   "titolo": "Una certa arietta",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7457,
+   "c1": 8865,
+   "titolo": "Il bel mondo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8865,
+   "c1": 10763,
+   "titolo": "Senza panciotto",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 7500,
-   "c1": 9106,
-   "titolo": "Gli invitati che non vengono",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 9106,
-   "c1": 11300,
-   "titolo": "Un invitato in vestaglia",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 11300,
-   "c1": 13300,
-   "titolo": "La civetta",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 13300,
-   "c1": 14300,
-   "titolo": "Una goccia di sangue",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 14300,
-   "c1": 16380,
-   "titolo": "Le scuse di Lugin",
+   "c0": 10763,
+   "c1": 11765,
+   "titolo": "A braccia aperte",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 16380,
-   "c1": 17650,
-   "titolo": "«Ancora un po’ d’arrosto?»",
+   "c0": 11765,
+   "c1": 13372,
+   "titolo": "Civettaccia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 17650,
-   "c1": 19300,
-   "titolo": "Il galletto di pan pepato",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 19300,
-   "c1": 20900,
-   "titolo": "Cuori di mollica",
+   "c0": 13372,
+   "c1": 14906,
+   "titolo": "I bambini educati",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 20900,
-   "c1": 22000,
-   "titolo": "Il «fater» di Berlino",
+   "c0": 14906,
+   "c1": 16387,
+   "titolo": "Le scuse",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 16387,
+   "c1": 17462,
+   "titolo": "Un po' d'arrosto",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 22000,
-   "c1": 24312,
-   "titolo": "L’attestato di lode",
+   "c0": 17462,
+   "c1": 18197,
+   "titolo": "Un galletto",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 24312,
-   "c1": 27000,
-   "titolo": "«Puff! Puff!»",
+   "c0": 18197,
+   "c1": 18771,
+   "titolo": "In un angolo",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 18771,
+   "c1": 19516,
+   "titolo": "Con la scopa",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 19516,
+   "c1": 20781,
+   "titolo": "Due cuori di mollica",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 20781,
+   "c1": 22116,
+   "titolo": "Il garzone di farmacia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 27000,
+   "c0": 22116,
+   "c1": 24316,
+   "titolo": "Lo scialle",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 24316,
+   "c1": 25886,
+   "titolo": "I romanzi",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 25886,
+   "c1": 27136,
+   "titolo": "Puff puff",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 27136,
    "c1": 28381,
-   "titolo": "Un inferno",
+   "titolo": "La cuffia",
    "umore": "ira",
    "colore": "#A8614F"
   }
@@ -117,29 +151,37 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_locanda-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -99
+     -30.6
     ],
     [
-     9106,
-     -24.2
+     9030,
+     -30.6
+    ],
+    [
+     9060,
+     -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_salotto-3.mp4",
    "volume": [
     [
      0,
-     -17.4
+     -99
     ],
     [
-     9106,
+     9030,
      -99
+    ],
+    [
+     9060,
+     -27.6
     ]
    ]
   }
@@ -147,223 +189,199 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c28-M1-l-orgoglio-dei-poveri",
-   "file": "anelli/c28-M1-l-orgoglio-dei-poveri.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "anello": "c28-T1-l-orgoglio-dei-poveri",
+   "file": "anelli/c28-T1-l-orgoglio-dei-poveri.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
+  },
+  {
+   "car": 908,
+   "anello": "c28-T2-sapeva-ricevere",
+   "file": "anelli/c28-T2-sapeva-ricevere.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
   },
   {
    "car": 2154,
-   "anello": "c28-M2-la-tavola-apparecchiata",
-   "file": "anelli/c28-M2-la-tavola-apparecchiata.mp4",
-   "battuta_s": 1.551724,
-   "db": -9
+   "anello": "c28-T3-illustrissima-signora",
+   "file": "anelli/c28-T3-illustrissima-signora.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
   },
   {
-   "car": 4960,
-   "anello": "c28-M3-la-cuffia-della-padrona",
-   "file": "anelli/c28-M3-la-cuffia-della-padrona.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 3439,
+   "anello": "c28-T4-alle-stelle",
+   "file": "anelli/c28-T4-alle-stelle.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
   },
   {
-   "car": 7500,
-   "anello": "c28-M4-chi-non-e-venuto",
-   "file": "anelli/c28-M4-chi-non-e-venuto.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "car": 4355,
+   "anello": "c28-T5-una-certa-arietta",
+   "file": "anelli/c28-T5-una-certa-arietta.mp4",
+   "battuta_s": 1.8,
+   "db": -13.7
   },
   {
-   "car": 9106,
-   "anello": "c28-M5-un-invitato-in-vestaglia",
-   "file": "anelli/c28-M5-un-invitato-in-vestaglia.mp4",
-   "battuta_s": 2.5,
-   "db": -9
+   "car": 6088,
+   "anello": "c28-T6-un-modello",
+   "file": "anelli/c28-T6-un-modello.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
   },
   {
-   "car": 11300,
-   "anello": "c28-M6-la-civetta",
-   "file": "anelli/c28-M6-la-civetta.mp4",
-   "battuta_s": 1.428571,
-   "db": -9
+   "car": 7457,
+   "anello": "c28-T7-il-bel-mondo",
+   "file": "anelli/c28-T7-il-bel-mondo.mp4",
+   "battuta_s": 1.8,
+   "db": -13.7
+  },
+  {
+   "car": 8865,
+   "anello": "c28-T8-senza-panciotto",
+   "file": "anelli/c28-T8-senza-panciotto.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
+  },
+  {
+   "car": 10763,
+   "anello": "c28-T9-a-braccia-aperte",
+   "file": "anelli/c28-T9-a-braccia-aperte.mp4",
+   "battuta_s": 1.8,
+   "db": -17
   },
   {
    "car": 11765,
-   "anello": "c28-M6-la-civetta",
-   "file": "anelli/c28-M6-la-civetta.mp4",
-   "battuta_s": 1.428571,
-   "db": -12
+   "anello": "c28-T10-civettaccia",
+   "file": "anelli/c28-T10-civettaccia.mp4",
+   "battuta_s": 1.8,
+   "db": -10
   },
   {
-   "car": 13300,
-   "anello": "c28-M7-goccia-di-sangue",
-   "file": "anelli/c28-M7-goccia-di-sangue.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
-  },
-  {
-   "car": 13693,
-   "anello": "c28-M7-goccia-di-sangue",
-   "file": "anelli/c28-M7-goccia-di-sangue.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
-  },
-  {
-   "car": 14300,
-   "anello": "c28-M8-le-scuse-di-lugin",
-   "file": "anelli/c28-M8-le-scuse-di-lugin.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 13372,
+   "anello": "c28-T11-i-bambini-educati",
+   "file": "anelli/c28-T11-i-bambini-educati.mp4",
+   "battuta_s": 1.8,
+   "db": -13.7
   },
   {
    "car": 14906,
-   "anello": "c28-M8-le-scuse-di-lugin",
-   "file": "anelli/c28-M8-le-scuse-di-lugin.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c28-T12-le-scuse",
+   "file": "anelli/c28-T12-le-scuse.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
   },
   {
-   "car": 16380,
-   "anello": "c28-M9-un-po-d-arrosto",
-   "file": "anelli/c28-M9-un-po-d-arrosto.mp4",
-   "battuta_s": 1.551724,
-   "db": -9
+   "car": 16387,
+   "anello": "c28-T13-un-po-d-arrosto",
+   "file": "anelli/c28-T13-un-po-d-arrosto.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
   },
   {
-   "car": 17022,
-   "anello": "c28-M9-un-po-d-arrosto",
-   "file": "anelli/c28-M9-un-po-d-arrosto.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 17462,
+   "anello": "c28-T14-un-galletto",
+   "file": "anelli/c28-T14-un-galletto.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
   },
   {
-   "car": 17650,
-   "anello": "c28-M10-il-galletto-di-pan-pepato",
-   "file": "anelli/c28-M10-il-galletto-di-pan-pepato.mp4",
-   "battuta_s": 2.727273,
-   "db": -11
+   "car": 18197,
+   "anello": "c28-T15-in-un-angolo",
+   "file": "anelli/c28-T15-in-un-angolo.mp4",
+   "battuta_s": 1.8,
+   "db": -17
   },
   {
-   "car": 19300,
-   "anello": "c28-M11-cuori-di-mollica",
-   "file": "anelli/c28-M11-cuori-di-mollica.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 18771,
+   "anello": "c28-T16-con-la-scopa",
+   "file": "anelli/c28-T16-con-la-scopa.mp4",
+   "battuta_s": 1.8,
+   "db": -10
   },
   {
-   "car": 20900,
-   "anello": "c28-M12-il-fater-di-berlino",
-   "file": "anelli/c28-M12-il-fater-di-berlino.mp4",
-   "battuta_s": 1.607143,
-   "db": -9
+   "car": 19516,
+   "anello": "c28-T17-due-cuori-di-mollica",
+   "file": "anelli/c28-T17-due-cuori-di-mollica.mp4",
+   "battuta_s": 1.8,
+   "db": -15.5
   },
   {
-   "car": 21667,
-   "anello": "c28-M12-il-fater-di-berlino",
-   "file": "anelli/c28-M12-il-fater-di-berlino.mp4",
-   "battuta_s": 1.607143,
-   "db": -12
+   "car": 20781,
+   "anello": "c28-T18-il-garzone-di-farmacia",
+   "file": "anelli/c28-T18-il-garzone-di-farmacia.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
   },
   {
-   "car": 22000,
-   "anello": "c28-M13-l-attestato-di-lode",
-   "file": "anelli/c28-M13-l-attestato-di-lode.mp4",
-   "battuta_s": 1.730769,
-   "db": -8
+   "car": 22116,
+   "anello": "c28-T19-lo-scialle",
+   "file": "anelli/c28-T19-lo-scialle.mp4",
+   "battuta_s": 1.8,
+   "db": -8.3
   },
   {
-   "car": 24312,
-   "anello": "c28-M14-puff-puff",
-   "file": "anelli/c28-M14-puff-puff.mp4",
-   "battuta_s": 1.428571,
-   "db": -9
+   "car": 23696,
+   "anello": "c28-T20-due-baci",
+   "file": "anelli/c28-T20-due-baci.mp4",
+   "battuta_s": 1.8,
+   "db": -11.8
   },
   {
-   "car": 27000,
-   "anello": "c28-M15-la-cuffia-strappata",
-   "file": "anelli/c28-M15-la-cuffia-strappata.mp4",
-   "battuta_s": 1.586207,
-   "db": -9,
+   "car": 24316,
+   "anello": "c28-T21-i-romanzi",
+   "file": "anelli/c28-T21-i-romanzi.mp4",
+   "battuta_s": 1.8,
+   "db": -10
+  },
+  {
+   "car": 25886,
+   "anello": "c28-T22-puff-puff",
+   "file": "anelli/c28-T22-puff-puff.mp4",
+   "battuta_s": 1.8,
+   "db": -6.5
+  },
+  {
+   "car": 27136,
+   "anello": "c28-T23-la-cuffia",
+   "file": "anelli/c28-T23-la-cuffia.mp4",
+   "battuta_s": 1.8,
+   "db": -4.8
+  },
+  {
+   "car": 27884,
+   "anello": "c28-T24-sulla-soglia",
+   "file": "anelli/c28-T24-sulla-soglia.mp4",
+   "battuta_s": 1.8,
+   "db": -6.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 173,
-   "car_fine": 2153,
-   "id": "D1",
-   "file": "rumori/monete_conta-1.mp4",
-   "db": -0.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.5,
-   "durata_min_s": 3.15,
-   "nome": "I rubli del funerale"
-  },
-  {
-   "car": 1964,
-   "car_fine": 2153,
-   "id": "D2",
-   "file": "rumori/tosse-5-fuori.mp4",
-   "db": -11.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Caterina tossisce"
-  },
-  {
-   "car": 2279,
-   "car_fine": 11764,
-   "id": "D3",
-   "file": "rumori/vino-5.mp4",
-   "db": -8.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Le bottiglie"
-  },
-  {
    "car": 4787,
    "car_fine": 11764,
    "id": "D4",
    "file": "rumori/posate-5.mp4",
-   "db": -8.0,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "Piatti e forchette in prestito"
-  },
-  {
-   "car": 5334,
-   "car_fine": 11764,
-   "id": "D5",
-   "file": "rumori/abito-6.mp4",
-   "db": -7.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Il vestito nero della padrona"
   },
   {
    "car": 9098,
    "car_fine": 11764,
    "id": "D6",
    "file": "rumori/sedia-1.mp4",
-   "db": -11.3,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
+   "durata_max_s": 2.4000000000000004,
+   "durata_min_s": 2.4000000000000004,
    "nome": "Prendono posto"
   },
   {
@@ -371,38 +389,25 @@
    "car_fine": 11764,
    "id": "D7",
    "file": "rumori/risate-1.mp4",
-   "db": -16.1,
+   "db": -21.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Risate a tavola"
-  },
-  {
-   "car": 12738,
-   "car_fine": 13371,
-   "id": "D8",
-   "file": "rumori/bicchiere-5.mp4",
-   "db": -6.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.43,
-   "durata_min_s": 0.3,
-   "nome": "Bicchieri"
   },
   {
    "car": 13498,
    "car_fine": 13692,
    "id": "D9",
-   "file": "rumori/tosse-2.mp4",
-   "db": -11.5,
+   "file": "rumori/tosse-3.mp4",
+   "db": -11.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "La tosse"
   },
   {
@@ -410,12 +415,12 @@
    "car_fine": 16386,
    "id": "D10",
    "file": "rumori/posate-2.mp4",
-   "db": -9.1,
+   "db": -17.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "Il pranzo"
   },
   {
@@ -423,12 +428,12 @@
    "car_fine": 17021,
    "id": "D11",
    "file": "rumori/risate-2.mp4",
-   "db": -11.5,
+   "db": -15.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Ridono del sordo"
   },
   {
@@ -436,91 +441,79 @@
    "car_fine": 18869,
    "id": "D12",
    "file": "rumori/vino-2.mp4",
-   "db": -14.1,
+   "db": -11.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Un altro bicchierino"
-  },
-  {
-   "car": 20548,
-   "car_fine": 21666,
-   "id": "D13",
-   "file": "rumori/ciotola-1.mp4",
-   "db": -7.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
-   "nome": "Il piatto dei cuori"
   },
   {
    "car": 21557,
    "car_fine": 21666,
    "id": "D14",
    "file": "rumori/risate-3.mp4",
-   "db": -9.5,
+   "db": -13.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Caterina scoppia a ridere"
   },
   {
    "car": 22853,
    "car_fine": 28380,
    "id": "D15",
-   "file": "rumori/foglio-4.mp4",
-   "db": -4.4,
+   "file": "rumori/foglio-2.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "L’attestato passa di mano"
   },
   {
-   "car": 24289,
-   "car_fine": 28380,
-   "id": "D16",
-   "file": "rumori/tazza-1.mp4",
-   "db": -2.0,
+   "car": 27187,
+   "car_fine": 27887,
+   "id": "N1",
+   "file": "rumori/tavolo_colpo-4.mp4",
+   "db": -10.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Il tè"
+   "durata_max_s": 0.63,
+   "durata_min_s": 0.63,
+   "nome": "La padrona batte sul tavolo"
   },
   {
    "car": 27832,
    "car_fine": 28380,
    "id": "D17",
    "file": "rumori/posate-3.mp4",
-   "db": -15.5,
+   "db": -14.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "I cucchiai d’argento"
   },
   {
    "car": 28214,
    "car_fine": 28380,
    "id": "D18",
-   "file": "rumori/porta_apre-1.mp4",
-   "db": -0.7,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.65,
-   "durata_min_s": 0.45,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "Lugin sulla soglia"
   }
- ]
+ ],
+ "cinema": []
 }

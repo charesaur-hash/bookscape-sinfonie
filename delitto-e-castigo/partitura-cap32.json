@@ -3,92 +3,133 @@
  "capitolo": 32,
  "titolo": "Parte sesta, capitolo I",
  "caratteri": 19527,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1305,
-   "titolo": "La nebbia",
+   "titolo": "Una nebbia",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
    "c0": 1305,
-   "c1": 3400,
-   "titolo": "Un nome fisso come un chiodo",
+   "c1": 2158,
+   "titolo": "Un chiodo",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 3400,
-   "c1": 4800,
-   "titolo": "Requiem sulla soglia",
-   "umore": "morte",
-   "colore": "#66788F"
-  },
-  {
-   "c0": 4800,
-   "c1": 7027,
-   "titolo": "Più solo fra la folla",
+   "c0": 2158,
+   "c1": 3354,
+   "titolo": "Tutti e tre",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 3354,
+   "c1": 4048,
+   "titolo": "Aria",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 4048,
+   "c1": 5235,
+   "titolo": "Il fumo dei ceri",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 5235,
+   "c1": 6142,
+   "titolo": "Delle canzoni",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6142,
+   "c1": 7027,
+   "titolo": "Fra i cespugli",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 7027,
    "c1": 8403,
-   "titolo": "Rasumihin prende la sedia",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Mangia, dunque sta bene",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 8403,
-   "c1": 10300,
-   "titolo": "Tua madre è malata",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "c1": 9258,
+   "titolo": "Una carezza",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 10300,
-   "c1": 11900,
-   "titolo": "«Ho parlato di te con Dunia»",
+   "c0": 9258,
+   "c1": 10261,
+   "titolo": "Quella lì",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10261,
+   "c1": 11278,
+   "titolo": "Lo sa?",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
-   "c0": 11900,
-   "c1": 12865,
+   "c0": 11278,
+   "c1": 12815,
    "titolo": "Una lettera",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 12865,
-   "c1": 14100,
-   "titolo": "«Hanno scoperto l’assassino»",
+   "c0": 12815,
+   "c1": 14550,
+   "titolo": "Che granchio!",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 14100,
+   "c0": 14550,
    "c1": 15661,
-   "titolo": "Giù per le scale, ragionando",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Un'altra sciarada",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 15661,
-   "c1": 18000,
-   "titolo": "Di nuovo la lotta",
+   "c1": 17784,
+   "titolo": "Una via d'uscita",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 18000,
+   "c0": 17784,
+   "c1": 18241,
+   "titolo": "Padrone di sé",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 18241,
    "c1": 19527,
-   "titolo": "Come un gatto",
+   "titolo": "Una capatina",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -96,29 +137,79 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_alba-1.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
-     -25.8
+     -25.0
     ],
     [
-     3400,
+     2128,
+     -25.0
+    ],
+    [
+     2158,
+     -99
+    ],
+    [
+     5205,
+     -99
+    ],
+    [
+     5235,
+     -25.0
+    ],
+    [
+     6997,
+     -25.0
+    ],
+    [
+     7027,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_fiume-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     4900,
-     -20.4
+     2128,
+     -99
+    ],
+    [
+     2158,
+     -22.3
+    ],
+    [
+     5205,
+     -22.3
+    ],
+    [
+     5235,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_cortile_sotto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6997,
+     -99
+    ],
+    [
+     7027,
+     -29.6
     ]
    ]
   }
@@ -126,283 +217,203 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c32-M1-la-nebbia",
-   "file": "anelli/c32-M1-la-nebbia.mp4",
-   "battuta_s": 4.761905,
-   "db": -9
+   "anello": "c32-T1-una-nebbia",
+   "file": "anelli/c32-T1-una-nebbia.mp4",
+   "battuta_s": 3.076923,
+   "db": -17
   },
   {
    "car": 1305,
-   "anello": "c32-M2-un-nome-fisso",
-   "file": "anelli/c32-M2-un-nome-fisso.mp4",
-   "battuta_s": 5.454545,
-   "db": -9
+   "anello": "c32-T2-un-chiodo",
+   "file": "anelli/c32-T2-un-chiodo.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
   },
   {
-   "car": 3400,
-   "anello": "c32-M3-requiem-sulla-soglia",
-   "file": "anelli/c32-M3-requiem-sulla-soglia.mp4",
-   "battuta_s": 2.222222,
-   "db": -11
+   "car": 2158,
+   "anello": "c32-T3-tutti-e-tre",
+   "file": "anelli/c32-T3-tutti-e-tre.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
   },
   {
-   "car": 3723,
-   "anello": "c32-M3-requiem-sulla-soglia",
-   "file": "anelli/c32-M3-requiem-sulla-soglia.mp4",
-   "battuta_s": 2.222222,
-   "db": -8
+   "car": 3354,
+   "anello": "c32-T4-aria",
+   "file": "anelli/c32-T4-aria.mp4",
+   "battuta_s": 3.076923,
+   "db": -11.8
   },
   {
-   "car": 4800,
-   "anello": "c32-M4-piu-solo-fra-la-folla",
-   "file": "anelli/c32-M4-piu-solo-fra-la-folla.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 4048,
+   "anello": "c32-T5-la-testa-sul-petto",
+   "file": "anelli/c32-T5-la-testa-sul-petto.mp4",
+   "battuta_s": 3.076923,
+   "db": -17
+  },
+  {
+   "car": 5235,
+   "anello": "c32-T6-le-canzoni",
+   "file": "anelli/c32-T6-le-canzoni.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
+  },
+  {
+   "car": 6142,
+   "anello": "c32-T7-meglio-la-lotta",
+   "file": "anelli/c32-T7-meglio-la-lotta.mp4",
+   "battuta_s": 3.076923,
+   "db": -10
   },
   {
    "car": 7027,
-   "anello": "c32-M5-rasumihin-prende-la-sedia",
-   "file": "anelli/c32-M5-rasumihin-prende-la-sedia.mp4",
-   "battuta_s": 1.034483,
-   "db": -8
-  },
-  {
-   "car": 7583,
-   "anello": "c32-M5-rasumihin-prende-la-sedia",
-   "file": "anelli/c32-M5-rasumihin-prende-la-sedia.mp4",
-   "battuta_s": 1.034483,
-   "db": -11
+   "anello": "c32-T8-mangia-dunque",
+   "file": "anelli/c32-T8-mangia-dunque.mp4",
+   "battuta_s": 3.076923,
+   "db": -13.7
   },
   {
    "car": 8403,
-   "anello": "c32-M6-tua-madre-e-malata",
-   "file": "anelli/c32-M6-tua-madre-e-malata.mp4",
-   "battuta_s": 5.0,
-   "db": -12
+   "anello": "c32-T9-una-carezza",
+   "file": "anelli/c32-T9-una-carezza.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
   },
   {
-   "car": 10300,
-   "anello": "c32-M7-ho-parlato-di-te-con-dunia",
-   "file": "anelli/c32-M7-ho-parlato-di-te-con-dunia.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "car": 9258,
+   "anello": "c32-T10-quella-li",
+   "file": "anelli/c32-T10-quella-li.mp4",
+   "battuta_s": 3.076923,
+   "db": -11.8
   },
   {
-   "car": 11900,
-   "anello": "c32-M8-una-lettera",
-   "file": "anelli/c32-M8-una-lettera.mp4",
-   "battuta_s": 4.736842,
-   "db": -12
+   "car": 10261,
+   "anello": "c32-T11-lo-sa",
+   "file": "anelli/c32-T11-lo-sa.mp4",
+   "battuta_s": 3.076923,
+   "db": -13.7
   },
   {
-   "car": 12865,
-   "anello": "c32-M9-hanno-scoperto-l-assassino",
-   "file": "anelli/c32-M9-hanno-scoperto-l-assassino.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 11278,
+   "anello": "c32-T12-una-lettera",
+   "file": "anelli/c32-T12-una-lettera.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
   },
   {
-   "car": 14100,
-   "anello": "c32-M10-giu-per-le-scale",
-   "file": "anelli/c32-M10-giu-per-le-scale.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "car": 12815,
+   "anello": "c32-T13-che-granchio",
+   "file": "anelli/c32-T13-che-granchio.mp4",
+   "battuta_s": 3.076923,
+   "db": -11.8
+  },
+  {
+   "car": 14550,
+   "anello": "c32-T14-un-altra-sciarada",
+   "file": "anelli/c32-T14-un-altra-sciarada.mp4",
+   "battuta_s": 3.076923,
+   "db": -13.7
   },
   {
    "car": 15661,
-   "anello": "c32-M11-di-nuovo-la-lotta",
-   "file": "anelli/c32-M11-di-nuovo-la-lotta.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c32-T15-una-via-d-uscita",
+   "file": "anelli/c32-T15-una-via-d-uscita.mp4",
+   "battuta_s": 3.076923,
+   "db": -10
   },
   {
    "car": 16690,
-   "anello": "c32-M11-di-nuovo-la-lotta",
-   "file": "anelli/c32-M11-di-nuovo-la-lotta.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c32-T16-maledetta-psicologia",
+   "file": "anelli/c32-T16-maledetta-psicologia.mp4",
+   "battuta_s": 3.076923,
+   "db": -13.7
   },
   {
-   "car": 17020,
-   "anello": "c32-M11-di-nuovo-la-lotta",
-   "file": "anelli/c32-M11-di-nuovo-la-lotta.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "car": 17784,
+   "anello": "c32-T17-un-fiotto-d-odio",
+   "file": "anelli/c32-T17-un-fiotto-d-odio.mp4",
+   "battuta_s": 3.076923,
+   "db": -8.3
   },
   {
-   "car": 17397,
-   "anello": "c32-M11-di-nuovo-la-lotta",
-   "file": "anelli/c32-M11-di-nuovo-la-lotta.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 18241,
+   "anello": "c32-T18-una-capatina",
+   "file": "anelli/c32-T18-una-capatina.mp4",
+   "battuta_s": 3.076923,
+   "db": -15.5
   },
   {
-   "car": 18000,
-   "anello": "c32-M12-come-un-gatto",
-   "file": "anelli/c32-M12-come-un-gatto.mp4",
-   "battuta_s": 1.496079,
-   "db": -9,
-   "ripeti": false
-  },
-  {
-   "car": 18432,
-   "anello": "c32-M12-come-un-gatto",
-   "file": "anelli/c32-M12-come-un-gatto.mp4",
-   "battuta_s": 1.496079,
-   "db": -12,
-   "ripeti": false
-  },
-  {
-   "car": 19092,
-   "anello": "c32-M12-come-un-gatto",
-   "file": "anelli/c32-M12-come-un-gatto.mp4",
-   "battuta_s": 1.496079,
-   "db": -9,
+   "car": 18860,
+   "anello": "c32-T19-perche-non-parla",
+   "file": "anelli/c32-T19-perche-non-parla.mp4",
+   "battuta_s": 3.076923,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1700,
-   "car_fine": 3353,
-   "id": "D1",
-   "file": "rumori/carri_alba-2-lontano.mp4",
-   "db": -5.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "Un carro lontano"
-  },
-  {
-   "car": 2142,
-   "car_fine": 3353,
-   "id": "D2",
-   "file": "rumori/abito-6.mp4",
-   "db": -7.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Si sveglia fra i cespugli"
-  },
-  {
    "car": 3467,
    "car_fine": 3722,
    "id": "D3",
    "file": "rumori/scale_pietra-2.mp4",
-   "db": -3.9,
+   "db": -7.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Sulle scale di Sonia"
-  },
-  {
-   "car": 4442,
-   "car_fine": 5234,
-   "id": "D4",
-   "file": "rumori/singhiozzo-1-lontano.mp4",
-   "db": -16.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Paolina piange"
-  },
-  {
-   "car": 5687,
-   "car_fine": 7026,
-   "id": "D5",
-   "file": "rumori/passi_ghiaia-2-lontano.mp4",
-   "db": -5.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi fuori città"
   },
   {
    "car": 7113,
    "car_fine": 7333,
    "id": "D6",
    "file": "rumori/ciotola-1.mp4",
-   "db": -7.5,
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
+   "durata_max_s": 0.35,
+   "durata_min_s": 0.35,
    "nome": "Mangia con avidità"
   },
   {
    "car": 7302,
    "car_fine": 7333,
    "id": "D7",
-   "file": "rumori/porta_apre-3.mp4",
-   "db": -14.7,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "Rasumihin entra"
-  },
-  {
-   "car": 10690,
-   "car_fine": 10757,
-   "id": "D8",
-   "file": "rumori/cuore-1.mp4",
-   "db": -4.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Il cuore di Rasumihin"
-  },
-  {
-   "car": 12835,
-   "car_fine": 12919,
-   "id": "D9",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -7.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
-   "nome": "La porta si riapre"
   },
   {
    "car": 14531,
    "car_fine": 14549,
    "id": "D10",
    "file": "rumori/porta_chiude-1.mp4",
-   "db": -12.2,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
+   "durata_min_s": 0.67,
    "nome": "La porta"
   },
   {
    "car": 14620,
    "car_fine": 15527,
    "id": "D11",
-   "file": "rumori/scale-1-parte.mp4",
-   "db": -6.0,
+   "file": "rumori/scale_pietra-1-parte.mp4",
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Giù per le scale"
   },
   {
@@ -410,12 +421,12 @@
    "car_fine": 16689,
    "id": "D12",
    "file": "rumori/finestra-1.mp4",
-   "db": -5.0,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.55,
-   "durata_min_s": 1.08,
+   "durata_min_s": 1.55,
    "nome": "La finestra"
   },
   {
@@ -423,26 +434,14 @@
    "car_fine": 18053,
    "id": "D13",
    "file": "rumori/passi_legno-2.mp4",
-   "db": -2.9,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Su e giù per la stanza"
-  },
-  {
-   "car": 19381,
-   "car_fine": 19412,
-   "id": "D14",
-   "file": "rumori/cerino-1.mp4",
-   "db": -4.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Il fiammifero di Porfirio"
   }
- ]
+ ],
+ "cinema": []
 }

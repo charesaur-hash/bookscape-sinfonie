@@ -3,106 +3,105 @@
  "capitolo": 20,
  "titolo": "Parte terza, capitolo VI",
  "caratteri": 21566,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1766,
-   "titolo": "«Non ci credo»",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Non ci credo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 1766,
-   "c1": 3358,
+   "c1": 3110,
    "titolo": "Una ventina di sputi",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 3358,
-   "c1": 5599,
-   "titolo": "Il tranello",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 3110,
+   "c1": 5977,
+   "titolo": "Certe questioni",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 5599,
+   "c0": 5977,
    "c1": 7450,
-   "titolo": "Le fessure",
+   "titolo": "Sotto la tappezzeria",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 7450,
-   "c1": 8382,
-   "titolo": "L’omino in palandrana",
+   "c1": 9116,
+   "titolo": "Un omino",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 8382,
+   "c0": 9116,
    "c1": 10111,
-   "titolo": "Fianco a fianco",
+   "titolo": "Una parola",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 10111,
-   "c1": 11390,
-   "titolo": "Frammenti",
+   "c1": 11160,
+   "titolo": "Il campanile",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 11390,
-   "c1": 12530,
-   "titolo": "La mosca ha visto",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 11160,
+   "c1": 12195,
+   "titolo": "Una mosca",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 12530,
-   "c1": 13396,
-   "titolo": "Uomini di bronzo",
+   "c0": 12195,
+   "c1": 15878,
+   "titolo": "Di bronzo",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 13396,
-   "c1": 16000,
-   "titolo": "Ho ucciso un principio",
-   "umore": "ira",
-   "colore": "#A8614F"
-  },
-  {
-   "c0": 16000,
+   "c0": 15878,
    "c1": 16745,
-   "titolo": "Povere, miti",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "Povere creature",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 16745,
-   "c1": 19070,
-   "titolo": "La luna di rame",
+   "c1": 19006,
+   "titolo": "La luna piena",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 19070,
+   "c0": 19006,
    "c1": 20353,
-   "titolo": "La vecchia ride",
+   "titolo": "Un mantello",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 20353,
    "c1": 21566,
-   "titolo": "Lo sconosciuto sulla soglia",
+   "titolo": "Sulla soglia",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -110,51 +109,69 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
-     -17.1
+     -19.5
     ],
     [
-     5900,
+     5947,
+     -19.5
+    ],
+    [
+     5977,
+     -99
+    ],
+    [
+     7420,
+     -99
+    ],
+    [
+     7450,
+     -19.5
+    ],
+    [
+     10081,
+     -19.5
+    ],
+    [
+     10111,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     7441,
-     -14.7
-    ],
-    [
-     9950,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
-   "file": "rumori/L_notte_citta-1.mp4",
-   "volume": [
-    [
-     0,
+     5947,
      -99
     ],
     [
-     16745,
-     -21.6
+     5977,
+     -24.1
     ],
     [
-     18000,
+     7420,
+     -24.1
+    ],
+    [
+     7450,
      -99
+    ],
+    [
+     10081,
+     -99
+    ],
+    [
+     10111,
+     -24.1
     ]
    ]
   }
@@ -162,170 +179,158 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c20-M1-non-ci-credo",
-   "file": "anelli/c20-M1-non-ci-credo.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c20-T1-non-ci-credo",
+   "file": "anelli/c20-T1-non-ci-credo.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.7
   },
   {
-   "car": 386,
-   "anello": "c20-M1-non-ci-credo",
-   "file": "anelli/c20-M1-non-ci-credo.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 1006,
+   "anello": "c20-T2-dei-fatti",
+   "file": "anelli/c20-T2-dei-fatti.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.5
   },
   {
    "car": 1766,
-   "anello": "c20-M2-venti-sputi",
-   "file": "anelli/c20-M2-venti-sputi.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
+   "anello": "c20-T3-una-ventina-di-sputi",
+   "file": "anelli/c20-T3-una-ventina-di-sputi.mp4",
+   "battuta_s": 3.809524,
+   "db": -10
   },
   {
-   "car": 3358,
-   "anello": "c20-M3-il-tranello",
-   "file": "anelli/c20-M3-il-tranello.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 3110,
+   "anello": "c20-T4-ci-prendo-gusto",
+   "file": "anelli/c20-T4-ci-prendo-gusto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
-   "car": 5270,
-   "anello": "c20-M3-il-tranello",
-   "file": "anelli/c20-M3-il-tranello.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
-  },
-  {
-   "car": 5599,
-   "anello": "c20-M4-le-fessure",
-   "file": "anelli/c20-M4-le-fessure.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "car": 4989,
+   "anello": "c20-T5-il-mio-carnefice",
+   "file": "anelli/c20-T5-il-mio-carnefice.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.8
   },
   {
    "car": 5977,
-   "anello": "c20-M4-le-fessure",
-   "file": "anelli/c20-M4-le-fessure.mp4",
-   "battuta_s": 1.0,
-   "db": -9
+   "anello": "c20-T6-in-ogni-fessura",
+   "file": "anelli/c20-T6-in-ogni-fessura.mp4",
+   "battuta_s": 3.809524,
+   "db": -10
   },
   {
    "car": 7450,
-   "anello": "c20-M5-l-omino",
-   "file": "anelli/c20-M5-l-omino.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "anello": "c20-T7-un-omino",
+   "file": "anelli/c20-T7-un-omino.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.5
   },
   {
-   "car": 8057,
-   "anello": "c20-M5-l-omino",
-   "file": "anelli/c20-M5-l-omino.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
-  },
-  {
-   "car": 8382,
-   "anello": "c20-M6-fianco-a-fianco",
-   "file": "anelli/c20-M6-fianco-a-fianco.mp4",
-   "battuta_s": 1.904762,
-   "db": -8
+   "car": 9116,
+   "anello": "c20-T8-due-note",
+   "file": "anelli/c20-T8-due-note.mp4",
+   "battuta_s": 3.809524,
+   "db": -18
   },
   {
    "car": 10111,
-   "anello": "c20-M7-frammenti",
-   "file": "anelli/c20-M7-frammenti.mp4",
-   "battuta_s": 5.0,
-   "db": -9
+   "anello": "c20-T9-il-campanile",
+   "file": "anelli/c20-T9-il-campanile.mp4",
+   "battuta_s": 3.809524,
+   "db": -17
   },
   {
-   "car": 11390,
-   "anello": "c20-M8-la-mosca-ha-visto",
-   "file": "anelli/c20-M8-la-mosca-ha-visto.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 11160,
+   "anello": "c20-T10-una-mosca",
+   "file": "anelli/c20-T10-una-mosca.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.7
   },
   {
-   "car": 12530,
-   "anello": "c20-M9-uomini-di-bronzo",
-   "file": "anelli/c20-M9-uomini-di-bronzo.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "car": 12195,
+   "anello": "c20-T11-sono-di-bronzo",
+   "file": "anelli/c20-T11-sono-di-bronzo.mp4",
+   "battuta_s": 3.809524,
+   "db": -10
   },
   {
-   "car": 13396,
-   "anello": "c20-M10-ho-ucciso-un-principio",
-   "file": "anelli/c20-M10-ho-ucciso-un-principio.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 13338,
+   "anello": "c20-T12-un-principio",
+   "file": "anelli/c20-T12-un-principio.mp4",
+   "battuta_s": 3.809524,
+   "db": -8.3
   },
   {
-   "car": 16000,
-   "anello": "c20-M11-povere-miti",
-   "file": "anelli/c20-M11-povere-miti.mp4",
-   "battuta_s": 1.904762,
-   "db": -11
+   "car": 14469,
+   "anello": "c20-T13-un-pidocchio",
+   "file": "anelli/c20-T13-un-pidocchio.mp4",
+   "battuta_s": 3.809524,
+   "db": -4.8
+  },
+  {
+   "car": 15878,
+   "anello": "c20-T14-sonia-lisabetta",
+   "file": "anelli/c20-T14-sonia-lisabetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
   },
   {
    "car": 16745,
-   "anello": "c20-M12-la-luna-di-rame",
-   "file": "anelli/c20-M12-la-luna-di-rame.mp4",
-   "battuta_s": 2.068966,
-   "db": -9
+   "anello": "c20-T15-la-luna-piena",
+   "file": "anelli/c20-T15-la-luna-piena.mp4",
+   "battuta_s": 2.857143,
+   "db": -17
   },
   {
-   "car": 19070,
-   "anello": "c20-M13-la-vecchia-ride",
-   "file": "anelli/c20-M13-la-vecchia-ride.mp4",
-   "battuta_s": 1.111111,
-   "db": -8
+   "car": 17948,
+   "anello": "c20-T16-passi-misurati",
+   "file": "anelli/c20-T16-passi-misurati.mp4",
+   "battuta_s": 2.857143,
+   "db": -17
+  },
+  {
+   "car": 19006,
+   "anello": "c20-T17-un-mantello",
+   "file": "anelli/c20-T17-un-mantello.mp4",
+   "battuta_s": 2.857143,
+   "db": -17
+  },
+  {
+   "car": 19845,
+   "anello": "c20-T18-migliaia-di-occhi",
+   "file": "anelli/c20-T18-migliaia-di-occhi.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
    "car": 20353,
-   "anello": "c20-M14-lo-sconosciuto",
-   "file": "anelli/c20-M14-lo-sconosciuto.mp4",
-   "battuta_s": 4.488889,
-   "db": -9,
+   "anello": "c20-T19-sulla-soglia",
+   "file": "anelli/c20-T19-sulla-soglia.mp4",
+   "battuta_s": 3.809524,
+   "db": -18
+  },
+  {
+   "car": 21272,
+   "anello": "c20-T20-mi-presento-da-solo",
+   "file": "anelli/c20-T20-mi-presento-da-solo.mp4",
+   "battuta_s": 3.809524,
+   "db": -17,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 2291,
-   "car_fine": 3109,
-   "id": "D1",
-   "file": "rumori/carrozza_passa-1-lontano.mp4",
-   "db": -5.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza"
-  },
-  {
-   "car": 5270,
-   "car_fine": 5540,
-   "id": "D2",
-   "file": "rumori/passi_pietra-1.mp4",
-   "db": -0.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Camminano verso la locanda"
-  },
-  {
    "car": 6497,
    "car_fine": 7206,
    "id": "D3",
-   "file": "rumori/scale-1-parte.mp4",
-   "db": -3.4,
+   "file": "rumori/scale_pietra-1-parte.mp4",
+   "db": -4.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Su di corsa"
   },
   {
@@ -333,12 +338,12 @@
    "car_fine": 7206,
    "id": "D4",
    "file": "rumori/raschio-1.mp4",
-   "db": -10.0,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "La mano nel buco della parete"
   },
   {
@@ -346,38 +351,25 @@
    "car_fine": 8811,
    "id": "D5",
    "file": "rumori/passi_pietra-2.mp4",
-   "db": -0.2,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Dietro all’omino"
-  },
-  {
-   "car": 9368,
-   "car_fine": 9503,
-   "id": "D6",
-   "file": "rumori/cuore-1.mp4",
-   "db": -0.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Il cuore"
   },
   {
    "car": 10332,
    "car_fine": 10371,
    "id": "D7",
-   "file": "rumori/letto_sposta-1.mp4",
-   "db": -11.4,
+   "file": "rumori/letto_sposta-2.mp4",
+   "db": -23.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Si lascia cadere sul divano"
   },
   {
@@ -385,64 +377,25 @@
    "car_fine": 11159,
    "id": "D8",
    "file": "rumori/campana-1-lontano.mp4",
-   "db": -14.4,
+   "db": -25.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
+   "durata_max_s": 8.99,
+   "durata_min_s": 8.99,
    "nome": "Campane, da chissà dove"
-  },
-  {
-   "car": 11180,
-   "car_fine": 11397,
-   "id": "D9",
-   "file": "rumori/scale-3.mp4",
-   "db": -1.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Rasumihin sulle scale"
-  },
-  {
-   "car": 12133,
-   "car_fine": 12194,
-   "id": "D10",
-   "file": "rumori/mosche-1-lontano.mp4",
-   "db": -9.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Una mosca"
-  },
-  {
-   "car": 15238,
-   "car_fine": 15877,
-   "id": "D11",
-   "file": "rumori/letto_sposta-2.mp4",
-   "db": -19.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Si rigira sul divano"
   },
   {
    "car": 18029,
    "car_fine": 20352,
    "id": "D12",
    "file": "rumori/scale_pietra-1-lontano.mp4",
-   "db": -4.1,
+   "db": -13.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Passi tranquilli, due rampe più su"
   },
   {
@@ -450,12 +403,12 @@
    "car_fine": 20352,
    "id": "D13",
    "file": "rumori/legno_spezza-4.mp4",
-   "db": -6.4,
+   "db": -17.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_max_s": 0.8,
+   "durata_min_s": 0.8,
    "nome": "Uno scricchiolio secco"
   },
   {
@@ -463,12 +416,12 @@
    "car_fine": 20352,
    "id": "D14",
    "file": "rumori/mosche-5.mp4",
-   "db": -9.1,
+   "db": -20.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "La mosca contro il vetro"
   },
   {
@@ -476,12 +429,12 @@
    "car_fine": 21069,
    "id": "D15",
    "file": "rumori/porta_chiude-1.mp4",
-   "db": -8.8,
+   "db": -25.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
+   "durata_min_s": 0.67,
    "nome": "Lo sconosciuto accosta la porta"
   },
   {
@@ -489,13 +442,14 @@
    "car_fine": 21358,
    "id": "D16",
    "file": "rumori/mosche-2.mp4",
-   "db": 0,
+   "db": -11.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.29,
-   "durata_min_s": 3.0,
+   "durata_max_s": 4.28,
+   "durata_min_s": 4.28,
    "nome": "Il moscone sui vetri"
   }
- ]
+ ],
+ "cinema": []
 }

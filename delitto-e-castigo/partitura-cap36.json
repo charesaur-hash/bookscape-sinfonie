@@ -3,143 +3,286 @@
  "capitolo": 36,
  "titolo": "Parte sesta, capitolo V",
  "caratteri": 28601,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1337,
-   "titolo": "Lo segue",
+   "c1": 912,
+   "titolo": "Vengo con voi",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 1337,
-   "c1": 3870,
-   "titolo": "Origliare alle porte",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 912,
+   "c1": 2079,
+   "titolo": "A braccetto",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 3870,
-   "c1": 5900,
-   "titolo": "La carrozza",
+   "c0": 2079,
+   "c1": 3569,
+   "titolo": "Origliare alle porte",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 5900,
-   "c1": 7110,
+   "c0": 3569,
+   "c1": 4084,
+   "titolo": "Col cuore in mano",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 4084,
+   "c1": 5218,
+   "titolo": "Chiudo la casa",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5218,
+   "c1": 6338,
+   "titolo": "Una nausea",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 6338,
+   "c1": 6957,
    "titolo": "Sul ponte",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 7110,
-   "c1": 9361,
-   "titolo": "Un segreto curioso",
+   "c0": 6957,
+   "c1": 7813,
+   "titolo": "Girato l'angolo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 9361,
-   "c1": 11250,
-   "titolo": "Le stanze vuote",
+   "c0": 7813,
+   "c1": 8856,
+   "titolo": "A due passi",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 8856,
+   "c1": 9318,
+   "titolo": "Andate avanti!",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 9318,
+   "c1": 11059,
+   "titolo": "Due stanze vuote",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 11059,
+   "c1": 11761,
+   "titolo": "All'altro capo della tavola",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 11250,
+   "c0": 11761,
    "c1": 13046,
-   "titolo": "«Ecco la vostra lettera»",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 13046,
-   "c1": 15056,
-   "titolo": "La confessione origliata",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 15056,
-   "c1": 17500,
-   "titolo": "Una teoria così così",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 17500,
-   "c1": 19429,
-   "titolo": "«Hai mentito!»",
+   "titolo": "La lettera",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 19429,
-   "c1": 21150,
-   "titolo": "Una sola vostra parola",
+   "c0": 13046,
+   "c1": 13807,
+   "titolo": "Parola per parola",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 13807,
+   "c1": 15056,
+   "titolo": "Non può essere",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 21150,
-   "c1": 22950,
-   "titolo": "La porta chiusa a chiave",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c0": 15056,
+   "c1": 16752,
+   "titolo": "Una teoria così così",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   },
   {
-   "c0": 22950,
-   "c1": 24450,
-   "titolo": "La rivoltella",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 24450,
-   "c1": 25501,
-   "titolo": "La sera dell’usignolo",
+   "c0": 16752,
+   "c1": 17819,
+   "titolo": "Sulla terrazza",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 25501,
-   "c1": 26555,
-   "titolo": "A tre passi",
+   "c0": 17819,
+   "c1": 18678,
+   "titolo": "Voglio vedere Sofia Semiònovna",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 18678,
+   "c1": 19278,
+   "titolo": "Un sorso d'acqua",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 19278,
+   "c1": 20196,
+   "titolo": "Questa porta",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 26555,
-   "c1": 27499,
-   "titolo": "«Mai, mai!»",
+   "c0": 20196,
+   "c1": 21162,
+   "titolo": "Da voi sola",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 21162,
+   "c1": 21804,
+   "titolo": "Aprite!",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 21804,
+   "c1": 23389,
+   "titolo": "Otto passi",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 23389,
+   "c1": 26799,
+   "titolo": "La cosa cambia aspetto",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 26799,
+   "c1": 27942,
+   "titolo": "Alla finestra",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 27499,
+   "c0": 27942,
    "c1": 28601,
-   "titolo": "Il palmo macchiato",
-   "umore": "morte",
-   "colore": "#66788F"
+   "titolo": "Tre minuti",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
-     -16.9
+     -19.0
     ],
     [
-     9361,
+     6245,
+     -19.0
+    ],
+    [
+     6275,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_fiume-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6245,
+     -99
+    ],
+    [
+     6275,
+     -19.5
+    ],
+    [
+     7274,
+     -19.5
+    ],
+    [
+     7304,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada_sera.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7274,
+     -99
+    ],
+    [
+     7304,
+     -21.2
+    ],
+    [
+     9288,
+     -21.2
+    ],
+    [
+     9318,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_cortile_sotto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     9288,
+     -99
+    ],
+    [
+     9318,
+     -25.0
     ]
    ]
   }
@@ -147,290 +290,226 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c36-M1-lo-segue",
-   "file": "anelli/c36-M1-lo-segue.mp4",
-   "battuta_s": 3.6,
-   "db": -12
+   "anello": "c36-T1-vengo-con-voi",
+   "file": "anelli/c36-T1-vengo-con-voi.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
   },
   {
-   "car": 1337,
-   "anello": "c36-M2-origliare-alle-porte",
-   "file": "anelli/c36-M2-origliare-alle-porte.mp4",
-   "battuta_s": 4.090909,
-   "db": -12
+   "car": 912,
+   "anello": "c36-T2-che-bel-tipo",
+   "file": "anelli/c36-T2-che-bel-tipo.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 3870,
-   "anello": "c36-M3-la-carrozza",
-   "file": "anelli/c36-M3-la-carrozza.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "car": 2079,
+   "anello": "c36-T3-scappate-in-america",
+   "file": "anelli/c36-T3-scappate-in-america.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
+  },
+  {
+   "car": 3569,
+   "anello": "c36-T4-fatela-finita",
+   "file": "anelli/c36-T4-fatela-finita.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.3
+  },
+  {
+   "car": 4084,
+   "anello": "c36-T5-chiudo-la-casa",
+   "file": "anelli/c36-T5-chiudo-la-casa.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
    "car": 5218,
-   "anello": "c36-M3-la-carrozza",
-   "file": "anelli/c36-M3-la-carrozza.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c36-T6-volto-le-spalle",
+   "file": "anelli/c36-T6-volto-le-spalle.mp4",
+   "battuta_s": 3.157895,
+   "db": -17
   },
   {
-   "car": 5900,
-   "anello": "c36-M4-sul-ponte",
-   "file": "anelli/c36-M4-sul-ponte.mp4",
-   "battuta_s": 1.904762,
-   "db": -9
+   "car": 6338,
+   "anello": "c36-T7-sul-ponte",
+   "file": "anelli/c36-T7-sul-ponte.mp4",
+   "battuta_s": 3.157895,
+   "db": -18
   },
   {
-   "car": 7110,
-   "anello": "c36-M5-un-segreto-curioso",
-   "file": "anelli/c36-M5-un-segreto-curioso.mp4",
-   "battuta_s": 4.5,
-   "db": -12
+   "car": 6957,
+   "anello": "c36-T8-piu-presto",
+   "file": "anelli/c36-T8-piu-presto.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
+  },
+  {
+   "car": 7813,
+   "anello": "c36-T9-a-due-passi",
+   "file": "anelli/c36-T9-a-due-passi.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
    "car": 8856,
-   "anello": "c36-M5-un-segreto-curioso",
-   "file": "anelli/c36-M5-un-segreto-curioso.mp4",
-   "battuta_s": 4.5,
-   "db": -9
+   "anello": "c36-T10-andate-avanti",
+   "file": "anelli/c36-T10-andate-avanti.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.3
   },
   {
-   "car": 9361,
-   "anello": "c36-M6-le-stanze-vuote",
-   "file": "anelli/c36-M6-le-stanze-vuote.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
+   "car": 9318,
+   "anello": "c36-T11-due-stanze-vuote",
+   "file": "anelli/c36-T11-due-stanze-vuote.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 10046,
-   "anello": "c36-M6-le-stanze-vuote",
-   "file": "anelli/c36-M6-le-stanze-vuote.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
-  },
-  {
-   "car": 10641,
-   "anello": "c36-M6-le-stanze-vuote",
-   "file": "anelli/c36-M6-le-stanze-vuote.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
-  },
-  {
-   "car": 11250,
-   "anello": "c36-M7-ecco-la-vostra-lettera",
-   "file": "anelli/c36-M7-ecco-la-vostra-lettera.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
+   "car": 11059,
+   "anello": "c36-T12-all-altro-capo-della-tavola",
+   "file": "anelli/c36-T12-all-altro-capo-della-tavola.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
    "car": 11761,
-   "anello": "c36-M7-ecco-la-vostra-lettera",
-   "file": "anelli/c36-M7-ecco-la-vostra-lettera.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c36-T13-non-vi-credo",
+   "file": "anelli/c36-T13-non-vi-credo.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
    "car": 13046,
-   "anello": "c36-M8-la-confessione-origliata",
-   "file": "anelli/c36-M8-la-confessione-origliata.mp4",
-   "battuta_s": 1.818182,
-   "db": -11
+   "anello": "c36-T14-le-sue-precise-parole",
+   "file": "anelli/c36-T14-le-sue-precise-parole.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
+  },
+  {
+   "car": 13807,
+   "anello": "c36-T15-un-ladro-lui",
+   "file": "anelli/c36-T15-un-ladro-lui.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
    "car": 15056,
-   "anello": "c36-M9-una-teoria-cosi-cosi",
-   "file": "anelli/c36-M9-una-teoria-cosi-cosi.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c36-T16-una-teoria",
+   "file": "anelli/c36-T16-una-teoria.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 17500,
-   "anello": "c36-M10-hai-mentito",
-   "file": "anelli/c36-M10-hai-mentito.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 16752,
+   "anello": "c36-T17-sulla-terrazza",
+   "file": "anelli/c36-T17-sulla-terrazza.mp4",
+   "battuta_s": 2.368421,
+   "db": -17
   },
   {
-   "car": 19429,
-   "anello": "c36-M11-una-sola-vostra-parola",
-   "file": "anelli/c36-M11-una-sola-vostra-parola.mp4",
-   "battuta_s": 4.736842,
-   "db": -12
+   "car": 17819,
+   "anello": "c36-T18-hai-mentito",
+   "file": "anelli/c36-T18-hai-mentito.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
-   "car": 21150,
-   "anello": "c36-M12-la-porta-chiusa",
-   "file": "anelli/c36-M12-la-porta-chiusa.mp4",
-   "battuta_s": 1.153846,
-   "db": -11
+   "car": 18678,
+   "anello": "c36-T19-un-sorso",
+   "file": "anelli/c36-T19-un-sorso.mp4",
+   "battuta_s": 3.157895,
+   "db": -17
   },
   {
-   "car": 22950,
-   "anello": "c36-M13-la-rivoltella",
-   "file": "anelli/c36-M13-la-rivoltella.mp4",
-   "battuta_s": 1.428572,
-   "db": -11
+   "car": 19278,
+   "anello": "c36-T20-questa-porta",
+   "file": "anelli/c36-T20-questa-porta.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
   },
   {
-   "car": 24450,
-   "anello": "c36-M14-la-sera-dell-usignolo",
-   "file": "anelli/c36-M14-la-sera-dell-usignolo.mp4",
-   "battuta_s": 5.454545,
-   "db": -11
+   "car": 20196,
+   "anello": "c36-T21-da-voi-sola",
+   "file": "anelli/c36-T21-da-voi-sola.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
   },
   {
-   "car": 24941,
-   "anello": "c36-M14-la-sera-dell-usignolo",
-   "file": "anelli/c36-M14-la-sera-dell-usignolo.mp4",
-   "battuta_s": 5.454545,
-   "db": -8
+   "car": 21162,
+   "anello": "c36-T22-aprite",
+   "file": "anelli/c36-T22-aprite.mp4",
+   "battuta_s": 3.157895,
+   "db": -4.8
   },
   {
-   "car": 25501,
-   "anello": "c36-M15-a-tre-passi",
-   "file": "anelli/c36-M15-a-tre-passi.mp4",
-   "battuta_s": 2.0,
-   "db": -11
+   "car": 21804,
+   "anello": "c36-T23-un-accordo-solo",
+   "file": "anelli/c36-T23-un-accordo-solo.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 26111,
-   "anello": "c36-M15-a-tre-passi",
-   "file": "anelli/c36-M15-a-tre-passi.mp4",
-   "battuta_s": 2.0,
-   "db": -8
+   "car": 23389,
+   "anello": "c36-T24-non-un-passo",
+   "file": "anelli/c36-T24-non-un-passo.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
-   "car": 26555,
-   "anello": "c36-M16-mai",
-   "file": "anelli/c36-M16-mai.mp4",
-   "battuta_s": 3.214286,
-   "db": -7
+   "car": 26470,
+   "anello": "c36-T25-mai",
+   "file": "anelli/c36-T25-mai.mp4",
+   "battuta_s": 3.157895,
+   "db": -18
   },
   {
-   "car": 27499,
-   "anello": "c36-M17-il-palmo-macchiato",
-   "file": "anelli/c36-M17-il-palmo-macchiato.mp4",
-   "battuta_s": 7.34,
-   "db": -8,
+   "car": 27942,
+   "anello": "c36-T26-la-mano-sinistra",
+   "file": "anelli/c36-T26-la-mano-sinistra.mp4",
+   "battuta_s": 2.25,
+   "db": -15.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1241,
-   "car_fine": 1342,
-   "id": "D1",
-   "file": "rumori/carrozza_passa-4.mp4",
-   "db": -11.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza passa"
-  },
-  {
-   "car": 2389,
-   "car_fine": 2445,
-   "id": "D2",
-   "file": "rumori/passi_pietra-4.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi, fianco a fianco"
-  },
-  {
    "car": 4717,
    "car_fine": 5217,
    "id": "D3",
-   "file": "rumori/cassetto-4.mp4",
-   "db": -8.3,
+   "file": "rumori/cassettone_di_la.mp4",
+   "db": -18.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
+   "durata_max_s": 1.55,
+   "durata_min_s": 1.55,
    "nome": "Il cassetto della scrivania"
   },
   {
    "car": 5191,
    "car_fine": 5292,
    "id": "D4",
-   "file": "rumori/carrozza_parte-4.mp4",
-   "db": -10.6,
+   "file": "rumori/carrozza_parte-1.mp4",
+   "db": -18.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
+   "durata_max_s": 8.99,
+   "durata_min_s": 8.99,
    "nome": "La carrozza parte"
-  },
-  {
-   "car": 6275,
-   "car_fine": 6337,
-   "id": "D5",
-   "file": "rumori/passi_pietra-2.mp4",
-   "db": -0.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Sul ponte"
-  },
-  {
-   "car": 7685,
-   "car_fine": 7775,
-   "id": "D6",
-   "file": "rumori/carri_alba-4-lontano.mp4",
-   "db": -11.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
-   "nome": "Un carro, più in là"
-  },
-  {
-   "car": 8932,
-   "car_fine": 9189,
-   "id": "D7",
-   "file": "rumori/cuore-1.mp4",
-   "db": -1.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Il cuore di Svidrigailov"
-  },
-  {
-   "car": 9903,
-   "car_fine": 10045,
-   "id": "D8",
-   "file": "rumori/porta_apre-1.mp4",
-   "db": -3.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.65,
-   "durata_min_s": 0.45,
-   "nome": "La porta delle stanze vuote"
   },
   {
    "car": 11236,
    "car_fine": 11760,
    "id": "D9",
    "file": "rumori/sedia-4.mp4",
-   "db": -11.9,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
+   "durata_max_s": 1.97,
+   "durata_min_s": 1.97,
    "nome": "Dunia si siede"
   },
   {
@@ -438,51 +517,25 @@
    "car_fine": 12348,
    "id": "D10",
    "file": "rumori/foglio-1.mp4",
-   "db": -1.2,
+   "db": 0.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_max_s": 2.2100000000000004,
+   "durata_min_s": 2.2100000000000004,
    "nome": "La lettera"
-  },
-  {
-   "car": 14051,
-   "car_fine": 14136,
-   "id": "D11",
-   "file": "rumori/pietra_muove-1-lontano.mp4",
-   "db": -17.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "La pietra"
-  },
-  {
-   "car": 15411,
-   "car_fine": 16751,
-   "id": "D12",
-   "file": "rumori/legno_scricchiola-4.mp4",
-   "db": -14.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.42,
-   "durata_min_s": 1.69,
-   "nome": "Il pavimento"
   },
   {
    "car": 18773,
    "car_fine": 18845,
    "id": "D13",
-   "file": "rumori/acqua_spruzzo-4.mp4",
+   "file": "rumori/acqua_spruzzo-3.mp4",
    "db": -17.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "L’acqua sul viso"
   },
   {
@@ -490,12 +543,12 @@
    "car_fine": 21247,
    "id": "D14",
    "file": "rumori/sedia-2.mp4",
-   "db": -20.8,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "Dunia balza in piedi"
   },
   {
@@ -503,12 +556,12 @@
    "car_fine": 21614,
    "id": "D15",
    "file": "rumori/maniglia-4.mp4",
-   "db": -2.6,
+   "db": -5.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.24,
-   "durata_min_s": 1.57,
+   "durata_max_s": 2.2300000000000004,
+   "durata_min_s": 2.2300000000000004,
    "nome": "La porta non si apre"
   },
   {
@@ -516,38 +569,25 @@
    "car_fine": 21823,
    "id": "D16",
    "file": "rumori/mobile_pesante-1.mp4",
-   "db": -6.0,
+   "db": -5.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Si ripara dietro il tavolino"
-  },
-  {
-   "car": 23445,
-   "car_fine": 23511,
-   "id": "D17",
-   "file": "rumori/legno_scricchiola-2.mp4",
-   "db": -12.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "La mano sul tavolino"
   },
   {
    "car": 25258,
    "car_fine": 25359,
    "id": "D18",
-   "file": "rumori/pistola-1.mp4",
-   "db": -12.1,
+   "file": "rumori/sparo_uno.mp4",
+   "db": -13.8,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 1.26,
-   "durata_min_s": 0.88,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.8,
    "nome": "Lo sparo"
   },
   {
@@ -555,12 +595,12 @@
    "car_fine": 26216,
    "id": "D19",
    "file": "rumori/schiocco_chiave-1.mp4",
-   "db": -1.3,
+   "db": -4.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_min_s": 2.2,
    "nome": "Un colpo a vuoto"
   },
   {
@@ -568,25 +608,25 @@
    "car_fine": 26524,
    "id": "D20",
    "file": "rumori/tonfo-4.mp4",
-   "db": -5.1,
+   "db": -13.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.41,
-   "durata_min_s": 0.29,
+   "durata_min_s": 0.41,
    "nome": "La rivoltella cade"
   },
   {
    "car": 27651,
    "car_fine": 27681,
    "id": "D21",
-   "file": "rumori/chiavi-3.mp4",
-   "db": 0,
+   "file": "rumori/chiavi-1.mp4",
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.25,
-   "durata_min_s": 0.88,
+   "durata_max_s": 1.59,
+   "durata_min_s": 1.59,
    "nome": "La chiave"
   },
   {
@@ -594,13 +634,72 @@
    "car_fine": 28600,
    "id": "D22",
    "file": "rumori/acqua_lava-4.mp4",
-   "db": -5.0,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "L’asciugamano bagnato"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 24941,
+   "car_fine": 25258,
+   "scena": "C1",
+   "titolo": "La rivoltella",
+   "file": "cinema/c36-mira.mp4",
+   "db": -7.5,
+   "entra_s": 2.6,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 25258,
+   "car_fine": 25786,
+   "scena": "C1",
+   "titolo": "La rivoltella",
+   "file": "cinema/c36-sparo.mp4",
+   "db": -8.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 25786,
+   "car_fine": 26158,
+   "scena": "C1",
+   "titolo": "La rivoltella",
+   "file": "cinema/c36-tre_passi.mp4",
+   "db": -8.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 26158,
+   "car_fine": 26470,
+   "scena": "C1",
+   "titolo": "La rivoltella",
+   "file": "cinema/c36-a_vuoto.mp4",
+   "db": -11.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 26470,
+   "car_fine": 26799,
+   "scena": "C1",
+   "titolo": "La rivoltella",
+   "file": "cinema/c36-cade.mp4",
+   "db": -9.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "stacco_s": 0.2,
+   "tace_ambiente": false,
+   "ambiente_db": -6
   }
  ]
 }

@@ -3,90 +3,157 @@
  "capitolo": 23,
  "titolo": "Parte quarta, capitolo III",
  "caratteri": 16622,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1711,
-   "titolo": "L’adorazione di sé",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "Allo specchio",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1711,
-   "c1": 4452,
-   "titolo": "Il sogno della schiava",
+   "c1": 3579,
+   "titolo": "Il sogno di tanti anni",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 4452,
+   "c0": 3579,
+   "c1": 4474,
+   "titolo": "Come un fulmine",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4474,
+   "c1": 4903,
+   "titolo": "Abbracci",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 4903,
    "c1": 5983,
-   "titolo": "«Dio ci ha salvati»",
+   "titolo": "Dopo cinque minuti",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 5983,
    "c1": 7658,
-   "titolo": "«Che cosa ti ha detto?»",
+   "titolo": "Lo stretto necessario",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 7658,
-   "c1": 8820,
-   "titolo": "Tremila rubli dal cielo",
+   "c1": 8673,
+   "titolo": "Piovuti dal cielo",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 8820,
-   "c1": 11221,
-   "titolo": "L’impresa editoriale",
+   "c0": 8673,
+   "c1": 11668,
+   "titolo": "Una magnifica impresa",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 11221,
+   "c0": 11668,
    "c1": 12720,
-   "titolo": "Un appartamento in quella casa",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Tutti insieme",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 12720,
-   "c1": 14080,
-   "titolo": "Un eterno addio",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "c1": 13335,
+   "titolo": "Il berretto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 14080,
-   "c1": 15200,
-   "titolo": "«Senza cuore»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "c0": 13335,
+   "c1": 14139,
+   "titolo": "Lasciatemi solo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 15200,
-   "c1": 16622,
+   "c0": 14139,
+   "c1": 14859,
+   "titolo": "Senza cuore",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 14859,
+   "c1": 15451,
+   "titolo": "In fondo al corridoio",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 15451,
+   "c1": 16082,
    "titolo": "Sotto la lampada",
    "umore": "paura",
    "colore": "#4F72A8"
+  },
+  {
+   "c0": 16082,
+   "c1": 16622,
+   "titolo": "Un figlio e un fratello",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
-     -20.1
+     -19.5
+    ],
+    [
+     4444,
+     -19.5
+    ],
+    [
+     4474,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_cortile_sotto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4444,
+     -99
+    ],
+    [
+     4474,
+     -26.9
     ]
    ]
   }
@@ -94,101 +161,143 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c23-M1-l-adorazione-di-se",
-   "file": "anelli/c23-M1-l-adorazione-di-se.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "anello": "c23-T1-allo-specchio",
+   "file": "anelli/c23-T1-allo-specchio.mp4",
+   "battuta_s": 2.4,
+   "db": -13.7
+  },
+  {
+   "car": 745,
+   "anello": "c23-T2-nera-ingratitudine",
+   "file": "anelli/c23-T2-nera-ingratitudine.mp4",
+   "battuta_s": 2.4,
+   "db": -11.8
   },
   {
    "car": 1711,
-   "anello": "c23-M2-il-sogno-della-schiava",
-   "file": "anelli/c23-M2-il-sogno-della-schiava.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c23-T3-il-sogno-di-tanti-anni",
+   "file": "anelli/c23-T3-il-sogno-di-tanti-anni.mp4",
+   "battuta_s": 2.4,
+   "db": -13.7
   },
   {
-   "car": 4452,
-   "anello": "c23-M3-dio-ci-ha-salvati",
-   "file": "anelli/c23-M3-dio-ci-ha-salvati.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 3579,
+   "anello": "c23-T4-come-un-fulmine",
+   "file": "anelli/c23-T4-come-un-fulmine.mp4",
+   "battuta_s": 2.4,
+   "db": -10
+  },
+  {
+   "car": 4474,
+   "anello": "c23-T5-abbracci",
+   "file": "anelli/c23-T5-abbracci.mp4",
+   "battuta_s": 2.4,
+   "db": -11.8
   },
   {
    "car": 4903,
-   "anello": "c23-M3-dio-ci-ha-salvati",
-   "file": "anelli/c23-M3-dio-ci-ha-salvati.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c23-T6-dopo-cinque-minuti",
+   "file": "anelli/c23-T6-dopo-cinque-minuti.mp4",
+   "battuta_s": 2.4,
+   "db": -11.8
   },
   {
    "car": 5983,
-   "anello": "c23-M4-che-cosa-ti-ha-detto",
-   "file": "anelli/c23-M4-che-cosa-ti-ha-detto.mp4",
-   "battuta_s": 5.454545,
-   "db": -12
+   "anello": "c23-T7-lo-stretto-necessario",
+   "file": "anelli/c23-T7-lo-stretto-necessario.mp4",
+   "battuta_s": 2.4,
+   "db": -15.5
+  },
+  {
+   "car": 6876,
+   "anello": "c23-T8-ci-capisco-poco",
+   "file": "anelli/c23-T8-ci-capisco-poco.mp4",
+   "battuta_s": 2.4,
+   "db": -15.5
   },
   {
    "car": 7658,
-   "anello": "c23-M5-tremila-rubli-dal-cielo",
-   "file": "anelli/c23-M5-tremila-rubli-dal-cielo.mp4",
-   "battuta_s": 4.736842,
-   "db": -12
+   "anello": "c23-T9-piovuti-dal-cielo",
+   "file": "anelli/c23-T9-piovuti-dal-cielo.mp4",
+   "battuta_s": 2.4,
+   "db": -13.7
   },
   {
-   "car": 8497,
-   "anello": "c23-M5-tremila-rubli-dal-cielo",
-   "file": "anelli/c23-M5-tremila-rubli-dal-cielo.mp4",
-   "battuta_s": 4.736842,
-   "db": -9
-  },
-  {
-   "car": 8820,
-   "anello": "c23-M6-l-impresa-editoriale",
-   "file": "anelli/c23-M6-l-impresa-editoriale.mp4",
-   "battuta_s": 0.952381,
-   "db": -11
+   "car": 8673,
+   "anello": "c23-T10-una-magnifica-impresa",
+   "file": "anelli/c23-T10-una-magnifica-impresa.mp4",
+   "battuta_s": 2.4,
+   "db": -10
   },
   {
    "car": 9918,
-   "anello": "c23-M6-l-impresa-editoriale",
-   "file": "anelli/c23-M6-l-impresa-editoriale.mp4",
-   "battuta_s": 0.952381,
-   "db": -8
+   "anello": "c23-T11-tre-lingue-europee",
+   "file": "anelli/c23-T11-tre-lingue-europee.mp4",
+   "battuta_s": 2.4,
+   "db": -11.8
   },
   {
    "car": 10551,
-   "anello": "c23-M6-l-impresa-editoriale",
-   "file": "anelli/c23-M6-l-impresa-editoriale.mp4",
-   "battuta_s": 0.952381,
-   "db": -11
+   "anello": "c23-T12-un-affare-d-oro",
+   "file": "anelli/c23-T12-un-affare-d-oro.mp4",
+   "battuta_s": 2.4,
+   "db": -8.3
   },
   {
-   "car": 11221,
-   "anello": "c23-M7-un-appartamento",
-   "file": "anelli/c23-M7-un-appartamento.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 11668,
+   "anello": "c23-T13-mi-piace-l-idea",
+   "file": "anelli/c23-T13-mi-piace-l-idea.mp4",
+   "battuta_s": 2.4,
+   "db": -10
+  },
+  {
+   "car": 12311,
+   "anello": "c23-T14-urra",
+   "file": "anelli/c23-T14-urra.mp4",
+   "battuta_s": 2.4,
+   "db": -6.5
   },
   {
    "car": 12720,
-   "anello": "c23-M8-l-eterno-addio",
-   "file": "anelli/c23-M8-l-eterno-addio.mp4",
-   "battuta_s": 5.714286,
-   "db": -11
+   "anello": "c23-T15-un-eterno-addio",
+   "file": "anelli/c23-T15-un-eterno-addio.mp4",
+   "battuta_s": 2.4,
+   "db": -17
   },
   {
-   "car": 14080,
-   "anello": "c23-M9-senza-cuore",
-   "file": "anelli/c23-M9-senza-cuore.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 13335,
+   "anello": "c23-T16-dimenticatemi",
+   "file": "anelli/c23-T16-dimenticatemi.mp4",
+   "battuta_s": 2.4,
+   "db": -13.7
   },
   {
-   "car": 15200,
-   "anello": "c23-M10-sotto-la-lampada",
-   "file": "anelli/c23-M10-sotto-la-lampada.mp4",
-   "battuta_s": 2.631482,
-   "db": -7,
+   "car": 14139,
+   "anello": "c23-T17-senza-cuore",
+   "file": "anelli/c23-T17-senza-cuore.mp4",
+   "battuta_s": 2.4,
+   "db": -6.5
+  },
+  {
+   "car": 14859,
+   "anello": "c23-T18-in-fondo-al-corridoio",
+   "file": "anelli/c23-T18-in-fondo-al-corridoio.mp4",
+   "battuta_s": 2.4,
+   "db": -17
+  },
+  {
+   "car": 15451,
+   "anello": "c23-T19-sotto-la-lampada",
+   "file": "anelli/c23-T19-sotto-la-lampada.mp4",
+   "battuta_s": 2.4,
+   "db": -10
+  },
+  {
+   "car": 16082,
+   "anello": "c23-T20-un-figlio-e-un-fratello",
+   "file": "anelli/c23-T20-un-figlio-e-un-fratello.mp4",
+   "battuta_s": 2.4,
+   "db": -17,
    "ripeti": false
   }
  ],
@@ -197,91 +306,39 @@
    "car": 1604,
    "car_fine": 1710,
    "id": "D1",
-   "file": "rumori/scale-1-lontano.mp4",
-   "db": -9.1,
+   "file": "rumori/scale_pietra-1-lontano.mp4",
+   "db": -7.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Lugin scende"
-  },
-  {
-   "car": 3501,
-   "car_fine": 4451,
-   "id": "D2",
-   "file": "rumori/carrozza_passa-5-fuori.mp4",
-   "db": -9.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza"
   },
   {
    "car": 4929,
    "car_fine": 5982,
    "id": "D3",
    "file": "rumori/risate-1.mp4",
-   "db": -16.0,
+   "db": -17.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Ridono, finalmente"
-  },
-  {
-   "car": 6155,
-   "car_fine": 6202,
-   "id": "D4",
-   "file": "rumori/tazza-1.mp4",
-   "db": -6.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Una tazza"
-  },
-  {
-   "car": 7873,
-   "car_fine": 8027,
-   "id": "D5",
-   "file": "rumori/monete-2.mp4",
-   "db": -4.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
-   "nome": "Tre rubli"
-  },
-  {
-   "car": 11459,
-   "car_fine": 11667,
-   "id": "D6",
-   "file": "rumori/foglio-2.mp4",
-   "db": -1.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Rasumihin e le sue carte"
   },
   {
    "car": 12319,
    "car_fine": 12719,
    "id": "D7",
    "file": "rumori/sedia-2.mp4",
-   "db": -22.1,
+   "db": -15.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "Rasumihin salta su"
   },
   {
@@ -289,12 +346,12 @@
    "car_fine": 14591,
    "id": "D8",
    "file": "rumori/porta_chiude-2.mp4",
-   "db": -7.2,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.57,
-   "durata_min_s": 0.4,
+   "durata_min_s": 0.57,
    "nome": "Esce"
   },
   {
@@ -302,13 +359,14 @@
    "car_fine": 16131,
    "id": "D9",
    "file": "rumori/passi_legno-1-parte.mp4",
-   "db": -1.1,
+   "db": -14.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Se ne va lungo il corridoio"
   }
- ]
+ ],
+ "cinema": []
 }

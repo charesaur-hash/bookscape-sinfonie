@@ -3,92 +3,105 @@
  "capitolo": 18,
  "titolo": "Parte terza, capitolo IV",
  "caratteri": 22512,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1606,
-   "titolo": "Sonia entra",
+   "c1": 939,
+   "titolo": "Una ragazzina",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 1606,
-   "c1": 2356,
-   "titolo": "La sedia",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "c0": 939,
+   "c1": 3060,
+   "titolo": "Una sedia",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 2356,
+   "c0": 3060,
    "c1": 4492,
-   "titolo": "L’invito",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 4492,
-   "c1": 5481,
-   "titolo": "Il ritratto di Sonia",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 5481,
-   "c1": 7484,
-   "titolo": "Il saluto di Dunia",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 7484,
-   "c1": 10199,
-   "titolo": "Madre e figlia per la strada",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 10199,
-   "c1": 12286,
-   "titolo": "I pegni",
+   "titolo": "Vi presento",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 12286,
+   "c0": 4492,
+   "c1": 6598,
+   "titolo": "Occhi azzurri",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6598,
+   "c1": 7826,
+   "titolo": "Un saluto",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 7826,
+   "c1": 10199,
+   "titolo": "All'aperto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10199,
+   "c1": 12527,
+   "titolo": "L'orologio d'argento",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 12527,
+   "c1": 13375,
+   "titolo": "Sulle scale",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 13375,
    "c1": 14059,
-   "titolo": "«Oggi verrò da voi»",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "titolo": "Un mondo nuovo",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 14059,
-   "c1": 15669,
-   "titolo": "L’uomo col bastone",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 15669,
    "c1": 16755,
-   "titolo": "Porta numero otto",
+   "titolo": "A cinque passi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 16755,
-   "c1": 19636,
-   "titolo": "«Che piacere!»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c1": 17991,
+   "titolo": "Che piacere",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 19636,
+   "c0": 17991,
+   "c1": 19346,
+   "titolo": "Un bravo ragazzo",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 19346,
    "c1": 20390,
-   "titolo": "La farfalla e la fiamma",
+   "titolo": "La farfalla",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
@@ -103,87 +116,69 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -17.8
+     -29.9
     ],
     [
-     7400,
+     7796,
+     -29.9
+    ],
+    [
+     7826,
+     -99
+    ],
+    [
+     10169,
+     -99
+    ],
+    [
+     10199,
+     -29.9
+    ],
+    [
+     12497,
+     -29.9
+    ],
+    [
+     12527,
      -99
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     7484,
-     -15.6
-    ],
-    [
-     9900,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A3",
-   "file": "rumori/L_strada_fuori-1.mp4",
-   "volume": [
-    [
-     0,
+     7796,
      -99
     ],
     [
-     9950,
-     -20.6
+     7826,
+     -21.5
     ],
     [
-     12400,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A4",
-   "file": "rumori/L_strada-1.mp4",
-   "volume": [
+     10169,
+     -21.5
+    ],
     [
-     0,
+     10199,
      -99
     ],
     [
-     12700,
-     -14.0
-    ],
-    [
-     15700,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A5",
-   "file": "rumori/L_strada-1.mp4",
-   "volume": [
-    [
-     0,
+     12497,
      -99
     ],
     [
-     16755,
-     -17.2
-    ],
-    [
-     22200,
-     -99
+     12527,
+     -21.5
     ]
    ]
   }
@@ -191,165 +186,157 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c18-M1-sonia-entra",
-   "file": "anelli/c18-M1-sonia-entra.mp4",
-   "battuta_s": 1.818182,
-   "db": -8
+   "anello": "c18-T1-una-ragazzina",
+   "file": "anelli/c18-T1-una-ragazzina.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 1606,
-   "anello": "c18-M2-la-sedia",
-   "file": "anelli/c18-M2-la-sedia.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 939,
+   "anello": "c18-T2-piu-vicino",
+   "file": "anelli/c18-T2-piu-vicino.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 2356,
-   "anello": "c18-M3-l-invito",
-   "file": "anelli/c18-M3-l-invito.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 2141,
+   "anello": "c18-T3-solo-per-un-momento",
+   "file": "anelli/c18-T3-solo-per-un-momento.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 3271,
-   "anello": "c18-M3-l-invito",
-   "file": "anelli/c18-M3-l-invito.mp4",
-   "battuta_s": 1.5,
-   "db": -9
-  },
-  {
-   "car": 3609,
-   "anello": "c18-M3-l-invito",
-   "file": "anelli/c18-M3-l-invito.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 3060,
+   "anello": "c18-T4-vi-presento",
+   "file": "anelli/c18-T4-vi-presento.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
    "car": 4492,
-   "anello": "c18-M4-il-ritratto-di-sonia",
-   "file": "anelli/c18-M4-il-ritratto-di-sonia.mp4",
-   "battuta_s": 2.068966,
-   "db": -8
-  },
-  {
-   "car": 5022,
-   "anello": "c18-M4-il-ritratto-di-sonia",
-   "file": "anelli/c18-M4-il-ritratto-di-sonia.mp4",
-   "battuta_s": 2.068966,
-   "db": -11
+   "anello": "c18-T5-occhi-azzurri",
+   "file": "anelli/c18-T5-occhi-azzurri.mp4",
+   "battuta_s": 3.157895,
+   "db": -17
   },
   {
    "car": 5481,
-   "anello": "c18-M5-il-saluto-di-dunia",
-   "file": "anelli/c18-M5-il-saluto-di-dunia.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "anello": "c18-T6-dato-tutto",
+   "file": "anelli/c18-T6-dato-tutto.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
-   "car": 5874,
-   "anello": "c18-M5-il-saluto-di-dunia",
-   "file": "anelli/c18-M5-il-saluto-di-dunia.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
-  },
-  {
-   "car": 6771,
-   "anello": "c18-M5-il-saluto-di-dunia",
-   "file": "anelli/c18-M5-il-saluto-di-dunia.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
-  },
-  {
-   "car": 7124,
-   "anello": "c18-M5-il-saluto-di-dunia",
-   "file": "anelli/c18-M5-il-saluto-di-dunia.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
-  },
-  {
-   "car": 7484,
-   "anello": "c18-M6-mamma-e-figlia-per-strada",
-   "file": "anelli/c18-M6-mamma-e-figlia-per-strada.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 6598,
+   "anello": "c18-T7-in-piena-regola",
+   "file": "anelli/c18-T7-in-piena-regola.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
   },
   {
    "car": 7826,
-   "anello": "c18-M6-mamma-e-figlia-per-strada",
-   "file": "anelli/c18-M6-mamma-e-figlia-per-strada.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c18-T8-piu-sollevata",
+   "file": "anelli/c18-T8-piu-sollevata.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
+  },
+  {
+   "car": 8836,
+   "anello": "c18-T9-un-pianoforte",
+   "file": "anelli/c18-T9-un-pianoforte.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
    "car": 10199,
-   "anello": "c18-M7-i-pegni",
-   "file": "anelli/c18-M7-i-pegni.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c18-T10-l-orologio-d-argento",
+   "file": "anelli/c18-T10-l-orologio-d-argento.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 12286,
-   "anello": "c18-M8-oggi-verro-da-voi",
-   "file": "anelli/c18-M8-oggi-verro-da-voi.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "car": 11689,
+   "anello": "c18-T11-andiamo-subito",
+   "file": "anelli/c18-T11-andiamo-subito.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
+  },
+  {
+   "car": 12527,
+   "anello": "c18-T12-gli-occhi-limpidi",
+   "file": "anelli/c18-T12-gli-occhi-limpidi.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
    "car": 13375,
-   "anello": "c18-M8-oggi-verro-da-voi",
-   "file": "anelli/c18-M8-oggi-verro-da-voi.mp4",
-   "battuta_s": 1.904762,
-   "db": -9
+   "anello": "c18-T13-un-mondo-nuovo",
+   "file": "anelli/c18-T13-un-mondo-nuovo.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
    "car": 14059,
-   "anello": "c18-M9-l-uomo-col-bastone",
-   "file": "anelli/c18-M9-l-uomo-col-bastone.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c18-T14-a-cinque-passi",
+   "file": "anelli/c18-T14-a-cinque-passi.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
+  },
+  {
+   "car": 15064,
+   "anello": "c18-T15-ben-conservato",
+   "file": "anelli/c18-T15-ben-conservato.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
    "car": 15669,
-   "anello": "c18-M10-porta-numero-otto",
-   "file": "anelli/c18-M10-porta-numero-otto.mp4",
-   "battuta_s": 4.736842,
-   "db": -9
-  },
-  {
-   "car": 16295,
-   "anello": "c18-M10-porta-numero-otto",
-   "file": "anelli/c18-M10-porta-numero-otto.mp4",
-   "battuta_s": 4.736842,
-   "db": -12
+   "anello": "c18-T16-siamo-vicini",
+   "file": "anelli/c18-T16-siamo-vicini.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
    "car": 16755,
-   "anello": "c18-M11-che-piacere",
-   "file": "anelli/c18-M11-che-piacere.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "anello": "c18-T17-che-piacere",
+   "file": "anelli/c18-T17-che-piacere.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
-   "car": 19636,
-   "anello": "c18-M12-la-farfalla",
-   "file": "anelli/c18-M12-la-farfalla.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "car": 17991,
+   "anello": "c18-T18-un-suo-modo",
+   "file": "anelli/c18-T18-un-suo-modo.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
+  },
+  {
+   "car": 19346,
+   "anello": "c18-T19-la-farfalla",
+   "file": "anelli/c18-T19-la-farfalla.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
    "car": 20390,
-   "anello": "c18-M13-romeo",
-   "file": "anelli/c18-M13-romeo.mp4",
-   "battuta_s": 1.910811,
-   "db": -12,
-   "ripeti": false
+   "anello": "c18-T20-romeo",
+   "file": "anelli/c18-T20-romeo.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
+  },
+  {
+   "car": 21290,
+   "anello": "c18-T21-una-rosa-di-maggio",
+   "file": "anelli/c18-T21-una-rosa-di-maggio.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.3
   },
   {
    "car": 22119,
-   "anello": "c18-M13-romeo",
-   "file": "anelli/c18-M13-romeo.mp4",
-   "battuta_s": 1.910811,
-   "db": -9,
+   "anello": "c18-T22-ridendo",
+   "file": "anelli/c18-T22-ridendo.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8,
    "ripeti": false
   }
  ],
@@ -358,13 +345,13 @@
    "car": 0,
    "car_fine": 846,
    "id": "D1",
-   "file": "rumori/porta_apre-3.mp4",
+   "file": "rumori/porta_cauta.mp4",
    "db": -14.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "La porta si apre piano"
   },
   {
@@ -372,12 +359,12 @@
    "car_fine": 2140,
    "id": "D2",
    "file": "rumori/sedia-6.mp4",
-   "db": -9.5,
+   "db": -17.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.46,
    "nome": "Le offre la sedia"
   },
   {
@@ -385,51 +372,25 @@
    "car_fine": 3059,
    "id": "D3",
    "file": "rumori/sedia-2.mp4",
-   "db": -21.8,
+   "db": -24.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
+   "durata_min_s": 1.5,
    "nome": "La sedia di Sonia"
-  },
-  {
-   "car": 6006,
-   "car_fine": 6135,
-   "id": "D4",
-   "file": "rumori/carrozza_passa-3-fuori.mp4",
-   "db": -9.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza, giù in strada"
-  },
-  {
-   "car": 7178,
-   "car_fine": 7234,
-   "id": "D5",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -4.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Dunia si volta sulle scale"
   },
   {
    "car": 9145,
    "car_fine": 9271,
    "id": "D6",
-   "file": "rumori/carrozza_passa-4.mp4",
-   "db": -11.5,
+   "file": "rumori/carrozza_passa-3.mp4",
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
+   "durata_max_s": 8.99,
+   "durata_min_s": 8.99,
    "nome": "Attenta, una carrozza"
   },
   {
@@ -437,38 +398,25 @@
    "car_fine": 12624,
    "id": "D7",
    "file": "rumori/scale_pietra-1-parte.mp4",
-   "db": -5.7,
+   "db": -11.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Scendono tutti e tre"
-  },
-  {
-   "car": 14986,
-   "car_fine": 15063,
-   "id": "D8",
-   "file": "rumori/passi_pietra-5.mp4",
-   "db": -0.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "La segue a cinque passi"
   },
   {
    "car": 16202,
    "car_fine": 16294,
    "id": "D9",
    "file": "rumori/campanello_casa-5.mp4",
-   "db": -1.4,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
+   "durata_max_s": 2.5100000000000002,
+   "durata_min_s": 2.5100000000000002,
    "nome": "Suona al numero otto"
   },
   {
@@ -476,52 +424,14 @@
    "car_fine": 16754,
    "id": "D10",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -14.5,
+   "db": -25.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_min_s": 0.91,
    "nome": "Sonia sguscia dentro"
-  },
-  {
-   "car": 17755,
-   "car_fine": 17990,
-   "id": "D11",
-   "file": "rumori/carrozza_passa-2-lontano.mp4",
-   "db": -14.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 9.0,
-   "durata_min_s": 6.3,
-   "nome": "Una carrozza"
-  },
-  {
-   "car": 20234,
-   "car_fine": 20336,
-   "id": "D12",
-   "file": "rumori/passi_pietra-2.mp4",
-   "db": -3.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Camminano, senza parlare"
-  },
-  {
-   "car": 22330,
-   "car_fine": 22400,
-   "id": "D13",
-   "file": "rumori/risate-1.mp4",
-   "db": -16.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Entrano ridendo"
   }
- ]
+ ],
+ "cinema": []
 }

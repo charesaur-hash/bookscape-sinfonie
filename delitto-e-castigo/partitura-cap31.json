@@ -3,204 +3,246 @@
  "capitolo": 31,
  "titolo": "Parte quinta, capitolo V",
  "caratteri": 26974,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1899,
-   "titolo": "Uscita di senno",
+   "c1": 1994,
+   "titolo": "Un organetto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 1899,
-   "c1": 3420,
-   "titolo": "La cura logica",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 1994,
+   "c1": 3379,
+   "titolo": "Un errore logico",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 3420,
+   "c0": 3379,
    "c1": 4715,
-   "titolo": "Un chiodo che nessuno pianta",
+   "titolo": "Un chiodo",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 4715,
    "c1": 6193,
-   "titolo": "Dunia sulla soglia",
+   "titolo": "Chiamami",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 6193,
-   "c1": 7560,
-   "titolo": "Un gran bravo giovane",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 7560,
-   "c1": 9516,
-   "titolo": "Lo spettacolo sul ponte",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 9516,
-   "c1": 11572,
-   "titolo": "Il turbante e la penna di struzzo",
+   "c1": 7125,
+   "titolo": "Un testamento",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 7125,
+   "c1": 7975,
+   "titolo": "Un tramonto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 7975,
+   "c1": 8819,
+   "titolo": "Di corsa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8819,
+   "c1": 10615,
+   "titolo": "Sul ponte",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 10615,
+   "c1": 11572,
+   "titolo": "Alla seconda nota",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 11572,
-   "c1": 13509,
+   "c1": 14679,
    "titolo": "Che veda Pietroburgo",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 13509,
-   "c1": 15480,
-   "titolo": "Il calamaio",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 14679,
+   "c1": 17014,
+   "titolo": "Le romanze più scelte",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 15480,
-   "c1": 16596,
-   "titolo": "«Cinq sous»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 16596,
-   "c1": 17610,
-   "titolo": "Il biglietto verde",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 17610,
-   "c1": 18720,
+   "c0": 17014,
+   "c1": 18369,
    "titolo": "La licenza",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 18720,
-   "c1": 20427,
-   "titolo": "Il selciato",
+   "c0": 18369,
+   "c1": 19181,
+   "titolo": "Per mano",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 20427,
-   "c1": 21981,
-   "titolo": "A casa di Sonia",
+   "c0": 19181,
+   "c1": 20286,
+   "titolo": "Sul selciato",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 21981,
-   "c1": 23500,
-   "titolo": "La valle del Daghestan",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "c0": 20286,
+   "c1": 22584,
+   "titolo": "La seconda casa a destra",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 23500,
-   "c1": 24500,
-   "titolo": "«Hanno sfiancato la cavalla»",
+   "c0": 22584,
+   "c1": 23899,
+   "titolo": "Giù nella valle",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 23899,
+   "c1": 24959,
+   "titolo": "Addio, cara",
    "umore": "morte",
    "colore": "#66788F"
   },
   {
-   "c0": 24500,
-   "c1": 25600,
-   "titolo": "Una proposta di Svidrigailov",
+   "c0": 24959,
+   "c1": 26974,
+   "titolo": "Due parole",
    "umore": "mistero",
    "colore": "#6A5FA8"
-  },
-  {
-   "c0": 25600,
-   "c1": 26974,
-   "titolo": "Dietro la parete",
-   "umore": "paura",
-   "colore": "#4F72A8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_fiume-1.mp4",
    "volume": [
     [
      0,
+     -16.5
+    ],
+    [
+     1892,
+     -16.5
+    ],
+    [
+     1922,
      -99
     ],
     [
-     1899,
-     -25.1
+     20397,
+     -99
     ],
     [
-     3420,
-     -99
+     20427,
+     -16.5
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     3420,
-     -18.2
+     1892,
+     -99
     ],
     [
-     7480,
+     1922,
+     -23.5
+    ],
+    [
+     3545,
+     -23.5
+    ],
+    [
+     3575,
      -99
     ]
    ]
   },
   {
    "id": "A3",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     7480,
-     -23.2
+     3545,
+     -99
     ],
     [
-     20427,
+     3575,
+     -29.9
+    ],
+    [
+     7505,
+     -29.9
+    ],
+    [
+     7535,
      -99
     ]
    ]
   },
   {
    "id": "A4",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     7505,
+     -99
+    ],
+    [
+     7535,
+     -17.2
+    ],
+    [
+     20397,
+     -17.2
+    ],
+    [
      20427,
-     -18.8
+     -99
     ]
    ]
   }
@@ -208,185 +250,185 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c31-M1-uscita-di-senno",
-   "file": "anelli/c31-M1-uscita-di-senno.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "anello": "c31-T1-uscita-di-senno",
+   "file": "anelli/c31-T1-uscita-di-senno.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
-   "car": 1899,
-   "anello": "c31-M2-la-cura-logica",
-   "file": "anelli/c31-M2-la-cura-logica.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "car": 948,
+   "anello": "c31-T2-un-organetto",
+   "file": "anelli/c31-T2-un-organetto.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
-   "car": 3420,
-   "anello": "c31-M3-un-chiodo",
-   "file": "anelli/c31-M3-un-chiodo.mp4",
-   "battuta_s": 2.0,
-   "db": -9
+   "car": 1994,
+   "anello": "c31-T3-un-errore-logico",
+   "file": "anelli/c31-T3-un-errore-logico.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
+  },
+  {
+   "car": 3379,
+   "anello": "c31-T4-un-chiodo",
+   "file": "anelli/c31-T4-un-chiodo.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
+  },
+  {
+   "car": 4219,
+   "anello": "c31-T5-meglio-solo",
+   "file": "anelli/c31-T5-meglio-solo.mp4",
+   "battuta_s": 2.608696,
+   "db": -17
   },
   {
    "car": 4715,
-   "anello": "c31-M4-dunia-sulla-soglia",
-   "file": "anelli/c31-M4-dunia-sulla-soglia.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
-  },
-  {
-   "car": 5248,
-   "anello": "c31-M4-dunia-sulla-soglia",
-   "file": "anelli/c31-M4-dunia-sulla-soglia.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c31-T6-chiamami",
+   "file": "anelli/c31-T6-chiamami.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 6193,
-   "anello": "c31-M5-un-gran-bravo-giovane",
-   "file": "anelli/c31-M5-un-gran-bravo-giovane.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c31-T7-un-testamento",
+   "file": "anelli/c31-T7-un-testamento.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 6578,
-   "anello": "c31-M5-un-gran-bravo-giovane",
-   "file": "anelli/c31-M5-un-gran-bravo-giovane.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 7125,
+   "anello": "c31-T8-un-tramonto",
+   "file": "anelli/c31-T8-un-tramonto.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 7560,
-   "anello": "c31-M6-lo-spettacolo-sul-ponte",
-   "file": "anelli/c31-M6-lo-spettacolo-sul-ponte.mp4",
-   "battuta_s": 3.333333,
-   "db": -12
+   "car": 7975,
+   "anello": "c31-T9-di-corsa",
+   "file": "anelli/c31-T9-di-corsa.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 8819,
-   "anello": "c31-M6-lo-spettacolo-sul-ponte",
-   "file": "anelli/c31-M6-lo-spettacolo-sul-ponte.mp4",
-   "battuta_s": 3.333333,
-   "db": -9
+   "anello": "c31-T10-sul-ponte",
+   "file": "anelli/c31-T10-sul-ponte.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.3
   },
   {
-   "car": 9516,
-   "anello": "c31-M7-il-turbante",
-   "file": "anelli/c31-M7-il-turbante.mp4",
+   "car": 10615,
+   "anello": "c31-T11-alla-seconda-nota",
+   "file": "anelli/c31-T11-alla-seconda-nota.mp4",
    "battuta_s": 1.956522,
-   "db": -9
+   "db": -11.8
   },
   {
    "car": 11572,
-   "anello": "c31-M8-che-veda-pietroburgo",
-   "file": "anelli/c31-M8-che-veda-pietroburgo.mp4",
-   "battuta_s": 1.428571,
-   "db": -12
+   "anello": "c31-T12-che-veda-pietroburgo",
+   "file": "anelli/c31-T12-che-veda-pietroburgo.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.3
   },
   {
    "car": 13126,
-   "anello": "c31-M8-che-veda-pietroburgo",
-   "file": "anelli/c31-M8-che-veda-pietroburgo.mp4",
-   "battuta_s": 1.428571,
-   "db": -9
+   "anello": "c31-T13-due-copechi",
+   "file": "anelli/c31-T13-due-copechi.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
-   "car": 13509,
-   "anello": "c31-M9-il-calamaio",
-   "file": "anelli/c31-M9-il-calamaio.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "car": 14679,
+   "anello": "c31-T14-le-piu-scelte",
+   "file": "anelli/c31-T14-le-piu-scelte.mp4",
+   "battuta_s": 1.956522,
+   "db": -13.7
   },
   {
-   "car": 15480,
-   "anello": "c31-M10-cinq-sous",
-   "file": "anelli/c31-M10-cinq-sous.mp4",
-   "battuta_s": 3.214286,
-   "db": -12
-  },
-  {
-   "car": 16596,
-   "anello": "c31-M11-il-biglietto-verde",
-   "file": "anelli/c31-M11-il-biglietto-verde.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "car": 15920,
+   "anello": "c31-T15-cinq-sous",
+   "file": "anelli/c31-T15-cinq-sous.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
   },
   {
    "car": 17014,
-   "anello": "c31-M11-il-biglietto-verde",
-   "file": "anelli/c31-M11-il-biglietto-verde.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "anello": "c31-T16-la-licenza",
+   "file": "anelli/c31-T16-la-licenza.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.3
   },
   {
-   "car": 17610,
-   "anello": "c31-M12-la-licenza",
-   "file": "anelli/c31-M12-la-licenza.mp4",
-   "battuta_s": 1.0,
-   "db": -12
+   "car": 18369,
+   "anello": "c31-T17-per-mano",
+   "file": "anelli/c31-T17-per-mano.mp4",
+   "battuta_s": 2.608696,
+   "db": -4.8
   },
   {
-   "car": 18720,
-   "anello": "c31-M13-il-selciato",
-   "file": "anelli/c31-M13-il-selciato.mp4",
-   "battuta_s": 2.727273,
-   "db": -8
+   "car": 19181,
+   "anello": "c31-T18-sul-selciato",
+   "file": "anelli/c31-T18-sul-selciato.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 19518,
-   "anello": "c31-M13-il-selciato",
-   "file": "anelli/c31-M13-il-selciato.mp4",
-   "battuta_s": 2.727273,
-   "db": -11
+   "car": 20286,
+   "anello": "c31-T19-la-seconda-casa",
+   "file": "anelli/c31-T19-la-seconda-casa.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 20427,
-   "anello": "c31-M14-a-casa-di-sonia",
-   "file": "anelli/c31-M14-a-casa-di-sonia.mp4",
-   "battuta_s": 1.904762,
-   "db": -9
+   "car": 21510,
+   "anello": "c31-T20-i-bambini",
+   "file": "anelli/c31-T20-i-bambini.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 21981,
-   "anello": "c31-M15-la-valle-del-daghestan",
-   "file": "anelli/c31-M15-la-valle-del-daghestan.mp4",
-   "battuta_s": 2.368421,
-   "db": -12
+   "car": 22584,
+   "anello": "c31-T21-glissez",
+   "file": "anelli/c31-T21-glissez.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.7
   },
   {
-   "car": 23500,
-   "anello": "c31-M16-hanno-sfiancato-la-cavalla",
-   "file": "anelli/c31-M16-hanno-sfiancato-la-cavalla.mp4",
-   "battuta_s": 2.068966,
-   "db": -10
+   "car": 23447,
+   "anello": "c31-T22-giu-nella-valle",
+   "file": "anelli/c31-T22-giu-nella-valle.mp4",
+   "battuta_s": 2.608696,
+   "db": -4.8
   },
   {
-   "car": 24080,
-   "anello": "c31-M16-hanno-sfiancato-la-cavalla",
-   "file": "anelli/c31-M16-hanno-sfiancato-la-cavalla.mp4",
-   "battuta_s": 2.068966,
-   "db": -7
+   "car": 23899,
+   "anello": "c31-T23-la-cavalla",
+   "file": "anelli/c31-T23-la-cavalla.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.5
   },
   {
-   "car": 24500,
-   "anello": "c31-M17-una-proposta-di-svidrigailov",
-   "file": "anelli/c31-M17-una-proposta-di-svidrigailov.mp4",
-   "battuta_s": 4.285714,
-   "db": -9
+   "car": 24274,
+   "anello": "c31-T24-l-attestato",
+   "file": "anelli/c31-T24-l-attestato.mp4",
+   "battuta_s": 1.956522,
+   "db": -17
   },
   {
-   "car": 25211,
-   "anello": "c31-M17-una-proposta-di-svidrigailov",
-   "file": "anelli/c31-M17-una-proposta-di-svidrigailov.mp4",
-   "battuta_s": 4.285714,
-   "db": -12
+   "car": 24959,
+   "anello": "c31-T25-due-parole",
+   "file": "anelli/c31-T25-due-parole.mp4",
+   "battuta_s": 1.956522,
+   "db": -15.5
   },
   {
-   "car": 25600,
-   "anello": "c31-M18-dietro-la-parete",
-   "file": "anelli/c31-M18-dietro-la-parete.mp4",
-   "battuta_s": 5.085185,
-   "db": -11,
+   "car": 26256,
+   "anello": "c31-T26-una-parete",
+   "file": "anelli/c31-T26-una-parete.mp4",
+   "battuta_s": 2.105263,
+   "db": -15.5,
    "ripeti": false
   }
  ],
@@ -396,77 +438,51 @@
    "car_fine": 1993,
    "id": "D1",
    "file": "rumori/porta_sbatte-4.mp4",
-   "db": -5.1,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.55,
-   "durata_min_s": 0.39,
-   "nome": "Sonia scappa via"
-  },
-  {
-   "car": 2442,
-   "car_fine": 2555,
-   "id": "D2",
-   "file": "rumori/passi_pietra-4.mp4",
-   "db": -12.4,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi sul marciapiede"
+   "durata_max_s": 0.54,
+   "durata_min_s": 0.54,
+   "nome": "Sonia scappa via"
   },
   {
    "car": 3844,
    "car_fine": 4218,
    "id": "D3",
    "file": "rumori/martello-1-lontano.mp4",
-   "db": -8.2,
+   "db": -17.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "Colpi secchi nel cortile"
   },
   {
    "car": 4776,
    "car_fine": 5037,
    "id": "D4",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -4.4,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "Dunia apre la porta"
-  },
-  {
-   "car": 4913,
-   "car_fine": 5037,
-   "id": "D5",
-   "file": "rumori/sedia-3.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Dunia si siede"
   },
   {
    "car": 6599,
    "car_fine": 6677,
    "id": "D6",
    "file": "rumori/porta_chiude-2.mp4",
-   "db": -5.0,
+   "db": -14.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.57,
-   "durata_min_s": 0.4,
+   "durata_min_s": 0.57,
    "nome": "Dunia se ne va"
   },
   {
@@ -474,116 +490,77 @@
    "car_fine": 8058,
    "id": "D7",
    "file": "rumori/passi_corsa-1.mp4",
-   "db": -5.6,
+   "db": -8.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Lebesiatnicov di corsa"
-  },
-  {
-   "car": 10004,
-   "car_fine": 11571,
-   "id": "D8",
-   "file": "rumori/risate-1-lontano.mp4",
-   "db": -18.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "La gente ride"
   },
   {
    "car": 10352,
    "car_fine": 11571,
    "id": "D9",
    "file": "rumori/mani_battute-4.mp4",
-   "db": -7.2,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "Caterina batte le mani"
   },
   {
    "car": 11620,
    "car_fine": 13125,
    "id": "D10",
-   "file": "rumori/tosse-4.mp4",
-   "db": -13.6,
+   "file": "rumori/tosse-3.mp4",
+   "db": -8.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "La tosse"
-  },
-  {
-   "car": 13203,
-   "car_fine": 13508,
-   "id": "D11",
-   "file": "rumori/bambino_piange-2.mp4",
-   "db": -14.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Un bambino piange"
   },
   {
    "car": 14175,
    "car_fine": 15622,
    "id": "D12",
    "file": "rumori/monete-2.mp4",
-   "db": -4.4,
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
+   "durata_min_s": 1.68,
    "nome": "Due copechi"
   },
   {
    "car": 15937,
    "car_fine": 16520,
    "id": "D13",
-   "file": "rumori/tosse-2.mp4",
-   "db": -15.3,
+   "file": "rumori/tosse-3.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "La tosse"
-  },
-  {
-   "car": 16873,
-   "car_fine": 17013,
-   "id": "D14",
-   "file": "rumori/foglio-4.mp4",
-   "db": -5.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Il biglietto verde"
   },
   {
    "car": 18916,
    "car_fine": 19056,
    "id": "D15",
    "file": "rumori/passi_corsa-2.mp4",
-   "db": -4.9,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Corre dietro ai bambini"
   },
   {
@@ -591,12 +568,12 @@
    "car_fine": 19202,
    "id": "D16",
    "file": "rumori/caduta-3.mp4",
-   "db": -3.3,
+   "db": -14.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_max_s": 0.8,
+   "durata_min_s": 0.8,
    "nome": "Cade sul selciato"
   },
   {
@@ -604,52 +581,14 @@
    "car_fine": 19517,
    "id": "D17",
    "file": "rumori/folla_accorre-2.mp4",
-   "db": -14.6,
+   "db": -20.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
+   "durata_max_s": 6.01,
+   "durata_min_s": 6.01,
    "nome": "La gente si affolla"
-  },
-  {
-   "car": 20799,
-   "car_fine": 21296,
-   "id": "D18",
-   "file": "rumori/scale_pietra-2.mp4",
-   "db": -1.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "La portano su"
-  },
-  {
-   "car": 22708,
-   "car_fine": 22776,
-   "id": "D19",
-   "file": "rumori/respiro_malato-4.mp4",
-   "db": -14.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Il respiro"
-  },
-  {
-   "car": 24411,
-   "car_fine": 24777,
-   "id": "D20",
-   "file": "rumori/singhiozzo-4.mp4",
-   "db": -11.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Paolina piange"
   }
- ]
+ ],
+ "cinema": []
 }

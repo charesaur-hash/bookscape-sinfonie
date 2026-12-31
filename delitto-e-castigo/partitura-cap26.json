@@ -3,41 +3,47 @@
  "capitolo": 26,
  "titolo": "Parte quarta, capitolo VI",
  "caratteri": 14406,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 749,
-   "titolo": "Dietro la porta",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 749,
-   "c1": 2140,
-   "titolo": "«Sono io l’assassino»",
-   "umore": "morte",
-   "colore": "#66788F"
-  },
-  {
-   "c0": 2140,
-   "c1": 3367,
-   "titolo": "«Non è lui che parla»",
+   "c1": 1521,
+   "titolo": "Un trambusto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3367,
-   "c1": 5448,
-   "titolo": "Come Dio vorrà",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c0": 1521,
+   "c1": 2165,
+   "titolo": "In ginocchio",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 5448,
+   "c0": 2165,
+   "c1": 3145,
+   "titolo": "Rispondi a me",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3145,
+   "c1": 5274,
+   "titolo": "Verso la porta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5274,
    "c1": 6616,
    "titolo": "Il lato comico",
    "umore": "festosa",
@@ -45,52 +51,95 @@
   },
   {
    "c0": 6616,
-   "c1": 8800,
+   "c1": 7332,
    "titolo": "Un respiro",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
-   "c0": 8800,
+   "c0": 7332,
+   "c1": 9175,
+   "titolo": "I meccanismi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9175,
    "c1": 9601,
-   "titolo": "«Oggi, oggi!»",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Oggi, oggi!",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 9601,
-   "c1": 10440,
-   "titolo": "L’uomo sbucato da sotto terra",
+   "c1": 10441,
+   "titolo": "Senza rumore",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 10440,
-   "c1": 12546,
-   "titolo": "«Perdono»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "c0": 10441,
+   "c1": 11441,
+   "titolo": "Un inchino",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 12546,
-   "c1": 14406,
+   "c0": 11441,
+   "c1": 12404,
+   "titolo": "Niente di concreto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12404,
+   "c1": 13891,
    "titolo": "Dietro il tramezzo",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 13891,
+   "c1": 14406,
+   "titolo": "Giù per le scale",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_orologio-1.mp4",
+   "file": "rumori/L_strada_carri.mp4",
    "volume": [
     [
      0,
-     -21.8
+     -19.2
     ],
     [
-     6400,
+     6586,
+     -19.2
+    ],
+    [
+     6616,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_cortile_sotto.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6586,
+     -99
+    ],
+    [
+     6616,
+     -29.3
     ]
    ]
   }
@@ -98,115 +147,115 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c26-M1-dietro-la-porta",
-   "file": "anelli/c26-M1-dietro-la-porta.mp4",
-   "battuta_s": 0.952381,
-   "db": -9
+   "anello": "c26-T1-un-trambusto",
+   "file": "anelli/c26-T1-un-trambusto.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
-   "car": 749,
-   "anello": "c26-M2-sono-io-l-assassino",
-   "file": "anelli/c26-M2-sono-io-l-assassino.mp4",
-   "battuta_s": 4.761905,
-   "db": -8
+   "car": 528,
+   "anello": "c26-T2-un-uomo-pallido",
+   "file": "anelli/c26-T2-un-uomo-pallido.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.3
   },
   {
-   "car": 1421,
-   "anello": "c26-M2-sono-io-l-assassino",
-   "file": "anelli/c26-M2-sono-io-l-assassino.mp4",
-   "battuta_s": 4.761905,
-   "db": -11
+   "car": 1521,
+   "anello": "c26-T3-in-ginocchio",
+   "file": "anelli/c26-T3-in-ginocchio.mp4",
+   "battuta_s": 3.157895,
+   "db": -4.8
   },
   {
-   "car": 2140,
-   "anello": "c26-M3-non-e-lui-che-parla",
-   "file": "anelli/c26-M3-non-e-lui-che-parla.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "car": 2165,
+   "anello": "c26-T4-rispondi-a-me",
+   "file": "anelli/c26-T4-rispondi-a-me.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 2592,
-   "anello": "c26-M3-non-e-lui-che-parla",
-   "file": "anelli/c26-M3-non-e-lui-che-parla.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
-  },
-  {
-   "car": 3367,
-   "anello": "c26-M4-come-dio-vorra",
-   "file": "anelli/c26-M4-come-dio-vorra.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 3145,
+   "anello": "c26-T5-tremate-anche-voi",
+   "file": "anelli/c26-T5-tremate-anche-voi.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
    "car": 4234,
-   "anello": "c26-M4-come-dio-vorra",
-   "file": "anelli/c26-M4-come-dio-vorra.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c26-T6-una-parolina",
+   "file": "anelli/c26-T6-una-parolina.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 4637,
-   "anello": "c26-M4-come-dio-vorra",
-   "file": "anelli/c26-M4-come-dio-vorra.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
-  },
-  {
-   "car": 5448,
-   "anello": "c26-M5-il-lato-comico",
-   "file": "anelli/c26-M5-il-lato-comico.mp4",
-   "battuta_s": 2.678571,
-   "db": -12
+   "car": 5274,
+   "anello": "c26-T7-il-lato-comico",
+   "file": "anelli/c26-T7-il-lato-comico.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
    "car": 6616,
-   "anello": "c26-M6-un-respiro",
-   "file": "anelli/c26-M6-un-respiro.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c26-T8-un-respiro",
+   "file": "anelli/c26-T8-un-respiro.mp4",
+   "battuta_s": 3.157895,
+   "db": -17
   },
   {
-   "car": 8800,
-   "anello": "c26-M7-oggi-oggi",
-   "file": "anelli/c26-M7-oggi-oggi.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "car": 7332,
+   "anello": "c26-T9-i-meccanismi",
+   "file": "anelli/c26-T9-i-meccanismi.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
+  },
+  {
+   "car": 8371,
+   "anello": "c26-T10-dove-ora",
+   "file": "anelli/c26-T10-dove-ora.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
+  },
+  {
+   "car": 9175,
+   "anello": "c26-T11-oggi-oggi",
+   "file": "anelli/c26-T11-oggi-oggi.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.8
   },
   {
    "car": 9601,
-   "anello": "c26-M8-sbucato-da-sotto-terra",
-   "file": "anelli/c26-M8-sbucato-da-sotto-terra.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "anello": "c26-T12-senza-rumore",
+   "file": "anelli/c26-T12-senza-rumore.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 10440,
-   "anello": "c26-M9-perdono",
-   "file": "anelli/c26-M9-perdono.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 10441,
+   "anello": "c26-T13-perdono",
+   "file": "anelli/c26-T13-perdono.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.5
   },
   {
-   "car": 11115,
-   "anello": "c26-M9-perdono",
-   "file": "anelli/c26-M9-perdono.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 11441,
+   "anello": "c26-T14-niente-di-concreto",
+   "file": "anelli/c26-T14-niente-di-concreto.mp4",
+   "battuta_s": 3.157895,
+   "db": -10
   },
   {
-   "car": 12192,
-   "anello": "c26-M9-perdono",
-   "file": "anelli/c26-M9-perdono.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 12404,
+   "anello": "c26-T15-dietro-il-tramezzo",
+   "file": "anelli/c26-T15-dietro-il-tramezzo.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.7
   },
   {
-   "car": 12546,
-   "anello": "c26-M10-dietro-il-tramezzo",
-   "file": "anelli/c26-M10-dietro-il-tramezzo.mp4",
-   "battuta_s": 1.475397,
-   "db": -12,
+   "car": 13891,
+   "anello": "c26-T16-un-altro-inchino",
+   "file": "anelli/c26-T16-un-altro-inchino.mp4",
+   "battuta_s": 3.157895,
+   "db": -17,
    "ripeti": false
   }
  ],
@@ -216,143 +265,79 @@
    "car_fine": 195,
    "id": "D1",
    "file": "rumori/porta_sbatte-4.mp4",
-   "db": -1.9,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.55,
-   "durata_min_s": 0.39,
-   "nome": "La porta cede"
-  },
-  {
-   "car": 1160,
-   "car_fine": 1288,
-   "id": "D2",
-   "file": "rumori/stivali-4.mp4",
-   "db": -6.0,
+   "db": -12.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Il gendarme dietro di lui"
+   "durata_max_s": 0.54,
+   "durata_min_s": 0.54,
+   "nome": "La porta cede"
   },
   {
    "car": 1573,
    "car_fine": 1582,
    "id": "D3",
    "file": "rumori/caduta-3.mp4",
-   "db": -6.1,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_max_s": 0.8,
+   "durata_min_s": 0.8,
    "nome": "In ginocchio"
-  },
-  {
-   "car": 3345,
-   "car_fine": 3401,
-   "id": "D4",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -4.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Porfirio corre verso di lui"
   },
   {
    "car": 4607,
    "car_fine": 4663,
    "id": "D5",
    "file": "rumori/scale_pietra-2.mp4",
-   "db": -2.5,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Porfirio lo rincorre"
   },
   {
    "car": 6696,
    "car_fine": 7331,
    "id": "D6",
-   "file": "rumori/letto_sposta-4.mp4",
-   "db": -7.2,
+   "file": "rumori/letto_sposta-2.mp4",
+   "db": -22.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Si getta sul divano"
-  },
-  {
-   "car": 7568,
-   "car_fine": 8370,
-   "id": "D7",
-   "file": "rumori/legno_scricchiola-4.mp4",
-   "db": -10.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.42,
-   "durata_min_s": 1.69,
-   "nome": "Il divano scricchiola"
   },
   {
    "car": 9621,
    "car_fine": 9874,
    "id": "D8",
    "file": "rumori/maniglia-4.mp4",
-   "db": -1.1,
+   "db": -11.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.24,
-   "durata_min_s": 1.57,
+   "durata_max_s": 2.2300000000000004,
+   "durata_min_s": 2.2300000000000004,
    "nome": "La maniglia si muove da sola"
-  },
-  {
-   "car": 10474,
-   "car_fine": 10528,
-   "id": "D9",
-   "file": "rumori/abito-6.mp4",
-   "db": -10.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Si inchina fino a terra"
-  },
-  {
-   "car": 13569,
-   "car_fine": 13790,
-   "id": "D10",
-   "file": "rumori/sedia-2-lontano.mp4",
-   "db": -24.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "La sedia dietro il tramezzo"
   },
   {
    "car": 14245,
    "car_fine": 14405,
    "id": "D11",
-   "file": "rumori/scale-1-parte.mp4",
-   "db": -5.9,
+   "file": "rumori/scale_pietra-1-parte.mp4",
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Giù per le scale"
   }
- ]
+ ],
+ "cinema": []
 }

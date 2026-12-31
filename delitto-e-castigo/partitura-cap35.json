@@ -3,87 +3,184 @@
  "capitolo": 35,
  "titolo": "Parte sesta, capitolo IV",
  "caratteri": 24282,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2250,
-   "titolo": "Il contratto di Marta Petrovna",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c1": 1691,
+   "titolo": "Un contratto",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 2250,
-   "c1": 5106,
-   "titolo": "La pietà è un rischio",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "c0": 1691,
+   "c1": 2578,
+   "titolo": "Oraison funèbre",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 5106,
-   "c1": 7400,
-   "titolo": "L’uccellino nella gabbia",
+   "c0": 2578,
+   "c1": 3886,
+   "titolo": "La governante",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3886,
+   "c1": 4445,
+   "titolo": "Dicerie",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 4445,
+   "c1": 5645,
+   "titolo": "L'uccellino",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 7400,
-   "c1": 9800,
-   "titolo": "L’adulazione",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 9800,
-   "c1": 12120,
-   "titolo": "Quello sguardo, in sogno",
+   "c0": 5645,
+   "c1": 6617,
+   "titolo": "Nel deserto d'Egitto",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 12120,
-   "c1": 13485,
-   "titolo": "Il pugno sulla tavola",
+   "c0": 6617,
+   "c1": 7620,
+   "titolo": "Parascia",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 13485,
-   "c1": 16100,
-   "titolo": "Una promessa di matrimonio",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 7620,
+   "c1": 8050,
+   "titolo": "Lezioni di morale",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 16100,
+   "c0": 8050,
+   "c1": 8582,
+   "titolo": "L'adulazione",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 8582,
+   "c1": 9814,
+   "titolo": "Una signora virtuosa",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 9814,
+   "c1": 10391,
+   "titolo": "Un certo fuoco",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10391,
+   "c1": 10913,
+   "titolo": "Quello sguardo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10913,
+   "c1": 12120,
+   "titolo": "La furia",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 12120,
+   "c1": 13113,
+   "titolo": "Un angolino nascosto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13113,
+   "c1": 14445,
+   "titolo": "Di chi avete paura?",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 14445,
+   "c1": 15967,
+   "titolo": "La Resslich",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 15967,
+   "c1": 17730,
+   "titolo": "La riverenza",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 17730,
    "c1": 18969,
-   "titolo": "Una sposa bambina",
+   "titolo": "Sedici anni",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 18969,
-   "c1": 20600,
-   "titolo": "Come se fosse niente",
-   "umore": "paura",
-   "colore": "#4F72A8"
-  },
-  {
-   "c0": 20600,
-   "c1": 22480,
-   "titolo": "Una bambina che piange",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 22480,
-   "c1": 24282,
-   "titolo": "A destra, verso il Mercato",
+   "c1": 19746,
+   "titolo": "Un povero peccatore",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 19746,
+   "c1": 20621,
+   "titolo": "Angolini nascosti",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 20621,
+   "c1": 21768,
+   "titolo": "Il cancan",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 21768,
+   "c1": 22559,
+   "titolo": "Persone per bene",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 22559,
+   "c1": 23722,
+   "titolo": "Ancora Schiller",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 23722,
+   "c1": 24282,
+   "titolo": "Voi di là, io di qua",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
@@ -93,7 +190,11 @@
    "volume": [
     [
      0,
-     -25.9
+     -25
+    ],
+    [
+     23692,
+     -25
     ],
     [
      23722,
@@ -103,10 +204,14 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada-2.mp4",
+   "file": "rumori/L_strada_sera.mp4",
    "volume": [
     [
      0,
+     -99
+    ],
+    [
+     23692,
      -99
     ],
     [
@@ -119,194 +224,186 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c35-M1-il-contratto-di-marta-petrovna",
-   "file": "anelli/c35-M1-il-contratto-di-marta-petrovna.mp4",
-   "battuta_s": 2.678571,
-   "db": -12
+   "anello": "c35-T1-sei-articoli",
+   "file": "anelli/c35-T1-sei-articoli.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.7
   },
   {
-   "car": 2250,
-   "anello": "c35-M2-la-pieta-e-un-rischio",
-   "file": "anelli/c35-M2-la-pieta-e-un-rischio.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "car": 1691,
+   "anello": "c35-T2-oraison-funebre",
+   "file": "anelli/c35-T2-oraison-funebre.mp4",
+   "battuta_s": 1.730769,
+   "db": -17
   },
   {
-   "car": 5106,
-   "anello": "c35-M3-l-uccellino-nella-gabbia",
-   "file": "anelli/c35-M3-l-uccellino-nella-gabbia.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "car": 2578,
+   "anello": "c35-T3-vostra-sorella",
+   "file": "anelli/c35-T3-vostra-sorella.mp4",
+   "battuta_s": 1.730769,
+   "db": -11.8
   },
   {
-   "car": 7400,
-   "anello": "c35-M4-l-adulazione",
-   "file": "anelli/c35-M4-l-adulazione.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 3886,
+   "anello": "c35-T4-una-scintilla-sinistra",
+   "file": "anelli/c35-T4-una-scintilla-sinistra.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
   },
   {
-   "car": 9800,
-   "anello": "c35-M5-quello-sguardo-in-sogno",
-   "file": "anelli/c35-M5-quello-sguardo-in-sogno.mp4",
-   "battuta_s": 5.0,
-   "db": -11
+   "car": 4445,
+   "anello": "c35-T5-l-uccellino",
+   "file": "anelli/c35-T5-l-uccellino.mp4",
+   "battuta_s": 1.730769,
+   "db": -15.5
+  },
+  {
+   "car": 5645,
+   "anello": "c35-T6-trent-anni-nel-deserto",
+   "file": "anelli/c35-T6-trent-anni-nel-deserto.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 6617,
+   "anello": "c35-T7-parascia",
+   "file": "anelli/c35-T7-parascia.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 7620,
+   "anello": "c35-T8-le-paternali",
+   "file": "anelli/c35-T8-le-paternali.mp4",
+   "battuta_s": 1.730769,
+   "db": -15.5
+  },
+  {
+   "car": 8050,
+   "anello": "c35-T9-tutte-le-note-false",
+   "file": "anelli/c35-T9-tutte-le-note-false.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.7
+  },
+  {
+   "car": 8582,
+   "anello": "c35-T10-la-signora-virtuosa",
+   "file": "anelli/c35-T10-la-signora-virtuosa.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 9814,
+   "anello": "c35-T11-un-certo-fuoco",
+   "file": "anelli/c35-T11-un-certo-fuoco.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
+  },
+  {
+   "car": 10391,
+   "anello": "c35-T12-quello-sguardo",
+   "file": "anelli/c35-T12-quello-sguardo.mp4",
+   "battuta_s": 1.730769,
+   "db": -18
+  },
+  {
+   "car": 10913,
+   "anello": "c35-T13-la-furia",
+   "file": "anelli/c35-T13-la-furia.mp4",
+   "battuta_s": 1.730769,
+   "db": -6.5
   },
   {
    "car": 12120,
-   "anello": "c35-M6-il-pugno-sulla-tavola",
-   "file": "anelli/c35-M6-il-pugno-sulla-tavola.mp4",
-   "battuta_s": 1.363636,
-   "db": -11
+   "anello": "c35-T14-per-mia-sorella",
+   "file": "anelli/c35-T14-per-mia-sorella.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.7
   },
   {
-   "car": 13485,
-   "anello": "c35-M7-una-promessa-di-matrimonio",
-   "file": "anelli/c35-M7-una-promessa-di-matrimonio.mp4",
-   "battuta_s": 4.5,
-   "db": -12
+   "car": 13113,
+   "anello": "c35-T15-la-bottiglia",
+   "file": "anelli/c35-T15-la-bottiglia.mp4",
+   "battuta_s": 1.730769,
+   "db": -10
   },
   {
-   "car": 16100,
-   "anello": "c35-M8-una-sposa-bambina",
-   "file": "anelli/c35-M8-una-sposa-bambina.mp4",
-   "battuta_s": 2.0,
-   "db": -12
+   "car": 14445,
+   "anello": "c35-T16-ipocondria",
+   "file": "anelli/c35-T16-ipocondria.mp4",
+   "battuta_s": 1.730769,
+   "db": -17
+  },
+  {
+   "car": 15967,
+   "anello": "c35-T17-la-riverenza",
+   "file": "anelli/c35-T17-la-riverenza.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.7
+  },
+  {
+   "car": 17730,
+   "anello": "c35-T18-sedici-anni",
+   "file": "anelli/c35-T18-sedici-anni.mp4",
+   "battuta_s": 1.730769,
+   "db": -17
   },
   {
    "car": 18969,
-   "anello": "c35-M9-il-suo-amore-per-i-bambini",
-   "file": "anelli/c35-M9-il-suo-amore-per-i-bambini.mp4",
-   "battuta_s": 2.0,
-   "db": -12
+   "anello": "c35-T19-e-perche-no",
+   "file": "anelli/c35-T19-e-perche-no.mp4",
+   "battuta_s": 1.730769,
+   "db": -11.8
   },
   {
-   "car": 20600,
-   "anello": "c35-M10-una-bambina-che-piange",
-   "file": "anelli/c35-M10-una-bambina-che-piange.mp4",
-   "battuta_s": 2.142857,
-   "db": -11
+   "car": 19746,
+   "anello": "c35-T20-il-profumo-della-citta",
+   "file": "anelli/c35-T20-il-profumo-della-citta.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.7
   },
   {
-   "car": 22480,
-   "anello": "c35-M11-verso-il-mercato",
-   "file": "anelli/c35-M11-verso-il-mercato.mp4",
-   "battuta_s": 3.531373,
-   "db": -12,
-   "ripeti": false
+   "car": 20621,
+   "anello": "c35-T21-il-cancan",
+   "file": "anelli/c35-T21-il-cancan.mp4",
+   "battuta_s": 1.73913,
+   "db": -6.5
+  },
+  {
+   "car": 21768,
+   "anello": "c35-T22-le-persone-per-bene",
+   "file": "anelli/c35-T22-le-persone-per-bene.mp4",
+   "battuta_s": 1.730769,
+   "db": -18
+  },
+  {
+   "car": 22559,
+   "anello": "c35-T23-evviva-schiller",
+   "file": "anelli/c35-T23-evviva-schiller.mp4",
+   "battuta_s": 1.730769,
+   "db": -8.3
   },
   {
    "car": 23722,
-   "anello": "c35-M11-verso-il-mercato",
-   "file": "anelli/c35-M11-verso-il-mercato.mp4",
-   "battuta_s": 3.531373,
-   "db": -9,
+   "anello": "c35-T24-voi-di-la-io-di-qua",
+   "file": "anelli/c35-T24-voi-di-la-io-di-qua.mp4",
+   "battuta_s": 1.730769,
+   "db": -15.5,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 462,
-   "car_fine": 3885,
-   "id": "D1",
-   "file": "rumori/bicchiere-1.mp4",
-   "db": -8.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "Il bicchiere"
-  },
-  {
-   "car": 1061,
-   "car_fine": 3885,
-   "id": "D2",
-   "file": "rumori/biliardo-1-fuori.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Il biliardo, di là"
-  },
-  {
-   "car": 4280,
-   "car_fine": 4359,
-   "id": "D3",
-   "file": "rumori/risate-1-fuori.mp4",
-   "db": -21.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Ridono di là"
-  },
-  {
-   "car": 6502,
-   "car_fine": 12119,
-   "id": "D4",
-   "file": "rumori/vino-1.mp4",
-   "db": -15.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Si versa da bere"
-  },
-  {
-   "car": 8058,
-   "car_fine": 12119,
-   "id": "D5",
-   "file": "rumori/biliardo-2-fuori.mp4",
-   "db": -14.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Ancora il biliardo"
-  },
-  {
-   "car": 8948,
-   "car_fine": 12119,
-   "id": "D6",
-   "file": "rumori/monete-2-fuori.mp4",
-   "db": -11.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
-   "nome": "Monete sul banco"
-  },
-  {
-   "car": 10700,
-   "car_fine": 12119,
-   "id": "D7",
-   "file": "rumori/abito-4-lontano.mp4",
-   "db": -7.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Un fruscio di stoffa"
-  },
-  {
    "car": 12162,
    "car_fine": 12411,
    "id": "D8",
-   "file": "rumori/tavolo_colpo-2.mp4",
-   "db": -8.0,
+   "file": "rumori/tavolo_colpo-4.mp4",
+   "db": -17.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.0,
-   "durata_min_s": 0.7,
+   "durata_max_s": 0.63,
+   "durata_min_s": 0.63,
    "nome": "Il pugno sulla tavola"
   },
   {
@@ -314,51 +411,38 @@
    "car_fine": 13594,
    "id": "D9",
    "file": "rumori/vetro_rompe-2-fuori.mp4",
-   "db": -6.7,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.82,
-   "durata_min_s": 0.57,
+   "durata_min_s": 0.82,
    "nome": "La bottiglia dalla finestra"
   },
   {
-   "car": 17783,
-   "car_fine": 18968,
-   "id": "D10",
-   "file": "rumori/biliardo-3-fuori.mp4",
-   "db": -9.7,
+   "car": 13572,
+   "car_fine": 14272,
+   "id": "N1",
+   "file": "rumori/vino-1.mp4",
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Una partita, di là"
-  },
-  {
-   "car": 19610,
-   "car_fine": 22558,
-   "id": "D11",
-   "file": "rumori/legno_scricchiola-1.mp4",
-   "db": -15.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.56,
-   "durata_min_s": 1.79,
-   "nome": "Il tavolo scricchiola"
+   "durata_max_s": 3.5,
+   "durata_min_s": 3.5,
+   "nome": "L'acqua"
   },
   {
    "car": 22980,
    "car_fine": 23004,
    "id": "D12",
    "file": "rumori/monete-2.mp4",
-   "db": -4.3,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
+   "durata_min_s": 1.68,
    "nome": "Il conto"
   },
   {
@@ -366,13 +450,14 @@
    "car_fine": 24104,
    "id": "D13",
    "file": "rumori/passi_pietra-1.mp4",
-   "db": -0.9,
+   "db": -15.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "In strada"
   }
- ]
+ ],
+ "cinema": []
 }

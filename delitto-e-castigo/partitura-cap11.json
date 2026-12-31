@@ -3,97 +3,143 @@
  "capitolo": 11,
  "titolo": "Parte seconda, capitolo IV",
  "caratteri": 21398,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1776,
-   "titolo": "Zosimov",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c1": 1951,
+   "titolo": "Tutto largo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1776,
+   "c0": 1951,
    "c1": 4425,
-   "titolo": "L’inaugurazione",
+   "titolo": "L'inaugurazione",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 4425,
-   "c1": 6423,
-   "titolo": "I fiorellini della tappezzeria",
+   "c1": 5000,
+   "titolo": "Un imbianchino",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5000,
+   "c1": 5754,
+   "titolo": "Un fiorellino",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 6423,
+   "c0": 5754,
    "c1": 7838,
-   "titolo": "Rasumihin s’infiamma",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "titolo": "Campati in aria",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 7838,
    "c1": 11223,
-   "titolo": "Dusckin racconta",
+   "titolo": "La bettola di Dusckin",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 11223,
+   "c1": 12158,
+   "titolo": "Una crocetta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 12158,
    "c1": 13162,
-   "titolo": "La cintura e la trave",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "Domanda e risposta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 13162,
    "c1": 14483,
-   "titolo": "Due monelli",
+   "titolo": "Il pennello",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 14483,
-   "c1": 15114,
-   "titolo": "«Dietro la porta?»",
+   "c1": 15062,
+   "titolo": "Tre volte",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
-   "c0": 15114,
-   "c1": 17499,
-   "titolo": "Ancora caldi",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c0": 15062,
+   "c1": 16942,
+   "titolo": "Il resto lo sai",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 17499,
+   "c0": 16942,
+   "c1": 18246,
+   "titolo": "Dieci testimoni",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 18246,
    "c1": 20155,
-   "titolo": "Grida e risate",
+   "titolo": "Il punto nero",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 20155,
-   "c1": 21398,
-   "titolo": "La chiave dell’enigma",
+   "c1": 21116,
+   "titolo": "La chiave",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 21116,
+   "c1": 21398,
+   "titolo": "Come a teatro",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/L_cortile_sotto.mp4",
    "volume": [
     [
      0,
-     -20.6
+     -28.0
+    ],
+    [
+     5000,
+     -28.0
+    ],
+    [
+     5754,
+     -28.0
+    ],
+    [
+     21380,
+     -28.0
     ]
    ]
   }
@@ -101,101 +147,157 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c11-M1-zosimov",
-   "file": "anelli/c11-M1-zosimov.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c11-T1-tutto-largo",
+   "file": "anelli/c11-T1-tutto-largo.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
   },
   {
-   "car": 626,
-   "anello": "c11-M1-zosimov",
-   "file": "anelli/c11-M1-zosimov.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 1212,
+   "anello": "c11-T2-sto-benissimo",
+   "file": "anelli/c11-T2-sto-benissimo.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
   },
   {
-   "car": 1776,
-   "anello": "c11-M2-l-inaugurazione",
-   "file": "anelli/c11-M2-l-inaugurazione.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "car": 1951,
+   "anello": "c11-T3-l-inaugurazione",
+   "file": "anelli/c11-T3-l-inaugurazione.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 3045,
+   "anello": "c11-T4-nel-suo-genere",
+   "file": "anelli/c11-T4-nel-suo-genere.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
    "car": 4425,
-   "anello": "c11-M3-i-fiorellini",
-   "file": "anelli/c11-M3-i-fiorellini.mp4",
-   "battuta_s": 3.75,
-   "db": -12
+   "anello": "c11-T5-quell-imbianchino",
+   "file": "anelli/c11-T5-quell-imbianchino.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
-   "car": 5307,
-   "anello": "c11-M3-i-fiorellini",
-   "file": "anelli/c11-M3-i-fiorellini.mp4",
-   "battuta_s": 3.75,
-   "db": -9
+   "car": 5000,
+   "anello": "c11-T6-un-fiorellino",
+   "file": "anelli/c11-T6-un-fiorellino.mp4",
+   "battuta_s": 2.857143,
+   "db": -17
   },
   {
-   "car": 5608,
-   "anello": "c11-M3-i-fiorellini",
-   "file": "anelli/c11-M3-i-fiorellini.mp4",
-   "battuta_s": 3.75,
-   "db": -12
+   "car": 5754,
+   "anello": "c11-T7-campati-in-aria",
+   "file": "anelli/c11-T7-campati-in-aria.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
   },
   {
-   "car": 6423,
-   "anello": "c11-M4-rasumihin-s-infiamma",
-   "file": "anelli/c11-M4-rasumihin-s-infiamma.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
+   "car": 6431,
+   "anello": "c11-T8-un-gran-pugno",
+   "file": "anelli/c11-T8-un-gran-pugno.mp4",
+   "battuta_s": 2.857143,
+   "db": -10
   },
   {
    "car": 7838,
-   "anello": "c11-M5-dusckin-racconta",
-   "file": "anelli/c11-M5-dusckin-racconta.mp4",
-   "battuta_s": 2.884615,
-   "db": -12
+   "anello": "c11-T9-la-bettola-di-dusckin",
+   "file": "anelli/c11-T9-la-bettola-di-dusckin.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
+  },
+  {
+   "car": 9086,
+   "anello": "c11-T10-dello-stesso-distretto",
+   "file": "anelli/c11-T10-dello-stesso-distretto.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
+  },
+  {
+   "car": 10125,
+   "anello": "c11-T11-come-una-saetta",
+   "file": "anelli/c11-T11-come-una-saetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
    "car": 11223,
-   "anello": "c11-M6-la-cintura-e-la-trave",
-   "file": "anelli/c11-M6-la-cintura-e-la-trave.mp4",
-   "battuta_s": 4.166667,
-   "db": -12
+   "anello": "c11-T12-una-crocetta",
+   "file": "anelli/c11-T12-una-crocetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
+  },
+  {
+   "car": 12158,
+   "anello": "c11-T13-domanda-e-risposta",
+   "file": "anelli/c11-T13-domanda-e-risposta.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.7
   },
   {
    "car": 13162,
-   "anello": "c11-M7-due-monelli",
-   "file": "anelli/c11-M7-due-monelli.mp4",
-   "battuta_s": 2.173913,
-   "db": -12
+   "anello": "c11-T14-il-pennello",
+   "file": "anelli/c11-T14-il-pennello.mp4",
+   "battuta_s": 2.857143,
+   "db": -10
   },
   {
    "car": 14483,
-   "anello": "c11-M8-dietro-la-porta",
-   "file": "anelli/c11-M8-dietro-la-porta.mp4",
-   "battuta_s": 1.904762,
-   "db": -11
+   "anello": "c11-T15-dietro-la-porta",
+   "file": "anelli/c11-T15-dietro-la-porta.mp4",
+   "battuta_s": 2.857143,
+   "db": -6.5
   },
   {
-   "car": 15114,
-   "anello": "c11-M9-ancora-caldi",
-   "file": "anelli/c11-M9-ancora-caldi.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "car": 15062,
+   "anello": "c11-T16-addio-secchi",
+   "file": "anelli/c11-T16-addio-secchi.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
   },
   {
-   "car": 17499,
-   "anello": "c11-M10-grida-e-risate",
-   "file": "anelli/c11-M10-grida-e-risate.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "car": 16111,
+   "anello": "c11-T17-studiare-l-uomo",
+   "file": "anelli/c11-T17-studiare-l-uomo.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 16942,
+   "anello": "c11-T18-dieci-testimoni",
+   "file": "anelli/c11-T18-dieci-testimoni.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.3
+  },
+  {
+   "car": 18246,
+   "anello": "c11-T19-mai-e-poi-mai",
+   "file": "anelli/c11-T19-mai-e-poi-mai.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 19411,
+   "anello": "c11-T20-il-punto-nero",
+   "file": "anelli/c11-T20-il-punto-nero.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.5
   },
   {
    "car": 20155,
-   "anello": "c11-M11-la-chiave-dell-enigma",
-   "file": "anelli/c11-M11-la-chiave-dell-enigma.mp4",
-   "battuta_s": 1.592307,
-   "db": -12,
+   "anello": "c11-T21-la-chiave",
+   "file": "anelli/c11-T21-la-chiave.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 21116,
+   "anello": "c11-T22-come-a-teatro",
+   "file": "anelli/c11-T22-come-a-teatro.mp4",
+   "battuta_s": 2.857143,
+   "db": -17,
    "ripeti": false
   }
  ],
@@ -205,12 +307,12 @@
    "car_fine": 940,
    "id": "D1",
    "file": "rumori/sedia-6.mp4",
-   "db": -12.3,
+   "db": -17.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
+   "durata_max_s": 1.46,
+   "durata_min_s": 1.46,
    "nome": "Il dottore si siede"
   },
   {
@@ -218,38 +320,25 @@
    "car_fine": 1369,
    "id": "D2",
    "file": "rumori/letto_sposta-2.mp4",
-   "db": -18.9,
+   "db": -21.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Ricade sui cuscini"
-  },
-  {
-   "car": 5425,
-   "car_fine": 5607,
-   "id": "D3",
-   "file": "rumori/letto_sposta-3.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Si volta verso il muro"
   },
   {
    "car": 6477,
    "car_fine": 6988,
    "id": "D4",
-   "file": "rumori/tavolo_colpo-2.mp4",
-   "db": -8.9,
+   "file": "rumori/tavolo_colpo-3.mp4",
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.0,
-   "durata_min_s": 0.7,
+   "durata_max_s": 0.39,
+   "durata_min_s": 0.39,
    "nome": "Il pugno di Rasumihin"
   },
   {
@@ -257,104 +346,79 @@
    "car_fine": 11172,
    "id": "D5",
    "file": "rumori/monete-2-lontano.mp4",
-   "db": -11.4,
+   "db": -8.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.68,
-   "durata_min_s": 1.18,
+   "durata_min_s": 1.68,
    "nome": "Due rubli"
-  },
-  {
-   "car": 9413,
-   "car_fine": 11172,
-   "id": "D6",
-   "file": "rumori/bicchiere-4-lontano.mp4",
-   "db": -10.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
-   "nome": "Due bicchierini"
   },
   {
    "car": 11951,
    "car_fine": 13128,
    "id": "D7",
    "file": "rumori/grido-4-lontano.mp4",
-   "db": -25.1,
+   "db": -22.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.31,
-   "durata_min_s": 0.92,
+   "durata_min_s": 1.31,
    "nome": "La donna strilla"
   },
   {
    "car": 13591,
    "car_fine": 14482,
    "id": "D8",
-   "file": "rumori/corsa_scale-1-lontano.mp4",
-   "db": -9.8,
+   "file": "rumori/passi_corsa-1.mp4",
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "La rincorsa per le scale"
   },
   {
    "car": 14542,
    "car_fine": 14635,
    "id": "D9",
-   "file": "rumori/letto_sposta-1.mp4",
-   "db": -14.0,
+   "file": "rumori/letto_sposta-2.mp4",
+   "db": -14.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_max_s": 3.5100000000000002,
+   "durata_min_s": 3.5100000000000002,
    "nome": "Si tira su di colpo"
-  },
-  {
-   "car": 16144,
-   "car_fine": 16549,
-   "id": "D10",
-   "file": "rumori/tavolo_colpo-2.mp4",
-   "db": -9.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.0,
-   "durata_min_s": 0.7,
-   "nome": "Un altro pugno"
   },
   {
    "car": 17288,
    "car_fine": 18200,
    "id": "D11",
    "file": "rumori/risate-1-lontano.mp4",
-   "db": -21.7,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "I due che ridono"
   },
   {
    "car": 21330,
    "car_fine": 21397,
    "id": "D12",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -7.6,
+   "file": "rumori/porta_cauta.mp4",
+   "db": -15.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
+   "durata_max_s": 2.95,
+   "durata_min_s": 2.95,
    "nome": "Entra uno sconosciuto"
   }
- ]
+ ],
+ "cinema": []
 }
