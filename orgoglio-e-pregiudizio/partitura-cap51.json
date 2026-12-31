@@ -3,141 +3,203 @@
  "capitolo": 51,
  "titolo": "Volume terzo, capitolo LI",
  "caratteri": 11742,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1090,
-   "titolo": "Gli sposi",
+   "c1": 734,
+   "titolo": "Il giorno delle nozze",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 1090,
-   "c1": 2328,
-   "titolo": "Lydia era sempre Lydia",
+   "c0": 734,
+   "c1": 3370,
+   "titolo": "L’arrivo degli sposi",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 2328,
-   "c1": 3756,
-   "titolo": "«Pensate soltanto che sono tre mesi»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 3756,
+   "c0": 3370,
    "c1": 5685,
-   "titolo": "«Perché sono una donna sposata»",
+   "titolo": "L’anello",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5685,
+   "c1": 7198,
+   "titolo": "Dieci giorni",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 5685,
-   "c1": 7097,
-   "titolo": "Il suo caro Wickham",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 7097,
+   "c0": 7198,
    "c1": 9266,
-   "titolo": "«Devo raccontarti com’è andata»",
+   "titolo": "Il racconto di Lydia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 9266,
-   "c1": 11742,
-   "titolo": "«Il signor Darcy!»",
+   "c1": 10004,
+   "titolo": "Un nome",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10004,
+   "c1": 10582,
+   "titolo": "Le congetture",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10582,
+   "c1": 11742,
+   "titolo": "Una lettera alla zia",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511754-1153.mp4",
+   "volume": [
+    [
+     0,
+     -18.8
+    ],
+    [
+     7067,
+     -18.8
+    ],
+    [
+     7097,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7067,
+     -99
+    ],
+    [
+     7097,
+     -16.2
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c51-M1-gli-sposi",
-   "file": "anelli/c51-M1-gli-sposi.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c51-T1-nome-per-procura",
+   "file": "anelli/c51-T1-nome-per-procura.mp4",
+   "battuta_s": 2.571429,
+   "db": -12.5
   },
   {
-   "car": 1090,
-   "anello": "c51-M2-lydia-era-sempre-lydia",
-   "file": "anelli/c51-M2-lydia-era-sempre-lydia.mp4",
-   "battuta_s": 1.0,
-   "db": -8
+   "car": 734,
+   "anello": "c51-T2-nome-spalancata",
+   "file": "anelli/c51-T2-nome-spalancata.mp4",
+   "battuta_s": 2.168675,
+   "db": -7
+  },
+  {
+   "car": 1329,
+   "anello": "c51-T3-nome-sempre-lydia",
+   "file": "anelli/c51-T3-nome-sempre-lydia.mp4",
+   "battuta_s": 2.4,
+   "db": -10.2
   },
   {
    "car": 2328,
-   "anello": "c51-M3-pensate-soltanto",
-   "file": "anelli/c51-M3-pensate-soltanto.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c51-T4-nome-tre-mesi",
+   "file": "anelli/c51-T4-nome-tre-mesi.mp4",
+   "battuta_s": 2.307692,
+   "db": -10.2
   },
   {
-   "car": 2852,
-   "anello": "c51-M3-pensate-soltanto",
-   "file": "anelli/c51-M3-pensate-soltanto.mp4",
-   "battuta_s": 2.727273,
-   "db": -12
+   "car": 3171,
+   "anello": "c51-T5-nome-l-anello",
+   "file": "anelli/c51-T5-nome-l-anello.mp4",
+   "battuta_s": 2.168675,
+   "db": -8.2
   },
   {
-   "car": 3756,
-   "anello": "c51-M4-sono-una-donna-sposata",
-   "file": "anelli/c51-M4-sono-una-donna-sposata.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "car": 4168,
+   "anello": "c51-T6-nome-signora-wickham",
+   "file": "anelli/c51-T6-nome-signora-wickham.mp4",
+   "battuta_s": 2.307692,
+   "db": -9.5
   },
   {
-   "car": 4589,
-   "anello": "c51-M4-sono-una-donna-sposata",
-   "file": "anelli/c51-M4-sono-una-donna-sposata.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "car": 5099,
+   "anello": "c51-T7-nome-newcastle",
+   "file": "anelli/c51-T7-nome-newcastle.mp4",
+   "battuta_s": 2.337662,
+   "db": -10.2
   },
   {
-   "car": 5685,
-   "anello": "c51-M5-il-suo-caro-wickham",
-   "file": "anelli/c51-M5-il-suo-caro-wickham.mp4",
-   "battuta_s": 1.304348,
-   "db": -8
+   "car": 6219,
+   "anello": "c51-T8-nome-la-logica-delle-cose",
+   "file": "anelli/c51-T8-nome-la-logica-delle-cose.mp4",
+   "battuta_s": 2.5,
+   "db": -15.4
   },
   {
-   "car": 7097,
-   "anello": "c51-M6-com-e-andata",
-   "file": "anelli/c51-M6-com-e-andata.mp4",
-   "battuta_s": 2.857143,
-   "db": -12
+   "car": 7198,
+   "anello": "c51-T9-nome-be-e-cosi",
+   "file": "anelli/c51-T9-nome-be-e-cosi.mp4",
+   "battuta_s": 2.307692,
+   "db": -9.5
+  },
+  {
+   "car": 8643,
+   "anello": "c51-T10-nome-dieci-minuti",
+   "file": "anelli/c51-T10-nome-dieci-minuti.mp4",
+   "battuta_s": 1.914894,
+   "db": -7.4
   },
   {
    "car": 9266,
-   "anello": "c51-M7-il-signor-darcy",
-   "file": "anelli/c51-M7-il-signor-darcy.mp4",
-   "battuta_s": 1.422414,
-   "db": -10,
-   "ripeti": false
+   "anello": "c51-T11-nome-il-signor-darcy",
+   "file": "anelli/c51-T11-nome-il-signor-darcy.mp4",
+   "battuta_s": 2.727273,
+   "db": -16.6
   },
   {
-   "car": 9887,
-   "anello": "c51-M7-il-signor-darcy",
-   "file": "anelli/c51-M7-il-signor-darcy.mp4",
-   "battuta_s": 1.422414,
-   "db": -7,
-   "ripeti": false
+   "car": 10004,
+   "anello": "c51-T12-nome-rapide-e-sfrenate",
+   "file": "anelli/c51-T12-nome-rapide-e-sfrenate.mp4",
+   "battuta_s": 2.168675,
+   "db": -7.4
   },
   {
    "car": 10788,
-   "anello": "c51-M7-il-signor-darcy",
-   "file": "anelli/c51-M7-il-signor-darcy.mp4",
-   "battuta_s": 1.422414,
-   "db": -10,
+   "anello": "c51-T13-nome-trucchi-e-stratagemmi",
+   "file": "anelli/c51-T13-nome-trucchi-e-stratagemmi.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.1,
    "ripeti": false
   }
  ],
@@ -147,7 +209,7 @@
    "car_fine": 733,
    "id": "D1",
    "file": "rumori/carrozza_arriva-363016-71-fuori-k3.mp4",
-   "db": -9.3,
+   "db": -14.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -160,7 +222,7 @@
    "car_fine": 1089,
    "id": "D2",
    "file": "rumori/porta_sbatte-547626-0.mp4",
-   "db": -6.8,
+   "db": -11.2,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
@@ -169,24 +231,11 @@
    "nome": "La porta spalancata"
   },
   {
-   "car": 1552,
-   "car_fine": 1738,
-   "id": "D3",
-   "file": "rumori/sedia-120172-0-k3.mp4",
-   "db": -10.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "Si siedono"
-  },
-  {
    "car": 3806,
    "car_fine": 4064,
    "id": "D4",
    "file": "rumori/passi_corsa_casa-444833-233-k3.mp4",
-   "db": -1.8,
+   "db": 0.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -195,24 +244,11 @@
    "nome": "Elizabeth corre via"
   },
   {
-   "car": 4480,
-   "car_fine": 4588,
-   "id": "D5",
-   "file": "rumori/posate-67273-95.mp4",
-   "db": -5.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Dopo pranzo"
-  },
-  {
    "car": 9962,
    "car_fine": 10003,
    "id": "D6",
    "file": "rumori/passi_corsa_casa-444833-233-k3.mp4",
-   "db": -0.3,
+   "db": -8.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -225,7 +261,7 @@
    "car_fine": 10787,
    "id": "D7",
    "file": "rumori/penna_oca-397282-416.mp4",
-   "db": -2.2,
+   "db": -6.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -238,7 +274,7 @@
    "car_fine": 11448,
    "id": "D8",
    "file": "rumori/foglio-450043-100-k3.mp4",
-   "db": -7.4,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -246,5 +282,6 @@
    "durata_min_s": 0.99,
    "nome": "La lettera è finita"
   }
- ]
+ ],
+ "cinema": []
 }

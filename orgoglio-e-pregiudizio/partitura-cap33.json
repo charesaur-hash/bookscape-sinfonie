@@ -3,45 +3,58 @@
  "capitolo": 33,
  "titolo": "Volume secondo, capitolo XXXIII",
  "caratteri": 10671,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1510,
-   "titolo": "La terza volta",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 1510,
-   "c1": 4112,
-   "titolo": "Un figlio cadetto",
+   "titolo": "Tre incontri",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
-   "c0": 4112,
-   "c1": 5910,
-   "titolo": "«Si prende un’enorme cura di lui»",
+   "c0": 1510,
+   "c1": 5422,
+   "titolo": "Il giro del parco",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5422,
+   "c1": 7089,
+   "titolo": "Un grande amico",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 5910,
-   "c1": 7829,
-   "titolo": "Si congratulava con se stesso",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c0": 7089,
+   "c1": 8052,
+   "titolo": "Verso la canonica",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 7829,
-   "c1": 10671,
-   "titolo": "Il suo orgoglio era la causa",
+   "c0": 8052,
+   "c1": 10146,
+   "titolo": "Senza interruzioni",
    "umore": "ira",
    "colore": "#A8614F"
+  },
+  {
+   "c0": 10146,
+   "c1": 10671,
+   "titolo": "Un mal di testa",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   }
  ],
  "letti": [
@@ -51,6 +64,10 @@
    "volume": [
     [
      0,
+     -22.5
+    ],
+    [
+     8022,
      -22.5
     ],
     [
@@ -68,8 +85,16 @@
      -99
     ],
     [
+     8022,
+     -99
+    ],
+    [
      8052,
-     -22.7
+     -15.5
+    ],
+    [
+     10116,
+     -15.5
     ],
     [
      10146,
@@ -86,8 +111,12 @@
      -99
     ],
     [
+     10116,
+     -99
+    ],
+    [
      10146,
-     -20.7
+     -19.9
     ]
    ]
   }
@@ -95,61 +124,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c33-M1-la-terza-volta",
-   "file": "anelli/c33-M1-la-terza-volta.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c33-T1-passo-tre-incontri",
+   "file": "anelli/c33-T1-passo-tre-incontri.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
    "car": 1510,
-   "anello": "c33-M2-un-figlio-cadetto",
-   "file": "anelli/c33-M2-un-figlio-cadetto.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c33-T2-passo-il-giro-del-parco",
+   "file": "anelli/c33-T2-passo-il-giro-del-parco.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
-   "car": 1881,
-   "anello": "c33-M2-un-figlio-cadetto",
-   "file": "anelli/c33-M2-un-figlio-cadetto.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "car": 2204,
+   "anello": "c33-T3-passo-dritte-al-punto",
+   "file": "anelli/c33-T3-passo-dritte-al-punto.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
-   "car": 4112,
-   "anello": "c33-M3-cura-di-lui",
-   "file": "anelli/c33-M3-cura-di-lui.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "car": 3392,
+   "anello": "c33-T4-passo-cinquantamila-sterline",
+   "file": "anelli/c33-T4-passo-cinquantamila-sterline.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
-   "car": 5910,
-   "anello": "c33-M4-si-congratulava-con-se-stesso",
-   "file": "anelli/c33-M4-si-congratulava-con-se-stesso.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 4429,
+   "anello": "c33-T5-passo-una-pupilla",
+   "file": "anelli/c33-T5-passo-una-pupilla.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
-   "car": 7829,
-   "anello": "c33-M5-il-suo-orgoglio-era-la-causa",
-   "file": "anelli/c33-M5-il-suo-orgoglio-era-la-causa.mp4",
-   "battuta_s": 1.433839,
-   "db": -9,
-   "ripeti": false
+   "car": 5422,
+   "anello": "c33-T6-passo-cura-di-lui",
+   "file": "anelli/c33-T6-passo-cura-di-lui.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
+  },
+  {
+   "car": 6618,
+   "anello": "c33-T7-passo-obiezioni-molto-forti",
+   "file": "anelli/c33-T7-passo-obiezioni-molto-forti.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.0
+  },
+  {
+   "car": 7089,
+   "anello": "c33-T8-passo-il-giudice",
+   "file": "anelli/c33-T8-passo-il-giudice.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.8
+  },
+  {
+   "car": 8052,
+   "anello": "c33-T9-passo-era-lui-la-causa",
+   "file": "anelli/c33-T9-passo-era-lui-la-causa.mp4",
+   "battuta_s": 2.608696,
+   "db": -6.5
   },
   {
    "car": 8956,
-   "anello": "c33-M5-il-suo-orgoglio-era-la-causa",
-   "file": "anelli/c33-M5-il-suo-orgoglio-era-la-causa.mp4",
-   "battuta_s": 1.433839,
-   "db": -12,
-   "ripeti": false
+   "anello": "c33-T10-passo-contro-la-signora",
+   "file": "anelli/c33-T10-passo-contro-la-signora.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.2
   },
   {
    "car": 10146,
-   "anello": "c33-M5-il-suo-orgoglio-era-la-causa",
-   "file": "anelli/c33-M5-il-suo-orgoglio-era-la-causa.mp4",
-   "battuta_s": 1.433839,
-   "db": -9,
+   "anello": "c33-T11-passo-un-mal-di-testa",
+   "file": "anelli/c33-T11-passo-un-mal-di-testa.mp4",
+   "battuta_s": 3.0,
+   "db": -14,
    "ripeti": false
   }
  ],
@@ -159,7 +207,7 @@
    "car_fine": 1509,
    "id": "D1",
    "file": "rumori/passi_viottolo-769980-212.mp4",
-   "db": -2.0,
+   "db": -11.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -172,7 +220,7 @@
    "car_fine": 1509,
    "id": "D2",
    "file": "rumori/cancello_legno-348962-0.mp4",
-   "db": -5.1,
+   "db": -17.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -181,24 +229,11 @@
    "nome": "Il cancello della staccionata"
   },
   {
-   "car": 1539,
-   "car_fine": 1880,
-   "id": "D3",
-   "file": "rumori/foglio-450043-100.mp4",
-   "db": -5.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "La lettera di Jane"
-  },
-  {
    "car": 2137,
    "car_fine": 2203,
    "id": "D4",
    "file": "rumori/passi_viottolo-750797-81.mp4",
-   "db": -3.7,
+   "db": -5.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -207,24 +242,11 @@
    "nome": "Camminano insieme"
   },
   {
-   "car": 2863,
-   "car_fine": 3139,
-   "id": "D5",
-   "file": "rumori/ramo-367076-52-f.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Un rametto sotto il piede"
-  },
-  {
    "car": 3923,
    "car_fine": 4111,
    "id": "D6",
    "file": "rumori/cuculo-776138-1-lontano.mp4",
-   "db": -20.5,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -237,7 +259,7 @@
    "car_fine": 5060,
    "id": "D7",
    "file": "rumori/passi_viottolo-534478-75.mp4",
-   "db": -5.6,
+   "db": -4.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,7 +272,7 @@
    "car_fine": 6688,
    "id": "D8",
    "file": "rumori/ramo-369986-47-f.mp4",
-   "db": -4.0,
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,24 +281,11 @@
    "nome": "Un ramo secco"
   },
   {
-   "car": 6923,
-   "car_fine": 7088,
-   "id": "D9",
-   "file": "rumori/passi_viottolo-534478-75.mp4",
-   "db": -5.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Continua a camminare"
-  },
-  {
    "car": 8120,
    "car_fine": 8955,
    "id": "D10",
    "file": "rumori/porta_chiude-696481-23.mp4",
-   "db": -7.1,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -285,24 +294,11 @@
    "nome": "Chiude la porta della sua stanza"
   },
   {
-   "car": 9210,
-   "car_fine": 10145,
-   "id": "D11",
-   "file": "rumori/passi_legno-855026-26-f.mp4",
-   "db": -4.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Su e giù per la stanza"
-  },
-  {
    "car": 10146,
    "car_fine": 10670,
    "id": "D12",
    "file": "rumori/singhiozzo-263776-177-lontano-f.mp4",
-   "db": -20.7,
+   "db": -21.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -310,5 +306,6 @@
    "durata_min_s": 2.81,
    "nome": "Piange"
   }
- ]
+ ],
+ "cinema": []
 }

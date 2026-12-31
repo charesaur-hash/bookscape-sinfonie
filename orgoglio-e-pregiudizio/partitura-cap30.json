@@ -3,36 +3,56 @@
  "capitolo": 30,
  "titolo": "Volume secondo, capitolo XXX",
  "caratteri": 7349,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1676,
-   "titolo": "Il merito di Charlotte",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "La stanza sul retro",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1676,
-   "c1": 2935,
-   "titolo": "Un magistrato attivissimo",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c1": 3297,
+   "titolo": "Le visite di Lady Catherine",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 2935,
-   "c1": 4837,
-   "titolo": "Il sentiero riparato",
+   "c0": 3297,
+   "c1": 3870,
+   "titolo": "Il boschetto",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
+   "c0": 3870,
+   "c1": 4837,
+   "titolo": "Si avvicina Pasqua",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 4837,
+   "c1": 5779,
+   "titolo": "La grande notizia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5779,
    "c1": 7349,
-   "titolo": "«Non vi è mai capitato di vederla?»",
+   "titolo": "Tre signori",
    "umore": "tesa",
    "colore": "#5F6FAE"
   }
@@ -44,7 +64,11 @@
    "volume": [
     [
      0,
-     -20.6
+     -17.6
+    ],
+    [
+     3520,
+     -17.6
     ],
     [
      3550,
@@ -61,8 +85,16 @@
      -99
     ],
     [
+     3520,
+     -99
+    ],
+    [
      3550,
-     -21.3
+     -28.9
+    ],
+    [
+     3840,
+     -28.9
     ],
     [
      3870,
@@ -79,8 +111,12 @@
      -99
     ],
     [
+     3840,
+     -99
+    ],
+    [
      3870,
-     -20.9
+     -17.0
     ]
    ]
   }
@@ -88,31 +124,66 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c30-M1-il-merito-di-charlotte",
-   "file": "anelli/c30-M1-il-merito-di-charlotte.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c30-T1-inchini-sul-retro",
+   "file": "anelli/c30-T1-inchini-sul-retro.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 1676,
-   "anello": "c30-M2-il-magistrato",
-   "file": "anelli/c30-M2-il-magistrato.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "car": 1225,
+   "anello": "c30-T2-inchini-niente-sfuggiva",
+   "file": "anelli/c30-T2-inchini-niente-sfuggiva.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
-   "car": 2935,
-   "anello": "c30-M3-il-sentiero-riparato",
-   "file": "anelli/c30-M3-il-sentiero-riparato.mp4",
-   "battuta_s": 4.285714,
-   "db": -9
+   "car": 2481,
+   "anello": "c30-T3-inchini-all-armonia-e-all-abbondanza",
+   "file": "anelli/c30-T3-inchini-all-armonia-e-all-abbondanza.mp4",
+   "battuta_s": 2.307692,
+   "db": -8.8
+  },
+  {
+   "car": 3297,
+   "anello": "c30-T4-inchini-un-sentiero-riparato",
+   "file": "anelli/c30-T4-inchini-un-sentiero-riparato.mp4",
+   "battuta_s": 2.857143,
+   "db": -16.3
+  },
+  {
+   "car": 3870,
+   "anello": "c30-T5-inchini-era-atteso",
+   "file": "anelli/c30-T5-inchini-era-atteso.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
   },
   {
    "car": 4837,
-   "anello": "c30-M4-non-vi-e-mai-capitato",
-   "file": "anelli/c30-M4-non-vi-e-mai-capitato.mp4",
-   "battuta_s": 1.674,
-   "db": -9,
+   "anello": "c30-T6-inchini-la-grande-notizia",
+   "file": "anelli/c30-T6-inchini-la-grande-notizia.mp4",
+   "battuta_s": 2.068966,
+   "db": -7
+  },
+  {
+   "car": 5779,
+   "anello": "c30-T7-inchini-il-solito-riserbo",
+   "file": "anelli/c30-T7-inchini-il-solito-riserbo.mp4",
+   "battuta_s": 3.0,
+   "db": -15.6
+  },
+  {
+   "car": 6418,
+   "anello": "c30-T8-inchini-modo-molto-piacevole",
+   "file": "anelli/c30-T8-inchini-modo-molto-piacevole.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
+  },
+  {
+   "car": 6908,
+   "anello": "c30-T9-inchini-mai-capitato",
+   "file": "anelli/c30-T9-inchini-mai-capitato.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.5,
    "ripeti": false
   }
  ],
@@ -122,7 +193,7 @@
    "car_fine": 1224,
    "id": "D1",
    "file": "rumori/carretto-92656-58-fuori.mp4",
-   "db": -9.9,
+   "db": -14.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -135,7 +206,7 @@
    "car_fine": 1224,
    "id": "D2",
    "file": "rumori/penna-oca-1-lontano.mp4",
-   "db": -14.1,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -148,7 +219,7 @@
    "car_fine": 1675,
    "id": "D3",
    "file": "rumori/carrozza_passa-333679-52-fuori-f.mp4",
-   "db": -6.3,
+   "db": -8.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -157,24 +228,11 @@
    "nome": "Passa il phaeton"
   },
   {
-   "car": 2227,
-   "car_fine": 2480,
-   "id": "D4",
-   "file": "rumori/sedia-120172-0.mp4",
-   "db": -11.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "Una sedia spostata"
-  },
-  {
    "car": 2783,
    "car_fine": 2934,
    "id": "D5",
    "file": "rumori/campana-736290-111-lontano-f.mp4",
-   "db": -14.2,
+   "db": -14.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -183,24 +241,11 @@
    "nome": "La campana del villaggio"
   },
   {
-   "car": 3654,
-   "car_fine": 3869,
-   "id": "D6",
-   "file": "rumori/merlo-811988-426-lontano.mp4",
-   "db": -18.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Un merlo nel boschetto"
-  },
-  {
    "car": 3728,
    "car_fine": 3869,
    "id": "D7",
    "file": "rumori/passi_viottolo-524857-370.mp4",
-   "db": 0,
+   "db": -19.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -213,7 +258,7 @@
    "car_fine": 4836,
    "id": "D8",
    "file": "rumori/carte_gioco-733113-518-lontano.mp4",
-   "db": -2.6,
+   "db": -7.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -226,7 +271,7 @@
    "car_fine": 5648,
    "id": "D9",
    "file": "rumori/carrozza_passa-437081-98-lontano-f.mp4",
-   "db": -10.6,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -239,7 +284,7 @@
    "car_fine": 5648,
    "id": "D10",
    "file": "rumori/corsa_scale-138339-1-f.mp4",
-   "db": -4.1,
+   "db": -9.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -252,7 +297,7 @@
    "car_fine": 6417,
    "id": "D11",
    "file": "rumori/campanello_casa-438229-103-f.mp4",
-   "db": -18.4,
+   "db": -23.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -261,24 +306,11 @@
    "nome": "Il campanello"
   },
   {
-   "car": 6670,
-   "car_fine": 6907,
-   "id": "D12",
-   "file": "rumori/sedia-120171-0.mp4",
-   "db": -9.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Una sedia, nel silenzio"
-  },
-  {
    "car": 7313,
    "car_fine": 7348,
    "id": "D13",
    "file": "rumori/porta_chiude-850566-5.mp4",
-   "db": -22.3,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -286,5 +318,6 @@
    "durata_min_s": 0.64,
    "nome": "Se ne vanno"
   }
- ]
+ ],
+ "cinema": []
 }

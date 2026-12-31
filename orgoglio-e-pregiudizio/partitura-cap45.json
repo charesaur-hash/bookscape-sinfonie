@@ -3,59 +3,79 @@
  "capitolo": 45,
  "titolo": "Volume terzo, capitolo XLV",
  "caratteri": 10546,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1792,
-   "titolo": "Il salone a nord",
+   "c1": 1102,
+   "titolo": "Il salone",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1792,
-   "c1": 3206,
-   "titolo": "Osservata",
+   "c0": 1102,
+   "c1": 2690,
+   "titolo": "Una pausa",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 2690,
+   "c1": 3206,
+   "titolo": "Uva e pesche",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 3206,
    "c1": 4826,
-   "titolo": "Desiderare o temere",
+   "titolo": "L’ingresso del signor Darcy",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 4826,
-   "c1": 6580,
-   "titolo": "«La milizia non ha lasciato Meryton?»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 5925,
+   "titolo": "Una domanda",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 6580,
-   "c1": 7802,
-   "titolo": "Sempre più lietamente",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "c0": 5925,
+   "c1": 7114,
+   "titolo": "Il fratello e la sorella",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 7802,
+   "c0": 7114,
    "c1": 9630,
-   "titolo": "«Che brutta cera ha stamattina»",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "titolo": "Le critiche",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 9630,
-   "c1": 10546,
-   "titolo": "«Una delle donne più belle che conosca»",
+   "c1": 9963,
+   "titolo": "La risposta",
    "umore": "amore",
    "colore": "#C97B84"
+  },
+  {
+   "c0": 9963,
+   "c1": 10546,
+   "titolo": "In carrozza",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -68,8 +88,16 @@
      -99
     ],
     [
+     276,
+     -99
+    ],
+    [
      306,
-     -17.8
+     -18.4
+    ],
+    [
+     9877,
+     -18.4
     ],
     [
      9907,
@@ -86,8 +114,12 @@
      -99
     ],
     [
+     9933,
+     -99
+    ],
+    [
      9963,
-     -16.7
+     -21.3
     ]
    ]
   }
@@ -95,66 +127,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c45-M1-il-salone-a-nord",
-   "file": "anelli/c45-M1-il-salone-a-nord.mp4",
-   "battuta_s": 2.045455,
-   "db": -8
+   "anello": "c45-T1-salone-con-quanta-cortesia",
+   "file": "anelli/c45-T1-salone-con-quanta-cortesia.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 627,
+   "anello": "c45-T2-salone-una-pausa",
+   "file": "anelli/c45-T2-salone-una-pausa.mp4",
+   "battuta_s": 3.157895,
+   "db": -16
   },
   {
    "car": 1792,
-   "anello": "c45-M2-osservata",
-   "file": "anelli/c45-M2-osservata.mp4",
-   "battuta_s": 1.607143,
-   "db": -9
+   "anello": "c45-T3-salone-una-fredda-domanda",
+   "file": "anelli/c45-T3-salone-una-fredda-domanda.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 2690,
+   "anello": "c45-T4-salone-le-piramidi",
+   "file": "anelli/c45-T4-salone-le-piramidi.mp4",
+   "battuta_s": 2.4,
+   "db": -10.2
   },
   {
    "car": 3206,
-   "anello": "c45-M3-desiderare-o-temere",
-   "file": "anelli/c45-M3-desiderare-o-temere.mp4",
-   "battuta_s": 1.304348,
-   "db": -8
+   "anello": "c45-T5-salone-quando-entro",
+   "file": "anelli/c45-T5-salone-quando-entro.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
+  },
+  {
+   "car": 4148,
+   "anello": "c45-T6-salone-i-sorrisi",
+   "file": "anelli/c45-T6-salone-i-sorrisi.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
   },
   {
    "car": 4826,
-   "anello": "c45-M4-la-milizia",
-   "file": "anelli/c45-M4-la-milizia.mp4",
-   "battuta_s": 1.5,
-   "db": -8
+   "anello": "c45-T7-salone-di-grazia",
+   "file": "anelli/c45-T7-salone-di-grazia.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.0
   },
   {
-   "car": 6580,
-   "anello": "c45-M5-sempre-piu-lietamente",
-   "file": "anelli/c45-M5-sempre-piu-lietamente.mp4",
-   "battuta_s": 4.090909,
-   "db": -8
+   "car": 5925,
+   "anello": "c45-T8-salone-il-segreto",
+   "file": "anelli/c45-T8-salone-il-segreto.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.9
   },
   {
-   "car": 7802,
-   "anello": "c45-M6-che-brutta-cera",
-   "file": "anelli/c45-M6-che-brutta-cera.mp4",
-   "battuta_s": 1.0,
-   "db": -11
+   "car": 7114,
+   "anello": "c45-T9-salone-cosi-scura",
+   "file": "anelli/c45-T9-salone-cosi-scura.mp4",
+   "battuta_s": 2.5,
+   "db": -10.2
   },
   {
-   "car": 8889,
-   "anello": "c45-M6-che-brutta-cera",
-   "file": "anelli/c45-M6-che-brutta-cera.mp4",
-   "battuta_s": 1.0,
-   "db": -8
+   "car": 8036,
+   "anello": "c45-T10-salone-l-elenco",
+   "file": "anelli/c45-T10-salone-l-elenco.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.8
   },
   {
-   "car": 9222,
-   "anello": "c45-M6-che-brutta-cera",
-   "file": "anelli/c45-M6-che-brutta-cera.mp4",
-   "battuta_s": 1.0,
-   "db": -11
+   "car": 9181,
+   "anello": "c45-T11-salone-una-delle-piu-belle",
+   "file": "anelli/c45-T11-salone-una-delle-piu-belle.mp4",
+   "battuta_s": 2.727273,
+   "db": -6.8
   },
   {
-   "car": 9630,
-   "anello": "c45-M7-una-delle-donne-piu-belle",
-   "file": "anelli/c45-M7-una-delle-donne-piu-belle.mp4",
-   "battuta_s": 1.694444,
-   "db": -7,
+   "car": 9963,
+   "anello": "c45-T12-salone-tranne-che-di-lui",
+   "file": "anelli/c45-T12-salone-tranne-che-di-lui.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -164,7 +217,7 @@
    "car_fine": 626,
    "id": "D1",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -14.2,
+   "db": -17.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +230,7 @@
    "car_fine": 1791,
    "id": "D2",
    "file": "rumori/sedia-120171-0-k3.mp4",
-   "db": -8.2,
+   "db": -16.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,7 +243,7 @@
    "car_fine": 3205,
    "id": "D3",
    "file": "rumori/vassoio-472741-15.mp4",
-   "db": -5.5,
+   "db": -6.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -203,7 +256,7 @@
    "car_fine": 3205,
    "id": "D4",
    "file": "rumori/posate-571668-31.mp4",
-   "db": -3.6,
+   "db": -14.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,7 +269,7 @@
    "car_fine": 4825,
    "id": "D5",
    "file": "rumori/porta_apre-261091-1-k3.mp4",
-   "db": -4.6,
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -229,7 +282,7 @@
    "car_fine": 7801,
    "id": "D6",
    "file": "rumori/carrozza_parte-547971-320-fuori.mp4",
-   "db": -9.8,
+   "db": -11.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -238,24 +291,11 @@
    "nome": "La carrozza, là fuori"
   },
   {
-   "car": 7668,
-   "car_fine": 7801,
-   "id": "D7",
-   "file": "rumori/passi_legno-855026-26-k3.mp4",
-   "db": -1.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Darcy rientra"
-  },
-  {
    "car": 9806,
    "car_fine": 9962,
    "id": "D8",
    "file": "rumori/porta_chiude-696481-23-k3.mp4",
-   "db": -5.4,
+   "db": -7.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -263,5 +303,6 @@
    "durata_min_s": 1.53,
    "nome": "Esce"
   }
- ]
+ ],
+ "cinema": []
 }

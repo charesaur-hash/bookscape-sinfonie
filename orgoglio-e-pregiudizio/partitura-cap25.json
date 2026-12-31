@@ -3,45 +3,65 @@
  "capitolo": 25,
  "titolo": "Volume secondo, capitolo XXV",
  "caratteri": 8914,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1378,
-   "titolo": "Natale a Longbourn",
+   "c1": 630,
+   "titolo": "L’arrivo del sabato",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 630,
+   "c1": 1825,
+   "titolo": "I Gardiner",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 1378,
+   "c0": 1825,
    "c1": 2970,
-   "titolo": "Le lagnanze",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Le lagnanze della signora Bennet",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 2970,
-   "c1": 5350,
-   "titolo": "«Violentemente innamorato»",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "c1": 4908,
+   "titolo": "La zia e la nipote",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 5350,
+   "c0": 4908,
    "c1": 6815,
-   "titolo": "Gracechurch Street",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Un invito a Londra",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 6815,
+   "c1": 7678,
+   "titolo": "Una settimana di pranzi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 7678,
    "c1": 8914,
-   "titolo": "Ricordi di Pemberley",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Ricordi del Derbyshire",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   }
  ],
  "letti": [
@@ -51,7 +71,11 @@
    "volume": [
     [
      0,
-     -0.9
+     -10.3
+    ],
+    [
+     6785,
+     -10.3
     ],
     [
      6815,
@@ -68,8 +92,12 @@
      -99
     ],
     [
+     6785,
+     -99
+    ],
+    [
      6815,
-     -23.8
+     -22.4
     ]
    ]
   }
@@ -77,59 +105,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c25-M1-natale-a-longbourn",
-   "file": "anelli/c25-M1-natale-a-longbourn.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c25-T1-gardiner-il-sabato",
+   "file": "anelli/c25-T1-gardiner-il-sabato.mp4",
+   "battuta_s": 2.608696,
+   "db": -14
+  },
+  {
+   "car": 630,
+   "anello": "c25-T2-gardiner-due-voci-insieme",
+   "file": "anelli/c25-T2-gardiner-due-voci-insieme.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 1378,
-   "anello": "c25-M2-le-lagnanze",
-   "file": "anelli/c25-M2-le-lagnanze.mp4",
-   "battuta_s": 1.034483,
-   "db": -9
+   "anello": "c25-T3-gardiner-regali",
+   "file": "anelli/c25-T3-gardiner-regali.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 1825,
-   "anello": "c25-M2-le-lagnanze",
-   "file": "anelli/c25-M2-le-lagnanze.mp4",
-   "battuta_s": 1.034483,
-   "db": -12
+   "anello": "c25-T4-gardiner-oh-sorella",
+   "file": "anelli/c25-T4-gardiner-oh-sorella.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.8
   },
   {
-   "car": 2970,
-   "anello": "c25-M3-violentemente-innamorato",
-   "file": "anelli/c25-M3-violentemente-innamorato.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "car": 2729,
+   "anello": "c25-T5-gardiner-quanto-era-violento",
+   "file": "anelli/c25-T5-gardiner-quanto-era-violento.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 3425,
-   "anello": "c25-M3-violentemente-innamorato",
-   "file": "anelli/c25-M3-violentemente-innamorato.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "car": 4031,
+   "anello": "c25-T6-gardiner-promettente",
+   "file": "anelli/c25-T6-gardiner-promettente.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
-   "car": 5350,
-   "anello": "c25-M4-gracechurch-street",
-   "file": "anelli/c25-M4-gracechurch-street.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "car": 4908,
+   "anello": "c25-T7-gardiner-un-mese-di-abluzioni",
+   "file": "anelli/c25-T7-gardiner-un-mese-di-abluzioni.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
    "car": 6019,
-   "anello": "c25-M4-gracechurch-street",
-   "file": "anelli/c25-M4-gracechurch-street.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c25-T8-gardiner-non-senza-speranza",
+   "file": "anelli/c25-T8-gardiner-non-senza-speranza.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
    "car": 6815,
-   "anello": "c25-M5-ricordi-di-pemberley",
-   "file": "anelli/c25-M5-ricordi-di-pemberley.mp4",
-   "battuta_s": 2.411494,
-   "db": -9,
+   "anello": "c25-T9-gardiner-una-settimana",
+   "file": "anelli/c25-T9-gardiner-una-settimana.mp4",
+   "battuta_s": 2.307692,
+   "db": -6.8
+  },
+  {
+   "car": 7678,
+   "anello": "c25-T10-gardiner-dieci-o-dodici-anni-prima",
+   "file": "anelli/c25-T10-gardiner-dieci-o-dodici-anni-prima.mp4",
+   "battuta_s": 2.608696,
+   "db": -16
+  },
+  {
+   "car": 8572,
+   "anello": "c25-T11-gardiner-cercai-di-ricordare",
+   "file": "anelli/c25-T11-gardiner-cercai-di-ricordare.mp4",
+   "battuta_s": 2.608696,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -139,7 +188,7 @@
    "car_fine": 629,
    "id": "D1",
    "file": "rumori/cavallo_trotto-182504-175-parte-f.mp4",
-   "db": -2.3,
+   "db": -8.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -152,7 +201,7 @@
    "car_fine": 1377,
    "id": "D2",
    "file": "rumori/carrozza_arriva-333679-52-fuori.mp4",
-   "db": -5.7,
+   "db": -8.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -165,7 +214,7 @@
    "car_fine": 1824,
    "id": "D3",
    "file": "rumori/foglio-450043-100.mp4",
-   "db": -5.8,
+   "db": -11.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -174,24 +223,11 @@
    "nome": "La carta dei regali"
   },
   {
-   "car": 1825,
-   "car_fine": 2728,
-   "id": "D4",
-   "file": "rumori/tazza-460242-18.mp4",
-   "db": -6.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Una tazza posata con dispetto"
-  },
-  {
    "car": 2277,
    "car_fine": 2728,
    "id": "D5",
    "file": "rumori/cucchiaino-352872-116-f.mp4",
-   "db": -4.5,
+   "db": -9.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -204,7 +240,7 @@
    "car_fine": 3424,
    "id": "D6",
    "file": "rumori/porta_chiude-696481-23.mp4",
-   "db": -7.1,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -213,82 +249,18 @@
    "nome": "La porta dietro di loro"
   },
   {
-   "car": 4031,
-   "car_fine": 4467,
-   "id": "D7",
-   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -6.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Il fuoco"
-  },
-  {
-   "car": 4908,
-   "car_fine": 5025,
-   "id": "D8",
-   "file": "rumori/abito-128233-40.mp4",
-   "db": -3.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Elizabeth si alza contenta"
-  },
-  {
    "car": 5980,
    "car_fine": 6018,
    "id": "D9",
    "file": "rumori/legno_scricchiola-590148-0-f.mp4",
-   "db": -16.5,
+   "db": -15.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.56,
    "durata_min_s": 1.79,
    "nome": "La casa scricchiola"
-  },
-  {
-   "car": 7139,
-   "car_fine": 7677,
-   "id": "D10",
-   "file": "rumori/brindisi-771254-6-f.mp4",
-   "db": -10.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.81,
-   "durata_min_s": 1.27,
-   "nome": "Un brindisi"
-  },
-  {
-   "car": 7858,
-   "car_fine": 8210,
-   "id": "D11",
-   "file": "rumori/posate-180690-0-lontano-f.mp4",
-   "db": -15.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.01,
-   "durata_min_s": 2.81,
-   "nome": "A tavola"
-  },
-  {
-   "car": 8211,
-   "car_fine": 8913,
-   "id": "D12",
-   "file": "rumori/bicchiere-471914-40-f.mp4",
-   "db": -8.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.47,
-   "durata_min_s": 0.33,
-   "nome": "Un bicchiere posato"
   }
- ]
+ ],
+ "cinema": []
 }

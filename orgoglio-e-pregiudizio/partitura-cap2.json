@@ -3,31 +3,58 @@
  "capitolo": 2,
  "titolo": "Volume primo, capitolo II",
  "caratteri": 4412,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1499,
-   "titolo": "Un cappello da guarnire",
+   "c1": 423,
+   "titolo": "La sera dopo",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1499,
-   "c1": 3029,
-   "titolo": "Una conoscenza di due settimane",
+   "c0": 423,
+   "c1": 940,
+   "titolo": "Il signor Bingley",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 3029,
-   "c1": 4412,
-   "titolo": "La visita ormai l’ho fatta",
+   "c0": 940,
+   "c1": 1730,
+   "titolo": "La tosse di Kitty",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1730,
+   "c1": 2785,
+   "titolo": "Due settimane",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2785,
+   "c1": 3750,
+   "titolo": "Lo stupore delle signore",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 3750,
+   "c1": 4412,
+   "titolo": "Congetture",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -37,7 +64,7 @@
    "volume": [
     [
      0,
-     -3.1
+     -10.3
     ]
    ]
   }
@@ -45,31 +72,52 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c2-M1-un-cappello",
-   "file": "anelli/c2-M1-un-cappello.mp4",
-   "battuta_s": 1.730769,
-   "db": -9
+   "anello": "c2-T1-visita-il-cappello",
+   "file": "anelli/c2-T1-visita-il-cappello.mp4",
+   "battuta_s": 2.727273,
+   "db": -14
   },
   {
-   "car": 377,
-   "anello": "c2-M1-un-cappello",
-   "file": "anelli/c2-M1-un-cappello.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 423,
+   "anello": "c2-T2-visita-il-broncio",
+   "file": "anelli/c2-T2-visita-il-broncio.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
   },
   {
-   "car": 1499,
-   "anello": "c2-M2-due-settimane",
-   "file": "anelli/c2-M2-due-settimane.mp4",
-   "battuta_s": 1.395349,
-   "db": -12
+   "car": 940,
+   "anello": "c2-T3-visita-i-momenti-di-kitty",
+   "file": "anelli/c2-T3-visita-i-momenti-di-kitty.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
-   "car": 3029,
-   "anello": "c2-M3-la-visita",
-   "file": "anelli/c2-M3-la-visita.mp4",
-   "battuta_s": 2.709804,
-   "db": -12,
+   "car": 1730,
+   "anello": "c2-T4-visita-rendo-onore",
+   "file": "anelli/c2-T4-visita-rendo-onore.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 2785,
+   "anello": "c2-T5-visita-la-notizia",
+   "file": "anelli/c2-T5-visita-la-notizia.mp4",
+   "battuta_s": 2.727273,
+   "db": -8.8
+  },
+  {
+   "car": 3281,
+   "anello": "c2-T6-visita-come-siete-stato-buono",
+   "file": "anelli/c2-T6-visita-come-siete-stato-buono.mp4",
+   "battuta_s": 2.727273,
+   "db": -7
+  },
+  {
+   "car": 3750,
+   "anello": "c2-T7-visita-congetture",
+   "file": "anelli/c2-T7-visita-congetture.mp4",
+   "battuta_s": 3.0,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -79,7 +127,7 @@
    "car_fine": 376,
    "id": "D1",
    "file": "rumori/forbici-672381-376.mp4",
-   "db": -1.9,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -92,7 +140,7 @@
    "car_fine": 1052,
    "id": "D2",
    "file": "rumori/tosse-758007-0-f.mp4",
-   "db": -13.9,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -105,7 +153,7 @@
    "car_fine": 3749,
    "id": "D3",
    "file": "rumori/porta_chiude-850566-5-f.mp4",
-   "db": -14.7,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -113,5 +161,6 @@
    "durata_min_s": 0.64,
    "nome": "La porta della biblioteca"
   }
- ]
+ ],
+ "cinema": []
 }

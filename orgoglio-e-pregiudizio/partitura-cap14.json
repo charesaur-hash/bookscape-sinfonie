@@ -3,38 +3,51 @@
  "capitolo": 14,
  "titolo": "Volume primo, capitolo XIV",
  "caratteri": 6752,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1870,
-   "titolo": "Affabilità e degnazione",
+   "titolo": "Una protettrice",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 1870,
    "c1": 3937,
-   "titolo": "Un phaeton tirato da pony",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 3937,
-   "c1": 5457,
-   "titolo": "Adulare con delicatezza",
+   "titolo": "Domande e risposte",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 5457,
-   "c1": 6752,
-   "titolo": "I Sermoni di Fordyce",
+   "c0": 3937,
+   "c1": 4776,
+   "titolo": "Uno studio preventivo",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 4776,
+   "c1": 5852,
+   "titolo": "Tre pagine di sermoni",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5852,
+   "c1": 6752,
+   "titolo": "Backgammon",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -44,7 +57,7 @@
    "volume": [
     [
      0,
-     -1.5
+     -10.8
     ]
    ]
   }
@@ -52,46 +65,59 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c14-M1-affabilita-e-degnazione",
-   "file": "anelli/c14-M1-affabilita-e-degnazione.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c14-T1-specchio-molto-fortunato",
+   "file": "anelli/c14-T1-specchio-molto-fortunato.mp4",
+   "battuta_s": 1.956522,
+   "db": -14
+  },
+  {
+   "car": 963,
+   "anello": "c14-T2-specchio-qualche-mensola",
+   "file": "anelli/c14-T2-specchio-qualche-mensola.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
   },
   {
    "car": 1870,
-   "anello": "c14-M2-il-piccolo-phaeton",
-   "file": "anelli/c14-M2-il-piccolo-phaeton.mp4",
+   "anello": "c14-T3-specchio-un-viottolo",
+   "file": "anelli/c14-T3-specchio-un-viottolo.mp4",
    "battuta_s": 1.956522,
-   "db": -12
+   "db": -12.5
+  },
+  {
+   "car": 2745,
+   "anello": "c14-T4-specchio-piccoli-complimenti",
+   "file": "anelli/c14-T4-specchio-piccoli-complimenti.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
    "car": 3937,
-   "anello": "c14-M3-adulare-con-delicatezza",
-   "file": "anelli/c14-M3-adulare-con-delicatezza.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c14-T5-specchio-uno-studio-preventivo",
+   "file": "anelli/c14-T5-specchio-uno-studio-preventivo.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.2
   },
   {
-   "car": 4437,
-   "anello": "c14-M3-adulare-con-delicatezza",
-   "file": "anelli/c14-M3-adulare-con-delicatezza.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 4776,
+   "anello": "c14-T6-specchio-tre-pagine",
+   "file": "anelli/c14-T6-specchio-tre-pagine.mp4",
+   "battuta_s": 2.368421,
+   "db": -16
   },
   {
    "car": 5457,
-   "anello": "c14-M4-i-sermoni-di-fordyce",
-   "file": "anelli/c14-M4-i-sermoni-di-fordyce.mp4",
-   "battuta_s": 2.537255,
-   "db": -12,
-   "ripeti": false
+   "anello": "c14-T7-specchio-lo-zio-philips",
+   "file": "anelli/c14-T7-specchio-lo-zio-philips.mp4",
+   "battuta_s": 1.956522,
+   "db": -7
   },
   {
-   "car": 6143,
-   "anello": "c14-M4-i-sermoni-di-fordyce",
-   "file": "anelli/c14-M4-i-sermoni-di-fordyce.mp4",
-   "battuta_s": 2.537255,
-   "db": -9,
+   "car": 5852,
+   "anello": "c14-T8-specchio-un-altro-tavolo",
+   "file": "anelli/c14-T8-specchio-un-altro-tavolo.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -101,7 +127,7 @@
    "car_fine": 1869,
    "id": "D1",
    "file": "rumori/posate-180690-0-f.mp4",
-   "db": -14.8,
+   "db": -22.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -110,24 +136,11 @@
    "nome": "La tavola sparecchiata"
   },
   {
-   "car": 2055,
-   "car_fine": 2084,
-   "id": "D2",
-   "file": "rumori/sedia-120174-0.mp4",
-   "db": -13.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "La signora Bennet si avvicina con la sedia"
-  },
-  {
    "car": 4776,
    "car_fine": 5456,
    "id": "D3",
    "file": "rumori/te_versa-186693-42-f.mp4",
-   "db": -1.3,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -140,7 +153,7 @@
    "car_fine": 5456,
    "id": "D4",
    "file": "rumori/sbadiglio-422652-5.mp4",
-   "db": -15.8,
+   "db": -23.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -153,7 +166,7 @@
    "car_fine": 5851,
    "id": "D5",
    "file": "rumori/libro_tavolo-836521-12.mp4",
-   "db": -7.3,
+   "db": -16.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -166,7 +179,7 @@
    "car_fine": 6751,
    "id": "D6",
    "file": "rumori/dadi-691376-61.mp4",
-   "db": -9.5,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -174,5 +187,6 @@
    "durata_min_s": 1.26,
    "nome": "I dadi del backgammon"
   }
- ]
+ ],
+ "cinema": []
 }

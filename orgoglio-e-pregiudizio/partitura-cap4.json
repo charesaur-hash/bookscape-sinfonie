@@ -3,31 +3,51 @@
  "capitolo": 4,
  "titolo": "Volume primo, capitolo IV",
  "caratteri": 6187,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 2073,
-   "titolo": "Quando rimasero sole",
+   "titolo": "Rimaste sole",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 2073,
+   "c1": 3097,
+   "titolo": "Le signore di Netherfield",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3097,
    "c1": 4345,
-   "titolo": "Ventimila sterline di patrimonio",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Una casa in mezz’ora",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 4345,
-   "c1": 6187,
+   "c1": 5821,
    "titolo": "Due amici",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 5821,
+   "c1": 6187,
+   "titolo": "Una ragazza dolce",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -37,11 +57,15 @@
    "volume": [
     [
      0,
-     -3.2
+     -8.6
+    ],
+    [
+     2043,
+     -8.6
     ],
     [
      2073,
-     -99
+     -12.4
     ]
    ]
   }
@@ -49,24 +73,52 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c4-M1-sole-in-camera",
-   "file": "anelli/c4-M1-sole-in-camera.mp4",
+   "anello": "c4-T1-sorelle-rimaste-sole",
+   "file": "anelli/c4-T1-sorelle-rimaste-sole.mp4",
    "battuta_s": 2.142857,
-   "db": -12
+   "db": -16
+  },
+  {
+   "car": 1052,
+   "anello": "c4-T2-sorelle-cara-lizzy",
+   "file": "anelli/c4-T2-sorelle-cara-lizzy.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
    "car": 2073,
-   "anello": "c4-M2-le-sorelle-bingley",
-   "file": "anelli/c4-M2-le-sorelle-bingley.mp4",
-   "battuta_s": 1.730769,
-   "db": -9
+   "anello": "c4-T3-sorelle-signore-molto-eleganti",
+   "file": "anelli/c4-T3-sorelle-signore-molto-eleganti.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 3097,
+   "anello": "c4-T4-sorelle-mezz-ora",
+   "file": "anelli/c4-T4-sorelle-mezz-ora.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
   },
   {
    "car": 4345,
-   "anello": "c4-M3-due-amici",
-   "file": "anelli/c4-M3-due-amici.mp4",
-   "battuta_s": 1.461111,
-   "db": -9,
+   "anello": "c4-T5-sorelle-un-amicizia-salda",
+   "file": "anelli/c4-T5-sorelle-un-amicizia-salda.mp4",
+   "battuta_s": 2.142857,
+   "db": -7.6
+  },
+  {
+   "car": 5114,
+   "anello": "c4-T6-sorelle-due-racconti",
+   "file": "anelli/c4-T6-sorelle-due-racconti.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.5
+  },
+  {
+   "car": 5821,
+   "anello": "c4-T7-sorelle-una-ragazza-dolce",
+   "file": "anelli/c4-T7-sorelle-una-ragazza-dolce.mp4",
+   "battuta_s": 2.25,
+   "db": -14,
    "ripeti": false
   }
  ],
@@ -76,7 +128,7 @@
    "car_fine": 157,
    "id": "D1",
    "file": "rumori/porta_chiude-874905-274-f.mp4",
-   "db": -11.9,
+   "db": -21.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -89,7 +141,7 @@
    "car_fine": 1080,
    "id": "D2",
    "file": "rumori/abito-253746-94-f.mp4",
-   "db": 0,
+   "db": -14.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -102,7 +154,7 @@
    "car_fine": 4344,
    "id": "D3",
    "file": "rumori/passi_legno-855026-26-lontano-f.mp4",
-   "db": -4.2,
+   "db": -8.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -115,7 +167,7 @@
    "car_fine": 6186,
    "id": "D4",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -3.9,
+   "db": -4.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -123,5 +175,6 @@
    "durata_min_s": 1.12,
    "nome": "Una tazza sul piattino"
   }
- ]
+ ],
+ "cinema": []
 }

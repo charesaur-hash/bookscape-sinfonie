@@ -3,20 +3,26 @@
  "capitolo": 3,
  "titolo": "Volume primo, capitolo III",
  "caratteri": 10055,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1299,
-   "titolo": "Sei contro uno",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c1": 1472,
+   "titolo": "Domande",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1299,
+   "c0": 1472,
    "c1": 2551,
    "titolo": "Dodici signore e sette signori",
    "umore": "serena",
@@ -24,36 +30,43 @@
   },
   {
    "c0": 2551,
-   "c1": 3825,
+   "c1": 4099,
    "titolo": "Il ballo di Meryton",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 3825,
-   "c1": 5100,
-   "titolo": "L’uomo più orgoglioso del mondo",
+   "c0": 4099,
+   "c1": 4757,
+   "titolo": "Che contrasto",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 5100,
+   "c0": 4757,
    "c1": 6444,
-   "titolo": "«È passabile»",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Una sedia lungo la parete",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 6444,
-   "c1": 7855,
+   "c1": 7387,
    "titolo": "Con molto brio",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
+   "c0": 7387,
+   "c1": 7855,
+   "titolo": "Il ritorno a Longbourn",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 7855,
    "c1": 10055,
-   "titolo": "Due volte con Jane",
+   "titolo": "Le due terze, le due quarte",
    "umore": "festosa",
    "colore": "#C8A23E"
   }
@@ -65,7 +78,11 @@
    "volume": [
     [
      0,
-     0
+     -12.6
+    ],
+    [
+     2521,
+     -12.6
     ],
     [
      2551,
@@ -82,8 +99,16 @@
      -99
     ],
     [
+     2521,
+     -99
+    ],
+    [
      2551,
-     -26.6
+     -24.4
+    ],
+    [
+     7357,
+     -24.4
     ],
     [
      7387,
@@ -100,8 +125,12 @@
      -99
     ],
     [
+     7469,
+     -99
+    ],
+    [
      7499,
-     -1.7
+     -9.8
     ]
    ]
   }
@@ -109,52 +138,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c3-M1-sei-contro-uno",
-   "file": "anelli/c3-M1-sei-contro-uno.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c3-T1-gira-domande",
+   "file": "anelli/c3-T1-gira-domande.mp4",
+   "battuta_s": 1.764706,
+   "db": -14
   },
   {
-   "car": 1299,
-   "anello": "c3-M2-dodici-signore",
-   "file": "anelli/c3-M2-dodici-signore.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 1038,
+   "anello": "c3-T2-gira-dieci-minuti",
+   "file": "anelli/c3-T2-gira-dieci-minuti.mp4",
+   "battuta_s": 1.764706,
+   "db": -12.5
+  },
+  {
+   "car": 1472,
+   "anello": "c3-T3-gira-dodici-dame",
+   "file": "anelli/c3-T3-gira-dodici-dame.mp4",
+   "battuta_s": 1.764706,
+   "db": -12.5
   },
   {
    "car": 2551,
-   "anello": "c3-M3-meryton",
-   "file": "anelli/c3-M3-meryton.mp4",
-   "battuta_s": 1.935484,
-   "db": -9
+   "anello": "c3-T4-gira-la-sala",
+   "file": "anelli/c3-T4-gira-la-sala.mp4",
+   "battuta_s": 1.764706,
+   "db": -8.2
+  },
+  {
+   "car": 3532,
+   "anello": "c3-T5-gira-un-uomo-in-piedi",
+   "file": "anelli/c3-T5-gira-un-uomo-in-piedi.mp4",
+   "battuta_s": 1.764706,
+   "db": -11
   },
   {
    "car": 3825,
-   "anello": "c3-M4-il-piu-orgoglioso",
-   "file": "anelli/c3-M4-il-piu-orgoglioso.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c3-T6-gira-tutte-le-danze",
+   "file": "anelli/c3-T6-gira-tutte-le-danze.mp4",
+   "battuta_s": 1.764706,
+   "db": -8.2
   },
   {
-   "car": 5100,
-   "anello": "c3-M5-passabile",
-   "file": "anelli/c3-M5-passabile.mp4",
-   "battuta_s": 1.132076,
-   "db": -12
+   "car": 4099,
+   "anello": "c3-T7-gira-che-contrasto",
+   "file": "anelli/c3-T7-gira-che-contrasto.mp4",
+   "battuta_s": 1.764706,
+   "db": -11
+  },
+  {
+   "car": 4757,
+   "anello": "c3-T8-gira-seduta",
+   "file": "anelli/c3-T8-gira-seduta.mp4",
+   "battuta_s": 1.764706,
+   "db": -12.5
+  },
+  {
+   "car": 6050,
+   "anello": "c3-T9-gira-passabile",
+   "file": "anelli/c3-T9-gira-passabile.mp4",
+   "battuta_s": 1.764706,
+   "db": -16
   },
   {
    "car": 6444,
-   "anello": "c3-M6-con-molto-brio",
-   "file": "anelli/c3-M6-con-molto-brio.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c3-T10-gira-con-molto-brio",
+   "file": "anelli/c3-T10-gira-con-molto-brio.mp4",
+   "battuta_s": 1.764706,
+   "db": -7
+  },
+  {
+   "car": 6735,
+   "anello": "c3-T11-gira-di-buon-umore",
+   "file": "anelli/c3-T11-gira-di-buon-umore.mp4",
+   "battuta_s": 1.764706,
+   "db": -11
   },
   {
    "car": 7855,
-   "anello": "c3-M7-due-volte-con-jane",
-   "file": "anelli/c3-M7-due-volte-con-jane.mp4",
-   "battuta_s": 3.490476,
-   "db": -12,
+   "anello": "c3-T12-gira-mio-caro-signor-bennet",
+   "file": "anelli/c3-T12-gira-mio-caro-signor-bennet.mp4",
+   "battuta_s": 1.764706,
+   "db": -8.8
+  },
+  {
+   "car": 8851,
+   "anello": "c3-T13-gira-una-caviglia",
+   "file": "anelli/c3-T13-gira-una-caviglia.mp4",
+   "battuta_s": 1.764706,
+   "db": -11
+  },
+  {
+   "car": 9600,
+   "anello": "c3-T14-gira-una-delle-vostre-lezioni",
+   "file": "anelli/c3-T14-gira-una-delle-vostre-lezioni.mp4",
+   "battuta_s": 1.764706,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -164,7 +242,7 @@
    "car_fine": 1514,
    "id": "D1",
    "file": "rumori/cavallo_trotto-204961-521-fuori-f.mp4",
-   "db": -12.9,
+   "db": -14.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +255,7 @@
    "car_fine": 2736,
    "id": "D2",
    "file": "rumori/lettera_apre-698199-20-f.mp4",
-   "db": -3.7,
+   "db": -9.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,7 +268,7 @@
    "car_fine": 2736,
    "id": "D3",
    "file": "rumori/carrozza_arriva-333680-0-fuori-f.mp4",
-   "db": -5.6,
+   "db": -9.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -199,24 +277,11 @@
    "nome": "La carrozza di Netherfield"
   },
   {
-   "car": 4805,
-   "car_fine": 5099,
-   "id": "D4",
-   "file": "rumori/abito-128233-40-f.mp4",
-   "db": -1.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.22,
-   "durata_min_s": 1.55,
-   "nome": "Elizabeth seduta, senza cavaliere"
-  },
-  {
    "car": 6593,
    "car_fine": 6734,
    "id": "D5",
    "file": "rumori/risate-324894-0-lontano-f.mp4",
-   "db": -18.7,
+   "db": -13.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -229,7 +294,7 @@
    "car_fine": 7854,
    "id": "D6",
    "file": "rumori/carrozza_passa-92656-108-f.mp4",
-   "db": -5.7,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -242,7 +307,7 @@
    "car_fine": 9067,
    "id": "D7",
    "file": "rumori/libro_tavolo-836521-12.mp4",
-   "db": -7.4,
+   "db": -16.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,5 +315,6 @@
    "durata_min_s": 0.37,
    "nome": "Il libro si chiude"
   }
- ]
+ ],
+ "cinema": []
 }

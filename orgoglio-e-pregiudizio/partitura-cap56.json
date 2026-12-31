@@ -3,71 +3,70 @@
  "capitolo": 56,
  "titolo": "Volume terzo, capitolo LVI",
  "caratteri": 15918,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1468,
-   "titolo": "Una carrozza a quattro cavalli",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 1468,
-   "c1": 3435,
-   "titolo": "«Avete un parco molto piccolo»",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 3435,
-   "c1": 5361,
-   "titolo": "Il viale di ghiaia",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 5361,
-   "c1": 6992,
-   "titolo": "«Sapete chi sono io?»",
-   "umore": "ira",
-   "colore": "#A8614F"
-  },
-  {
-   "c0": 6992,
-   "c1": 9253,
-   "titolo": "Fin dalla culla",
+   "c1": 893,
+   "titolo": "Quattro cavalli sul prato",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 9253,
-   "c1": 10889,
-   "titolo": "«Io sono la figlia di un gentiluomo»",
-   "umore": "ira",
-   "colore": "#A8614F"
-  },
-  {
-   "c0": 10889,
-   "c1": 12400,
-   "titolo": "«Non farò nessuna promessa»",
+   "c0": 893,
+   "c1": 3435,
+   "titolo": "La visitatrice",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 12400,
-   "c1": 14467,
-   "titolo": "«Le ombre di Pemberley»",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "c0": 3435,
+   "c1": 6172,
+   "titolo": "Nel boschetto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 14467,
+   "c0": 6172,
+   "c1": 7292,
+   "titolo": "Sapete chi sono io?",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 7292,
+   "c1": 10889,
+   "titolo": "Nella culla",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10889,
+   "c1": 13268,
+   "titolo": "Una volta per tutte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13268,
+   "c1": 15388,
+   "titolo": "La mia opinione",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 15388,
    "c1": 15918,
-   "titolo": "Senza omaggi a vostra madre",
+   "titolo": "Una visita cortese",
    "umore": "serena",
    "colore": "#C9A15B"
   }
@@ -82,12 +81,56 @@
      -99
     ],
     [
+     3692,
+     -99
+    ],
+    [
      3722,
-     -21.4
+     -18.9
+    ],
+    [
+     14742,
+     -18.9
     ],
     [
      14772,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -17.3
+    ],
+    [
+     3692,
+     -17.3
+    ],
+    [
+     3722,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14742,
+     -99
+    ],
+    [
+     14772,
+     -19.9
     ]
    ]
   }
@@ -95,96 +138,115 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c56-M1-una-carrozza-a-quattro",
-   "file": "anelli/c56-M1-una-carrozza-a-quattro.mp4",
-   "battuta_s": 1.071428,
-   "db": -8
+   "anello": "c56-T1-sarabanda-quattro-cavalli",
+   "file": "anelli/c56-T1-sarabanda-quattro-cavalli.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
-   "car": 1468,
-   "anello": "c56-M2-un-parco-molto-piccolo",
-   "file": "anelli/c56-M2-un-parco-molto-piccolo.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "car": 893,
+   "anello": "c56-T2-sarabanda-senza-dire-una-parola",
+   "file": "anelli/c56-T2-sarabanda-senza-dire-una-parola.mp4",
+   "battuta_s": 2.432432,
+   "db": -8.8
   },
   {
-   "car": 2721,
-   "anello": "c56-M2-un-parco-molto-piccolo",
-   "file": "anelli/c56-M2-un-parco-molto-piccolo.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "car": 2160,
+   "anello": "c56-T3-sarabanda-un-parco-molto-piccolo",
+   "file": "anelli/c56-T3-sarabanda-un-parco-molto-piccolo.mp4",
+   "battuta_s": 2.093023,
+   "db": -12.5
   },
   {
    "car": 3435,
-   "anello": "c56-M3-il-viale-di-ghiaia",
-   "file": "anelli/c56-M3-il-viale-di-ghiaia.mp4",
-   "battuta_s": 1.2,
-   "db": -8
+   "anello": "c56-T4-sarabanda-il-viale",
+   "file": "anelli/c56-T4-sarabanda-il-viale.mp4",
+   "battuta_s": 2.195122,
+   "db": -14
   },
   {
-   "car": 4015,
-   "anello": "c56-M3-il-viale-di-ghiaia",
-   "file": "anelli/c56-M3-il-viale-di-ghiaia.mp4",
-   "battuta_s": 1.2,
-   "db": -11
+   "car": 4109,
+   "anello": "c56-T5-sarabanda-non-si-scherza",
+   "file": "anelli/c56-T5-sarabanda-non-si-scherza.mp4",
+   "battuta_s": 2.432432,
+   "db": -9.1
   },
   {
    "car": 5361,
-   "anello": "c56-M4-sapete-chi-sono-io",
-   "file": "anelli/c56-M4-sapete-chi-sono-io.mp4",
-   "battuta_s": 0.952381,
-   "db": -10
-  },
-  {
-   "car": 6992,
-   "anello": "c56-M5-fin-dalla-culla",
-   "file": "anelli/c56-M5-fin-dalla-culla.mp4",
-   "battuta_s": 2.045455,
+   "anello": "c56-T6-sarabanda-se-credevate-impossibile",
+   "file": "anelli/c56-T6-sarabanda-se-credevate-impossibile.mp4",
+   "battuta_s": 2.25,
    "db": -11
   },
   {
-   "car": 9253,
-   "anello": "c56-M6-la-figlia-di-un-gentiluomo",
-   "file": "anelli/c56-M6-la-figlia-di-un-gentiluomo.mp4",
-   "battuta_s": 1.071428,
-   "db": -10
+   "car": 6172,
+   "anello": "c56-T7-sarabanda-sapete-chi-sono-io",
+   "file": "anelli/c56-T7-sarabanda-sapete-chi-sono-io.mp4",
+   "battuta_s": 2.195122,
+   "db": -8.2
+  },
+  {
+   "car": 7292,
+   "anello": "c56-T8-sarabanda-quando-erano-nella-culla",
+   "file": "anelli/c56-T8-sarabanda-quando-erano-nella-culla.mp4",
+   "battuta_s": 2.195122,
+   "db": -12.5
+  },
+  {
+   "car": 8599,
+   "anello": "c56-T9-sarabanda-sventure-gravi",
+   "file": "anelli/c56-T9-sarabanda-sventure-gravi.mp4",
+   "battuta_s": 2.093023,
+   "db": -9.5
+  },
+  {
+   "car": 9778,
+   "anello": "c56-T10-sarabanda-fin-qui-siamo-pari",
+   "file": "anelli/c56-T10-sarabanda-fin-qui-siamo-pari.mp4",
+   "battuta_s": 2.432432,
+   "db": -9.8
   },
   {
    "car": 10889,
-   "anello": "c56-M7-nessuna-promessa",
-   "file": "anelli/c56-M7-nessuna-promessa.mp4",
-   "battuta_s": 1.0,
-   "db": -10
+   "anello": "c56-T11-sarabanda-no",
+   "file": "anelli/c56-T11-sarabanda-no.mp4",
+   "battuta_s": 2.432432,
+   "db": -16
+  },
+  {
+   "car": 11255,
+   "anello": "c56-T12-sarabanda-non-ve-la-daro-mai",
+   "file": "anelli/c56-T12-sarabanda-non-ve-la-daro-mai.mp4",
+   "battuta_s": 2.045455,
+   "db": -7.7
   },
   {
    "car": 12400,
-   "anello": "c56-M8-le-ombre-di-pemberley",
-   "file": "anelli/c56-M8-le-ombre-di-pemberley.mp4",
-   "battuta_s": 1.2,
-   "db": -10
+   "anello": "c56-T13-sarabanda-le-ombre-di-pemberley",
+   "file": "anelli/c56-T13-sarabanda-le-ombre-di-pemberley.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.2
+  },
+  {
+   "car": 13268,
+   "anello": "c56-T14-sarabanda-ne-il-dovere-ne-l-onore",
+   "file": "anelli/c56-T14-sarabanda-ne-il-dovere-ne-l-onore.mp4",
+   "battuta_s": 2.142857,
+   "db": -6.2
   },
   {
    "car": 14467,
-   "anello": "c56-M9-senza-omaggi-a-vostra-madre",
-   "file": "anelli/c56-M9-senza-omaggi-a-vostra-madre.mp4",
-   "battuta_s": 1.150794,
-   "db": -12,
-   "ripeti": false
-  },
-  {
-   "car": 15062,
-   "anello": "c56-M9-senza-omaggi-a-vostra-madre",
-   "file": "anelli/c56-M9-senza-omaggi-a-vostra-madre.mp4",
-   "battuta_s": 1.150794,
-   "db": -9,
-   "ripeti": false
+   "anello": "c56-T15-sarabanda-seriamente-contrariata",
+   "file": "anelli/c56-T15-sarabanda-seriamente-contrariata.mp4",
+   "battuta_s": 2.432432,
+   "db": -12.5
   },
   {
    "car": 15388,
-   "anello": "c56-M9-senza-omaggi-a-vostra-madre",
-   "file": "anelli/c56-M9-senza-omaggi-a-vostra-madre.mp4",
-   "battuta_s": 1.150794,
-   "db": -12,
+   "anello": "c56-T16-sarabanda-di-bellissimo-aspetto",
+   "file": "anelli/c56-T16-sarabanda-di-bellissimo-aspetto.mp4",
+   "battuta_s": 1.956522,
+   "db": -14,
    "ripeti": false
   }
  ],
@@ -194,7 +256,7 @@
    "car_fine": 922,
    "id": "D1",
    "file": "rumori/carrozza_arriva-363016-71-fuori-k3.mp4",
-   "db": -8.2,
+   "db": -14.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -207,7 +269,7 @@
    "car_fine": 922,
    "id": "D2",
    "file": "rumori/porta_sbatte-547626-0.mp4",
-   "db": -0.7,
+   "db": -14.7,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
@@ -220,7 +282,7 @@
    "car_fine": 1467,
    "id": "D3",
    "file": "rumori/abito-188238-400.mp4",
-   "db": -6.3,
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -233,7 +295,7 @@
    "car_fine": 3721,
    "id": "D4",
    "file": "rumori/passi_donna-778103-361.mp4",
-   "db": -1.0,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -246,7 +308,7 @@
    "car_fine": 3721,
    "id": "D5",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -14.3,
+   "db": -19.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,7 +321,7 @@
    "car_fine": 4014,
    "id": "D6",
    "file": "rumori/passi_ghiaia-565718-81-k3.mp4",
-   "db": -3.1,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -272,7 +334,7 @@
    "car_fine": 13267,
    "id": "D7",
    "file": "rumori/passi_ghiaia-565717-243-k3.mp4",
-   "db": -3.0,
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -285,7 +347,7 @@
    "car_fine": 15387,
    "id": "D8",
    "file": "rumori/carrozza_parte-333680-61-fuori-k3.mp4",
-   "db": -12.1,
+   "db": -19.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -293,5 +355,6 @@
    "durata_min_s": 6.3,
    "nome": "La carrozza si allontana"
   }
- ]
+ ],
+ "cinema": []
 }

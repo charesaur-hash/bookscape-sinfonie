@@ -3,45 +3,72 @@
  "capitolo": 20,
  "titolo": "Volume primo, capitolo XX",
  "caratteri": 9466,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2012,
-   "titolo": "Un amore coronato da successo",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 2012,
-   "c1": 4273,
-   "titolo": "Un’alternativa infelice",
+   "c1": 821,
+   "titolo": "Felicitazioni",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
+   "c0": 821,
+   "c1": 2514,
+   "titolo": "Tutti sottosopra",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 2514,
+   "c1": 3488,
+   "titolo": "In biblioteca",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3488,
+   "c1": 4273,
+   "titolo": "Un’alternativa infelice",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
    "c0": 4273,
-   "c1": 5485,
-   "titolo": "Ancora e ancora",
+   "c1": 5116,
+   "titolo": "A turno",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5116,
+   "c1": 6145,
+   "titolo": "Un tale divertimento",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 5485,
+   "c0": 6145,
    "c1": 7425,
-   "titolo": "I miei poveri nervi",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "Nessuno può sapere",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 7425,
    "c1": 9466,
-   "titolo": "La rassegnazione",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "Una piccola conversazione",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -51,7 +78,11 @@
    "volume": [
     [
      0,
-     -21.0
+     -18.3
+    ],
+    [
+     1982,
+     -18.3
     ],
     [
      2012,
@@ -68,8 +99,16 @@
      -99
     ],
     [
+     1982,
+     -99
+    ],
+    [
      2012,
-     -2.8
+     -9.1
+    ],
+    [
+     4243,
+     -9.1
     ],
     [
      4273,
@@ -86,8 +125,12 @@
      -99
     ],
     [
+     4243,
+     -99
+    ],
+    [
      4273,
-     -19.6
+     -16.4
     ]
    ]
   }
@@ -95,67 +138,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c20-M1-coronato-da-successo",
-   "file": "anelli/c20-M1-coronato-da-successo.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c20-T1-biblioteca-felicitazioni",
+   "file": "anelli/c20-T1-biblioteca-felicitazioni.mp4",
+   "battuta_s": 2.727273,
+   "db": -13.2
   },
   {
-   "car": 1063,
-   "anello": "c20-M1-coronato-da-successo",
-   "file": "anelli/c20-M1-coronato-da-successo.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "car": 821,
+   "anello": "c20-T2-biblioteca-ricondotta-alla-ragione",
+   "file": "anelli/c20-T2-biblioteca-ricondotta-alla-ragione.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
    "car": 2012,
-   "anello": "c20-M2-un-alternativa-infelice",
-   "file": "anelli/c20-M2-un-alternativa-infelice.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "anello": "c20-T3-biblioteca-sottosopra",
+   "file": "anelli/c20-T3-biblioteca-sottosopra.mp4",
+   "battuta_s": 2.727273,
+   "db": -7.5
+  },
+  {
+   "car": 2514,
+   "anello": "c20-T4-biblioteca-una-calma-indifferenza",
+   "file": "anelli/c20-T4-biblioteca-una-calma-indifferenza.mp4",
+   "battuta_s": 2.727273,
+   "db": -16.3
+  },
+  {
+   "car": 3050,
+   "anello": "c20-T5-biblioteca-vieni-qui-bambina",
+   "file": "anelli/c20-T5-biblioteca-vieni-qui-bambina.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 3488,
+   "anello": "c20-T6-biblioteca-un-alternativa-infelice",
+   "file": "anelli/c20-T6-biblioteca-un-alternativa-infelice.mp4",
+   "battuta_s": 3.0,
+   "db": -6.2
+  },
+  {
+   "car": 3917,
+   "anello": "c20-T7-biblioteca-due-piccoli-favori",
+   "file": "anelli/c20-T7-biblioteca-due-piccoli-favori.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
    "car": 4273,
-   "anello": "c20-M3-ancora-e-ancora",
-   "file": "anelli/c20-M3-ancora-e-ancora.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c20-T8-biblioteca-a-turno",
+   "file": "anelli/c20-T8-biblioteca-a-turno.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
-   "car": 5485,
-   "anello": "c20-M4-i-miei-poveri-nervi",
-   "file": "anelli/c20-M4-i-miei-poveri-nervi.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 5116,
+   "anello": "c20-T9-biblioteca-un-tale-divertimento",
+   "file": "anelli/c20-T9-biblioteca-un-tale-divertimento.mp4",
+   "battuta_s": 2.727273,
+   "db": -9.5
   },
   {
    "car": 6145,
-   "anello": "c20-M4-i-miei-poveri-nervi",
-   "file": "anelli/c20-M4-i-miei-poveri-nervi.mp4",
-   "battuta_s": 1.2,
-   "db": -12
-  },
-  {
-   "car": 7056,
-   "anello": "c20-M4-i-miei-poveri-nervi",
-   "file": "anelli/c20-M4-i-miei-poveri-nervi.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c20-T10-biblioteca-se-fossimo-a-york",
+   "file": "anelli/c20-T10-biblioteca-se-fossimo-a-york.mp4",
+   "battuta_s": 2.727273,
+   "db": -7.6
   },
   {
    "car": 7425,
-   "anello": "c20-M5-rassegnazione",
-   "file": "anelli/c20-M5-rassegnazione.mp4",
-   "battuta_s": 1.837838,
-   "db": -9,
-   "ripeti": false
+   "anello": "c20-T11-biblioteca-una-piccola-conversazione",
+   "file": "anelli/c20-T11-biblioteca-una-piccola-conversazione.mp4",
+   "battuta_s": 2.727273,
+   "db": -16
   },
   {
-   "car": 8024,
-   "anello": "c20-M5-rassegnazione",
-   "file": "anelli/c20-M5-rassegnazione.mp4",
-   "battuta_s": 1.837838,
-   "db": -12,
+   "car": 8046,
+   "anello": "c20-T12-biblioteca-rassegnato",
+   "file": "anelli/c20-T12-biblioteca-rassegnato.mp4",
+   "battuta_s": 2.857143,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -165,7 +228,7 @@
    "car_fine": 820,
    "id": "D1",
    "file": "rumori/porta_apre-273466-49-f.mp4",
-   "db": -0.3,
+   "db": -9.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -174,24 +237,11 @@
    "nome": "Elizabeth apre la porta"
   },
   {
-   "car": 1283,
-   "car_fine": 1748,
-   "id": "D2",
-   "file": "rumori/sedia-120173-0.mp4",
-   "db": -14.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "Il signor Collins si raddrizza sulla sedia"
-  },
-  {
    "car": 2082,
    "car_fine": 2113,
    "id": "D3",
    "file": "rumori/porta_apre-261091-1-f.mp4",
-   "db": -7.0,
+   "db": -7.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -204,7 +254,7 @@
    "car_fine": 3049,
    "id": "D4",
    "file": "rumori/campanello_casa-438229-103-f.mp4",
-   "db": -20.7,
+   "db": -27.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -217,7 +267,7 @@
    "car_fine": 4272,
    "id": "D5",
    "file": "rumori/libro_tavolo-836521-12.mp4",
-   "db": -7.3,
+   "db": -19.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -230,7 +280,7 @@
    "car_fine": 5484,
    "id": "D6",
    "file": "rumori/porta_apre-814857-38-f.mp4",
-   "db": -14.6,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -243,7 +293,7 @@
    "car_fine": 6066,
    "id": "D7",
    "file": "rumori/sedia-145708-0.mp4",
-   "db": -9.2,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -256,26 +306,14 @@
    "car_fine": 8023,
    "id": "D8",
    "file": "rumori/porta_chiude-874905-274-f.mp4",
-   "db": -9.0,
+   "db": -20.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.68,
    "durata_min_s": 0.48,
    "nome": "Elizabeth esce"
-  },
-  {
-   "car": 8615,
-   "car_fine": 9465,
-   "id": "D9",
-   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -5.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Il fuoco nel camino"
   }
- ]
+ ],
+ "cinema": []
 }

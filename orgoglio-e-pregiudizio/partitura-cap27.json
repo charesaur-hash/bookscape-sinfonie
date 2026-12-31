@@ -3,43 +3,56 @@
  "capitolo": 27,
  "titolo": "Volume secondo, capitolo XXVII",
  "caratteri": 7489,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1439,
+   "c1": 1216,
    "titolo": "Gennaio e febbraio",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 1439,
+   "c0": 1216,
+   "c1": 2185,
+   "titolo": "Gli addii",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 2185,
    "c1": 2800,
-   "titolo": "Un addio amichevole",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "In carrozza con Sir William",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 2800,
-   "c1": 4147,
-   "titolo": "Jane alla finestra",
+   "c1": 3551,
+   "titolo": "Gracechurch Street",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 4147,
+   "c0": 3551,
    "c1": 6406,
-   "titolo": "Venale o prudente?",
+   "titolo": "A teatro",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 6406,
    "c1": 7489,
-   "titolo": "Rocce e montagne",
+   "titolo": "Un invito",
    "umore": "natura",
    "colore": "#8FAE8A"
   }
@@ -51,7 +64,11 @@
    "volume": [
     [
      0,
-     -22.3
+     -26.0
+    ],
+    [
+     1409,
+     -26.0
     ],
     [
      1439,
@@ -68,8 +85,16 @@
      -99
     ],
     [
+     1409,
+     -99
+    ],
+    [
      1439,
-     0
+     -13.8
+    ],
+    [
+     2155,
+     -13.8
     ],
     [
      2185,
@@ -86,8 +111,16 @@
      -99
     ],
     [
+     2155,
+     -99
+    ],
+    [
      2185,
-     -15.1
+     -17.6
+    ],
+    [
+     2885,
+     -17.6
     ],
     [
      2915,
@@ -104,8 +137,16 @@
      -99
     ],
     [
+     2885,
+     -99
+    ],
+    [
      2915,
-     -17.7
+     -12.4
+    ],
+    [
+     3521,
+     -12.4
     ],
     [
      3551,
@@ -122,8 +163,12 @@
      -99
     ],
     [
+     3521,
+     -99
+    ],
+    [
      3551,
-     -25.5
+     -23.0
     ]
    ]
   }
@@ -131,38 +176,59 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c27-M1-gennaio-e-febbraio",
-   "file": "anelli/c27-M1-gennaio-e-febbraio.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c27-T1-laghi-gennaio-e-febbraio",
+   "file": "anelli/c27-T1-laghi-gennaio-e-febbraio.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
-   "car": 1439,
-   "anello": "c27-M2-un-addio-amichevole",
-   "file": "anelli/c27-M2-un-addio-amichevole.mp4",
-   "battuta_s": 4.090909,
-   "db": -9
+   "car": 1216,
+   "anello": "c27-T2-laghi-promise-quasi",
+   "file": "anelli/c27-T2-laghi-promise-quasi.mp4",
+   "battuta_s": 2.608696,
+   "db": -14
+  },
+  {
+   "car": 2185,
+   "anello": "c27-T3-laghi-ventiquattro-miglia",
+   "file": "anelli/c27-T3-laghi-ventiquattro-miglia.mp4",
+   "battuta_s": 2.4,
+   "db": -11
   },
   {
    "car": 2800,
-   "anello": "c27-M3-jane-alla-finestra",
-   "file": "anelli/c27-M3-jane-alla-finestra.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c27-T4-laghi-gracechurch-street",
+   "file": "anelli/c27-T4-laghi-gracechurch-street.mp4",
+   "battuta_s": 2.222222,
+   "db": -8.8
+  },
+  {
+   "car": 3551,
+   "anello": "c27-T5-laghi-accanto-alla-zia",
+   "file": "anelli/c27-T5-laghi-accanto-alla-zia.mp4",
+   "battuta_s": 2.5,
+   "db": -15.0
   },
   {
    "car": 4147,
-   "anello": "c27-M4-venale-o-prudente",
-   "file": "anelli/c27-M4-venale-o-prudente.mp4",
-   "battuta_s": 1.607143,
-   "db": -12
+   "anello": "c27-T6-laghi-che-tipo-di-ragazza",
+   "file": "anelli/c27-T6-laghi-che-tipo-di-ragazza.mp4",
+   "battuta_s": 2.5,
+   "db": -11
+  },
+  {
+   "car": 5269,
+   "anello": "c27-T7-laghi-gli-uomini-stupidi",
+   "file": "anelli/c27-T7-laghi-gli-uomini-stupidi.mp4",
+   "battuta_s": 2.5,
+   "db": -9.5
   },
   {
    "car": 6406,
-   "anello": "c27-M5-rocce-e-montagne",
-   "file": "anelli/c27-M5-rocce-e-montagne.mp4",
-   "battuta_s": 2.774359,
-   "db": -8,
+   "anello": "c27-T8-laghi-rocce-e-montagne",
+   "file": "anelli/c27-T8-laghi-rocce-e-montagne.mp4",
+   "battuta_s": 2.5,
+   "db": -6.5,
    "ripeti": false
   }
  ],
@@ -172,7 +238,7 @@
    "car_fine": 1215,
    "id": "D1",
    "file": "rumori/passi_viottolo-750797-81.mp4",
-   "db": -0.8,
+   "db": -6.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -185,7 +251,7 @@
    "car_fine": 1438,
    "id": "D2",
    "file": "rumori/foglio-131572-54.mp4",
-   "db": 0,
+   "db": -5.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -198,7 +264,7 @@
    "car_fine": 2184,
    "id": "D3",
    "file": "rumori/porta_chiude-402464-62.mp4",
-   "db": -3.9,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -207,24 +273,11 @@
    "nome": "La porta si chiude"
   },
   {
-   "car": 2462,
-   "car_fine": 2799,
-   "id": "D4",
-   "file": "rumori/frusta-93100-1-fuori.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.75,
-   "durata_min_s": 0.52,
-   "nome": "La frusta del cocchiere"
-  },
-  {
    "car": 3185,
    "car_fine": 3550,
    "id": "D5",
    "file": "rumori/passi_corsa_casa-444833-233.mp4",
-   "db": -1.7,
+   "db": -10.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -237,7 +290,7 @@
    "car_fine": 3609,
    "id": "D6",
    "file": "rumori/applausi-119029-0-lontano.mp4",
-   "db": -11.6,
+   "db": -14.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -246,24 +299,11 @@
    "nome": "Gli applausi del teatro"
   },
   {
-   "car": 4147,
-   "car_fine": 4268,
-   "id": "D7",
-   "file": "rumori/abito-128233-40.mp4",
-   "db": -3.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La zia si volta"
-  },
-  {
    "car": 5382,
    "car_fine": 5557,
    "id": "D8",
    "file": "rumori/risate-324894-0-lontano.mp4",
-   "db": -21.8,
+   "db": -14.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -276,7 +316,7 @@
    "car_fine": 6581,
    "id": "D9",
    "file": "rumori/applausi-119029-0-lontano.mp4",
-   "db": -10.6,
+   "db": -10.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -284,5 +324,6 @@
    "durata_min_s": 5.35,
    "nome": "Cala il sipario"
   }
- ]
+ ],
+ "cinema": []
 }

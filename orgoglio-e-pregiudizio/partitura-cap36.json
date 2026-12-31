@@ -3,59 +3,72 @@
  "capitolo": 36,
  "titolo": "Volume secondo, capitolo XXXVI",
  "caratteri": 12538,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1299,
-   "titolo": "Tutto orgoglio e insolenza",
+   "titolo": "Leggere in fretta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1299,
+   "c1": 2123,
+   "titolo": "Dev’essere falso",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 1299,
+   "c0": 2123,
    "c1": 3904,
-   "titolo": "«Dev’essere falso!»",
+   "titolo": "La lettera di nuovo spiegata",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 3904,
    "c1": 6103,
-   "titolo": "Nessun ricordo simile",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Cercare di ricordare",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
    "c0": 6103,
    "c1": 8909,
-   "titolo": "Come appariva diverso adesso",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "La prima serata",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 8909,
-   "c1": 9819,
-   "titolo": "«Non ho mai conosciuto me stessa»",
+   "c1": 9763,
+   "titolo": "La vergogna",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 9819,
-   "c1": 11081,
-   "titolo": "Una seconda lettura",
+   "c0": 9763,
+   "c1": 11824,
+   "titolo": "Me stessa",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 11081,
+   "c0": 11824,
    "c1": 12538,
-   "titolo": "Due ore sul viottolo",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "A casa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -65,7 +78,11 @@
    "volume": [
     [
      0,
-     -21.0
+     -22.1
+    ],
+    [
+     11794,
+     -22.1
     ],
     [
      11824,
@@ -82,8 +99,12 @@
      -99
     ],
     [
+     11794,
+     -99
+    ],
+    [
      11824,
-     -24.4
+     -22.2
     ]
    ]
   }
@@ -91,52 +112,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c36-M1-tutto-orgoglio-e-insolenza",
-   "file": "anelli/c36-M1-tutto-orgoglio-e-insolenza.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c36-T1-rileggere-con-quanta-avidita",
+   "file": "anelli/c36-T1-rileggere-con-quanta-avidita.mp4",
+   "battuta_s": 2.222222,
+   "db": -9.5
   },
   {
    "car": 1299,
-   "anello": "c36-M2-dev-essere-falso",
-   "file": "anelli/c36-M2-dev-essere-falso.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c36-T2-rileggere-dev-essere-falso",
+   "file": "anelli/c36-T2-rileggere-dev-essere-falso.mp4",
+   "battuta_s": 2.222222,
+   "db": -7
+  },
+  {
+   "car": 2123,
+   "anello": "c36-T3-rileggere-di-nuovo-spiegata",
+   "file": "anelli/c36-T3-rileggere-di-nuovo-spiegata.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
+  },
+  {
+   "car": 3100,
+   "anello": "c36-T4-rileggere-da-entrambe-le-parti",
+   "file": "anelli/c36-T4-rileggere-da-entrambe-le-parti.mp4",
+   "battuta_s": 2.727273,
+   "db": -10.2
   },
   {
    "car": 3904,
-   "anello": "c36-M3-nessun-ricordo-simile",
-   "file": "anelli/c36-M3-nessun-ricordo-simile.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c36-T5-rileggere-nessun-ricordo",
+   "file": "anelli/c36-T5-rileggere-nessun-ricordo.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 5300,
+   "anello": "c36-T6-rileggere-il-colonnello-in-persona",
+   "file": "anelli/c36-T6-rileggere-il-colonnello-in-persona.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
    "car": 6103,
-   "anello": "c36-M4-come-appariva-diverso",
-   "file": "anelli/c36-M4-come-appariva-diverso.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c36-T7-rileggere-la-prima-serata",
+   "file": "anelli/c36-T7-rileggere-la-prima-serata.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
+  },
+  {
+   "car": 7199,
+   "anello": "c36-T8-rileggere-come-appariva-diverso",
+   "file": "anelli/c36-T8-rileggere-come-appariva-diverso.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.2
   },
   {
    "car": 8909,
-   "anello": "c36-M5-non-ho-mai-conosciuto-me-stessa",
-   "file": "anelli/c36-M5-non-ho-mai-conosciuto-me-stessa.mp4",
-   "battuta_s": 2.142857,
-   "db": -12
+   "anello": "c36-T9-rileggere-come-mi-sono-comportata",
+   "file": "anelli/c36-T9-rileggere-come-mi-sono-comportata.mp4",
+   "battuta_s": 2.608696,
+   "db": -6
   },
   {
-   "car": 9819,
-   "anello": "c36-M6-una-seconda-lettura",
-   "file": "anelli/c36-M6-una-seconda-lettura.mp4",
-   "battuta_s": 1.73913,
-   "db": -9
+   "car": 9763,
+   "anello": "c36-T10-rileggere-me-stessa",
+   "file": "anelli/c36-T10-rileggere-me-stessa.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.0
+  },
+  {
+   "car": 10355,
+   "anello": "c36-T11-rileggere-una-costante-serenita",
+   "file": "anelli/c36-T11-rileggere-una-costante-serenita.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.2
   },
   {
    "car": 11081,
-   "anello": "c36-M7-due-ore-sul-viottolo",
-   "file": "anelli/c36-M7-due-ore-sul-viottolo.mp4",
-   "battuta_s": 3.733333,
-   "db": -9,
+   "anello": "c36-T12-rileggere-abbattuta",
+   "file": "anelli/c36-T12-rileggere-abbattuta.mp4",
+   "battuta_s": 3.157895,
+   "db": -11
+  },
+  {
+   "car": 11824,
+   "anello": "c36-T13-rileggere-soltanto-alla-lettera",
+   "file": "anelli/c36-T13-rileggere-soltanto-alla-lettera.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -146,7 +209,7 @@
    "car_fine": 1298,
    "id": "D1",
    "file": "rumori/foglio-632220-36.mp4",
-   "db": 0,
+   "db": -0.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -159,7 +222,7 @@
    "car_fine": 2122,
    "id": "D2",
    "file": "rumori/foglio-131572-54.mp4",
-   "db": 0,
+   "db": -4.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -168,24 +231,11 @@
    "nome": "La lettera ripiegata"
   },
   {
-   "car": 2209,
-   "car_fine": 3903,
-   "id": "D3",
-   "file": "rumori/passi_viottolo-615081-315.mp4",
-   "db": -2.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Cammina"
-  },
-  {
    "car": 2265,
    "car_fine": 3903,
    "id": "D4",
    "file": "rumori/lettera_apre-234886-213.mp4",
-   "db": -5.2,
+   "db": -9.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -194,37 +244,11 @@
    "nome": "La riapre"
   },
   {
-   "car": 3595,
-   "car_fine": 3903,
-   "id": "D5",
-   "file": "rumori/foglio-450043-100.mp4",
-   "db": -6.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Riprende a leggere"
-  },
-  {
-   "car": 4309,
-   "car_fine": 6102,
-   "id": "D6",
-   "file": "rumori/merlo-725025-207-lontano.mp4",
-   "db": -20.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Un merlo"
-  },
-  {
    "car": 6103,
    "car_fine": 7198,
    "id": "D7",
    "file": "rumori/passi_viottolo-750797-81.mp4",
-   "db": -1.2,
+   "db": -3.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -233,24 +257,11 @@
    "nome": "Ancora passi"
   },
   {
-   "car": 6766,
-   "car_fine": 7198,
-   "id": "D8",
-   "file": "rumori/ramo-367076-52-f.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Un ramo secco"
-  },
-  {
    "car": 7754,
    "car_fine": 8908,
    "id": "D9",
    "file": "rumori/passi_viottolo-534478-75.mp4",
-   "db": -1.9,
+   "db": -3.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -263,7 +274,7 @@
    "car_fine": 10595,
    "id": "D10",
    "file": "rumori/foglio-484953-7.mp4",
-   "db": 0,
+   "db": -5.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -272,24 +283,11 @@
    "nome": "Rilegge"
   },
   {
-   "car": 11081,
-   "car_fine": 11536,
-   "id": "D11",
-   "file": "rumori/cuculo-72699-37-lontano.mp4",
-   "db": -23.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Un cuculo, lontano"
-  },
-  {
    "car": 11824,
    "car_fine": 12023,
    "id": "D12",
    "file": "rumori/cancello_legno-348962-0.mp4",
-   "db": -5.6,
+   "db": -17.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -302,7 +300,7 @@
    "car_fine": 12537,
    "id": "D13",
    "file": "rumori/porta_chiude-874905-274.mp4",
-   "db": -9.9,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -310,5 +308,6 @@
    "durata_min_s": 0.47,
    "nome": "La porta di casa"
   }
- ]
+ ],
+ "cinema": []
 }

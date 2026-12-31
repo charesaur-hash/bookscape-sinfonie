@@ -3,76 +3,93 @@
  "capitolo": 59,
  "titolo": "Volume terzo, capitolo LIX",
  "caratteri": 13864,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1038,
-   "titolo": "Quelli che tacciono",
+   "titolo": "A tavola",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 1038,
-   "c1": 3206,
-   "titolo": "«Stai scherzando, Lizzy»",
+   "c1": 4213,
+   "titolo": "La sera, con Jane",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 3206,
-   "c1": 4213,
-   "titolo": "Metà della notte",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
    "c0": 4213,
-   "c1": 5924,
-   "titolo": "«Quell’uomo antipatico, tutto per te»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c1": 6631,
+   "titolo": "Altri viottoli",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 5924,
+   "c0": 6631,
    "c1": 7376,
-   "titolo": "Darcy si alza, e lo segue",
+   "titolo": "Una porta chiusa",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 7376,
-   "c1": 9161,
-   "titolo": "«Mi piace, mi piace. Lo amo»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "c1": 9669,
+   "titolo": "La biblioteca",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 9161,
+   "c0": 9669,
    "c1": 10800,
-   "titolo": "«Una sera di meraviglie»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "Mia Lizzy",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 10800,
-   "c1": 13013,
-   "titolo": "«Oh, Signore! Che ne sarà di me?»",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 13013,
-   "c1": 13864,
-   "titolo": "I tre generi",
+   "c1": 11799,
+   "titolo": "Senza una sillaba",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 11799,
+   "c1": 13864,
+   "titolo": "Diecimila sterline l’anno",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   }
  ],
  "letti": [
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -17.6
+    ],
+    [
+     5894,
+     -17.6
+    ],
+    [
+     5924,
+     -99
+    ]
+   ]
+  },
   {
    "id": "A1",
    "file": "rumori/L_giardino-511754-1153.mp4",
@@ -82,12 +99,64 @@
      -99
     ],
     [
+     5894,
+     -99
+    ],
+    [
      5924,
-     -19.4
+     -21.2
+    ],
+    [
+     6600,
+     -21.2
     ],
     [
      6630,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6600,
+     -99
+    ],
+    [
+     6630,
+     -12.9
+    ],
+    [
+     10770,
+     -12.9
+    ],
+    [
+     10800,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10770,
+     -99
+    ],
+    [
+     10800,
+     -16.1
     ]
    ]
   }
@@ -95,122 +164,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c59-M1-la-coppia-non-dichiarata",
-   "file": "anelli/c59-M1-la-coppia-non-dichiarata.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
-  },
-  {
-   "car": 368,
-   "anello": "c59-M1-la-coppia-non-dichiarata",
-   "file": "anelli/c59-M1-la-coppia-non-dichiarata.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c59-T1-biblioteca-dove-sei-andata",
+   "file": "anelli/c59-T1-biblioteca-dove-sei-andata.mp4",
+   "battuta_s": 2.857143,
+   "db": -14
   },
   {
    "car": 1038,
-   "anello": "c59-M2-stai-scherzando-lizzy",
-   "file": "anelli/c59-M2-stai-scherzando-lizzy.mp4",
-   "battuta_s": 1.304348,
+   "anello": "c59-T2-biblioteca-non-puo-essere",
+   "file": "anelli/c59-T2-biblioteca-non-puo-essere.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 2220,
+   "anello": "c59-T3-biblioteca-sii-seria",
+   "file": "anelli/c59-T3-biblioteca-sii-seria.mp4",
+   "battuta_s": 1.956522,
    "db": -11
   },
   {
-   "car": 3206,
-   "anello": "c59-M3-meta-della-notte",
-   "file": "anelli/c59-M3-meta-della-notte.mp4",
-   "battuta_s": 1.73913,
-   "db": -12
-  },
-  {
-   "car": 3872,
-   "anello": "c59-M3-meta-della-notte",
-   "file": "anelli/c59-M3-meta-della-notte.mp4",
-   "battuta_s": 1.73913,
-   "db": -9
+   "car": 3423,
+   "anello": "c59-T4-biblioteca-meta-della-notte",
+   "file": "anelli/c59-T4-biblioteca-meta-della-notte.mp4",
+   "battuta_s": 2.25,
+   "db": -14.4
   },
   {
    "car": 4213,
-   "anello": "c59-M4-quell-uomo-tutto-per-te",
-   "file": "anelli/c59-M4-quell-uomo-tutto-per-te.mp4",
-   "battuta_s": 2.857143,
-   "db": -12
+   "anello": "c59-T5-biblioteca-altri-viottoli",
+   "file": "anelli/c59-T5-biblioteca-altri-viottoli.mp4",
+   "battuta_s": 2.4,
+   "db": -10.2
   },
   {
-   "car": 4697,
-   "anello": "c59-M4-quell-uomo-tutto-per-te",
-   "file": "anelli/c59-M4-quell-uomo-tutto-per-te.mp4",
-   "battuta_s": 2.857143,
-   "db": -9
+   "car": 5466,
+   "anello": "c59-T6-biblioteca-oakham-mount",
+   "file": "anelli/c59-T6-biblioteca-oakham-mount.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.4
   },
   {
-   "car": 5137,
-   "anello": "c59-M4-quell-uomo-tutto-per-te",
-   "file": "anelli/c59-M4-quell-uomo-tutto-per-te.mp4",
-   "battuta_s": 2.857143,
-   "db": -12
-  },
-  {
-   "car": 5924,
-   "anello": "c59-M5-nella-biblioteca-del-padre",
-   "file": "anelli/c59-M5-nella-biblioteca-del-padre.mp4",
-   "battuta_s": 1.363636,
-   "db": -8
+   "car": 6631,
+   "anello": "c59-T7-biblioteca-un-sorriso",
+   "file": "anelli/c59-T7-biblioteca-un-sorriso.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.0
   },
   {
    "car": 7376,
-   "anello": "c59-M6-mi-piace-lo-amo",
-   "file": "anelli/c59-M6-mi-piace-lo-amo.mp4",
-   "battuta_s": 1.818182,
-   "db": -7
+   "anello": "c59-T8-biblioteca-mi-piace",
+   "file": "anelli/c59-T8-biblioteca-mi-piace.mp4",
+   "battuta_s": 3.157895,
+   "db": -10.2
   },
   {
-   "car": 7870,
-   "anello": "c59-M6-mi-piace-lo-amo",
-   "file": "anelli/c59-M6-mi-piace-lo-amo.mp4",
-   "battuta_s": 1.818182,
-   "db": -10
-  },
-  {
-   "car": 9161,
-   "anello": "c59-M7-una-sera-di-meraviglie",
-   "file": "anelli/c59-M7-una-sera-di-meraviglie.mp4",
-   "battuta_s": 1.363636,
-   "db": -8
+   "car": 8486,
+   "anello": "c59-T9-biblioteca-figlia-mia",
+   "file": "anelli/c59-T9-biblioteca-figlia-mia.mp4",
+   "battuta_s": 3.333333,
+   "db": -7.7
   },
   {
    "car": 9669,
-   "anello": "c59-M7-una-sera-di-meraviglie",
-   "file": "anelli/c59-M7-una-sera-di-meraviglie.mp4",
-   "battuta_s": 1.363636,
-   "db": -11
+   "anello": "c59-T10-biblioteca-mia-lizzy",
+   "file": "anelli/c59-T10-biblioteca-mia-lizzy.mp4",
+   "battuta_s": 3.333333,
+   "db": -6.2
   },
   {
-   "car": 10487,
-   "anello": "c59-M7-una-sera-di-meraviglie",
-   "file": "anelli/c59-M7-una-sera-di-meraviglie.mp4",
-   "battuta_s": 1.363636,
-   "db": -8
+   "car": 9989,
+   "anello": "c59-T11-biblioteca-mandameli",
+   "file": "anelli/c59-T11-biblioteca-mandameli.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 10800,
-   "anello": "c59-M8-impazziro",
-   "file": "anelli/c59-M8-impazziro.mp4",
-   "battuta_s": 2.727273,
-   "db": -8
+   "anello": "c59-T12-biblioteca-senza-una-sillaba",
+   "file": "anelli/c59-T12-biblioteca-senza-una-sillaba.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.6
   },
   {
    "car": 11799,
-   "anello": "c59-M8-impazziro",
-   "file": "anelli/c59-M8-impazziro.mp4",
-   "battuta_s": 2.727273,
+   "anello": "c59-T13-biblioteca-impazziro",
+   "file": "anelli/c59-T13-biblioteca-impazziro.mp4",
+   "battuta_s": 2.222222,
+   "db": -7.5
+  },
+  {
+   "car": 12683,
+   "anello": "c59-T14-biblioteca-una-licenza-speciale",
+   "file": "anelli/c59-T14-biblioteca-una-licenza-speciale.mp4",
+   "battuta_s": 2.5,
    "db": -11
   },
   {
-   "car": 13013,
-   "anello": "c59-M9-i-tre-generi",
-   "file": "anelli/c59-M9-i-tre-generi.mp4",
-   "battuta_s": 1.574074,
-   "db": -9,
+   "car": 13549,
+   "anello": "c59-T15-biblioteca-tre-generi",
+   "file": "anelli/c59-T15-biblioteca-tre-generi.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -220,7 +275,7 @@
    "car_fine": 367,
    "id": "D1",
    "file": "rumori/posate-180690-0-k3.mp4",
-   "db": -18.6,
+   "db": -23.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -233,7 +288,7 @@
    "car_fine": 1201,
    "id": "D2",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -6.3,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -246,7 +301,7 @@
    "car_fine": 5136,
    "id": "D3",
    "file": "rumori/porta_apre-261091-1-k3.mp4",
-   "db": -4.7,
+   "db": -10.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,7 +314,7 @@
    "car_fine": 5679,
    "id": "D4",
    "file": "rumori/scale-209477-55.mp4",
-   "db": -2.8,
+   "db": -5.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -272,7 +327,7 @@
    "car_fine": 7375,
    "id": "D5",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -3.9,
+   "db": -15.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -285,7 +340,7 @@
    "car_fine": 7556,
    "id": "D6",
    "file": "rumori/passi_legno-489049-131.mp4",
-   "db": -2.2,
+   "db": -9.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -298,7 +353,7 @@
    "car_fine": 10799,
    "id": "D7",
    "file": "rumori/porta_chiude-850566-5-k3.mp4",
-   "db": -11.3,
+   "db": -21.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -311,7 +366,7 @@
    "car_fine": 11798,
    "id": "D8",
    "file": "rumori/sedia-120171-0-k3.mp4",
-   "db": -8.0,
+   "db": -13.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -324,7 +379,7 @@
    "car_fine": 12682,
    "id": "D9",
    "file": "rumori/porta_apre-261091-1-k3.mp4",
-   "db": -6.4,
+   "db": -5.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -332,5 +387,6 @@
    "durata_min_s": 0.53,
    "nome": "La madre, di nuovo"
   }
- ]
+ ],
+ "cinema": []
 }

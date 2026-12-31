@@ -3,94 +3,100 @@
  "capitolo": 47,
  "titolo": "Volume terzo, capitolo XLVII",
  "caratteri": 22843,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1900,
-   "titolo": "Sperare il meglio",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 1900,
-   "c1": 3224,
-   "titolo": "«Perché tutta questa segretezza?»",
+   "c1": 5512,
+   "titolo": "La carrozza verso casa",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 3224,
-   "c1": 4825,
-   "titolo": "Nessuno gliel’ha insegnato",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 4825,
-   "c1": 6527,
-   "titolo": "«Questo è il peggio di tutto»",
+   "c0": 5512,
+   "c1": 7316,
+   "titolo": "Il peggio di tutto",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 6527,
+   "c0": 7316,
    "c1": 8004,
-   "titolo": "Per tutto il viaggio",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 8004,
-   "c1": 9868,
-   "titolo": "Jane sulle scale",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 9868,
-   "c1": 11585,
-   "titolo": "Dando la colpa a tutti",
+   "titolo": "Il più rapidamente possibile",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 11585,
-   "c1": 13609,
-   "titolo": "«Quanto all’abito da sposa»",
+   "c0": 8004,
+   "c1": 8330,
+   "titolo": "I piccoli Gardiner",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 8330,
+   "c1": 10336,
+   "titolo": "Le due sorelle",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 10336,
+   "c1": 13245,
+   "titolo": "La camera della signora Bennet",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 13245,
+   "c1": 14522,
+   "titolo": "A tavola",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 14522,
+   "c1": 15483,
+   "titolo": "Mary",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 13609,
-   "c1": 15483,
-   "titolo": "Estratti morali",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
    "c0": 15483,
    "c1": 18589,
-   "titolo": "«Raccontami tutto»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "Finalmente sole",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 18589,
    "c1": 19860,
-   "titolo": "«Che bello scherzo sarà!»",
+   "titolo": "Il biglietto di Lydia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 19860,
-   "c1": 22843,
-   "titolo": "«Sventata, sventata Lydia!»",
+   "c1": 21853,
+   "titolo": "Povero papà",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 21853,
+   "c1": 22843,
+   "titolo": "Da Epsom a Clapham",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -100,7 +106,11 @@
    "volume": [
     [
      0,
-     -20.2
+     -19.3
+    ],
+    [
+     7974,
+     -19.3
     ],
     [
      8004,
@@ -117,12 +127,64 @@
      -99
     ],
     [
+     7974,
+     -99
+    ],
+    [
      8004,
-     -17.5
+     -19.9
+    ],
+    [
+     8300,
+     -19.9
     ],
     [
      8330,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8300,
+     -99
+    ],
+    [
+     8330,
+     -18.1
+    ],
+    [
+     14012,
+     -18.1
+    ],
+    [
+     14042,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     14012,
+     -99
+    ],
+    [
+     14042,
+     -18.1
     ]
    ]
   }
@@ -130,136 +192,129 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c47-M1-sperare-il-meglio",
-   "file": "anelli/c47-M1-sperare-il-meglio.mp4",
-   "battuta_s": 3.75,
-   "db": -12
-  },
-  {
-   "car": 1900,
-   "anello": "c47-M2-perche-tutta-questa-segretezza",
-   "file": "anelli/c47-M2-perche-tutta-questa-segretezza.mp4",
-   "battuta_s": 3.214286,
+   "anello": "c47-T1-biglietto-a-sperare-il-meglio",
+   "file": "anelli/c47-T1-biglietto-a-sperare-il-meglio.mp4",
+   "battuta_s": 2.5,
    "db": -11
   },
   {
-   "car": 3224,
-   "anello": "c47-M3-nessuno-gliel-ha-insegnato",
-   "file": "anelli/c47-M3-nessuno-gliel-ha-insegnato.mp4",
-   "battuta_s": 1.304348,
-   "db": -11
+   "car": 1288,
+   "anello": "c47-T2-biglietto-in-primo-luogo",
+   "file": "anelli/c47-T2-biglietto-in-primo-luogo.mp4",
+   "battuta_s": 2.5,
+   "db": -10.2
   },
   {
-   "car": 4825,
-   "anello": "c47-M4-il-peggio-di-tutto",
-   "file": "anelli/c47-M4-il-peggio-di-tutto.mp4",
-   "battuta_s": 1.578947,
-   "db": -11
+   "car": 3060,
+   "anello": "c47-T3-biglietto-cosi-ozioso-e-frivolo",
+   "file": "anelli/c47-T3-biglietto-cosi-ozioso-e-frivolo.mp4",
+   "battuta_s": 2.5,
+   "db": -10.2
   },
   {
-   "car": 6527,
-   "anello": "c47-M5-per-tutto-il-viaggio",
-   "file": "anelli/c47-M5-per-tutto-il-viaggio.mp4",
-   "battuta_s": 3.461538,
-   "db": -12
+   "car": 4214,
+   "anello": "c47-T4-biglietto-quanto-e-insinuante",
+   "file": "anelli/c47-T4-biglietto-quanto-e-insinuante.mp4",
+   "battuta_s": 2.5,
+   "db": -9.5
+  },
+  {
+   "car": 5512,
+   "anello": "c47-T5-biglietto-il-peggio-di-tutto",
+   "file": "anelli/c47-T5-biglietto-il-peggio-di-tutto.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
    "car": 7316,
-   "anello": "c47-M5-per-tutto-il-viaggio",
-   "file": "anelli/c47-M5-per-tutto-il-viaggio.mp4",
-   "battuta_s": 3.461538,
-   "db": -9
+   "anello": "c47-T6-biglietto-non-fu-mai-assente",
+   "file": "anelli/c47-T6-biglietto-non-fu-mai-assente.mp4",
+   "battuta_s": 1.956522,
+   "db": -7.4
   },
   {
    "car": 8004,
-   "anello": "c47-M6-jane-sulle-scale",
-   "file": "anelli/c47-M6-jane-sulle-scale.mp4",
-   "battuta_s": 1.428572,
-   "db": -7
+   "anello": "c47-T7-biglietto-salti-e-capriole",
+   "file": "anelli/c47-T7-biglietto-salti-e-capriole.mp4",
+   "battuta_s": 2.25,
+   "db": -8.8
   },
   {
    "car": 8691,
-   "anello": "c47-M6-jane-sulle-scale",
-   "file": "anelli/c47-M6-jane-sulle-scale.mp4",
-   "battuta_s": 1.428572,
-   "db": -10
+   "anello": "c47-T8-biglietto-ma-tu-come-stai",
+   "file": "anelli/c47-T8-biglietto-ma-tu-come-stai.mp4",
+   "battuta_s": 2.25,
+   "db": -12.9
   },
   {
-   "car": 9535,
-   "anello": "c47-M6-jane-sulle-scale",
-   "file": "anelli/c47-M6-jane-sulle-scale.mp4",
-   "battuta_s": 1.428572,
+   "car": 10336,
+   "anello": "c47-T9-biglietto-lacrime-e-lamenti",
+   "file": "anelli/c47-T9-biglietto-lacrime-e-lamenti.mp4",
+   "battuta_s": 1.956522,
    "db": -7
   },
   {
-   "car": 9868,
-   "anello": "c47-M7-dando-la-colpa-a-tutti",
-   "file": "anelli/c47-M7-dando-la-colpa-a-tutti.mp4",
-   "battuta_s": 2.857143,
-   "db": -8
-  },
-  {
-   "car": 10783,
-   "anello": "c47-M7-dando-la-colpa-a-tutti",
-   "file": "anelli/c47-M7-dando-la-colpa-a-tutti.mp4",
-   "battuta_s": 2.857143,
-   "db": -11
-  },
-  {
    "car": 11585,
-   "anello": "c47-M8-quanto-all-abito-da-sposa",
-   "file": "anelli/c47-M8-quanto-all-abito-da-sposa.mp4",
-   "battuta_s": 3.103448,
-   "db": -9
-  },
-  {
-   "car": 11885,
-   "anello": "c47-M8-quanto-all-abito-da-sposa",
-   "file": "anelli/c47-M8-quanto-all-abito-da-sposa.mp4",
-   "battuta_s": 3.103448,
-   "db": -12
+   "anello": "c47-T10-biglietto-l-abito-da-sposa",
+   "file": "anelli/c47-T10-biglietto-l-abito-da-sposa.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.2
   },
   {
    "car": 13245,
-   "anello": "c47-M8-quanto-all-abito-da-sposa",
-   "file": "anelli/c47-M8-quanto-all-abito-da-sposa.mp4",
-   "battuta_s": 3.103448,
-   "db": -9
+   "anello": "c47-T11-biglietto-dietro-la-porta",
+   "file": "anelli/c47-T11-biglietto-dietro-la-porta.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.6
   },
   {
-   "car": 13609,
-   "anello": "c47-M9-estratti-morali",
-   "file": "anelli/c47-M9-estratti-morali.mp4",
-   "battuta_s": 2.368421,
-   "db": -9
+   "car": 14522,
+   "anello": "c47-T12-biglietto-utile-lezione",
+   "file": "anelli/c47-T12-biglietto-utile-lezione.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
    "car": 15483,
-   "anello": "c47-M10-raccontami-tutto",
-   "file": "anelli/c47-M10-raccontami-tutto.mp4",
-   "battuta_s": 1.5,
-   "db": -8
+   "anello": "c47-T13-biglietto-mezz-ora-da-sole",
+   "file": "anelli/c47-T13-biglietto-mezz-ora-da-sole.mp4",
+   "battuta_s": 2.368421,
+   "db": -15.0
   },
   {
-   "car": 16133,
-   "anello": "c47-M10-raccontami-tutto",
-   "file": "anelli/c47-M10-raccontami-tutto.mp4",
-   "battuta_s": 1.5,
-   "db": -11
+   "car": 17126,
+   "anello": "c47-T14-biglietto-meno-riservate",
+   "file": "anelli/c47-T14-biglietto-meno-riservate.mp4",
+   "battuta_s": 2.25,
+   "db": -12.1
   },
   {
    "car": 18589,
-   "anello": "c47-M11-che-bello-scherzo",
-   "file": "anelli/c47-M11-che-bello-scherzo.mp4",
-   "battuta_s": 1.034483,
-   "db": -11
+   "anello": "c47-T15-biglietto-riderai",
+   "file": "anelli/c47-T15-biglietto-riderai.mp4",
+   "battuta_s": 2.4,
+   "db": -7.4
   },
   {
    "car": 19860,
-   "anello": "c47-M12-sventata-lydia",
-   "file": "anelli/c47-M12-sventata-lydia.mp4",
-   "battuta_s": 1.506061,
-   "db": -11,
+   "anello": "c47-T16-biglietto-povero-papa",
+   "file": "anelli/c47-T16-biglietto-povero-papa.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.5
+  },
+  {
+   "car": 20967,
+   "anello": "c47-T17-biglietto-a-distanza",
+   "file": "anelli/c47-T17-biglietto-a-distanza.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
+  },
+  {
+   "car": 21853,
+   "anello": "c47-T18-biglietto-di-casa-in-casa",
+   "file": "anelli/c47-T18-biglietto-di-casa-in-casa.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.9,
    "ripeti": false
   }
  ],
@@ -269,7 +324,7 @@
    "car_fine": 670,
    "id": "D1",
    "file": "rumori/cavalli_passo-479685-113.mp4",
-   "db": -12.4,
+   "db": -9.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -295,7 +350,7 @@
    "car_fine": 8003,
    "id": "D3",
    "file": "rumori/cavallo_trotto-369537-69-k3.mp4",
-   "db": -4.8,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -308,7 +363,7 @@
    "car_fine": 8329,
    "id": "D4",
    "file": "rumori/carrozza_arriva-92656-108.mp4",
-   "db": -2.3,
+   "db": -8.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -321,7 +376,7 @@
    "car_fine": 8519,
    "id": "D5",
    "file": "rumori/corsa_scale-138339-1-k3.mp4",
-   "db": -1.6,
+   "db": -6.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -334,7 +389,7 @@
    "car_fine": 10782,
    "id": "D6",
    "file": "rumori/scale-209478-6.mp4",
-   "db": -1.6,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -347,7 +402,7 @@
    "car_fine": 10782,
    "id": "D7",
    "file": "rumori/singhiozzo-790618-59.mp4",
-   "db": -12.5,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -360,7 +415,7 @@
    "car_fine": 14041,
    "id": "D8",
    "file": "rumori/posate-798366-3-k3.mp4",
-   "db": -8.6,
+   "db": -18.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -373,7 +428,7 @@
    "car_fine": 16132,
    "id": "D9",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -3.5,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -386,7 +441,7 @@
    "car_fine": 18679,
    "id": "D10",
    "file": "rumori/lettera_apre-698199-20-k3.mp4",
-   "db": -6.2,
+   "db": -6.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -394,5 +449,6 @@
    "durata_min_s": 2.1,
    "nome": "Il biglietto di Lydia"
   }
- ]
+ ],
+ "cinema": []
 }

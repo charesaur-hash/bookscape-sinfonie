@@ -3,57 +3,70 @@
  "capitolo": 15,
  "titolo": "Volume primo, capitolo XV",
  "caratteri": 10432,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1595,
-   "titolo": "Un miscuglio di orgoglio e di ossequiosità",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "c1": 1082,
+   "titolo": "Il signor Collins",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 1595,
+   "c0": 1082,
    "c1": 3005,
-   "titolo": "Da Jane a Elizabeth",
+   "titolo": "Un piano eccellente",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 3005,
+   "c1": 4116,
+   "titolo": "La biblioteca",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4116,
    "c1": 4503,
-   "titolo": "A piedi a Meryton",
-   "umore": "natura",
-   "colore": "#8FAE8A"
+   "titolo": "La strada di Meryton",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 4503,
-   "c1": 5928,
-   "titolo": "Lo sconosciuto",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "c1": 6507,
+   "titolo": "Un giovane mai visto prima",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 5928,
+   "c0": 6507,
    "c1": 7393,
-   "titolo": "Uno impallidì, l’altro arrossì",
+   "titolo": "Due colori",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 7393,
-   "c1": 9241,
+   "c1": 9639,
    "titolo": "Dalla zia Philips",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 9241,
+   "c0": 9639,
    "c1": 10432,
-   "titolo": "Ripensandoci, tornando a casa",
+   "titolo": "Tornando a casa",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -65,7 +78,11 @@
    "volume": [
     [
      0,
-     -20.6
+     -18.6
+    ],
+    [
+     4086,
+     -18.6
     ],
     [
      4116,
@@ -82,8 +99,16 @@
      -99
     ],
     [
+     4086,
+     -99
+    ],
+    [
      4116,
-     -19.1
+     -21.6
+    ],
+    [
+     4473,
+     -21.6
     ],
     [
      4503,
@@ -100,8 +125,16 @@
      -99
     ],
     [
+     4473,
+     -99
+    ],
+    [
      4503,
-     -21.9
+     -22.9
+    ],
+    [
+     7363,
+     -22.9
     ],
     [
      7393,
@@ -118,8 +151,16 @@
      -99
     ],
     [
+     7363,
+     -99
+    ],
+    [
      7393,
-     -0.6
+     -8.1
+    ],
+    [
+     9609,
+     -8.1
     ],
     [
      9639,
@@ -136,8 +177,12 @@
      -99
     ],
     [
+     9609,
+     -99
+    ],
+    [
      9639,
-     -19.5
+     -24.5
     ]
    ]
   }
@@ -145,75 +190,90 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c15-M1-orgoglio-e-umilta",
-   "file": "anelli/c15-M1-orgoglio-e-umilta.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c15-T1-strada-non-era-assennato",
+   "file": "anelli/c15-T1-strada-non-era-assennato.mp4",
+   "battuta_s": 3.0,
+   "db": -15.0
   },
   {
-   "car": 1595,
-   "anello": "c15-M2-da-jane-a-elizabeth",
-   "file": "anelli/c15-M2-da-jane-a-elizabeth.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 1082,
+   "anello": "c15-T2-strada-un-piano",
+   "file": "anelli/c15-T2-strada-un-piano.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
+  },
+  {
+   "car": 2574,
+   "anello": "c15-T3-strada-mentre-attizzava-il-fuoco",
+   "file": "anelli/c15-T3-strada-mentre-attizzava-il-fuoco.mp4",
+   "battuta_s": 3.0,
+   "db": -11
   },
   {
    "car": 3005,
-   "anello": "c15-M3-verso-meryton",
-   "file": "anelli/c15-M3-verso-meryton.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c15-T4-strada-la-biblioteca",
+   "file": "anelli/c15-T4-strada-la-biblioteca.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
+  },
+  {
+   "car": 4116,
+   "anello": "c15-T5-strada-verso-meryton",
+   "file": "anelli/c15-T5-strada-verso-meryton.mp4",
+   "battuta_s": 3.0,
+   "db": -11
   },
   {
    "car": 4503,
-   "anello": "c15-M4-lo-sconosciuto",
-   "file": "anelli/c15-M4-lo-sconosciuto.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c15-T6-strada-un-giovane",
+   "file": "anelli/c15-T6-strada-un-giovane.mp4",
+   "battuta_s": 3.0,
+   "db": -9.5
   },
   {
-   "car": 5928,
-   "anello": "c15-M5-uno-impallidi",
-   "file": "anelli/c15-M5-uno-impallidi.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 5853,
+   "anello": "c15-T7-strada-due-a-cavallo",
+   "file": "anelli/c15-T7-strada-due-a-cavallo.mp4",
+   "battuta_s": 3.0,
+   "db": -11
+  },
+  {
+   "car": 6507,
+   "anello": "c15-T8-strada-due-colori",
+   "file": "anelli/c15-T8-strada-due-colori.mp4",
+   "battuta_s": 3.0,
+   "db": -7
+  },
+  {
+   "car": 6915,
+   "anello": "c15-T9-strada-un-inchino",
+   "file": "anelli/c15-T9-strada-un-inchino.mp4",
+   "battuta_s": 3.0,
+   "db": -11
   },
   {
    "car": 7393,
-   "anello": "c15-M6-dalla-zia-philips",
-   "file": "anelli/c15-M6-dalla-zia-philips.mp4",
-   "battuta_s": 2.117647,
-   "db": -9
+   "anello": "c15-T10-strada-dalla-zia",
+   "file": "anelli/c15-T10-strada-dalla-zia.mp4",
+   "battuta_s": 3.0,
+   "db": -8.8
   },
   {
-   "car": 9241,
-   "anello": "c15-M7-ripensandoci",
-   "file": "anelli/c15-M7-ripensandoci.mp4",
-   "battuta_s": 1.152941,
-   "db": -9,
+   "car": 9639,
+   "anello": "c15-T11-strada-tornando-a-casa",
+   "file": "anelli/c15-T11-strada-tornando-a-casa.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.0,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1595,
-   "car_fine": 2573,
-   "id": "D1",
-   "file": "rumori/sedia-120175-0.mp4",
-   "db": -8.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
-   "nome": "Il signor Collins si siede fra le cugine"
-  },
-  {
    "car": 2672,
    "car_fine": 2817,
    "id": "D2",
    "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -2.5,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -226,7 +286,7 @@
    "car_fine": 4115,
    "id": "D3",
    "file": "rumori/libro_tavolo-836521-12.mp4",
-   "db": -4.9,
+   "db": -17.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -239,7 +299,7 @@
    "car_fine": 4502,
    "id": "D4",
    "file": "rumori/passi_ghiaia-625684-101-f.mp4",
-   "db": 0,
+   "db": -7.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -252,7 +312,7 @@
    "car_fine": 6914,
    "id": "D5",
    "file": "rumori/cavallo_trotto-182504-175-f.mp4",
-   "db": 0,
+   "db": -4.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -265,7 +325,7 @@
    "car_fine": 7392,
    "id": "D6",
    "file": "rumori/finestra-708683-26-f.mp4",
-   "db": -0.1,
+   "db": -14.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -278,7 +338,7 @@
    "car_fine": 9638,
    "id": "D7",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -3.2,
+   "db": -5.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -291,7 +351,7 @@
    "car_fine": 9892,
    "id": "D8",
    "file": "rumori/passi_ghiaia-565717-243-f.mp4",
-   "db": -2.4,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -299,5 +359,6 @@
    "durata_min_s": 3.51,
    "nome": "Tornando a casa"
   }
- ]
+ ],
+ "cinema": []
 }

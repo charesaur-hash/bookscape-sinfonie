@@ -3,52 +3,58 @@
  "capitolo": 44,
  "titolo": "Volume terzo, capitolo XLIV",
  "caratteri": 13704,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1766,
-   "titolo": "Il calessino",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Alla locanda di Lambton",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1766,
-   "c1": 3335,
-   "titolo": "Soltanto timida",
+   "c1": 2705,
+   "titolo": "La signorina Darcy",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 3335,
+   "c0": 2705,
+   "c1": 5300,
+   "titolo": "Il passo di Bingley",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 5300,
    "c1": 5983,
-   "titolo": "Tutti che osservano tutti",
+   "titolo": "Più di otto mesi",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
    "c0": 5983,
-   "c1": 7355,
-   "titolo": "Così desideroso di piacere",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "c1": 8515,
+   "titolo": "Un cambiamento così grande",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
-   "c0": 7355,
-   "c1": 8917,
-   "titolo": "L’invito",
+   "c0": 8515,
+   "c1": 10719,
+   "titolo": "I pensieri degli zii",
    "umore": "serena",
    "colore": "#C9A15B"
-  },
-  {
-   "c0": 8917,
-   "c1": 10719,
-   "titolo": "La testimonianza di una domestica",
-   "umore": "calma",
-   "colore": "#7DA67A"
   },
   {
    "c0": 10719,
@@ -60,7 +66,7 @@
   {
    "c0": 12949,
    "c1": 13704,
-   "titolo": "Dovevano andare",
+   "titolo": "La mattina dopo",
    "umore": "serena",
    "colore": "#C9A15B"
   }
@@ -72,11 +78,59 @@
    "volume": [
     [
      0,
-     -16.8
+     -18.1
+    ],
+    [
+     10689,
+     -18.1
     ],
     [
      10719,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10689,
+     -99
+    ],
+    [
+     10719,
+     -16.2
+    ],
+    [
+     12919,
+     -16.2
+    ],
+    [
+     12949,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada_fuori-271003-1618-k3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     12919,
+     -99
+    ],
+    [
+     12949,
+     -17
     ]
    ]
   }
@@ -84,59 +138,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c44-M1-il-calessino",
-   "file": "anelli/c44-M1-il-calessino.mp4",
-   "battuta_s": 1.034483,
-   "db": -8
+   "anello": "c44-T1-visita-una-carrozza",
+   "file": "anelli/c44-T1-visita-una-carrozza.mp4",
+   "battuta_s": 1.956522,
+   "db": -10.2
   },
   {
-   "car": 1766,
-   "anello": "c44-M2-soltanto-timida",
-   "file": "anelli/c44-M2-soltanto-timida.mp4",
-   "battuta_s": 1.578947,
-   "db": -8
+   "car": 1575,
+   "anello": "c44-T2-visita-estremamente-timida",
+   "file": "anelli/c44-T2-visita-estremamente-timida.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.6
   },
   {
-   "car": 3335,
-   "anello": "c44-M3-tutti-che-osservano-tutti",
-   "file": "anelli/c44-M3-tutti-che-osservano-tutti.mp4",
-   "battuta_s": 1.304348,
-   "db": -8
+   "car": 2705,
+   "anello": "c44-T3-visita-il-passo-svelto",
+   "file": "anelli/c44-T3-visita-il-passo-svelto.mp4",
+   "battuta_s": 1.8,
+   "db": -7.6
+  },
+  {
+   "car": 3914,
+   "anello": "c44-T4-visita-molto-da-fare",
+   "file": "anelli/c44-T4-visita-molto-da-fare.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 5300,
+   "anello": "c44-T5-visita-il-26-novembre",
+   "file": "anelli/c44-T5-visita-il-26-novembre.mp4",
+   "battuta_s": 2.25,
+   "db": -12.5
   },
   {
    "car": 5983,
-   "anello": "c44-M4-cosi-desideroso-di-piacere",
-   "file": "anelli/c44-M4-cosi-desideroso-di-piacere.mp4",
-   "battuta_s": 1.428572,
-   "db": -8
+   "anello": "c44-T6-visita-cosi-desideroso-di-piacere",
+   "file": "anelli/c44-T6-visita-cosi-desideroso-di-piacere.mp4",
+   "battuta_s": 2.25,
+   "db": -10.2
   },
   {
    "car": 7355,
-   "anello": "c44-M5-l-invito",
-   "file": "anelli/c44-M5-l-invito.mp4",
-   "battuta_s": 1.730769,
-   "db": -8
+   "anello": "c44-T7-visita-un-invito",
+   "file": "anelli/c44-T7-visita-un-invito.mp4",
+   "battuta_s": 2.045455,
+   "db": -11
   },
   {
-   "car": 8917,
-   "anello": "c44-M6-la-testimonianza",
-   "file": "anelli/c44-M6-la-testimonianza.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "car": 8515,
+   "anello": "c44-T8-visita-niente-domande",
+   "file": "anelli/c44-T8-visita-niente-domande.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
+  },
+  {
+   "car": 9273,
+   "anello": "c44-T9-visita-i-debiti",
+   "file": "anelli/c44-T9-visita-i-debiti.mp4",
+   "battuta_s": 2.045455,
+   "db": -11.8
   },
   {
    "car": 10719,
-   "anello": "c44-M7-due-ore-sveglia",
-   "file": "anelli/c44-M7-due-ore-sveglia.mp4",
-   "battuta_s": 1.818182,
-   "db": -7
+   "anello": "c44-T10-visita-due-ore",
+   "file": "anelli/c44-T10-visita-due-ore.mp4",
+   "battuta_s": 2.727273,
+   "db": -16.8
+  },
+  {
+   "car": 11660,
+   "anello": "c44-T11-visita-gratitudine",
+   "file": "anelli/c44-T11-visita-gratitudine.mp4",
+   "battuta_s": 2.25,
+   "db": -7.4
   },
   {
    "car": 12949,
-   "anello": "c44-M8-dovevano-andare",
-   "file": "anelli/c44-M8-dovevano-andare.mp4",
-   "battuta_s": 1.396297,
-   "db": -8,
+   "anello": "c44-T12-visita-ben-poco-da-rispondere",
+   "file": "anelli/c44-T12-visita-ben-poco-da-rispondere.mp4",
+   "battuta_s": 1.875,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -146,7 +228,7 @@
    "car_fine": 1574,
    "id": "D1",
    "file": "rumori/carrozza_arriva-438190-381-fuori-k3.mp4",
-   "db": -5.9,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -155,24 +237,11 @@
    "nome": "Una carrozza nella strada"
   },
   {
-   "car": 1629,
-   "car_fine": 1765,
-   "id": "D2",
-   "file": "rumori/passi_donna-778103-361.mp4",
-   "db": -1.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Su e giù per la stanza"
-  },
-  {
    "car": 1766,
    "car_fine": 2202,
    "id": "D3",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -13.8,
+   "db": -19.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -185,7 +254,7 @@
    "car_fine": 3334,
    "id": "D4",
    "file": "rumori/scale-209478-6.mp4",
-   "db": -1.2,
+   "db": -10.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -207,37 +276,11 @@
    "nome": "Si alzano"
   },
   {
-   "car": 8559,
-   "car_fine": 8916,
-   "id": "D6",
-   "file": "rumori/porta_chiude-874905-274-k3.mp4",
-   "db": -8.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
-   "nome": "Se ne sono andati"
-  },
-  {
-   "car": 8893,
-   "car_fine": 8938,
-   "id": "D7",
-   "file": "rumori/passi_donna-778103-361.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Corre a vestirsi"
-  },
-  {
    "car": 10959,
    "car_fine": 12948,
    "id": "D8",
    "file": "rumori/orologio_batte-219051-0-lontano.mp4",
-   "db": -16.7,
+   "db": -22.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,7 +293,7 @@
    "car_fine": 13703,
    "id": "D9",
    "file": "rumori/tazza-460242-18-k3.mp4",
-   "db": -2.7,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -258,5 +301,6 @@
    "durata_min_s": 1.12,
    "nome": "La colazione"
   }
- ]
+ ],
+ "cinema": []
 }

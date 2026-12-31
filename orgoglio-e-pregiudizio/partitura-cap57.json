@@ -3,112 +3,175 @@
  "capitolo": 57,
  "titolo": "Volume terzo, capitolo LVII",
  "caratteri": 9492,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1247,
-   "titolo": "Una voce",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 1247,
-   "c1": 3153,
-   "titolo": "Il suo lato più debole",
+   "c1": 2078,
+   "titolo": "Dopo la visita",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 2078,
+   "c1": 3153,
+   "titolo": "Una scusa per non tornare",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 3153,
-   "c1": 4519,
-   "titolo": "Due figlie sul punto di sposarsi",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 4519,
-   "c1": 6602,
-   "titolo": "«È ammirevole!»",
+   "c1": 4463,
+   "titolo": "Vieni nella mia stanza",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 6602,
-   "c1": 8284,
-   "titolo": "Per far divertire i vicini",
+   "c0": 4463,
+   "c1": 5801,
+   "titolo": "Una lettera del cugino",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 8284,
+   "c0": 5801,
+   "c1": 8074,
+   "titolo": "È l’uomo!",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 8074,
+   "c1": 8913,
+   "titolo": "Per che cosa viviamo?",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 8913,
    "c1": 9492,
-   "titolo": "Ridere, invece di piangere",
+   "titolo": "Una risata",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -16.5
+    ],
+    [
+     3305,
+     -16.5
+    ],
+    [
+     3335,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3305,
+     -99
+    ],
+    [
+     3335,
+     -10.3
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c57-M1-una-voce",
-   "file": "anelli/c57-M1-una-voce.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c57-T1-ridere-un-progetto-ragionevole",
+   "file": "anelli/c57-T1-ridere-un-progetto-ragionevole.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
   },
   {
-   "car": 1247,
-   "anello": "c57-M2-il-suo-lato-piu-debole",
-   "file": "anelli/c57-M2-il-suo-lato-piu-debole.mp4",
-   "battuta_s": 1.578947,
-   "db": -8
+   "car": 1064,
+   "anello": "c57-T2-ridere-la-dignita",
+   "file": "anelli/c57-T2-ridere-la-dignita.mp4",
+   "battuta_s": 3.0,
+   "db": -14.4
   },
   {
-   "car": 2506,
-   "anello": "c57-M2-il-suo-lato-piu-debole",
-   "file": "anelli/c57-M2-il-suo-lato-piu-debole.mp4",
-   "battuta_s": 1.578947,
+   "car": 2078,
+   "anello": "c57-T3-ridere-una-scusa",
+   "file": "anelli/c57-T3-ridere-una-scusa.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.4
+  },
+  {
+   "car": 2866,
+   "anello": "c57-T4-ridere-stavo-venendo-a-cercarti",
+   "file": "anelli/c57-T4-ridere-stavo-venendo-a-cercarti.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 3719,
+   "anello": "c57-T5-ridere-due-figlie",
+   "file": "anelli/c57-T5-ridere-due-figlie.mp4",
+   "battuta_s": 2.608696,
    "db": -11
   },
   {
-   "car": 3153,
-   "anello": "c57-M3-sul-punto-di-sposarsi",
-   "file": "anelli/c57-M3-sul-punto-di-sposarsi.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "car": 4463,
+   "anello": "c57-T6-ridere-sincere-congratulazioni",
+   "file": "anelli/c57-T6-ridere-sincere-congratulazioni.mp4",
+   "battuta_s": 2.727273,
+   "db": -11
   },
   {
-   "car": 4519,
-   "anello": "c57-M4-e-ammirevole",
-   "file": "anelli/c57-M4-e-ammirevole.mp4",
-   "battuta_s": 1.153846,
-   "db": -11
+   "car": 5801,
+   "anello": "c57-T7-ridere-e-l-uomo",
+   "file": "anelli/c57-T7-ridere-e-l-uomo.mp4",
+   "battuta_s": 2.5,
+   "db": -8.8
   },
   {
    "car": 6602,
-   "anello": "c57-M5-per-far-divertire-i-vicini",
-   "file": "anelli/c57-M5-per-far-divertire-i-vicini.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c57-T8-ridere-il-perdono-cristiano",
+   "file": "anelli/c57-T8-ridere-il-perdono-cristiano.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8
   },
   {
-   "car": 8284,
-   "anello": "c57-M6-ridere-invece-di-piangere",
-   "file": "anelli/c57-M6-ridere-invece-di-piangere.mp4",
-   "battuta_s": 1.547436,
-   "db": -10,
-   "ripeti": false
+   "car": 8074,
+   "anello": "c57-T9-ridere-per-che-cosa-viviamo",
+   "file": "anelli/c57-T9-ridere-per-che-cosa-viviamo.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
    "car": 8913,
-   "anello": "c57-M6-ridere-invece-di-piangere",
-   "file": "anelli/c57-M6-ridere-invece-di-piangere.mp4",
-   "battuta_s": 1.547436,
-   "db": -7,
+   "anello": "c57-T10-ridere-una-risata",
+   "file": "anelli/c57-T10-ridere-una-risata.mp4",
+   "battuta_s": 3.0,
+   "db": -15.0,
    "ripeti": false
   }
  ],
@@ -118,7 +181,7 @@
    "car_fine": 3267,
    "id": "D1",
    "file": "rumori/scale-209478-6.mp4",
-   "db": -3.1,
+   "db": -9.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -131,7 +194,7 @@
    "car_fine": 3644,
    "id": "D2",
    "file": "rumori/porta_chiude-696481-23-k3.mp4",
-   "db": -7.4,
+   "db": -16.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -144,7 +207,7 @@
    "car_fine": 3718,
    "id": "D3",
    "file": "rumori/sedia-120175-0-k3.mp4",
-   "db": -9.6,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -157,7 +220,7 @@
    "car_fine": 8283,
    "id": "D4",
    "file": "rumori/foglio-450043-100-k3.mp4",
-   "db": -8.5,
+   "db": -10.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -165,5 +228,6 @@
    "durata_min_s": 0.99,
    "nome": "La lettera di Collins"
   }
- ]
+ ],
+ "cinema": []
 }

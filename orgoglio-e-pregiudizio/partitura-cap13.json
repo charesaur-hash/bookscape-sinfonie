@@ -3,52 +3,51 @@
  "capitolo": 13,
  "titolo": "Volume primo, capitolo XIII",
  "caratteri": 9717,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1492,
-   "titolo": "Un signore, e un estraneo",
+   "titolo": "Un’aggiunta alla tavola",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 1492,
    "c1": 2756,
-   "titolo": "Quell’uomo odioso",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "titolo": "Il fedecommesso",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 2756,
    "c1": 5136,
-   "titolo": "Il ramoscello d’ulivo",
+   "titolo": "La lettera del signor Collins",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 5136,
    "c1": 7061,
-   "titolo": "Può essere un uomo assennato?",
+   "titolo": "Un uomo assennato?",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 7061,
-   "c1": 8493,
-   "titolo": "Puntuale, alle quattro",
+   "c1": 9717,
+   "titolo": "Alle quattro",
    "umore": "serena",
    "colore": "#C9A15B"
-  },
-  {
-   "c0": 8493,
-   "c1": 9717,
-   "titolo": "Un quarto d’ora di scuse",
-   "umore": "festosa",
-   "colore": "#C8A23E"
   }
  ],
  "letti": [
@@ -58,7 +57,11 @@
    "volume": [
     [
      0,
-     -23.1
+     -16.5
+    ],
+    [
+     7031,
+     -16.5
     ],
     [
      7061,
@@ -75,8 +78,12 @@
      -99
     ],
     [
+     7031,
+     -99
+    ],
+    [
      7061,
-     -1.8
+     -7.9
     ]
    ]
   }
@@ -84,88 +91,73 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c13-M1-un-signore-e-un-estraneo",
-   "file": "anelli/c13-M1-un-signore-e-un-estraneo.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c13-T1-scuse-un-buon-pranzo",
+   "file": "anelli/c13-T1-scuse-un-buon-pranzo.mp4",
+   "battuta_s": 2.5,
+   "db": -15.0
   },
   {
-   "car": 510,
-   "anello": "c13-M1-un-signore-e-un-estraneo",
-   "file": "anelli/c13-M1-un-signore-e-un-estraneo.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 985,
+   "anello": "c13-T2-scuse-un-estraneo",
+   "file": "anelli/c13-T2-scuse-un-estraneo.mp4",
+   "battuta_s": 2.5,
+   "db": -11
   },
   {
    "car": 1492,
-   "anello": "c13-M2-quell-uomo-odioso",
-   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
+   "anello": "c13-T3-scuse-fuori-dalla-portata",
+   "file": "anelli/c13-T3-scuse-fuori-dalla-portata.mp4",
    "battuta_s": 2.5,
-   "db": -12
-  },
-  {
-   "car": 1826,
-   "anello": "c13-M2-quell-uomo-odioso",
-   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
-   "battuta_s": 2.5,
-   "db": -9
-  },
-  {
-   "car": 2187,
-   "anello": "c13-M2-quell-uomo-odioso",
-   "file": "anelli/c13-M2-quell-uomo-odioso.mp4",
-   "battuta_s": 2.5,
-   "db": -12
+   "db": -9.5
   },
   {
    "car": 2756,
-   "anello": "c13-M3-il-ramoscello-dulivo",
-   "file": "anelli/c13-M3-il-ramoscello-dulivo.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "anello": "c13-T4-scuse-egregio-signore",
+   "file": "anelli/c13-T4-scuse-egregio-signore.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
+  },
+  {
+   "car": 3780,
+   "anello": "c13-T5-scuse-un-ramoscello",
+   "file": "anelli/c13-T5-scuse-un-ramoscello.mp4",
+   "battuta_s": 2.5,
+   "db": -7.6
   },
   {
    "car": 5136,
-   "anello": "c13-M4-puo-essere-assennato",
-   "file": "anelli/c13-M4-puo-essere-assennato.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c13-T6-scuse-una-conoscenza-preziosa",
+   "file": "anelli/c13-T6-scuse-una-conoscenza-preziosa.mp4",
+   "battuta_s": 2.5,
+   "db": -16
   },
   {
-   "car": 6616,
-   "anello": "c13-M4-puo-essere-assennato",
-   "file": "anelli/c13-M4-puo-essere-assennato.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "car": 5978,
+   "anello": "c13-T7-scuse-un-uomo-assennato",
+   "file": "anelli/c13-T7-scuse-un-uomo-assennato.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
    "car": 7061,
-   "anello": "c13-M5-puntuale-alle-quattro",
-   "file": "anelli/c13-M5-puntuale-alle-quattro.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c13-T8-scuse-alle-quattro",
+   "file": "anelli/c13-T8-scuse-alle-quattro.mp4",
+   "battuta_s": 2.5,
+   "db": -11
   },
   {
    "car": 7970,
-   "anello": "c13-M5-puntuale-alle-quattro",
-   "file": "anelli/c13-M5-puntuale-alle-quattro.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
-  },
-  {
-   "car": 8493,
-   "anello": "c13-M6-un-quarto-dora-di-scuse",
-   "file": "anelli/c13-M6-un-quarto-dora-di-scuse.mp4",
-   "battuta_s": 1.630667,
-   "db": -12,
-   "ripeti": false
+   "anello": "c13-T9-scuse-cose-molto-strane",
+   "file": "anelli/c13-T9-scuse-cose-molto-strane.mp4",
+   "battuta_s": 2.5,
+   "db": -11
   },
   {
    "car": 8806,
-   "anello": "c13-M6-un-quarto-dora-di-scuse",
-   "file": "anelli/c13-M6-un-quarto-dora-di-scuse.mp4",
-   "battuta_s": 1.630667,
-   "db": -9,
+   "anello": "c13-T10-scuse-un-quarto-d-ora",
+   "file": "anelli/c13-T10-scuse-un-quarto-d-ora.mp4",
+   "battuta_s": 2.5,
+   "db": -6.5,
    "ripeti": false
   }
  ],
@@ -175,7 +167,7 @@
    "car_fine": 454,
    "id": "D1",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -6.0,
+   "db": -8.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -188,7 +180,7 @@
    "car_fine": 891,
    "id": "D2",
    "file": "rumori/campanello_casa-586567-109-f.mp4",
-   "db": -1.6,
+   "db": -17.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -214,7 +206,7 @@
    "car_fine": 5467,
    "id": "D4",
    "file": "rumori/foglio-450043-100-f.mp4",
-   "db": -8.2,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -227,7 +219,7 @@
    "car_fine": 7969,
    "id": "D5",
    "file": "rumori/carrozza_arriva-333680-0-fuori-f.mp4",
-   "db": -5.5,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -236,24 +228,11 @@
    "nome": "Arriva il signor Collins"
   },
   {
-   "car": 7462,
-   "car_fine": 7969,
-   "id": "D6",
-   "file": "rumori/sedia-120173-0.mp4",
-   "db": -11.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "Il signor Collins si siede"
-  },
-  {
    "car": 8806,
    "car_fine": 9716,
    "id": "D7",
    "file": "rumori/campanello_casa-438229-103-f.mp4",
-   "db": -18.5,
+   "db": -26.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -266,7 +245,7 @@
    "car_fine": 9716,
    "id": "D8",
    "file": "rumori/posate-450783-0-f.mp4",
-   "db": -8.3,
+   "db": -10.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -274,5 +253,6 @@
    "durata_min_s": 2.81,
    "nome": "A tavola"
   }
- ]
+ ],
+ "cinema": []
 }

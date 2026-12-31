@@ -3,48 +3,145 @@
  "capitolo": 61,
  "titolo": "Volume terzo, capitolo LXI",
  "caratteri": 7346,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1377,
-   "titolo": "Le sue due figlie più meritevoli",
+   "c1": 687,
+   "titolo": "Giorno felice",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
+   "c0": 687,
+   "c1": 1377,
+   "titolo": "Trenta miglia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 1377,
    "c1": 2487,
-   "titolo": "Kitty, e Mary",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "Kitty e Mary",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 2487,
+   "c1": 3646,
+   "titolo": "Una lettera",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3646,
    "c1": 5190,
-   "titolo": "Un posto a corte",
+   "titolo": "Da un posto all’altro",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 5190,
    "c1": 6273,
-   "titolo": "Le due sorelle",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "A Pemberley",
+   "umore": "natura",
+   "colore": "#8FAE8A"
   },
   {
    "c0": 6273,
+   "c1": 7107,
+   "titolo": "Una visita",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 7107,
    "c1": 7346,
-   "titolo": "Orgoglio e pregiudizio",
+   "titolo": "I Gardiner",
    "umore": "amore",
    "colore": "#C97B84"
   }
  ],
  "letti": [
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -15.5
+    ],
+    [
+     657,
+     -15.5
+    ],
+    [
+     687,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511754-1153.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     657,
+     -99
+    ],
+    [
+     687,
+     -22
+    ],
+    [
+     2003,
+     -22
+    ],
+    [
+     2033,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2003,
+     -99
+    ],
+    [
+     2033,
+     -18.6
+    ],
+    [
+     5487,
+     -18.6
+    ],
+    [
+     5517,
+     -99
+    ]
+   ]
+  },
   {
    "id": "A1",
    "file": "rumori/L_giardino-511755-666.mp4",
@@ -54,8 +151,12 @@
      -99
     ],
     [
+     5487,
+     -99
+    ],
+    [
      5517,
-     -16.7
+     -18.0
     ]
    ]
   }
@@ -63,52 +164,59 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c61-M1-due-figlie-meritevoli",
-   "file": "anelli/c61-M1-due-figlie-meritevoli.mp4",
-   "battuta_s": 3.0,
-   "db": -8
+   "anello": "c61-T1-casa-giorno-felice",
+   "file": "anelli/c61-T1-casa-giorno-felice.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.9
+  },
+  {
+   "car": 687,
+   "anello": "c61-T2-casa-a-trenta-miglia",
+   "file": "anelli/c61-T2-casa-a-trenta-miglia.mp4",
+   "battuta_s": 2.727273,
+   "db": -14
   },
   {
    "car": 1377,
-   "anello": "c61-M2-kitty-e-mary",
-   "file": "anelli/c61-M2-kitty-e-mary.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
+   "anello": "c61-T3-casa-kitty-e-mary",
+   "file": "anelli/c61-T3-casa-kitty-e-mary.mp4",
+   "battuta_s": 2.5,
+   "db": -11.8
   },
   {
    "car": 2487,
-   "anello": "c61-M3-un-posto-a-corte",
-   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
-  },
-  {
-   "car": 3097,
-   "anello": "c61-M3-un-posto-a-corte",
-   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "anello": "c61-T4-casa-mia-cara-lizzy",
+   "file": "anelli/c61-T4-casa-mia-cara-lizzy.mp4",
+   "battuta_s": 2.5,
+   "db": -11
   },
   {
    "car": 3646,
-   "anello": "c61-M3-un-posto-a-corte",
-   "file": "anelli/c61-M3-un-posto-a-corte.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c61-T5-casa-da-un-posto-all-altro",
+   "file": "anelli/c61-T5-casa-da-un-posto-all-altro.mp4",
+   "battuta_s": 2.727273,
+   "db": -16.4
   },
   {
    "car": 5190,
-   "anello": "c61-M4-le-due-sorelle",
-   "file": "anelli/c61-M4-le-due-sorelle.mp4",
-   "battuta_s": 2.142857,
-   "db": -8
+   "anello": "c61-T6-casa-georgiana",
+   "file": "anelli/c61-T6-casa-georgiana.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.1
   },
   {
    "car": 6273,
-   "anello": "c61-M5-i-boschi-contaminati",
-   "file": "anelli/c61-M5-i-boschi-contaminati.mp4",
-   "battuta_s": 1.374359,
-   "db": -7,
+   "anello": "c61-T7-casa-si-degno",
+   "file": "anelli/c61-T7-casa-si-degno.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.5
+  },
+  {
+   "car": 7107,
+   "anello": "c61-T8-casa-nel-derbyshire",
+   "file": "anelli/c61-T8-casa-nel-derbyshire.mp4",
+   "battuta_s": 3.0,
+   "db": -6.4,
    "ripeti": false
   }
  ],
@@ -118,7 +226,7 @@
    "car_fine": 943,
    "id": "D1",
    "file": "rumori/carrozza_arriva-363016-71-fuori-k3.mp4",
-   "db": -8.3,
+   "db": -14.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -131,7 +239,7 @@
    "car_fine": 3096,
    "id": "D2",
    "file": "rumori/lettera_apre-830195-51.mp4",
-   "db": -8.8,
+   "db": -14.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -144,7 +252,7 @@
    "car_fine": 5189,
    "id": "D3",
    "file": "rumori/carrozza_parte-333680-61-fuori-k3.mp4",
-   "db": -12.3,
+   "db": -23.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -152,5 +260,6 @@
    "durata_min_s": 6.3,
    "nome": "Da un posto all’altro"
   }
- ]
+ ],
+ "cinema": []
 }

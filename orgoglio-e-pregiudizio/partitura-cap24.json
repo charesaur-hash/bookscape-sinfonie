@@ -3,43 +3,63 @@
  "capitolo": 24,
  "titolo": "Volume secondo, capitolo XXIV",
  "caratteri": 11429,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 962,
+   "titolo": "La lettera da Londra",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 962,
    "c1": 2466,
-   "titolo": "La speranza è finita",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 2466,
-   "c1": 3900,
-   "titolo": "«Saremo come eravamo prima»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 3900,
-   "c1": 6775,
-   "titolo": "Più vedo il mondo",
+   "titolo": "La collera di Elizabeth",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6775,
-   "c1": 9582,
-   "titolo": "Nella luce migliore",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "c0": 2466,
+   "c1": 3900,
+   "titolo": "Il coraggio di Jane",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 9582,
+   "c0": 3900,
+   "c1": 7821,
+   "titolo": "Due esempi",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 7821,
+   "c1": 8879,
+   "titolo": "La luce migliore",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8879,
+   "c1": 10487,
+   "titolo": "La stessa storia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10487,
    "c1": 11429,
-   "titolo": "Una piccola delusione d’amore",
+   "titolo": "Una generale franchezza",
    "umore": "serena",
    "colore": "#C9A15B"
   }
@@ -51,7 +71,7 @@
    "volume": [
     [
      0,
-     -1.8
+     -10.0
     ]
    ]
   }
@@ -59,45 +79,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c24-M1-la-speranza-e-finita",
-   "file": "anelli/c24-M1-la-speranza-e-finita.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c24-T1-senza-del-tutto-finita",
+   "file": "anelli/c24-T1-senza-del-tutto-finita.mp4",
+   "battuta_s": 2.368421,
+   "db": -15.6
+  },
+  {
+   "car": 962,
+   "anello": "c24-T2-senza-indignazione",
+   "file": "anelli/c24-T2-senza-indignazione.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.2
   },
   {
    "car": 2466,
-   "anello": "c24-M2-saremo-come-prima",
-   "file": "anelli/c24-M2-saremo-come-prima.mp4",
-   "battuta_s": 2.727273,
-   "db": -12
+   "anello": "c24-T3-senza-non-puo-durare",
+   "file": "anelli/c24-T3-senza-non-puo-durare.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.6
+  },
+  {
+   "car": 3041,
+   "anello": "c24-T4-senza-dubiti-di-me",
+   "file": "anelli/c24-T4-senza-dubiti-di-me.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.5
+  },
+  {
+   "car": 3562,
+   "anello": "c24-T5-senza-troppo-buona",
+   "file": "anelli/c24-T5-senza-troppo-buona.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.5
   },
   {
    "car": 3900,
-   "anello": "c24-M3-piu-vedo-il-mondo",
-   "file": "anelli/c24-M3-piu-vedo-il-mondo.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c24-T6-senza-inspiegabile",
+   "file": "anelli/c24-T6-senza-inspiegabile.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.2
   },
   {
-   "car": 6775,
-   "anello": "c24-M4-nella-luce-migliore",
-   "file": "anelli/c24-M4-nella-luce-migliore.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 4656,
+   "anello": "c24-T7-senza-quattro-aggettivi",
+   "file": "anelli/c24-T7-senza-quattro-aggettivi.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.5
   },
   {
-   "car": 8741,
-   "anello": "c24-M4-nella-luce-migliore",
-   "file": "anelli/c24-M4-nella-luce-migliore.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 5895,
+   "anello": "c24-T8-senza-due-esempi",
+   "file": "anelli/c24-T8-senza-due-esempi.mp4",
+   "battuta_s": 2.368421,
+   "db": -11
+  },
+  {
+   "car": 7272,
+   "anello": "c24-T9-senza-insieme-al-suo-amico",
+   "file": "anelli/c24-T9-senza-insieme-al-suo-amico.mp4",
+   "battuta_s": 2.045455,
+   "db": -6.7
+  },
+  {
+   "car": 7821,
+   "anello": "c24-T10-senza-la-luce-migliore",
+   "file": "anelli/c24-T10-senza-la-luce-migliore.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.5
+  },
+  {
+   "car": 8879,
+   "anello": "c24-T11-senza-ogni-giorno",
+   "file": "anelli/c24-T11-senza-ogni-giorno.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
   },
   {
    "car": 9582,
-   "anello": "c24-M5-una-delusione-d-amore",
-   "file": "anelli/c24-M5-una-delusione-d-amore.mp4",
-   "battuta_s": 1.439682,
-   "db": -9,
+   "anello": "c24-T12-senza-mi-congratulo",
+   "file": "anelli/c24-T12-senza-mi-congratulo.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 10487,
+   "anello": "c24-T13-senza-il-peggiore-degli-uomini",
+   "file": "anelli/c24-T13-senza-il-peggiore-degli-uomini.mp4",
+   "battuta_s": 2.142857,
+   "db": -8.8,
    "ripeti": false
   }
  ],
@@ -107,7 +176,7 @@
    "car_fine": 320,
    "id": "D1",
    "file": "rumori/lettera_apre-341805-52.mp4",
-   "db": -0.1,
+   "db": -5.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -120,7 +189,7 @@
    "car_fine": 961,
    "id": "D2",
    "file": "rumori/foglio-632220-36.mp4",
-   "db": 0,
+   "db": -5.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -133,7 +202,7 @@
    "car_fine": 2725,
    "id": "D3",
    "file": "rumori/attizza-803260-130.mp4",
-   "db": -7.8,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -142,69 +211,17 @@
    "nome": "Un ceppo nel camino"
   },
   {
-   "car": 2605,
-   "car_fine": 2725,
-   "id": "D4",
-   "file": "rumori/porta_chiude-874905-274.mp4",
-   "db": -11.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
-   "nome": "La signora Bennet esce"
-  },
-  {
-   "car": 3070,
-   "car_fine": 3382,
-   "id": "D5",
-   "file": "rumori/abito-256310-8.mp4",
-   "db": -6.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Jane si agita"
-  },
-  {
-   "car": 4656,
-   "car_fine": 5139,
-   "id": "D6",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -22.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "Jane si avvicina"
-  },
-  {
    "car": 6633,
    "car_fine": 6774,
    "id": "D7",
    "file": "rumori/legno_scricchiola-590155-0.mp4",
-   "db": -14.6,
+   "db": -13.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.42,
    "durata_min_s": 1.69,
    "nome": "La casa scricchiola"
-  },
-  {
-   "car": 7822,
-   "car_fine": 8740,
-   "id": "D8",
-   "file": "rumori/fuoco_stoffa-95548-75.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Il fuoco si assesta"
   },
   {
    "car": 8879,
@@ -224,7 +241,7 @@
    "car_fine": 10201,
    "id": "D10",
    "file": "rumori/libro_chiude-484884-6.mp4",
-   "db": -2.3,
+   "db": -8.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -237,7 +254,7 @@
    "car_fine": 11069,
    "id": "D11",
    "file": "rumori/porta_apre-273466-49-fuori.mp4",
-   "db": -5.7,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -245,5 +262,6 @@
    "durata_min_s": 0.45,
    "nome": "Entra qualcuno"
   }
- ]
+ ],
+ "cinema": []
 }

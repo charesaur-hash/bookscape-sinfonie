@@ -3,38 +3,58 @@
  "capitolo": 5,
  "titolo": "Volume primo, capitolo V",
  "caratteri": 5683,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1270,
-   "titolo": "Lucas Lodge",
+   "c1": 1017,
+   "titolo": "Sir William Lucas",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1270,
-   "c1": 2726,
+   "c0": 1017,
+   "c1": 1470,
+   "titolo": "Charlotte",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1470,
+   "c1": 4105,
    "titolo": "Il giorno dopo il ballo",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 2726,
-   "c1": 4105,
-   "titolo": "Divorato dall’orgoglio",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "c0": 4105,
+   "c1": 4548,
+   "titolo": "L’orgoglio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 4105,
-   "c1": 5683,
-   "titolo": "Orgoglio e vanità",
+   "c0": 4548,
+   "c1": 5203,
+   "titolo": "Le riflessioni di Mary",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 5203,
+   "c1": 5683,
+   "titolo": "Una bottiglia al giorno",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   }
  ],
  "letti": [
@@ -44,7 +64,11 @@
    "volume": [
     [
      0,
-     -19.2
+     -23.4
+    ],
+    [
+     1240,
+     -23.4
     ],
     [
      1270,
@@ -61,8 +85,12 @@
      -99
     ],
     [
+     1240,
+     -99
+    ],
+    [
      1270,
-     -23.6
+     -15.5
     ]
    ]
   }
@@ -70,31 +98,59 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c5-M1-sir-william",
-   "file": "anelli/c5-M1-sir-william.mp4",
-   "battuta_s": 1.2,
-   "db": -9
-  },
-  {
-   "car": 1270,
-   "anello": "c5-M2-il-giorno-dopo",
-   "file": "anelli/c5-M2-il-giorno-dopo.mp4",
+   "anello": "c5-T1-voci-lucas-lodge",
+   "file": "anelli/c5-T1-voci-lucas-lodge.mp4",
    "battuta_s": 2.4,
-   "db": -12
+   "db": -13.2
   },
   {
-   "car": 2726,
-   "anello": "c5-M3-divorato-dallorgoglio",
-   "file": "anelli/c5-M3-divorato-dallorgoglio.mp4",
-   "battuta_s": 1.607143,
-   "db": -12
+   "car": 1017,
+   "anello": "c5-T2-voci-charlotte",
+   "file": "anelli/c5-T2-voci-charlotte.mp4",
+   "battuta_s": 2.4,
+   "db": -16
+  },
+  {
+   "car": 1470,
+   "anello": "c5-T3-voci-la-seconda",
+   "file": "anelli/c5-T3-voci-la-seconda.mp4",
+   "battuta_s": 2.4,
+   "db": -11
+  },
+  {
+   "car": 2500,
+   "anello": "c5-T4-voci-mezz-ora-senza-parlare",
+   "file": "anelli/c5-T4-voci-mezz-ora-senza-parlare.mp4",
+   "battuta_s": 2.4,
+   "db": -9.5
+  },
+  {
+   "car": 3486,
+   "anello": "c5-T5-voci-a-nolo",
+   "file": "anelli/c5-T5-voci-a-nolo.mp4",
+   "battuta_s": 2.4,
+   "db": -8.2
   },
   {
    "car": 4105,
-   "anello": "c5-M4-orgoglio-e-vanita",
-   "file": "anelli/c5-M4-orgoglio-e-vanita.mp4",
-   "battuta_s": 2.102667,
-   "db": -12,
+   "anello": "c5-T6-voci-perdonare-facilmente",
+   "file": "anelli/c5-T6-voci-perdonare-facilmente.mp4",
+   "battuta_s": 2.4,
+   "db": -12.5
+  },
+  {
+   "car": 4548,
+   "anello": "c5-T7-voci-mary-riflette",
+   "file": "anelli/c5-T7-voci-mary-riflette.mp4",
+   "battuta_s": 2.4,
+   "db": -14
+  },
+  {
+   "car": 5203,
+   "anello": "c5-T8-voci-una-bottiglia-al-giorno",
+   "file": "anelli/c5-T8-voci-una-bottiglia-al-giorno.mp4",
+   "battuta_s": 2.4,
+   "db": -7,
    "ripeti": false
   }
  ],
@@ -104,7 +160,7 @@
    "car_fine": 1469,
    "id": "D1",
    "file": "rumori/passi_ghiaia-625684-101-f.mp4",
-   "db": -0.7,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -117,7 +173,7 @@
    "car_fine": 2499,
    "id": "D2",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -6.1,
+   "db": -3.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -126,24 +182,11 @@
    "nome": "Una tazza sul piattino"
   },
   {
-   "car": 3487,
-   "car_fine": 3816,
-   "id": "D3",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -22.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "La signora Bennet si agita sulla sedia"
-  },
-  {
    "car": 4398,
    "car_fine": 4431,
    "id": "D4",
    "file": "rumori/risate-324894-0-lontano-f.mp4",
-   "db": -22.2,
+   "db": -20.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -151,5 +194,6 @@
    "durata_min_s": 2.11,
    "nome": "Un sorriso generale"
   }
- ]
+ ],
+ "cinema": []
 }

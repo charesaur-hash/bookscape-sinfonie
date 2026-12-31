@@ -3,52 +3,58 @@
  "capitolo": 11,
  "titolo": "Volume primo, capitolo XI",
  "caratteri": 9268,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1343,
    "titolo": "Jane scende in salotto",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 1343,
-   "c1": 3040,
-   "titolo": "Il secondo volume",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 3040,
-   "c1": 4282,
-   "titolo": "Abbastanza zuppa bianca",
+   "c1": 3939,
+   "titolo": "Una serata tranquilla",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4282,
-   "c1": 5977,
+   "c0": 3939,
+   "c1": 6485,
    "titolo": "Un giro per la stanza",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 5977,
+   "c0": 6485,
    "c1": 7667,
-   "titolo": "Mi piace tanto ridere",
+   "titolo": "Ridere",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 7667,
+   "c1": 8892,
+   "titolo": "Un esame",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8892,
    "c1": 9268,
-   "titolo": "Perduta per sempre",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Un po’ di musica",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -58,7 +64,7 @@
    "volume": [
     [
      0,
-     -1.7
+     -10.5
     ]
    ]
   }
@@ -66,59 +72,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c11-M1-jane-scende",
-   "file": "anelli/c11-M1-jane-scende.mp4",
-   "battuta_s": 2.571429,
-   "db": -9
+   "anello": "c11-T1-giro-ben-protetta",
+   "file": "anelli/c11-T1-giro-ben-protetta.mp4",
+   "battuta_s": 2.857143,
+   "db": -14
+  },
+  {
+   "car": 514,
+   "anello": "c11-T2-giro-accanto-al-fuoco",
+   "file": "anelli/c11-T2-giro-accanto-al-fuoco.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
    "car": 1343,
-   "anello": "c11-M2-il-secondo-volume",
-   "file": "anelli/c11-M2-il-secondo-volume.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c11-T3-giro-un-divano",
+   "file": "anelli/c11-T3-giro-un-divano.mp4",
+   "battuta_s": 2.857143,
+   "db": -16
+  },
+  {
+   "car": 2053,
+   "anello": "c11-T4-giro-il-secondo-volume",
+   "file": "anelli/c11-T4-giro-il-secondo-volume.mp4",
+   "battuta_s": 2.857143,
+   "db": -14
   },
   {
    "car": 3040,
-   "anello": "c11-M3-zuppa-bianca",
-   "file": "anelli/c11-M3-zuppa-bianca.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c11-T5-giro-zuppa-bianca",
+   "file": "anelli/c11-T5-giro-zuppa-bianca.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
   },
   {
    "car": 3939,
-   "anello": "c11-M3-zuppa-bianca",
-   "file": "anelli/c11-M3-zuppa-bianca.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c11-T6-giro-un-giro",
+   "file": "anelli/c11-T6-giro-un-giro.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
   },
   {
-   "car": 4282,
-   "anello": "c11-M4-un-giro-per-la-stanza",
-   "file": "anelli/c11-M4-un-giro-per-la-stanza.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 5136,
+   "anello": "c11-T7-giro-due-motivi",
+   "file": "anelli/c11-T7-giro-due-motivi.mp4",
+   "battuta_s": 2.857143,
+   "db": -11
   },
   {
-   "car": 5428,
-   "anello": "c11-M4-un-giro-per-la-stanza",
-   "file": "anelli/c11-M4-un-giro-per-la-stanza.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
-  },
-  {
-   "car": 5977,
-   "anello": "c11-M5-mi-piace-tanto-ridere",
-   "file": "anelli/c11-M5-mi-piace-tanto-ridere.mp4",
-   "battuta_s": 1.090909,
-   "db": -12
+   "car": 6485,
+   "anello": "c11-T8-giro-ridere",
+   "file": "anelli/c11-T8-giro-ridere.mp4",
+   "battuta_s": 2.857143,
+   "db": -9.5
   },
   {
    "car": 7667,
-   "anello": "c11-M6-perduta-per-sempre",
-   "file": "anelli/c11-M6-perduta-per-sempre.mp4",
-   "battuta_s": 1.568628,
-   "db": -12,
+   "anello": "c11-T9-giro-non-ho-una-simile-pretesa",
+   "file": "anelli/c11-T9-giro-non-ho-una-simile-pretesa.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.2
+  },
+  {
+   "car": 8626,
+   "anello": "c11-T10-giro-due-difetti",
+   "file": "anelli/c11-T10-giro-due-difetti.mp4",
+   "battuta_s": 2.857143,
+   "db": -7
+  },
+  {
+   "car": 8892,
+   "anello": "c11-T11-giro-un-po-di-musica",
+   "file": "anelli/c11-T11-giro-un-po-di-musica.mp4",
+   "battuta_s": 3.157895,
+   "db": -14,
    "ripeti": false
   }
  ],
@@ -128,7 +155,7 @@
    "car_fine": 1342,
    "id": "D1",
    "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -2.3,
+   "db": -10.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -137,24 +164,11 @@
    "nome": "Bingley attizza il fuoco"
   },
   {
-   "car": 1343,
-   "car_fine": 2052,
-   "id": "D2",
-   "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -3.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Finisce il tè"
-  },
-  {
    "car": 2512,
    "car_fine": 2795,
    "id": "D3",
    "file": "rumori/sbadiglio-425783-2.mp4",
-   "db": -10.8,
+   "db": -14.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -167,7 +181,7 @@
    "car_fine": 3039,
    "id": "D4",
    "file": "rumori/libro_tavolo-836521-12.mp4",
-   "db": -4.8,
+   "db": -17.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -180,7 +194,7 @@
    "car_fine": 4281,
    "id": "D5",
    "file": "rumori/passi_donna-778103-29-f.mp4",
-   "db": 0,
+   "db": -4.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -193,7 +207,7 @@
    "car_fine": 5135,
    "id": "D6",
    "file": "rumori/foglio-131572-54-f.mp4",
-   "db": 0,
+   "db": 0.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -202,24 +216,11 @@
    "nome": "Darcy chiude il libro"
   },
   {
-   "car": 5840,
-   "car_fine": 5976,
-   "id": "D7",
-   "file": "rumori/abito-128233-40-f.mp4",
-   "db": -2.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.22,
-   "durata_min_s": 1.55,
-   "nome": "Caroline si volta di scatto"
-  },
-  {
    "car": 9098,
    "car_fine": 9267,
    "id": "D8",
    "file": "rumori/piano_coperchio-721755-26-f.mp4",
-   "db": -11.1,
+   "db": -18.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -227,5 +228,6 @@
    "durata_min_s": 0.34,
    "nome": "Si apre il pianoforte"
   }
- ]
+ ],
+ "cinema": []
 }

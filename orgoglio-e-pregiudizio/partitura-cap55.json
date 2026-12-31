@@ -3,45 +3,51 @@
  "capitolo": 55,
  "titolo": "Volume terzo, capitolo LV",
  "caratteri": 13353,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1447,
-   "titolo": "I capelli di Lizzy",
+   "titolo": "E da solo",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 1447,
-   "c1": 2828,
-   "titolo": "L’occhiolino",
+   "c1": 3869,
+   "titolo": "Dopo il tè",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 2828,
+   "c0": 3869,
    "c1": 4681,
-   "titolo": "A caccia col signor Bennet",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "A caccia",
+   "umore": "natura",
+   "colore": "#8FAE8A"
   },
   {
    "c0": 4681,
-   "c1": 6408,
+   "c1": 5429,
    "titolo": "Davanti al camino",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 6408,
+   "c0": 5429,
    "c1": 7764,
-   "titolo": "La fine più felice",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "La creatura più felice",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
    "c0": 7764,
@@ -52,141 +58,207 @@
   },
   {
    "c0": 10161,
-   "c1": 11722,
-   "titolo": "Ogni giorno a Longbourn",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 11722,
-   "c1": 13353,
-   "titolo": "«Quaranta uomini così»",
+   "c1": 10892,
+   "titolo": "Ogni giorno",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 10892,
+   "c1": 13353,
+   "titolo": "Una sera",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -18.5
+    ],
+    [
+     3839,
+     -18.5
+    ],
+    [
+     3869,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_giardino_fuori-511758-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3839,
+     -99
+    ],
+    [
+     3869,
+     -18.8
+    ],
+    [
+     4370,
+     -18.8
+    ],
+    [
+     4400,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4370,
+     -99
+    ],
+    [
+     4400,
+     -9.1
+    ],
+    [
+     10131,
+     -9.1
+    ],
+    [
+     10161,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     10131,
+     -99
+    ],
+    [
+     10161,
+     -19.3
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c55-M1-i-capelli-di-lizzy",
-   "file": "anelli/c55-M1-i-capelli-di-lizzy.mp4",
-   "battuta_s": 2.5,
-   "db": -8
-  },
-  {
-   "car": 886,
-   "anello": "c55-M1-i-capelli-di-lizzy",
-   "file": "anelli/c55-M1-i-capelli-di-lizzy.mp4",
+   "anello": "c55-T1-occhiolino-e-da-solo",
+   "file": "anelli/c55-T1-occhiolino-e-da-solo.mp4",
    "battuta_s": 2.5,
    "db": -11
+  },
+  {
+   "car": 708,
+   "anello": "c55-T2-occhiolino-sbrigati",
+   "file": "anelli/c55-T2-occhiolino-sbrigati.mp4",
+   "battuta_s": 2.222222,
+   "db": -9.5
   },
   {
    "car": 1447,
-   "anello": "c55-M2-l-occhiolino",
-   "file": "anelli/c55-M2-l-occhiolino.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
-  },
-  {
-   "car": 2008,
-   "anello": "c55-M2-l-occhiolino",
-   "file": "anelli/c55-M2-l-occhiolino.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "anello": "c55-T3-occhiolino-che-c-e-mamma",
+   "file": "anelli/c55-T3-occhiolino-che-c-e-mamma.mp4",
+   "battuta_s": 2.727273,
+   "db": -14
   },
   {
    "car": 2828,
-   "anello": "c55-M3-a-caccia-col-signor-bennet",
-   "file": "anelli/c55-M3-a-caccia-col-signor-bennet.mp4",
-   "battuta_s": 3.333333,
-   "db": -9
+   "anello": "c55-T4-occhiolino-incantevole",
+   "file": "anelli/c55-T4-occhiolino-incantevole.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5
+  },
+  {
+   "car": 3869,
+   "anello": "c55-T5-occhiolino-a-caccia",
+   "file": "anelli/c55-T5-occhiolino-a-caccia.mp4",
+   "battuta_s": 2.4,
+   "db": -11
   },
   {
    "car": 4681,
-   "anello": "c55-M4-davanti-al-camino",
-   "file": "anelli/c55-M4-davanti-al-camino.mp4",
-   "battuta_s": 4.285714,
-   "db": -7
+   "anello": "c55-T6-occhiolino-aprendo-la-porta",
+   "file": "anelli/c55-T6-occhiolino-aprendo-la-porta.mp4",
+   "battuta_s": 3.333333,
+   "db": -16
   },
   {
-   "car": 6042,
-   "anello": "c55-M4-davanti-al-camino",
-   "file": "anelli/c55-M4-davanti-al-camino.mp4",
-   "battuta_s": 4.285714,
-   "db": -10
+   "car": 5429,
+   "anello": "c55-T7-occhiolino-la-creatura-piu-felice",
+   "file": "anelli/c55-T7-occhiolino-la-creatura-piu-felice.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.4
   },
   {
-   "car": 6408,
-   "anello": "c55-M5-la-fine-piu-felice",
-   "file": "anelli/c55-M5-la-fine-piu-felice.mp4",
-   "battuta_s": 1.25,
-   "db": -11
-  },
-  {
-   "car": 7105,
-   "anello": "c55-M5-la-fine-piu-felice",
-   "file": "anelli/c55-M5-la-fine-piu-felice.mp4",
-   "battuta_s": 1.25,
-   "db": -8
+   "car": 6515,
+   "anello": "c55-T8-occhiolino-rimasta-sola",
+   "file": "anelli/c55-T8-occhiolino-rimasta-sola.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
   },
   {
    "car": 7764,
-   "anello": "c55-M6-una-serata-di-gioia",
-   "file": "anelli/c55-M6-una-serata-di-gioia.mp4",
-   "battuta_s": 3.0,
-   "db": -8
+   "anello": "c55-T9-occhiolino-una-serata-di-gioia",
+   "file": "anelli/c55-T9-occhiolino-una-serata-di-gioia.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
-   "car": 8660,
-   "anello": "c55-M6-una-serata-di-gioia",
-   "file": "anelli/c55-M6-una-serata-di-gioia.mp4",
-   "battuta_s": 3.0,
-   "db": -11
+   "car": 8533,
+   "anello": "c55-T10-occhiolino-mi-congratulo",
+   "file": "anelli/c55-T10-occhiolino-mi-congratulo.mp4",
+   "battuta_s": 3.157895,
+   "db": -14
   },
   {
-   "car": 9765,
-   "anello": "c55-M6-una-serata-di-gioia",
-   "file": "anelli/c55-M6-una-serata-di-gioia.mp4",
-   "battuta_s": 3.0,
-   "db": -8
+   "car": 9138,
+   "anello": "c55-T11-occhiolino-non-chiudero-occhio",
+   "file": "anelli/c55-T11-occhiolino-non-chiudero-occhio.mp4",
+   "battuta_s": 2.307692,
+   "db": -8.2
   },
   {
    "car": 10161,
-   "anello": "c55-M7-ogni-giorno-a-longbourn",
-   "file": "anelli/c55-M7-ogni-giorno-a-longbourn.mp4",
-   "battuta_s": 1.5,
-   "db": -8
+   "anello": "c55-T12-occhiolino-visitatore-quotidiano",
+   "file": "anelli/c55-T12-occhiolino-visitatore-quotidiano.mp4",
+   "battuta_s": 2.5,
+   "db": -12.1
   },
   {
    "car": 10892,
-   "anello": "c55-M7-ogni-giorno-a-longbourn",
-   "file": "anelli/c55-M7-ogni-giorno-a-longbourn.mp4",
-   "battuta_s": 1.5,
-   "db": -11
-  },
-  {
-   "car": 11722,
-   "anello": "c55-M8-quaranta-uomini-cosi",
-   "file": "anelli/c55-M8-quaranta-uomini-cosi.mp4",
-   "battuta_s": 1.293651,
-   "db": -8,
-   "ripeti": false
+   "anello": "c55-T13-occhiolino-una-sera",
+   "file": "anelli/c55-T13-occhiolino-una-sera.mp4",
+   "battuta_s": 3.0,
+   "db": -14.8
   },
   {
    "car": 12335,
-   "anello": "c55-M8-quaranta-uomini-cosi",
-   "file": "anelli/c55-M8-quaranta-uomini-cosi.mp4",
-   "battuta_s": 1.293651,
+   "anello": "c55-T14-occhiolino-un-altro-uomo-cosi",
+   "file": "anelli/c55-T14-occhiolino-un-altro-uomo-cosi.mp4",
+   "battuta_s": 2.608696,
    "db": -11,
-   "ripeti": false
-  },
-  {
-   "car": 12888,
-   "anello": "c55-M8-quaranta-uomini-cosi",
-   "file": "anelli/c55-M8-quaranta-uomini-cosi.mp4",
-   "battuta_s": 1.293651,
-   "db": -8,
    "ripeti": false
   }
  ],
@@ -196,7 +268,7 @@
    "car_fine": 885,
    "id": "D1",
    "file": "rumori/passi_corsa_casa-444833-233-k3.mp4",
-   "db": -0.5,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -209,7 +281,7 @@
    "car_fine": 2007,
    "id": "D2",
    "file": "rumori/tazza-460242-18-k3.mp4",
-   "db": -3.5,
+   "db": -5.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -222,7 +294,7 @@
    "car_fine": 2486,
    "id": "D3",
    "file": "rumori/porta_apre-261091-1-k3.mp4",
-   "db": -7.7,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -235,7 +307,7 @@
    "car_fine": 4680,
    "id": "D4",
    "file": "rumori/fucilate_caccia-876005-0-lontano.mp4",
-   "db": -15.3,
+   "db": -16.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -248,7 +320,7 @@
    "car_fine": 5428,
    "id": "D5",
    "file": "rumori/porta_apre-261091-1-k3.mp4",
-   "db": -2.2,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -261,7 +333,7 @@
    "car_fine": 5428,
    "id": "D6",
    "file": "rumori/sedia-120173-0-k3.mp4",
-   "db": -9.0,
+   "db": -16.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -274,7 +346,7 @@
    "car_fine": 7043,
    "id": "D7",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -17.1,
+   "db": -18.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -287,7 +359,7 @@
    "car_fine": 8368,
    "id": "D8",
    "file": "rumori/posate-571668-31.mp4",
-   "db": -2.4,
+   "db": -14.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -300,7 +372,7 @@
    "car_fine": 10464,
    "id": "D9",
    "file": "rumori/cavallo_trotto-204961-521-fuori.mp4",
-   "db": -10.5,
+   "db": -11.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -308,5 +380,6 @@
    "durata_min_s": 4.2,
    "nome": "Bingley, ogni giorno"
   }
- ]
+ ],
+ "cinema": []
 }

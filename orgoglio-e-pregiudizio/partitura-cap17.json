@@ -3,36 +3,42 @@
  "capitolo": 17,
  "titolo": "Volume primo, capitolo XVII",
  "caratteri": 7673,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 2292,
-   "titolo": "Pensare bene di tutti e due",
+   "titolo": "Tutti e due",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 2292,
-   "c1": 4108,
-   "titolo": "Un ballo, in ogni caso, era un ballo",
+   "c1": 4407,
+   "titolo": "Un invito",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 4108,
-   "c1": 5487,
+   "c0": 4407,
+   "c1": 6874,
    "titolo": "I primi due balli",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 5487,
+   "c0": 6874,
    "c1": 7673,
-   "titolo": "Quattro giorni di pioggia",
+   "titolo": "Quattro giorni",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   }
@@ -44,7 +50,11 @@
    "volume": [
     [
      0,
-     -14.5
+     -16.0
+    ],
+    [
+     2262,
+     -16.0
     ],
     [
      2292,
@@ -61,8 +71,16 @@
      -99
     ],
     [
+     2262,
+     -99
+    ],
+    [
      2292,
-     -0.0
+     -9.2
+    ],
+    [
+     6844,
+     -9.2
     ],
     [
      6874,
@@ -79,8 +97,12 @@
      -99
     ],
     [
+     6844,
+     -99
+    ],
+    [
      6874,
-     -16.2
+     -22.3
     ]
    ]
   }
@@ -88,45 +110,52 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c17-M1-pensare-bene-di-tutti",
-   "file": "anelli/c17-M1-pensare-bene-di-tutti.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c17-T1-pioggia-tutti-e-due",
+   "file": "anelli/c17-T1-pioggia-tutti-e-due.mp4",
+   "battuta_s": 1.956522,
+   "db": -14
   },
   {
-   "car": 674,
-   "anello": "c17-M1-pensare-bene-di-tutti",
-   "file": "anelli/c17-M1-pensare-bene-di-tutti.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "car": 1003,
+   "anello": "c17-T2-pioggia-ridi-quanto-vuoi",
+   "file": "anelli/c17-T2-pioggia-ridi-quanto-vuoi.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
    "car": 2292,
-   "anello": "c17-M2-un-ballo-era-un-ballo",
-   "file": "anelli/c17-M2-un-ballo-era-un-ballo.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c17-T3-pioggia-un-invito",
+   "file": "anelli/c17-T3-pioggia-un-invito.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.2
   },
   {
-   "car": 4108,
-   "anello": "c17-M3-i-primi-due-balli",
-   "file": "anelli/c17-M3-i-primi-due-balli.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 3141,
+   "anello": "c17-T4-pioggia-una-prospettiva",
+   "file": "anelli/c17-T4-pioggia-una-prospettiva.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
-   "car": 4912,
-   "anello": "c17-M3-i-primi-due-balli",
-   "file": "anelli/c17-M3-i-primi-due-balli.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "car": 4407,
+   "anello": "c17-T5-pioggia-per-i-primi-due",
+   "file": "anelli/c17-T5-pioggia-per-i-primi-due.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
    "car": 5487,
-   "anello": "c17-M4-quattro-giorni-di-pioggia",
-   "file": "anelli/c17-M4-quattro-giorni-di-pioggia.mp4",
-   "battuta_s": 1.456667,
-   "db": -9,
+   "anello": "c17-T6-pioggia-nessun-rimedio",
+   "file": "anelli/c17-T6-pioggia-nessun-rimedio.mp4",
+   "battuta_s": 1.956522,
+   "db": -9.5
+  },
+  {
+   "car": 6874,
+   "anello": "c17-T7-pioggia-piogge",
+   "file": "anelli/c17-T7-pioggia-piogge.mp4",
+   "battuta_s": 1.956522,
+   "db": -16,
    "ripeti": false
   }
  ],
@@ -136,7 +165,7 @@
    "car_fine": 673,
    "id": "D1",
    "file": "rumori/passi_ghiaia-565717-243-f.mp4",
-   "db": -1.6,
+   "db": -8.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -149,7 +178,7 @@
    "car_fine": 3140,
    "id": "D2",
    "file": "rumori/carrozza_arriva-92656-108-f.mp4",
-   "db": -4.0,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -162,52 +191,14 @@
    "car_fine": 3140,
    "id": "D3",
    "file": "rumori/carrozza_parte-250286-185-fuori-f.mp4",
-   "db": -8.3,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 9.0,
    "durata_min_s": 6.3,
    "nome": "Se ne vanno in fretta"
-  },
-  {
-   "car": 4109,
-   "car_fine": 4406,
-   "id": "D4",
-   "file": "rumori/sedia-120171-0.mp4",
-   "db": -9.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Mary si siede"
-  },
-  {
-   "car": 5487,
-   "car_fine": 6873,
-   "id": "D5",
-   "file": "rumori/abito-128233-40-f.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.22,
-   "durata_min_s": 1.55,
-   "nome": "Elizabeth, presa in trappola"
-  },
-  {
-   "car": 7093,
-   "car_fine": 7672,
-   "id": "D6",
-   "file": "rumori/pioggia_vetri-40806-53-f.mp4",
-   "db": -10.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.02,
-   "durata_min_s": 4.21,
-   "nome": "Piove ancora"
   }
- ]
+ ],
+ "cinema": []
 }

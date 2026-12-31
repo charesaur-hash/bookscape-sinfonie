@@ -3,59 +3,72 @@
  "capitolo": 54,
  "titolo": "Volume terzo, capitolo LIV",
  "caratteri": 9118,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 624,
+   "titolo": "Per riprendersi",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 624,
    "c1": 1397,
-   "titolo": "«Uomo irritante, irritante!»",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Molto indifferenti",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1397,
-   "c1": 2528,
-   "titolo": "Per caso, sorrise",
+   "c1": 2873,
+   "titolo": "Martedì",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 2528,
+   "c0": 2873,
    "c1": 3636,
-   "titolo": "Lontano quanto la tavola",
+   "titolo": "Ai due capi della tavola",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 3636,
-   "c1": 4929,
-   "titolo": "«Se non viene da me»",
+   "c1": 5799,
+   "titolo": "Il caffè",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 4929,
+   "c0": 5799,
    "c1": 6618,
-   "titolo": "La tazza di caffè",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "I tavoli da gioco",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 6618,
    "c1": 7985,
-   "titolo": "Le pernici",
+   "titolo": "Che ne dite della giornata?",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 7985,
    "c1": 9118,
-   "titolo": "«Non mi lasci sorridere»",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Due sorelle",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -65,7 +78,11 @@
    "volume": [
     [
      0,
-     -21.6
+     -20.5
+    ],
+    [
+     1367,
+     -20.5
     ],
     [
      1397,
@@ -82,7 +99,15 @@
      -99
     ],
     [
+     1582,
+     -99
+    ],
+    [
      1612,
+     -24.8
+    ],
+    [
+     6579,
      -24.8
     ],
     [
@@ -90,71 +115,103 @@
      -99
     ]
    ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6579,
+     -99
+    ],
+    [
+     6609,
+     -17.8
+    ]
+   ]
   }
  ],
  "musica": [
   {
    "car": 0,
-   "anello": "c54-M1-uomo-irritante",
-   "file": "anelli/c54-M1-uomo-irritante.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
-  },
-  {
-   "car": 1397,
-   "anello": "c54-M2-per-caso-sorrise",
-   "file": "anelli/c54-M2-per-caso-sorrise.mp4",
-   "battuta_s": 3.6,
-   "db": -7
-  },
-  {
-   "car": 2528,
-   "anello": "c54-M3-lontano-quanto-la-tavola",
-   "file": "anelli/c54-M3-lontano-quanto-la-tavola.mp4",
-   "battuta_s": 1.578947,
-   "db": -8
-  },
-  {
-   "car": 3636,
-   "anello": "c54-M4-se-non-viene-da-me",
-   "file": "anelli/c54-M4-se-non-viene-da-me.mp4",
-   "battuta_s": 1.153846,
-   "db": -8
-  },
-  {
-   "car": 4929,
-   "anello": "c54-M5-la-tazza-di-caffe",
-   "file": "anelli/c54-M5-la-tazza-di-caffe.mp4",
-   "battuta_s": 2.608696,
-   "db": -10
-  },
-  {
-   "car": 5539,
-   "anello": "c54-M5-la-tazza-di-caffe",
-   "file": "anelli/c54-M5-la-tazza-di-caffe.mp4",
-   "battuta_s": 2.608696,
-   "db": -7
-  },
-  {
-   "car": 6618,
-   "anello": "c54-M6-le-pernici",
-   "file": "anelli/c54-M6-le-pernici.mp4",
-   "battuta_s": 2.857143,
+   "anello": "c54-T1-tavola-perche-e-venuto",
+   "file": "anelli/c54-T1-tavola-perche-e-venuto.mp4",
+   "battuta_s": 2.045455,
    "db": -11
   },
   {
-   "car": 7617,
-   "anello": "c54-M6-le-pernici",
-   "file": "anelli/c54-M6-le-pernici.mp4",
-   "battuta_s": 2.857143,
-   "db": -8
+   "car": 624,
+   "anello": "c54-T2-tavola-molto-indifferenti",
+   "file": "anelli/c54-T2-tavola-molto-indifferenti.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
+  },
+  {
+   "car": 1397,
+   "anello": "c54-T3-tavola-martedi",
+   "file": "anelli/c54-T3-tavola-martedi.mp4",
+   "battuta_s": 1.8,
+   "db": -11
+  },
+  {
+   "car": 2225,
+   "anello": "c54-T4-tavola-mezzo-ridente",
+   "file": "anelli/c54-T4-tavola-mezzo-ridente.mp4",
+   "battuta_s": 1.956522,
+   "db": -11.8
+  },
+  {
+   "car": 2873,
+   "anello": "c54-T5-tavola-quanto-la-tavola",
+   "file": "anelli/c54-T5-tavola-quanto-la-tavola.mp4",
+   "battuta_s": 2.25,
+   "db": -15.0
+  },
+  {
+   "car": 3636,
+   "anello": "c54-T6-tavola-la-caffettiera",
+   "file": "anelli/c54-T6-tavola-la-caffettiera.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
+  },
+  {
+   "car": 4691,
+   "anello": "c54-T7-tavola-furiosa",
+   "file": "anelli/c54-T7-tavola-furiosa.mp4",
+   "battuta_s": 1.666667,
+   "db": -7.4
+  },
+  {
+   "car": 5213,
+   "anello": "c54-T8-tavola-la-tazza",
+   "file": "anelli/c54-T8-tavola-la-tazza.mp4",
+   "battuta_s": 2.368421,
+   "db": -16
+  },
+  {
+   "car": 5799,
+   "anello": "c54-T9-tavola-whist",
+   "file": "anelli/c54-T9-tavola-whist.mp4",
+   "battuta_s": 1.875,
+   "db": -11
+  },
+  {
+   "car": 6618,
+   "anello": "c54-T10-tavola-il-cosciotto",
+   "file": "anelli/c54-T10-tavola-il-cosciotto.mp4",
+   "battuta_s": 1.666667,
+   "db": -9.5
   },
   {
    "car": 7985,
-   "anello": "c54-M7-non-mi-lasci-sorridere",
-   "file": "anelli/c54-M7-non-mi-lasci-sorridere.mp4",
-   "battuta_s": 2.219608,
-   "db": -12,
+   "anello": "c54-T11-tavola-una-giornata-piacevole",
+   "file": "anelli/c54-T11-tavola-una-giornata-piacevole.mp4",
+   "battuta_s": 2.142857,
+   "db": -14,
    "ripeti": false
   }
  ],
@@ -164,7 +221,7 @@
    "car_fine": 836,
    "id": "D1",
    "file": "rumori/passi_donna-778103-361.mp4",
-   "db": -4.4,
+   "db": -5.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +234,7 @@
    "car_fine": 2224,
    "id": "D2",
    "file": "rumori/sedia-145707-0-k3.mp4",
-   "db": -16.8,
+   "db": -19.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,7 +247,7 @@
    "car_fine": 3635,
    "id": "D3",
    "file": "rumori/posate-180690-0-k3.mp4",
-   "db": -15.2,
+   "db": -20.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -203,7 +260,7 @@
    "car_fine": 4607,
    "id": "D4",
    "file": "rumori/te_versa-186692-24.mp4",
-   "db": -2.1,
+   "db": -6.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,7 +273,7 @@
    "car_fine": 5321,
    "id": "D5",
    "file": "rumori/tazza-460242-18-k3.mp4",
-   "db": -5.3,
+   "db": -10.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -229,7 +286,7 @@
    "car_fine": 6415,
    "id": "D6",
    "file": "rumori/carte_mescola-423767-0.mp4",
-   "db": -7.0,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -242,7 +299,7 @@
    "car_fine": 6624,
    "id": "D7",
    "file": "rumori/carrozza_arriva-438190-381-fuori-k3.mp4",
-   "db": -5.7,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,5 +307,6 @@
    "durata_min_s": 6.3,
    "nome": "La carrozza di Netherfield"
   }
- ]
+ ],
+ "cinema": []
 }

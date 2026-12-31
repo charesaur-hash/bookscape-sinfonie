@@ -3,59 +3,72 @@
  "capitolo": 19,
  "titolo": "Volume primo, capitolo XIX",
  "caratteri": 11147,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1936,
-   "titolo": "Una dichiarazione in piena regola",
+   "c1": 759,
+   "titolo": "In piena regola",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1936,
-   "c1": 3443,
-   "titolo": "Le mie ragioni per sposarmi",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 3443,
-   "c1": 5885,
-   "titolo": "Due volte si è degnata",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 5885,
-   "c1": 7258,
-   "titolo": "Siete troppo precipitoso, signore",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 7258,
-   "c1": 8741,
-   "titolo": "Una seconda, perfino una terza volta",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 8741,
-   "c1": 9937,
-   "titolo": "Soltanto una formalità",
+   "c0": 759,
+   "c1": 1511,
+   "titolo": "Non andate",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 1511,
+   "c1": 3443,
+   "titolo": "Una dichiarazione",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3443,
+   "c1": 5834,
+   "titolo": "Un consiglio di lady Catherine",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5834,
+   "c1": 6201,
+   "titolo": "La risposta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6201,
+   "c1": 9937,
+   "titolo": "Una consuetudine delle signorine",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 9937,
-   "c1": 11147,
+   "c1": 10471,
    "titolo": "Una creatura ragionevole",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 10471,
+   "c1": 11147,
+   "titolo": "In silenzio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -65,7 +78,7 @@
    "volume": [
     [
      0,
-     -23.3
+     -16.1
     ]
    ]
   }
@@ -73,74 +86,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c19-M1-in-piena-regola",
-   "file": "anelli/c19-M1-in-piena-regola.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "anello": "c19-T1-no-in-piena-regola",
+   "file": "anelli/c19-T1-no-in-piena-regola.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 590,
-   "anello": "c19-M1-in-piena-regola",
-   "file": "anelli/c19-M1-in-piena-regola.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "car": 759,
+   "anello": "c19-T2-no-non-andate",
+   "file": "anelli/c19-T2-no-non-andate.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
    "car": 1511,
-   "anello": "c19-M1-in-piena-regola",
-   "file": "anelli/c19-M1-in-piena-regola.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "anello": "c19-T3-no-molto-ordinato",
+   "file": "anelli/c19-T3-no-molto-ordinato.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 1936,
-   "anello": "c19-M2-le-mie-ragioni",
-   "file": "anelli/c19-M2-le-mie-ragioni.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 2795,
+   "anello": "c19-T4-no-primo-secondo-terzo",
+   "file": "anelli/c19-T4-no-primo-secondo-terzo.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.2
   },
   {
    "car": 3443,
-   "anello": "c19-M3-due-volte-si-e-degnata",
-   "file": "anelli/c19-M3-due-volte-si-e-degnata.mp4",
+   "anello": "c19-T5-no-fra-una-partita-e-l-altra",
+   "file": "anelli/c19-T5-no-fra-una-partita-e-l-altra.mp4",
    "battuta_s": 1.956522,
-   "db": -12
+   "db": -11
   },
   {
-   "car": 5885,
-   "anello": "c19-M4-siete-troppo-precipitoso",
-   "file": "anelli/c19-M4-siete-troppo-precipitoso.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "car": 4310,
+   "anello": "c19-T6-no-molti-anni",
+   "file": "anelli/c19-T6-no-molti-anni.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
+  },
+  {
+   "car": 5834,
+   "anello": "c19-T7-no-troppo-precipitoso",
+   "file": "anelli/c19-T7-no-troppo-precipitoso.mp4",
+   "battuta_s": 2.608696,
+   "db": -6.4
+  },
+  {
+   "car": 6201,
+   "anello": "c19-T8-no-una-consuetudine",
+   "file": "anelli/c19-T8-no-una-consuetudine.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 7258,
-   "anello": "c19-M5-una-seconda-una-terza-volta",
-   "file": "anelli/c19-M5-una-seconda-una-terza-volta.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "anello": "c19-T9-no-se-fosse-certo",
+   "file": "anelli/c19-T9-no-se-fosse-certo.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
-   "car": 8741,
-   "anello": "c19-M6-soltanto-una-formalita",
-   "file": "anelli/c19-M6-soltanto-una-formalita.mp4",
-   "battuta_s": 1.730769,
-   "db": -12
+   "car": 8293,
+   "anello": "c19-T10-no-in-sospeso",
+   "file": "anelli/c19-T10-no-in-sospeso.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 9937,
-   "anello": "c19-M7-una-creatura-ragionevole",
-   "file": "anelli/c19-M7-una-creatura-ragionevole.mp4",
-   "battuta_s": 2.370588,
-   "db": -12,
-   "ripeti": false
+   "anello": "c19-T11-no-una-creatura-ragionevole",
+   "file": "anelli/c19-T11-no-una-creatura-ragionevole.mp4",
+   "battuta_s": 3.0,
+   "db": -6.4
   },
   {
-   "car": 10710,
-   "anello": "c19-M7-una-creatura-ragionevole",
-   "file": "anelli/c19-M7-una-creatura-ragionevole.mp4",
-   "battuta_s": 2.370588,
-   "db": -9,
+   "car": 10471,
+   "anello": "c19-T12-no-in-silenzio",
+   "file": "anelli/c19-T12-no-in-silenzio.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.6,
    "ripeti": false
   }
  ],
@@ -150,7 +176,7 @@
    "car_fine": 589,
    "id": "D1",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -3.6,
+   "db": -7.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -163,7 +189,7 @@
    "car_fine": 1935,
    "id": "D2",
    "file": "rumori/porta_chiude-402464-62-f.mp4",
-   "db": -4.7,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -172,37 +198,11 @@
    "nome": "La madre e Kitty escono"
   },
   {
-   "car": 2860,
-   "car_fine": 3029,
-   "id": "D3",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -22.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "Il signor Collins si sistema sulla sedia"
-  },
-  {
-   "car": 4310,
-   "car_fine": 5833,
-   "id": "D4",
-   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -5.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Il fuoco nel camino"
-  },
-  {
    "car": 5834,
    "car_fine": 5884,
    "id": "D5",
    "file": "rumori/abito-128233-40-f.mp4",
-   "db": -2.2,
+   "db": -9.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -215,7 +215,7 @@
    "car_fine": 8292,
    "id": "D6",
    "file": "rumori/sedia-120171-0.mp4",
-   "db": -12.5,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -224,24 +224,11 @@
    "nome": "Elizabeth si alza"
   },
   {
-   "car": 9053,
-   "car_fine": 9936,
-   "id": "D7",
-   "file": "rumori/legno_scricchiola-590155-0-f.mp4",
-   "db": -13.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.43,
-   "durata_min_s": 1.7,
-   "nome": "Il pavimento della sala"
-  },
-  {
    "car": 10764,
    "car_fine": 11146,
    "id": "D8",
    "file": "rumori/porta_chiude-850566-5-f.mp4",
-   "db": -12.4,
+   "db": -19.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -249,5 +236,6 @@
    "durata_min_s": 0.64,
    "nome": "Elizabeth se ne va"
   }
- ]
+ ],
+ "cinema": []
 }

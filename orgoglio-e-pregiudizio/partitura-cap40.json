@@ -3,52 +3,65 @@
  "capitolo": 40,
  "titolo": "Volume secondo, capitolo XL",
  "caratteri": 9214,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1309,
-   "titolo": "Dirlo a Jane",
+   "titolo": "La confidenza",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 1309,
-   "c1": 2971,
-   "titolo": "Tanta malvagità in un solo individuo",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "c1": 2637,
+   "titolo": "Il racconto della lettera",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
-   "c0": 2971,
-   "c1": 4284,
-   "titolo": "L’apparenza della bontà",
+   "c0": 2637,
+   "c1": 3722,
+   "titolo": "Leggero come una piuma",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4284,
+   "c0": 3722,
    "c1": 5635,
-   "titolo": "Per il momento non dirò niente",
+   "titolo": "Quanto avevo bisogno di te",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5635,
+   "c1": 6582,
+   "titolo": "Il segreto che resta",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 5635,
+   "c0": 6582,
    "c1": 7257,
-   "titolo": "Il calore del primo amore",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Jane",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 7257,
    "c1": 9214,
-   "titolo": "La consolazione della signora Bennet",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "La signora Bennet",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -58,7 +71,11 @@
    "volume": [
     [
      0,
-     -25.9
+     -21.3
+    ],
+    [
+     6552,
+     -21.3
     ],
     [
      6582,
@@ -75,8 +92,16 @@
      -99
     ],
     [
+     6552,
+     -99
+    ],
+    [
      6582,
-     -21.5
+     -22.5
+    ],
+    [
+     7228,
+     -22.5
     ],
     [
      7258,
@@ -93,8 +118,12 @@
      -99
     ],
     [
+     7228,
+     -99
+    ],
+    [
      7258,
-     -27.2
+     -19.5
     ]
    ]
   }
@@ -102,59 +131,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c40-M1-dirlo-a-jane",
-   "file": "anelli/c40-M1-dirlo-a-jane.mp4",
-   "battuta_s": 2.368421,
-   "db": -9
+   "anello": "c40-T1-segreto-l-essenziale",
+   "file": "anelli/c40-T1-segreto-l-essenziale.mp4",
+   "battuta_s": 1.956522,
+   "db": -12.5
   },
   {
    "car": 729,
-   "anello": "c40-M1-dirlo-a-jane",
-   "file": "anelli/c40-M1-dirlo-a-jane.mp4",
-   "battuta_s": 2.368421,
-   "db": -12
+   "anello": "c40-T2-segreto-oh-no",
+   "file": "anelli/c40-T2-segreto-oh-no.mp4",
+   "battuta_s": 2.25,
+   "db": -14
   },
   {
    "car": 1309,
-   "anello": "c40-M2-un-solo-individuo",
-   "file": "anelli/c40-M2-un-solo-individuo.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c40-T3-segreto-tanta-malvagita",
+   "file": "anelli/c40-T3-segreto-tanta-malvagita.mp4",
+   "battuta_s": 2.045455,
+   "db": -9.5
   },
   {
    "car": 1842,
-   "anello": "c40-M2-un-solo-individuo",
-   "file": "anelli/c40-M2-un-solo-individuo.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c40-T4-segreto-una-certa-quantita-di-merito",
+   "file": "anelli/c40-T4-segreto-una-certa-quantita-di-merito.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
   },
   {
-   "car": 2971,
-   "anello": "c40-M3-l-apparenza-della-bonta",
-   "file": "anelli/c40-M3-l-apparenza-della-bonta.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "car": 2637,
+   "anello": "c40-T5-segreto-come-una-piuma",
+   "file": "anelli/c40-T5-segreto-come-una-piuma.mp4",
+   "battuta_s": 1.875,
+   "db": -10.2
+  },
+  {
+   "car": 3722,
+   "anello": "c40-T6-segreto-bisogno-di-te",
+   "file": "anelli/c40-T6-segreto-bisogno-di-te.mp4",
+   "battuta_s": 2.368421,
+   "db": -14
   },
   {
    "car": 4284,
-   "anello": "c40-M4-non-diro-niente",
-   "file": "anelli/c40-M4-non-diro-niente.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "anello": "c40-T7-segreto-un-consiglio",
+   "file": "anelli/c40-T7-segreto-un-consiglio.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8
   },
   {
    "car": 5635,
-   "anello": "c40-M5-il-primo-amore",
-   "file": "anelli/c40-M5-il-primo-amore.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c40-T8-segreto-l-altra-meta",
+   "file": "anelli/c40-T8-segreto-l-altra-meta.mp4",
+   "battuta_s": 2.25,
+   "db": -12.5
+  },
+  {
+   "car": 6582,
+   "anello": "c40-T9-segreto-jane-non-era-felice",
+   "file": "anelli/c40-T9-segreto-jane-non-era-felice.mp4",
+   "battuta_s": 2.5,
+   "db": -16
   },
   {
    "car": 7257,
-   "anello": "c40-M6-morira-di-crepacuore",
-   "file": "anelli/c40-M6-morira-di-crepacuore.mp4",
-   "battuta_s": 1.124138,
-   "db": -12,
+   "anello": "c40-T10-segreto-mai-piu-con-nessuno",
+   "file": "anelli/c40-T10-segreto-mai-piu-con-nessuno.mp4",
+   "battuta_s": 1.956522,
+   "db": -8.2
+  },
+  {
+   "car": 8194,
+   "anello": "c40-T11-segreto-un-ottima-amministratrice",
+   "file": "anelli/c40-T11-segreto-un-ottima-amministratrice.mp4",
+   "battuta_s": 2.045455,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -164,7 +214,7 @@
    "car_fine": 295,
    "id": "D1",
    "file": "rumori/porta_chiude-874905-274.mp4",
-   "db": -9.8,
+   "db": -16.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -173,24 +223,11 @@
    "nome": "La porta, per parlare da sole"
   },
   {
-   "car": 1077,
-   "car_fine": 1104,
-   "id": "D2",
-   "file": "rumori/abito-253746-94.mp4",
-   "db": -0.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "Jane le prende la mano"
-  },
-  {
    "car": 1309,
    "car_fine": 1841,
    "id": "D3",
    "file": "rumori/foglio-632220-36.mp4",
-   "db": 0,
+   "db": -3.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -199,43 +236,17 @@
    "nome": "La lettera"
   },
   {
-   "car": 1843,
-   "car_fine": 2199,
-   "id": "D4",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -18.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "Una sedia"
-  },
-  {
    "car": 2972,
    "car_fine": 3091,
    "id": "D5",
    "file": "rumori/passeri-628951-11-fuori-f.mp4",
-   "db": -17.5,
+   "db": -14.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.01,
    "durata_min_s": 3.51,
    "nome": "Passeri alla finestra"
-  },
-  {
-   "car": 3851,
-   "car_fine": 4136,
-   "id": "D6",
-   "file": "rumori/passi_legno-855026-26-f.mp4",
-   "db": -4.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Elizabeth si alza"
   },
   {
    "car": 4555,
@@ -251,24 +262,11 @@
    "nome": "Un’asse scricchiola"
   },
   {
-   "car": 5985,
-   "car_fine": 6581,
-   "id": "D8",
-   "file": "rumori/foglio-131572-54.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La lettera, riposta"
-  },
-  {
    "car": 6677,
    "car_fine": 7256,
    "id": "D9",
    "file": "rumori/fischio_vento-468209-70-fuori.mp4",
-   "db": -15.6,
+   "db": -21.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -281,7 +279,7 @@
    "car_fine": 7774,
    "id": "D10",
    "file": "rumori/porta_apre-273466-49.mp4",
-   "db": -4.3,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -294,7 +292,7 @@
    "car_fine": 8107,
    "id": "D11",
    "file": "rumori/cassetto-749634-67-f.mp4",
-   "db": -10.9,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -307,26 +305,14 @@
    "car_fine": 8519,
    "id": "D12",
    "file": "rumori/tazza-460242-18.mp4",
-   "db": -7.1,
+   "db": -3.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.6,
    "durata_min_s": 1.12,
    "nome": "Una tazza"
-  },
-  {
-   "car": 8822,
-   "car_fine": 8881,
-   "id": "D13",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -22.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "La signora Bennet si agita"
   }
- ]
+ ],
+ "cinema": []
 }

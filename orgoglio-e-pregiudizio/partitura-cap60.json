@@ -3,132 +3,208 @@
  "capitolo": 60,
  "titolo": "Volume terzo, capitolo LX",
  "caratteri": 9231,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1645,
-   "titolo": "«Come avete potuto cominciare?»",
+   "c1": 2034,
+   "titolo": "Come avete cominciato?",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1645,
-   "c1": 3066,
-   "titolo": "«E anch’io»",
+   "c0": 2034,
+   "c1": 4062,
+   "titolo": "Così timido",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 3066,
-   "c1": 4503,
-   "titolo": "Di un’utilità infinita",
+   "c0": 4062,
+   "c1": 4870,
+   "titolo": "Un foglio",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4503,
+   "c0": 4870,
    "c1": 5937,
-   "titolo": "«Lei sorride soltanto, io rido»",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "Mia cara zia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 5937,
    "c1": 7121,
-   "titolo": "«Consolate lady Catherine»",
+   "titolo": "Altre lettere",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 7121,
-   "c1": 8227,
-   "titolo": "Il gioiello della contea",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c1": 8858,
+   "titolo": "Visite",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 8227,
+   "c0": 8858,
    "c1": 9231,
-   "titolo": "Verso Pemberley",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Lontano da lì",
+   "umore": "amore",
+   "colore": "#C97B84"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -18.3
+    ],
+    [
+     4032,
+     -18.3
+    ],
+    [
+     4062,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_camino-120644-20.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4032,
+     -99
+    ],
+    [
+     4062,
+     -9.1
+    ],
+    [
+     7091,
+     -9.1
+    ],
+    [
+     7121,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_orologio-243611-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7091,
+     -99
+    ],
+    [
+     7121,
+     -16.9
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c60-M1-come-avete-cominciato",
-   "file": "anelli/c60-M1-come-avete-cominciato.mp4",
-   "battuta_s": 1.730769,
-   "db": -8
-  },
-  {
-   "car": 307,
-   "anello": "c60-M1-come-avete-cominciato",
-   "file": "anelli/c60-M1-come-avete-cominciato.mp4",
-   "battuta_s": 1.730769,
+   "anello": "c60-T1-comincio-a-meta-strada",
+   "file": "anelli/c60-T1-comincio-a-meta-strada.mp4",
+   "battuta_s": 2.5,
    "db": -11
   },
   {
-   "car": 1645,
-   "anello": "c60-M2-cosi-timido-con-me",
-   "file": "anelli/c60-M2-cosi-timido-con-me.mp4",
-   "battuta_s": 1.304348,
-   "db": -11
+   "car": 764,
+   "anello": "c60-T2-comincio-impertinenza",
+   "file": "anelli/c60-T2-comincio-impertinenza.mp4",
+   "battuta_s": 2.307692,
+   "db": -9.9
+  },
+  {
+   "car": 2034,
+   "anello": "c60-T3-comincio-e-anch-io",
+   "file": "anelli/c60-T3-comincio-e-anch-io.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.6
   },
   {
    "car": 3066,
-   "anello": "c60-M3-di-un-utilita-infinita",
-   "file": "anelli/c60-M3-di-un-utilita-infinita.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c60-T4-comincio-un-utilita-infinita",
+   "file": "anelli/c60-T4-comincio-un-utilita-infinita.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
   },
   {
-   "car": 4503,
-   "anello": "c60-M4-io-rido",
-   "file": "anelli/c60-M4-io-rido.mp4",
-   "battuta_s": 3.6,
-   "db": -7
+   "car": 4062,
+   "anello": "c60-T5-comincio-un-foglio",
+   "file": "anelli/c60-T5-comincio-un-foglio.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 4870,
-   "anello": "c60-M4-io-rido",
-   "file": "anelli/c60-M4-io-rido.mp4",
-   "battuta_s": 3.6,
-   "db": -10
+   "anello": "c60-T6-comincio-i-pony",
+   "file": "anelli/c60-T6-comincio-i-pony.mp4",
+   "battuta_s": 2.045455,
+   "db": -7
   },
   {
    "car": 5937,
-   "anello": "c60-M5-consolate-lady-catherine",
-   "file": "anelli/c60-M5-consolate-lady-catherine.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c60-T7-comincio-di-uno-stile-diverso",
+   "file": "anelli/c60-T7-comincio-di-uno-stile-diverso.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 6122,
+   "anello": "c60-T8-comincio-ha-piu-da-dare",
+   "file": "anelli/c60-T8-comincio-ha-piu-da-dare.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 6398,
-   "anello": "c60-M5-consolate-lady-catherine",
-   "file": "anelli/c60-M5-consolate-lady-catherine.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c60-T9-comincio-quattro-facciate",
+   "file": "anelli/c60-T9-comincio-quattro-facciate.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
   },
   {
    "car": 7121,
-   "anello": "c60-M6-il-gioiello-della-contea",
-   "file": "anelli/c60-M6-il-gioiello-della-contea.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "anello": "c60-T10-comincio-la-spallata",
+   "file": "anelli/c60-T10-comincio-la-spallata.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.4
   },
   {
    "car": 8227,
-   "anello": "c60-M7-verso-pemberley",
-   "file": "anelli/c60-M7-verso-pemberley.mp4",
-   "battuta_s": 1.857408,
-   "db": -8,
+   "anello": "c60-T11-comincio-a-casa",
+   "file": "anelli/c60-T11-comincio-a-casa.mp4",
+   "battuta_s": 3.0,
+   "db": -9.1,
    "ripeti": false
   }
  ],
@@ -151,7 +227,7 @@
    "car_fine": 4884,
    "id": "D2",
    "file": "rumori/penna_oca-397282-416.mp4",
-   "db": -1.7,
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -164,7 +240,7 @@
    "car_fine": 6121,
    "id": "D3",
    "file": "rumori/foglio-131572-54-k3.mp4",
-   "db": -1.5,
+   "db": -5.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +253,7 @@
    "car_fine": 7120,
    "id": "D4",
    "file": "rumori/lettera_apre-830195-51.mp4",
-   "db": -8.4,
+   "db": -13.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,7 +266,7 @@
    "car_fine": 8226,
    "id": "D5",
    "file": "rumori/carrozza_arriva-333679-52-lontano.mp4",
-   "db": -5.9,
+   "db": -6.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -198,5 +274,6 @@
    "durata_min_s": 6.3,
    "nome": "I Collins, in persona"
   }
- ]
+ ],
+ "cinema": []
 }

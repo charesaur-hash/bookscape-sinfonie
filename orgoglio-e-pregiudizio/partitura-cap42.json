@@ -3,52 +3,79 @@
  "capitolo": 42,
  "titolo": "Volume secondo, capitolo XLII",
  "caratteri": 10935,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2082,
-   "titolo": "Il matrimonio del signor Bennet",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 2082,
-   "c1": 3986,
-   "titolo": "Qualcosa da desiderare",
+   "c1": 1214,
+   "titolo": "Un matrimonio",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
+   "c0": 1214,
+   "c1": 3069,
+   "titolo": "Le figlie",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 3069,
+   "c1": 3986,
+   "titolo": "Qualcosa da desiderare",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 3986,
+   "c1": 4774,
+   "titolo": "Le lettere di Lydia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 4774,
    "c1": 5546,
-   "titolo": "Eleganze estive",
+   "titolo": "L’estate",
    "umore": "estate",
    "colore": "#C48B3F"
   },
   {
    "c0": 5546,
-   "c1": 7216,
-   "titolo": "Non più a nord del Derbyshire",
+   "c1": 7783,
+   "titolo": "Un viaggio più breve",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 7216,
+   "c0": 7783,
    "c1": 9107,
-   "titolo": "In cerca di novità",
+   "titolo": "Si parte",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
    "c0": 9107,
-   "c1": 10935,
-   "titolo": "A Pemberley, quindi",
+   "c1": 10323,
+   "titolo": "La sera a Lambton",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 10323,
+   "c1": 10935,
+   "titolo": "La mattina dopo",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -58,7 +85,11 @@
    "volume": [
     [
      0,
-     -22.3
+     -19.9
+    ],
+    [
+     4744,
+     -19.9
     ],
     [
      4774,
@@ -75,8 +106,16 @@
      -99
     ],
     [
+     4744,
+     -99
+    ],
+    [
      4774,
-     -19.0
+     -16.6
+    ],
+    [
+     5516,
+     -16.6
     ],
     [
      5546,
@@ -93,8 +132,16 @@
      -99
     ],
     [
+     5516,
+     -99
+    ],
+    [
      5546,
-     -21.8
+     -19.5
+    ],
+    [
+     7753,
+     -19.5
     ],
     [
      7783,
@@ -111,8 +158,16 @@
      -99
     ],
     [
+     7753,
+     -99
+    ],
+    [
      7783,
-     -14.7
+     -14.0
+    ],
+    [
+     8888,
+     -14.0
     ],
     [
      8918,
@@ -129,8 +184,16 @@
      -99
     ],
     [
+     8888,
+     -99
+    ],
+    [
      8918,
-     -19.5
+     -21.9
+    ],
+    [
+     10658,
+     -21.9
     ],
     [
      10688,
@@ -147,8 +210,12 @@
      -99
     ],
     [
+     10658,
+     -99
+    ],
+    [
      10688,
-     -22.2
+     -18.0
     ]
    ]
   }
@@ -156,52 +223,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c42-M1-il-matrimonio-del-padre",
-   "file": "anelli/c42-M1-il-matrimonio-del-padre.mp4",
-   "battuta_s": 1.73913,
-   "db": -9
+   "anello": "c42-T1-indue-com-era",
+   "file": "anelli/c42-T1-indue-com-era.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
+  },
+  {
+   "car": 1214,
+   "anello": "c42-T2-indue-male-assortito",
+   "file": "anelli/c42-T2-indue-male-assortito.mp4",
+   "battuta_s": 2.368421,
+   "db": -14.6
   },
   {
    "car": 2082,
-   "anello": "c42-M2-qualcosa-da-desiderare",
-   "file": "anelli/c42-M2-qualcosa-da-desiderare.mp4",
-   "battuta_s": 4.285714,
-   "db": -9
+   "anello": "c42-T3-indue-un-altro-momento",
+   "file": "anelli/c42-T3-indue-un-altro-momento.mp4",
+   "battuta_s": 2.25,
+   "db": -11.8
   },
   {
    "car": 3522,
-   "anello": "c42-M2-qualcosa-da-desiderare",
-   "file": "anelli/c42-M2-qualcosa-da-desiderare.mp4",
-   "battuta_s": 4.285714,
-   "db": -12
+   "anello": "c42-T4-indue-una-contrarieta",
+   "file": "anelli/c42-T4-indue-una-contrarieta.mp4",
+   "battuta_s": 1.956522,
+   "db": -11
   },
   {
    "car": 3986,
-   "anello": "c42-M3-eleganze-estive",
-   "file": "anelli/c42-M3-eleganze-estive.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c42-T5-indue-molto-brevi",
+   "file": "anelli/c42-T5-indue-molto-brevi.mp4",
+   "battuta_s": 1.875,
+   "db": -10.2
+  },
+  {
+   "car": 4774,
+   "anello": "c42-T6-indue-l-estate",
+   "file": "anelli/c42-T6-indue-l-estate.mp4",
+   "battuta_s": 1.551724,
+   "db": -7.6
   },
   {
    "car": 5546,
-   "anello": "c42-M4-piu-a-nord-del-derbyshire",
-   "file": "anelli/c42-M4-piu-a-nord-del-derbyshire.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c42-T7-indue-piu-ridotto",
+   "file": "anelli/c42-T7-indue-piu-ridotto.mp4",
+   "battuta_s": 2.25,
+   "db": -11.8
   },
   {
-   "car": 7216,
-   "anello": "c42-M5-in-cerca-di-novita",
-   "file": "anelli/c42-M5-in-cerca-di-novita.mp4",
-   "battuta_s": 3.6,
-   "db": -9
+   "car": 6939,
+   "anello": "c42-T8-indue-un-nome",
+   "file": "anelli/c42-T8-indue-un-nome.mp4",
+   "battuta_s": 2.142857,
+   "db": -11
+  },
+  {
+   "car": 7783,
+   "anello": "c42-T9-indue-bene-assortiti",
+   "file": "anelli/c42-T9-indue-bene-assortiti.mp4",
+   "battuta_s": 1.666667,
+   "db": -7
   },
   {
    "car": 9107,
-   "anello": "c42-M6-a-pemberley",
-   "file": "anelli/c42-M6-a-pemberley.mp4",
-   "battuta_s": 1.323913,
-   "db": -9,
+   "anello": "c42-T10-indue-stanca-delle-grandi-case",
+   "file": "anelli/c42-T10-indue-stanca-delle-grandi-case.mp4",
+   "battuta_s": 2.25,
+   "db": -12.5
+  },
+  {
+   "car": 9826,
+   "anello": "c42-T11-indue-un-simile-rischio",
+   "file": "anelli/c42-T11-indue-un-simile-rischio.mp4",
+   "battuta_s": 2.5,
+   "db": -16.6
+  },
+  {
+   "car": 10323,
+   "anello": "c42-T12-indue-a-pemberley",
+   "file": "anelli/c42-T12-indue-a-pemberley.mp4",
+   "battuta_s": 2.25,
+   "db": -9.5,
    "ripeti": false
   }
  ],
@@ -211,7 +313,7 @@
    "car_fine": 1213,
    "id": "D1",
    "file": "rumori/album-391350-3.mp4",
-   "db": -0.7,
+   "db": -8.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -220,37 +322,11 @@
    "nome": "Le pagine del signor Bennet"
   },
   {
-   "car": 1318,
-   "car_fine": 2081,
-   "id": "D2",
-   "file": "rumori/porta_chiude-850566-5.mp4",
-   "db": -13.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
-   "nome": "La porta dello studio"
-  },
-  {
-   "car": 2287,
-   "car_fine": 3521,
-   "id": "D3",
-   "file": "rumori/sedia-120174-0.mp4",
-   "db": -11.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "Una sedia"
-  },
-  {
    "car": 3523,
    "car_fine": 3985,
    "id": "D4",
    "file": "rumori/passi_ghiaia-565717-243-fuori.mp4",
-   "db": -4.9,
+   "db": -4.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -263,7 +339,7 @@
    "car_fine": 4773,
    "id": "D5",
    "file": "rumori/lettera_apre-234886-213.mp4",
-   "db": -4.8,
+   "db": -8.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -276,7 +352,7 @@
    "car_fine": 5545,
    "id": "D6",
    "file": "rumori/passeri-628951-11.mp4",
-   "db": -11.4,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -289,7 +365,7 @@
    "car_fine": 6700,
    "id": "D7",
    "file": "rumori/lettera_apre-698199-20.mp4",
-   "db": -4.9,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -298,24 +374,11 @@
    "nome": "La lettera della zia"
   },
   {
-   "car": 6939,
-   "car_fine": 7215,
-   "id": "D8",
-   "file": "rumori/foglio-484953-7.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "Il foglio, ancora in mano"
-  },
-  {
    "car": 7434,
    "car_fine": 7782,
    "id": "D9",
    "file": "rumori/bimbi_giocano-398160-200-lontano-f.mp4",
-   "db": -14.5,
+   "db": -17.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -328,7 +391,7 @@
    "car_fine": 8202,
    "id": "D10",
    "file": "rumori/carrozza_parte-250286-185.mp4",
-   "db": -7.1,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -341,7 +404,7 @@
    "car_fine": 9106,
    "id": "D11",
    "file": "rumori/cavallo_trotto-369537-69.mp4",
-   "db": -4.4,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -350,24 +413,11 @@
    "nome": "La strada"
   },
   {
-   "car": 9108,
-   "car_fine": 9308,
-   "id": "D12",
-   "file": "rumori/sedia-145707-0.mp4",
-   "db": -19.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.5,
-   "durata_min_s": 1.05,
-   "nome": "La zia si volta"
-  },
-  {
    "car": 9894,
    "car_fine": 10322,
    "id": "D13",
    "file": "rumori/civetta-63220-394-lontano-f.mp4",
-   "db": -24.9,
+   "db": -29.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -380,7 +430,7 @@
    "car_fine": 10895,
    "id": "D14",
    "file": "rumori/porta_chiude-402464-62.mp4",
-   "db": -4.8,
+   "db": -10.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -388,5 +438,6 @@
    "durata_min_s": 0.4,
    "nome": "La camera della locanda"
   }
- ]
+ ],
+ "cinema": []
 }

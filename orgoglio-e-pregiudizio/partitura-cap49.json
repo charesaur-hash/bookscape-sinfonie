@@ -3,50 +3,63 @@
  "capitolo": 49,
  "titolo": "Volume terzo, capitolo XLIX",
  "caratteri": 12291,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1325,
+   "c1": 779,
    "titolo": "Nel boschetto",
-   "umore": "natura",
-   "colore": "#8FAE8A"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1325,
-   "c1": 4100,
-   "titolo": "«Buone o cattive?»",
+   "c0": 779,
+   "c1": 2004,
+   "titolo": "Di corsa",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 4100,
+   "c0": 2004,
+   "c1": 4083,
+   "titolo": "La lettera dello zio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4083,
    "c1": 6219,
-   "titolo": "«Sì, sì, devono sposarsi»",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Non c’è altro da fare",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 6219,
-   "c1": 8092,
-   "titolo": "E di questo essere grate",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "c1": 8478,
+   "titolo": "Le due sorelle",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
-   "c0": 8092,
-   "c1": 11724,
-   "titolo": "«La mia cara, cara Lydia!»",
+   "c0": 8478,
+   "c1": 11666,
+   "titolo": "La buona notizia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 11724,
+   "c0": 11666,
    "c1": 12291,
-   "titolo": "Poteva essere peggio",
+   "titolo": "In camera",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   }
@@ -58,7 +71,11 @@
    "volume": [
     [
      0,
-     -16.8
+     -20.4
+    ],
+    [
+     749,
+     -20.4
     ],
     [
      779,
@@ -75,12 +92,38 @@
      -99
     ],
     [
+     1121,
+     -99
+    ],
+    [
      1151,
-     -18.6
+     -18.9
+    ],
+    [
+     5962,
+     -18.9
     ],
     [
      5992,
      -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5962,
+     -99
+    ],
+    [
+     5992,
+     -17.8
     ]
    ]
   }
@@ -88,73 +131,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c49-M1-nel-boschetto",
-   "file": "anelli/c49-M1-nel-boschetto.mp4",
-   "battuta_s": 3.103448,
-   "db": -8
+   "anello": "c49-T1-espresso-nel-boschetto",
+   "file": "anelli/c49-T1-espresso-nel-boschetto.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.9
   },
   {
-   "car": 1325,
-   "anello": "c49-M2-buone-o-cattive",
-   "file": "anelli/c49-M2-buone-o-cattive.mp4",
-   "battuta_s": 1.071428,
+   "car": 779,
+   "anello": "c49-T2-espresso-che-notizie",
+   "file": "anelli/c49-T2-espresso-che-notizie.mp4",
+   "battuta_s": 1.836735,
+   "db": -7
+  },
+  {
+   "car": 1492,
+   "anello": "c49-T3-espresso-con-calma",
+   "file": "anelli/c49-T3-espresso-con-calma.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.5
+  },
+  {
+   "car": 2004,
+   "anello": "c49-T4-espresso-li-ho-visti",
+   "file": "anelli/c49-T4-espresso-li-ho-visti.mp4",
+   "battuta_s": 2.045455,
    "db": -11
   },
   {
-   "car": 2406,
-   "anello": "c49-M2-buone-o-cattive",
-   "file": "anelli/c49-M2-buone-o-cattive.mp4",
-   "battuta_s": 1.071428,
-   "db": -8
+   "car": 2677,
+   "anello": "c49-T5-espresso-condizioni",
+   "file": "anelli/c49-T5-espresso-condizioni.mp4",
+   "battuta_s": 2.25,
+   "db": -11.8
   },
   {
-   "car": 4100,
-   "anello": "c49-M3-devono-sposarsi",
-   "file": "anelli/c49-M3-devono-sposarsi.mp4",
-   "battuta_s": 1.428572,
+   "car": 4083,
+   "anello": "c49-T6-espresso-bisogna-farlo",
+   "file": "anelli/c49-T6-espresso-bisogna-farlo.mp4",
+   "battuta_s": 1.956522,
+   "db": -10.2
+  },
+  {
+   "car": 5189,
+   "anello": "c49-T7-espresso-diecimila-sterline",
+   "file": "anelli/c49-T7-espresso-diecimila-sterline.mp4",
+   "battuta_s": 2.25,
    "db": -11
   },
   {
    "car": 6219,
-   "anello": "c49-M4-che-incontro-per-lei",
-   "file": "anelli/c49-M4-che-incontro-per-lei.mp4",
-   "battuta_s": 1.363636,
-   "db": -11
+   "anello": "c49-T8-espresso-com-e-strano",
+   "file": "anelli/c49-T8-espresso-com-e-strano.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.9
   },
   {
-   "car": 8092,
-   "anello": "c49-M5-la-mia-cara-cara-lydia",
-   "file": "anelli/c49-M5-la-mia-cara-cara-lydia.mp4",
-   "battuta_s": 2.608696,
-   "db": -7
+   "car": 7521,
+   "anello": "c49-T9-espresso-come-volete",
+   "file": "anelli/c49-T9-espresso-come-volete.mp4",
+   "battuta_s": 2.25,
+   "db": -14
+  },
+  {
+   "car": 8478,
+   "anello": "c49-T10-espresso-riusci-a-stento",
+   "file": "anelli/c49-T10-espresso-riusci-a-stento.mp4",
+   "battuta_s": 1.8,
+   "db": -8.8
   },
   {
    "car": 9236,
-   "anello": "c49-M5-la-mia-cara-cara-lydia",
-   "file": "anelli/c49-M5-la-mia-cara-cara-lydia.mp4",
-   "battuta_s": 2.608696,
-   "db": -10
+   "anello": "c49-T11-espresso-la-mia-cara-lydia",
+   "file": "anelli/c49-T11-espresso-la-mia-cara-lydia.mp4",
+   "battuta_s": 1.232877,
+   "db": -6
   },
   {
-   "car": 10759,
-   "anello": "c49-M5-la-mia-cara-cara-lydia",
-   "file": "anelli/c49-M5-la-mia-cara-cara-lydia.mp4",
-   "battuta_s": 2.608696,
-   "db": -7
+   "car": 10155,
+   "anello": "c49-T12-espresso-la-signora-wickham",
+   "file": "anelli/c49-T12-espresso-la-signora-wickham.mp4",
+   "battuta_s": 1.5,
+   "db": -9.5
   },
   {
    "car": 11193,
-   "anello": "c49-M5-la-mia-cara-cara-lydia",
-   "file": "anelli/c49-M5-la-mia-cara-cara-lydia.mp4",
-   "battuta_s": 2.608696,
-   "db": -10
+   "anello": "c49-T13-espresso-a-meryton",
+   "file": "anelli/c49-T13-espresso-a-meryton.mp4",
+   "battuta_s": 1.304348,
+   "db": -8.2
   },
   {
-   "car": 11724,
-   "anello": "c49-M6-poteva-essere-peggio",
-   "file": "anelli/c49-M6-poteva-essere-peggio.mp4",
-   "battuta_s": 1.886667,
-   "db": -9,
+   "car": 11666,
+   "anello": "c49-T14-espresso-esserne-grata",
+   "file": "anelli/c49-T14-espresso-esserne-grata.mp4",
+   "battuta_s": 2.5,
+   "db": -15.0,
    "ripeti": false
   }
  ],
@@ -164,7 +235,7 @@
    "car_fine": 1074,
    "id": "D1",
    "file": "rumori/passi_corsa-558471-60.mp4",
-   "db": -1.9,
+   "db": -5.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +248,7 @@
    "car_fine": 1074,
    "id": "D2",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -14.4,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,7 +261,7 @@
    "car_fine": 1324,
    "id": "D3",
    "file": "rumori/passi_corsa-558471-144.mp4",
-   "db": -4.8,
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -203,7 +274,7 @@
    "car_fine": 1776,
    "id": "D4",
    "file": "rumori/lettera_apre-830195-51.mp4",
-   "db": -10.5,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,7 +287,7 @@
    "car_fine": 4825,
    "id": "D5",
    "file": "rumori/pettirosso-44320-224-lontano.mp4",
-   "db": -14.5,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -229,7 +300,7 @@
    "car_fine": 6218,
    "id": "D6",
    "file": "rumori/porta_chiude-696481-23-k3.mp4",
-   "db": -8.8,
+   "db": -9.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -242,7 +313,7 @@
    "car_fine": 8359,
    "id": "D7",
    "file": "rumori/penna_oca-397282-416.mp4",
-   "db": -1.5,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -255,7 +326,7 @@
    "car_fine": 9235,
    "id": "D8",
    "file": "rumori/scale-209478-6.mp4",
-   "db": -0.5,
+   "db": -7.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -264,24 +335,11 @@
    "nome": "Salgono insieme"
   },
   {
-   "car": 9666,
-   "car_fine": 9802,
-   "id": "D9",
-   "file": "rumori/campanello-339809-2.mp4",
-   "db": -14.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.73,
-   "durata_min_s": 1.21,
-   "nome": "Il campanello per Hill"
-  },
-  {
    "car": 11821,
    "car_fine": 12290,
    "id": "D10",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -5.3,
+   "db": -11.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -289,5 +347,6 @@
    "durata_min_s": 0.4,
    "nome": "Si chiude in camera"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,38 +3,72 @@
  "capitolo": 28,
  "titolo": "Volume secondo, capitolo XXVIII",
  "caratteri": 8372,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 591,
+   "titolo": "Verso Hunsford",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 591,
    "c1": 1717,
-   "titolo": "Il viottolo di Hunsford",
-   "umore": "natura",
-   "colore": "#8FAE8A"
+   "titolo": "La canonica",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 1717,
+   "c1": 2797,
+   "titolo": "Le buone proporzioni della stanza",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2797,
    "c1": 3665,
-   "titolo": "Ogni viale e vialetto",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Il giardino del signor Collins",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 3665,
+   "c1": 5528,
+   "titolo": "La casa di Charlotte",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5528,
    "c1": 6163,
-   "titolo": "Dimenticato spesso",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "titolo": "La sera, in camera",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 6163,
-   "c1": 8372,
-   "titolo": "Il phaeton al cancello",
+   "c1": 6930,
+   "titolo": "Maria corre su per le scale",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 6930,
+   "c1": 8372,
+   "titolo": "Al cancello",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -44,7 +78,11 @@
    "volume": [
     [
      0,
-     -14.9
+     -17.4
+    ],
+    [
+     934,
+     -17.4
     ],
     [
      964,
@@ -61,8 +99,16 @@
      -99
     ],
     [
+     934,
+     -99
+    ],
+    [
      964,
-     -20.1
+     -19.1
+    ],
+    [
+     1388,
+     -19.1
     ],
     [
      1418,
@@ -79,8 +125,16 @@
      -99
     ],
     [
+     1388,
+     -99
+    ],
+    [
      1418,
-     -24.7
+     -23.0
+    ],
+    [
+     2629,
+     -23.0
     ],
     [
      2659,
@@ -97,8 +151,16 @@
      -99
     ],
     [
+     2629,
+     -99
+    ],
+    [
      2659,
-     -20.0
+     -20.6
+    ],
+    [
+     3851,
+     -20.6
     ],
     [
      3881,
@@ -115,8 +177,16 @@
      -99
     ],
     [
+     3851,
+     -99
+    ],
+    [
      3881,
-     -26.4
+     -22.3
+    ],
+    [
+     5498,
+     -22.3
     ],
     [
      5528,
@@ -133,8 +203,16 @@
      -99
     ],
     [
+     5498,
+     -99
+    ],
+    [
      5528,
-     -0.3
+     -15.3
+    ],
+    [
+     6133,
+     -15.3
     ],
     [
      6163,
@@ -151,8 +229,12 @@
      -99
     ],
     [
+     6133,
+     -99
+    ],
+    [
      6163,
-     -25.0
+     -19.6
     ]
    ]
   }
@@ -160,61 +242,73 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c28-M1-il-viottolo-di-hunsford",
-   "file": "anelli/c28-M1-il-viottolo-di-hunsford.mp4",
-   "battuta_s": 3.913043,
-   "db": -9
+   "anello": "c28-T1-canonica-a-ogni-curva",
+   "file": "anelli/c28-T1-canonica-a-ogni-curva.mp4",
+   "battuta_s": 2.5,
+   "db": -11
+  },
+  {
+   "car": 591,
+   "anello": "c28-T2-canonica-una-seconda-volta",
+   "file": "anelli/c28-T2-canonica-una-seconda-volta.mp4",
+   "battuta_s": 2.4,
+   "db": -9.5
   },
   {
    "car": 1717,
-   "anello": "c28-M2-ogni-viale-e-vialetto",
-   "file": "anelli/c28-M2-ogni-viale-e-vialetto.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "anello": "c28-T3-canonica-inventario",
+   "file": "anelli/c28-T3-canonica-inventario.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.5
+  },
+  {
+   "car": 2797,
+   "anello": "c28-T4-canonica-contare-i-campi",
+   "file": "anelli/c28-T4-canonica-contare-i-campi.mp4",
+   "battuta_s": 2.5,
+   "db": -10.2
   },
   {
    "car": 3665,
-   "anello": "c28-M3-dimenticato-spesso",
-   "file": "anelli/c28-M3-dimenticato-spesso.mp4",
-   "battuta_s": 2.368421,
-   "db": -9
+   "anello": "c28-T5-canonica-senza-l-aiuto-del-marito",
+   "file": "anelli/c28-T5-canonica-senza-l-aiuto-del-marito.mp4",
+   "battuta_s": 2.727273,
+   "db": -14
   },
   {
-   "car": 4566,
-   "anello": "c28-M3-dimenticato-spesso",
-   "file": "anelli/c28-M3-dimenticato-spesso.mp4",
-   "battuta_s": 2.368421,
-   "db": -12
+   "car": 4413,
+   "anello": "c28-T6-canonica-due-volte-alla-settimana",
+   "file": "anelli/c28-T6-canonica-due-volte-alla-settimana.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 5528,
-   "anello": "c28-M3-dimenticato-spesso",
-   "file": "anelli/c28-M3-dimenticato-spesso.mp4",
-   "battuta_s": 2.368421,
-   "db": -9
+   "anello": "c28-T7-canonica-fatto-molto-bene",
+   "file": "anelli/c28-T7-canonica-fatto-molto-bene.mp4",
+   "battuta_s": 3.0,
+   "db": -15.0
   },
   {
    "car": 6163,
-   "anello": "c28-M4-il-phaeton",
-   "file": "anelli/c28-M4-il-phaeton.mp4",
-   "battuta_s": 0.994595,
-   "db": -9,
-   "ripeti": false
+   "anello": "c28-T8-canonica-sbrigati",
+   "file": "anelli/c28-T8-canonica-sbrigati.mp4",
+   "battuta_s": 1.73913,
+   "db": -7
   },
   {
    "car": 6930,
-   "anello": "c28-M4-il-phaeton",
-   "file": "anelli/c28-M4-il-phaeton.mp4",
-   "battuta_s": 0.994595,
-   "db": -12,
-   "ripeti": false
+   "anello": "c28-T9-canonica-e-tutto-qui",
+   "file": "anelli/c28-T9-canonica-e-tutto-qui.mp4",
+   "battuta_s": 2.4,
+   "db": -10.2
   },
   {
    "car": 7735,
-   "anello": "c28-M4-il-phaeton",
-   "file": "anelli/c28-M4-il-phaeton.mp4",
-   "battuta_s": 0.994595,
-   "db": -9,
+   "anello": "c28-T10-canonica-la-loro-fortuna",
+   "file": "anelli/c28-T10-canonica-la-loro-fortuna.mp4",
+   "battuta_s": 2.307692,
+   "db": -9.5,
    "ripeti": false
   }
  ],
@@ -224,7 +318,7 @@
    "car_fine": 1716,
    "id": "D1",
    "file": "rumori/carrozza_arriva-333680-0.mp4",
-   "db": 0,
+   "db": -3.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -237,7 +331,7 @@
    "car_fine": 1716,
    "id": "D2",
    "file": "rumori/cancello_legno-348962-0.mp4",
-   "db": -4.4,
+   "db": -14.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -246,24 +340,11 @@
    "nome": "Il cancelletto della canonica"
   },
   {
-   "car": 2563,
-   "car_fine": 3664,
-   "id": "D3",
-   "file": "rumori/sedia-120174-0.mp4",
-   "db": -11.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "Si alzano dalle sedie"
-  },
-  {
    "car": 3031,
    "car_fine": 3664,
    "id": "D4",
    "file": "rumori/passi_ghiaia-565718-4.mp4",
-   "db": 0,
+   "db": -11.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -276,7 +357,7 @@
    "car_fine": 3664,
    "id": "D5",
    "file": "rumori/passeri-831661-73-lontano.mp4",
-   "db": -9.9,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -289,7 +370,7 @@
    "car_fine": 4412,
    "id": "D6",
    "file": "rumori/passi_legno-855026-26.mp4",
-   "db": -1.6,
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -302,7 +383,7 @@
    "car_fine": 4565,
    "id": "D7",
    "file": "rumori/posate-450783-0.mp4",
-   "db": -8.1,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -311,24 +392,11 @@
    "nome": "A tavola"
   },
   {
-   "car": 5426,
-   "car_fine": 5527,
-   "id": "D8",
-   "file": "rumori/bicchiere-235498-1.mp4",
-   "db": -6.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.43,
-   "durata_min_s": 0.3,
-   "nome": "Un bicchiere"
-  },
-  {
    "car": 5687,
    "car_fine": 6162,
    "id": "D9",
    "file": "rumori/legno_scricchiola-590159-1.mp4",
-   "db": -3.6,
+   "db": -9.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -341,7 +409,7 @@
    "car_fine": 6552,
    "id": "D10",
    "file": "rumori/corsa_scale-138339-1.mp4",
-   "db": -4.1,
+   "db": -10.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -354,7 +422,7 @@
    "car_fine": 6929,
    "id": "D11",
    "file": "rumori/cavallo_sbuffa-538697-1-fuori.mp4",
-   "db": -14.8,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -363,24 +431,11 @@
    "nome": "Il cavallino del phaeton"
   },
   {
-   "car": 7419,
-   "car_fine": 7497,
-   "id": "D12",
-   "file": "rumori/fischio_vento-67708-168-fuori.mp4",
-   "db": -26.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il vento"
-  },
-  {
    "car": 8096,
    "car_fine": 8371,
    "id": "D13",
    "file": "rumori/carrozza_parte-363016-71-fuori.mp4",
-   "db": -9.6,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -388,5 +443,6 @@
    "durata_min_s": 6.3,
    "nome": "Il phaeton riparte"
   }
- ]
+ ],
+ "cinema": []
 }

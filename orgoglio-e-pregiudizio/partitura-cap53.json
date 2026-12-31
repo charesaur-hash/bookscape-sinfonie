@@ -3,211 +3,231 @@
  "capitolo": 53,
  "titolo": "Volume terzo, capitolo LIII",
  "caratteri": 16569,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1779,
-   "titolo": "Gli addii",
+   "titolo": "La partenza",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 1779,
    "c1": 3146,
-   "titolo": "Tre coppie di anatre",
+   "titolo": "Una notizia da Netherfield",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 3146,
    "c1": 4555,
-   "titolo": "«Né piacere né dolore»",
+   "titolo": "Appena furono sole",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 4555,
-   "c1": 5902,
-   "titolo": "«Un’etichetta che disprezzo»",
+   "c1": 6503,
+   "titolo": "Gli farete visita, naturalmente",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 5902,
-   "c1": 7673,
-   "titolo": "Due uomini a cavallo",
+   "c0": 6503,
+   "c1": 9152,
+   "titolo": "Dalla finestra",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 7673,
+   "c0": 9152,
    "c1": 9537,
-   "titolo": "Quello che Jane non sa",
+   "titolo": "Mezzo minuto",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 9537,
-   "c1": 11118,
-   "titolo": "Intenta al suo lavoro",
+   "c1": 14892,
+   "titolo": "La visita",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 11118,
-   "c1": 12126,
-   "titolo": "«Eppure, perché è venuto?»",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 12126,
-   "c1": 14251,
-   "titolo": "Sul «Times» e sul «Courier»",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 14251,
+   "c0": 14892,
    "c1": 16569,
-   "titolo": "Ogni cinque minuti",
+   "titolo": "Com’era l’anno prima",
    "umore": "tenera",
    "colore": "#D08A6E"
   }
  ],
- "letti": [],
+ "letti": [
+  {
+   "id": "A1",
+   "file": "rumori/L_giardino_fuori-511753-0.mp4",
+   "volume": [
+    [
+     0,
+     -18.7
+    ],
+    [
+     1189,
+     -18.7
+    ],
+    [
+     1219,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_orologio-57206-0.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     1189,
+     -99
+    ],
+    [
+     1219,
+     -16.9
+    ]
+   ]
+  }
+ ],
  "musica": [
   {
    "car": 0,
-   "anello": "c53-M1-gli-addii",
-   "file": "anelli/c53-M1-gli-addii.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c53-T1-unanno-quando-ci-rivedremo",
+   "file": "anelli/c53-T1-unanno-quando-ci-rivedremo.mp4",
+   "battuta_s": 2.5,
+   "db": -11
   },
   {
-   "car": 504,
-   "anello": "c53-M1-gli-addii",
-   "file": "anelli/c53-M1-gli-addii.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "car": 941,
+   "anello": "c53-T2-unanno-prodigiosamente-orgoglioso",
+   "file": "anelli/c53-T2-unanno-prodigiosamente-orgoglioso.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.8
   },
   {
    "car": 1779,
-   "anello": "c53-M2-tre-coppie-di-anatre",
-   "file": "anelli/c53-M2-tre-coppie-di-anatre.mp4",
-   "battuta_s": 2.727273,
-   "db": -8
-  },
-  {
-   "car": 2260,
-   "anello": "c53-M2-tre-coppie-di-anatre",
-   "file": "anelli/c53-M2-tre-coppie-di-anatre.mp4",
-   "battuta_s": 2.727273,
+   "anello": "c53-T3-unanno-tre-coppie-di-anatre",
+   "file": "anelli/c53-T3-unanno-tre-coppie-di-anatre.mp4",
+   "battuta_s": 2.4,
    "db": -11
   },
   {
    "car": 3146,
-   "anello": "c53-M3-ne-piacere-ne-dolore",
-   "file": "anelli/c53-M3-ne-piacere-ne-dolore.mp4",
-   "battuta_s": 1.578947,
-   "db": -11
-  },
-  {
-   "car": 3792,
-   "anello": "c53-M3-ne-piacere-ne-dolore",
-   "file": "anelli/c53-M3-ne-piacere-ne-dolore.mp4",
-   "battuta_s": 1.578947,
-   "db": -8
+   "anello": "c53-T4-unanno-ne-piacere-ne-dolore",
+   "file": "anelli/c53-T4-unanno-ne-piacere-ne-dolore.mp4",
+   "battuta_s": 3.0,
+   "db": -14.4
   },
   {
    "car": 4555,
-   "anello": "c53-M4-un-etichetta-che-disprezzo",
-   "file": "anelli/c53-M4-un-etichetta-che-disprezzo.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "anello": "c53-T5-unanno-un-anno-prima",
+   "file": "anelli/c53-T5-unanno-un-anno-prima.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
    "car": 5902,
-   "anello": "c53-M5-due-uomini-a-cavallo",
-   "file": "anelli/c53-M5-due-uomini-a-cavallo.mp4",
-   "battuta_s": 3.103448,
-   "db": -11
+   "anello": "c53-T6-unanno-quanto-soffro",
+   "file": "anelli/c53-T6-unanno-quanto-soffro.mp4",
+   "battuta_s": 3.0,
+   "db": -15.6
   },
   {
    "car": 6503,
-   "anello": "c53-M5-due-uomini-a-cavallo",
-   "file": "anelli/c53-M5-due-uomini-a-cavallo.mp4",
-   "battuta_s": 3.103448,
-   "db": -8
+   "anello": "c53-T7-unanno-dalla-finestra",
+   "file": "anelli/c53-T7-unanno-dalla-finestra.mp4",
+   "battuta_s": 2.4,
+   "db": -11
   },
   {
    "car": 7224,
-   "anello": "c53-M5-due-uomini-a-cavallo",
-   "file": "anelli/c53-M5-due-uomini-a-cavallo.mp4",
-   "battuta_s": 3.103448,
-   "db": -11
+   "anello": "c53-T8-unanno-alto-e-orgoglioso",
+   "file": "anelli/c53-T8-unanno-alto-e-orgoglioso.mp4",
+   "battuta_s": 2.5,
+   "db": -10.2
   },
   {
    "car": 7673,
-   "anello": "c53-M6-quello-che-jane-non-sa",
-   "file": "anelli/c53-M6-quello-che-jane-non-sa.mp4",
-   "battuta_s": 1.578947,
-   "db": -7
+   "anello": "c53-T9-unanno-quello-che-jane-non-sa",
+   "file": "anelli/c53-T9-unanno-quello-che-jane-non-sa.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 9152,
+   "anello": "c53-T10-unanno-mezzo-minuto",
+   "file": "anelli/c53-T10-unanno-mezzo-minuto.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.4
   },
   {
    "car": 9537,
-   "anello": "c53-M7-intenta-al-lavoro",
-   "file": "anelli/c53-M7-intenta-al-lavoro.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c53-T11-unanno-un-occhiata",
+   "file": "anelli/c53-T11-unanno-un-occhiata.mp4",
+   "battuta_s": 3.333333,
+   "db": -14
   },
   {
    "car": 11118,
-   "anello": "c53-M8-perche-e-venuto",
-   "file": "anelli/c53-M8-perche-e-venuto.mp4",
-   "battuta_s": 2.368421,
-   "db": -8
+   "anello": "c53-T12-unanno-nessuno-parla",
+   "file": "anelli/c53-T12-unanno-nessuno-parla.mp4",
+   "battuta_s": 3.333333,
+   "db": -16.4
   },
   {
    "car": 12126,
-   "anello": "c53-M9-sul-times",
-   "file": "anelli/c53-M9-sul-times.mp4",
-   "battuta_s": 2.903226,
-   "db": -11
+   "anello": "c53-T13-unanno-e-passato-molto-tempo",
+   "file": "anelli/c53-T13-unanno-e-passato-molto-tempo.mp4",
+   "battuta_s": 2.4,
+   "db": -10.6
   },
   {
-   "car": 13646,
-   "anello": "c53-M9-sul-times",
-   "file": "anelli/c53-M9-sul-times.mp4",
-   "battuta_s": 2.903226,
-   "db": -8
+   "car": 13178,
+   "anello": "c53-T14-unanno-ha-qualche-amico",
+   "file": "anelli/c53-T14-unanno-ha-qualche-amico.mp4",
+   "battuta_s": 2.5,
+   "db": -9.1
   },
   {
    "car": 14251,
-   "anello": "c53-M10-ogni-cinque-minuti",
-   "file": "anelli/c53-M10-ogni-cinque-minuti.mp4",
-   "battuta_s": 3.677778,
-   "db": -8,
-   "ripeti": false
+   "anello": "c53-T15-unanno-mai-piu",
+   "file": "anelli/c53-T15-unanno-mai-piu.mp4",
+   "battuta_s": 3.157895,
+   "db": -6.5
   },
   {
-   "car": 15748,
-   "anello": "c53-M10-ogni-cinque-minuti",
-   "file": "anelli/c53-M10-ogni-cinque-minuti.mp4",
-   "battuta_s": 3.677778,
-   "db": -11,
-   "ripeti": false
+   "car": 14892,
+   "anello": "c53-T16-unanno-com-era-l-anno-prima",
+   "file": "anelli/c53-T16-unanno-com-era-l-anno-prima.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.8
   },
   {
-   "car": 16069,
-   "anello": "c53-M10-ogni-cinque-minuti",
-   "file": "anelli/c53-M10-ogni-cinque-minuti.mp4",
-   "battuta_s": 3.677778,
-   "db": -8,
+   "car": 15555,
+   "anello": "c53-T17-unanno-due-portate",
+   "file": "anelli/c53-T17-unanno-due-portate.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.3,
    "ripeti": false
   }
  ],
@@ -217,7 +237,7 @@
    "car_fine": 1218,
    "id": "D1",
    "file": "rumori/carrozza_parte-363016-71-fuori-k3.mp4",
-   "db": -12.3,
+   "db": -14.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -230,7 +250,7 @@
    "car_fine": 3329,
    "id": "D2",
    "file": "rumori/porta_chiude-696481-23-k3.mp4",
-   "db": -8.4,
+   "db": -15.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -256,7 +276,7 @@
    "car_fine": 10070,
    "id": "D4",
    "file": "rumori/porta_apre-261090-30-k3.mp4",
-   "db": -1.2,
+   "db": -7.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -269,7 +289,7 @@
    "car_fine": 15747,
    "id": "D5",
    "file": "rumori/sedia-145708-0-k3.mp4",
-   "db": -8.1,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -282,7 +302,7 @@
    "car_fine": 16215,
    "id": "D6",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -3.1,
+   "db": -8.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -290,5 +310,6 @@
    "durata_min_s": 0.4,
    "nome": "Se ne vanno"
   }
- ]
+ ],
+ "cinema": []
 }

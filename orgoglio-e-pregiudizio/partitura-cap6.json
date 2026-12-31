@@ -3,66 +3,72 @@
  "capitolo": 6,
  "titolo": "Volume primo, capitolo VI",
  "caratteri": 13333,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1357,
-   "titolo": "Secondo le regole",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "Le visite",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1357,
-   "c1": 2964,
-   "titolo": "Il parere di Charlotte",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 2964,
    "c1": 4713,
-   "titolo": "Questione di fortuna",
+   "titolo": "Charlotte ragiona",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 4713,
-   "c1": 6127,
+   "c1": 5860,
    "titolo": "Gli occhi scuri",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 6127,
+   "c0": 5860,
    "c1": 7740,
-   "titolo": "Se non comincio io",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Lucas Lodge",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 7740,
+   "c1": 8484,
+   "titolo": "Una canzone o due",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 8484,
    "c1": 9019,
-   "titolo": "Una canzone, e poi si balla",
+   "titolo": "Arie scozzesi",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 9019,
    "c1": 11518,
-   "titolo": "Una dama desiderabilissima",
+   "titolo": "Un omaggio che non rende",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 11518,
    "c1": 13333,
-   "titolo": "Un paio di begli occhi",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Fantasticherie",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -75,8 +81,16 @@
      -99
     ],
     [
+     1327,
+     -99
+    ],
+    [
      1357,
-     -22.6
+     -19.7
+    ],
+    [
+     4683,
+     -19.7
     ],
     [
      4713,
@@ -93,8 +107,12 @@
      -99
     ],
     [
+     6021,
+     -99
+    ],
+    [
      6051,
-     -28.7
+     -24.3
     ]
    ]
   }
@@ -102,59 +120,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c6-M1-le-regole-della-visita",
-   "file": "anelli/c6-M1-le-regole-della-visita.mp4",
-   "battuta_s": 2.608696,
-   "db": -9
+   "anello": "c6-T1-ascolta-le-visite",
+   "file": "anelli/c6-T1-ascolta-le-visite.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.6
   },
   {
    "car": 1357,
-   "anello": "c6-M2-il-parere-di-charlotte",
-   "file": "anelli/c6-M2-il-parere-di-charlotte.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "anello": "c6-T2-ascolta-charlotte-ragiona",
+   "file": "anelli/c6-T2-ascolta-charlotte-ragiona.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
   },
   {
    "car": 2964,
-   "anello": "c6-M3-questione-di-fortuna",
-   "file": "anelli/c6-M3-questione-di-fortuna.mp4",
-   "battuta_s": 1.636364,
-   "db": -12
+   "anello": "c6-T3-ascolta-non-e-sensato",
+   "file": "anelli/c6-T3-ascolta-non-e-sensato.mp4",
+   "battuta_s": 3.157895,
+   "db": -14
   },
   {
    "car": 4713,
-   "anello": "c6-M4-gli-occhi-scuri",
-   "file": "anelli/c6-M4-gli-occhi-scuri.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c6-T4-ascolta-nemmeno-un-lineamento",
+   "file": "anelli/c6-T4-ascolta-nemmeno-un-lineamento.mp4",
+   "battuta_s": 3.157895,
+   "db": -11
   },
   {
-   "car": 6127,
-   "anello": "c6-M5-impertinente",
-   "file": "anelli/c6-M5-impertinente.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "car": 5860,
+   "anello": "c6-T5-ascolta-lucas-lodge",
+   "file": "anelli/c6-T5-ascolta-lucas-lodge.mp4",
+   "battuta_s": 3.157895,
+   "db": -10.2
+  },
+  {
+   "car": 6987,
+   "anello": "c6-T6-ascolta-lo-strumento",
+   "file": "anelli/c6-T6-ascolta-lo-strumento.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.0
   },
   {
    "car": 7740,
-   "anello": "c6-M6-una-canzone-e-un-reel",
-   "file": "anelli/c6-M6-una-canzone-e-un-reel.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c6-T7-ascolta-la-canzone",
+   "file": "anelli/c6-T7-ascolta-la-canzone.mp4",
+   "battuta_s": 3.157895,
+   "db": -7.6
+  },
+  {
+   "car": 8123,
+   "anello": "c6-T8-ascolta-mary",
+   "file": "anelli/c6-T8-ascolta-mary.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 8484,
+   "anello": "c6-T9-ascolta-arie-scozzesi",
+   "file": "anelli/c6-T9-ascolta-arie-scozzesi.mp4",
+   "battuta_s": 1.578947,
+   "db": -6.3
   },
   {
    "car": 9019,
-   "anello": "c6-M7-una-dama-desiderabilissima",
-   "file": "anelli/c6-M7-una-dama-desiderabilissima.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c6-T10-ascolta-sir-william",
+   "file": "anelli/c6-T10-ascolta-sir-william.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.5
+  },
+  {
+   "car": 10273,
+   "anello": "c6-T11-ascolta-una-dama",
+   "file": "anelli/c6-T11-ascolta-una-dama.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.5
   },
   {
    "car": 11518,
-   "anello": "c6-M8-un-paio-di-begli-occhi",
-   "file": "anelli/c6-M8-un-paio-di-begli-occhi.mp4",
-   "battuta_s": 1.439682,
-   "db": -12,
+   "anello": "c6-T12-ascolta-fantasticherie",
+   "file": "anelli/c6-T12-ascolta-fantasticherie.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.0
+  },
+  {
+   "car": 12563,
+   "anello": "c6-T13-ascolta-un-nome",
+   "file": "anelli/c6-T13-ascolta-un-nome.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.5,
    "ripeti": false
   }
  ],
@@ -164,7 +217,7 @@
    "car_fine": 1356,
    "id": "D1",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -3.2,
+   "db": -8.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -177,7 +230,7 @@
    "car_fine": 3793,
    "id": "D2",
    "file": "rumori/sedia-120173-0.mp4",
-   "db": -14.3,
+   "db": -15.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -186,24 +239,11 @@
    "nome": "Charlotte si accomoda meglio"
   },
   {
-   "car": 5413,
-   "car_fine": 5859,
-   "id": "D3",
-   "file": "rumori/abito-253746-94-f.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
-   "nome": "Elizabeth passa, leggera"
-  },
-  {
    "car": 7056,
    "car_fine": 7119,
    "id": "D4",
    "file": "rumori/piano_coperchio-721755-26-f.mp4",
-   "db": -10.2,
+   "db": -18.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,7 +256,7 @@
    "car_fine": 8741,
    "id": "D5",
    "file": "rumori/applausi-119028-4-lontano-f.mp4",
-   "db": -11.4,
+   "db": -15.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -237,5 +277,6 @@
    "durata_min_s": 1.55,
    "nome": "Elizabeth si tira indietro"
   }
- ]
+ ],
+ "cinema": []
 }

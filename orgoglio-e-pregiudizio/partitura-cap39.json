@@ -3,45 +3,65 @@
  "capitolo": 39,
  "titolo": "Volume secondo, capitolo XXXIX",
  "caratteri": 9293,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2158,
-   "titolo": "Un cappellino e dei cetrioli",
+   "c1": 1535,
+   "titolo": "Alla locanda",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 2158,
-   "c1": 3945,
-   "titolo": "«Wickham è salvo»",
+   "c0": 1535,
+   "c1": 2158,
+   "titolo": "Il progetto di Brighton",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 3945,
+   "c0": 2158,
+   "c1": 3682,
+   "titolo": "Una notizia",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 3682,
    "c1": 6159,
-   "titolo": "Stipate in carrozza",
+   "titolo": "In carrozza",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 6159,
+   "c1": 6402,
+   "titolo": "A casa",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6402,
    "c1": 8249,
-   "titolo": "«Sono contento che tu sia tornata, Lizzy»",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "La tavola dei Bennet",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 8249,
    "c1": 9293,
-   "titolo": "Evitarlo il più possibile",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Il pomeriggio",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -51,7 +71,11 @@
    "volume": [
     [
      0,
-     -24.8
+     -22.9
+    ],
+    [
+     3652,
+     -22.9
     ],
     [
      3682,
@@ -68,7 +92,15 @@
      -99
     ],
     [
+     3783,
+     -99
+    ],
+    [
      3813,
+     -15.2
+    ],
+    [
+     6129,
      -15.2
     ],
     [
@@ -86,8 +118,16 @@
      -99
     ],
     [
+     6129,
+     -99
+    ],
+    [
      6159,
-     -25.7
+     -23.6
+    ],
+    [
+     8219,
+     -23.6
     ],
     [
      8249,
@@ -104,8 +144,12 @@
      -99
     ],
     [
+     8219,
+     -99
+    ],
+    [
      8249,
-     -23.3
+     -20.2
     ]
    ]
   }
@@ -113,87 +157,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c39-M1-la-locanda",
-   "file": "anelli/c39-M1-la-locanda.mp4",
-   "battuta_s": 0.952381,
-   "db": -9
+   "anello": "c39-T1-cappellino-alla-finestra",
+   "file": "anelli/c39-T1-cappellino-alla-finestra.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
    "car": 768,
-   "anello": "c39-M1-la-locanda",
-   "file": "anelli/c39-M1-la-locanda.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
-  },
-  {
-   "car": 1126,
-   "anello": "c39-M1-la-locanda",
-   "file": "anelli/c39-M1-la-locanda.mp4",
-   "battuta_s": 0.952381,
-   "db": -9
+   "anello": "c39-T2-cappellino-non-molto-carino",
+   "file": "anelli/c39-T2-cappellino-non-molto-carino.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.2
   },
   {
    "car": 1535,
-   "anello": "c39-M1-la-locanda",
-   "file": "anelli/c39-M1-la-locanda.mp4",
-   "battuta_s": 0.952381,
-   "db": -12
+   "anello": "c39-T3-cappellino-brighton",
+   "file": "anelli/c39-T3-cappellino-brighton.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
    "car": 2158,
-   "anello": "c39-M2-wickham-e-salvo",
-   "file": "anelli/c39-M2-wickham-e-salvo.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "anello": "c39-T4-cappellino-una-notizia-magnifica",
+   "file": "anelli/c39-T4-cappellino-una-notizia-magnifica.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
-   "car": 3431,
-   "anello": "c39-M2-wickham-e-salvo",
-   "file": "anelli/c39-M2-wickham-e-salvo.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "car": 3019,
+   "anello": "c39-T5-cappellino-il-suo-stesso-cuore",
+   "file": "anelli/c39-T5-cappellino-il-suo-stesso-cuore.mp4",
+   "battuta_s": 2.666667,
+   "db": -12.5
   },
   {
-   "car": 3945,
-   "anello": "c39-M3-stipate-in-carrozza",
-   "file": "anelli/c39-M3-stipate-in-carrozza.mp4",
-   "battuta_s": 3.0,
-   "db": -12
+   "car": 3682,
+   "anello": "c39-T6-cappellino-cosi-stipate",
+   "file": "anelli/c39-T6-cappellino-cosi-stipate.mp4",
+   "battuta_s": 2.5,
+   "db": -8.2
+  },
+  {
+   "car": 4848,
+   "anello": "c39-T7-cappellino-uno-dei-suoi-abiti",
+   "file": "anelli/c39-T7-cappellino-uno-dei-suoi-abiti.mp4",
+   "battuta_s": 2.264151,
+   "db": -7
   },
   {
    "car": 5851,
-   "anello": "c39-M3-stipate-in-carrozza",
-   "file": "anelli/c39-M3-stipate-in-carrozza.mp4",
-   "battuta_s": 3.0,
-   "db": -9
+   "anello": "c39-T8-cappellino-sono-contento",
+   "file": "anelli/c39-T8-cappellino-sono-contento.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.0
   },
   {
-   "car": 6159,
-   "anello": "c39-M4-sono-contento-che-tu-sia-tornata",
-   "file": "anelli/c39-M4-sono-contento-che-tu-sia-tornata.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 6402,
+   "anello": "c39-T9-cappellino-tre-conversazioni",
+   "file": "anelli/c39-T9-cappellino-tre-conversazioni.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
    "car": 7037,
-   "anello": "c39-M4-sono-contento-che-tu-sia-tornata",
-   "file": "anelli/c39-M4-sono-contento-che-tu-sia-tornata.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c39-T10-cappellino-a-dieci-miglia",
+   "file": "anelli/c39-T10-cappellino-a-dieci-miglia.mp4",
+   "battuta_s": 2.44898,
+   "db": -8.2
   },
   {
    "car": 7852,
-   "anello": "c39-M4-sono-contento-che-tu-sia-tornata",
-   "file": "anelli/c39-M4-sono-contento-che-tu-sia-tornata.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c39-T11-cappellino-un-libro",
+   "file": "anelli/c39-T11-cappellino-un-libro.mp4",
+   "battuta_s": 3.0,
+   "db": -14
   },
   {
    "car": 8249,
-   "anello": "c39-M5-evitarlo-il-piu-possibile",
-   "file": "anelli/c39-M5-evitarlo-il-piu-possibile.mp4",
-   "battuta_s": 1.337179,
-   "db": -9,
+   "anello": "c39-T12-cappellino-vaghe-ed-equivoche",
+   "file": "anelli/c39-T12-cappellino-vaghe-ed-equivoche.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.8,
    "ripeti": false
   }
  ],
@@ -203,7 +247,7 @@
    "car_fine": 557,
    "id": "D1",
    "file": "rumori/carrozza_arriva-438190-381.mp4",
-   "db": -7.5,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -229,7 +273,7 @@
    "car_fine": 1125,
    "id": "D3",
    "file": "rumori/foglio-131572-54.mp4",
-   "db": -2.2,
+   "db": -2.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -238,24 +282,11 @@
    "nome": "La carta della modista"
   },
   {
-   "car": 2203,
-   "car_fine": 2340,
-   "id": "D4",
-   "file": "rumori/sedia-145708-0.mp4",
-   "db": -12.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "Si siedono"
-  },
-  {
    "car": 2434,
    "car_fine": 2462,
    "id": "D5",
    "file": "rumori/risata_donna-204496-5.mp4",
-   "db": -18.2,
+   "db": -11.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -264,24 +295,11 @@
    "nome": "Lydia ride"
   },
   {
-   "car": 3116,
-   "car_fine": 3170,
-   "id": "D6",
-   "file": "rumori/posate-180690-0.mp4",
-   "db": -18.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Mangiano"
-  },
-  {
    "car": 3713,
    "car_fine": 3944,
    "id": "D7",
    "file": "rumori/monete-613264-4.mp4",
-   "db": -0.9,
+   "db": -4.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -294,7 +312,7 @@
    "car_fine": 3944,
    "id": "D8",
    "file": "rumori/porta_chiude-850566-5.mp4",
-   "db": -11.9,
+   "db": -15.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -307,7 +325,7 @@
    "car_fine": 5850,
    "id": "D9",
    "file": "rumori/risata_donna-204496-5.mp4",
-   "db": -18.2,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -316,69 +334,18 @@
    "nome": "Lydia ride ancora"
   },
   {
-   "car": 5978,
-   "car_fine": 6158,
-   "id": "D10",
-   "file": "rumori/frusta-93100-1-fuori.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.75,
-   "durata_min_s": 0.52,
-   "nome": "La frusta"
-  },
-  {
    "car": 6402,
    "car_fine": 7036,
    "id": "D11",
    "file": "rumori/posate-798366-3.mp4",
-   "db": -9.2,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
    "durata_min_s": 2.8,
    "nome": "La tavola dei Bennet"
-  },
-  {
-   "car": 7661,
-   "car_fine": 7851,
-   "id": "D12",
-   "file": "rumori/risata_donna-179671-146.mp4",
-   "db": -13.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Ride più forte di tutti"
-  },
-  {
-   "car": 7852,
-   "car_fine": 8111,
-   "id": "D13",
-   "file": "rumori/bicchiere-489728-2.mp4",
-   "db": -6.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.56,
-   "durata_min_s": 0.39,
-   "nome": "Mary posa il bicchiere"
-  },
-  {
-   "car": 8535,
-   "car_fine": 8882,
-   "id": "D14",
-   "file": "rumori/merlo-873773-26-fuori.mp4",
-   "db": -15.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Un merlo, fuori"
   }
- ]
+ ],
+ "cinema": []
 }

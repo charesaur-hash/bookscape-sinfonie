@@ -3,52 +3,65 @@
  "capitolo": 9,
  "titolo": "Volume primo, capitolo IX",
  "caratteri": 10018,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1456,
-   "titolo": "Una notte accanto a lei",
-   "umore": "calma",
-   "colore": "#7DA67A"
+   "c1": 691,
+   "titolo": "La mattina dopo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 1456,
-   "c1": 2809,
-   "titolo": "Non si può spostarla",
-   "umore": "festosa",
-   "colore": "#C8A23E"
-  },
-  {
-   "c0": 2809,
-   "c1": 4213,
-   "titolo": "I caratteri complicati",
+   "c0": 691,
+   "c1": 3553,
+   "titolo": "La signora Bennet a Netherfield",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4213,
+   "c0": 3553,
+   "c1": 6342,
+   "titolo": "Campagna e città",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6342,
    "c1": 6947,
-   "titolo": "Ventiquattro famiglie",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "titolo": "Dei versi molto graziosi",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
    "c0": 6947,
-   "c1": 8392,
-   "titolo": "Il cibo dell’amore",
+   "c1": 8105,
+   "titolo": "L’efficacia della poesia",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 8392,
-   "c1": 10018,
-   "titolo": "La promessa di un ballo",
+   "c0": 8105,
+   "c1": 9662,
+   "titolo": "Una promessa",
    "umore": "festosa",
    "colore": "#C8A23E"
+  },
+  {
+   "c0": 9662,
+   "c1": 10018,
+   "titolo": "I commenti",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -58,7 +71,7 @@
    "volume": [
     [
      0,
-     -3.0
+     -9.8
     ]
    ]
   }
@@ -66,66 +79,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c9-M1-un-biglietto-a-longbourn",
-   "file": "anelli/c9-M1-un-biglietto-a-longbourn.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "anello": "c9-T1-visita-una-notte",
+   "file": "anelli/c9-T1-visita-una-notte.mp4",
+   "battuta_s": 2.608696,
+   "db": -16
+  },
+  {
+   "car": 691,
+   "anello": "c9-T2-visita-non-e-allarmante",
+   "file": "anelli/c9-T2-visita-non-e-allarmante.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
    "car": 1456,
-   "anello": "c9-M2-non-si-puo-spostare",
-   "file": "anelli/c9-M2-non-si-puo-spostare.mp4",
-   "battuta_s": 1.153846,
-   "db": -12
+   "anello": "c9-T3-visita-amici-cosi-buoni",
+   "file": "anelli/c9-T3-visita-amici-cosi-buoni.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
-   "car": 2809,
-   "anello": "c9-M3-caratteri-complicati",
-   "file": "anelli/c9-M3-caratteri-complicati.mp4",
-   "battuta_s": 1.22449,
-   "db": -12
+   "car": 2605,
+   "anello": "c9-T4-visita-caratteri",
+   "file": "anelli/c9-T4-visita-caratteri.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.5
   },
   {
-   "car": 4213,
-   "anello": "c9-M4-ventiquattro-famiglie",
-   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
-   "battuta_s": 2.195122,
-   "db": -12
+   "car": 3553,
+   "anello": "c9-T5-visita-la-campagna",
+   "file": "anelli/c9-T5-visita-la-campagna.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.2
   },
   {
-   "car": 5163,
-   "anello": "c9-M4-ventiquattro-famiglie",
-   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
-   "battuta_s": 2.195122,
-   "db": -9
+   "car": 4600,
+   "anello": "c9-T6-visita-ventiquattro-famiglie",
+   "file": "anelli/c9-T6-visita-ventiquattro-famiglie.mp4",
+   "battuta_s": 2.608696,
+   "db": -11
   },
   {
-   "car": 5493,
-   "anello": "c9-M4-ventiquattro-famiglie",
-   "file": "anelli/c9-M4-ventiquattro-famiglie.mp4",
-   "battuta_s": 2.195122,
-   "db": -12
+   "car": 6342,
+   "anello": "c9-T7-visita-dei-versi",
+   "file": "anelli/c9-T7-visita-dei-versi.mp4",
+   "battuta_s": 2.608696,
+   "db": -14
   },
   {
    "car": 6947,
-   "anello": "c9-M5-il-cibo-dellamore",
-   "file": "anelli/c9-M5-il-cibo-dellamore.mp4",
-   "battuta_s": 1.875,
-   "db": -12
+   "anello": "c9-T8-visita-la-poesia",
+   "file": "anelli/c9-T8-visita-la-poesia.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
    "car": 7437,
-   "anello": "c9-M5-il-cibo-dellamore",
-   "file": "anelli/c9-M5-il-cibo-dellamore.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "anello": "c9-T9-visita-una-pausa",
+   "file": "anelli/c9-T9-visita-una-pausa.mp4",
+   "battuta_s": 2.608696,
+   "db": -16
   },
   {
    "car": 8392,
-   "anello": "c9-M6-la-promessa-di-un-ballo",
-   "file": "anelli/c9-M6-la-promessa-di-un-ballo.mp4",
-   "battuta_s": 2.579365,
-   "db": -9,
+   "anello": "c9-T10-visita-una-promessa",
+   "file": "anelli/c9-T10-visita-una-promessa.mp4",
+   "battuta_s": 2.608696,
+   "db": -7
+  },
+  {
+   "car": 9662,
+   "anello": "c9-T11-visita-i-commenti",
+   "file": "anelli/c9-T11-visita-i-commenti.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.5,
    "ripeti": false
   }
  ],
@@ -135,7 +162,7 @@
    "car_fine": 732,
    "id": "D1",
    "file": "rumori/carrozza_arriva-438190-381-fuori-f.mp4",
-   "db": -6.8,
+   "db": -13.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -148,7 +175,7 @@
    "car_fine": 1989,
    "id": "D2",
    "file": "rumori/abito-128233-40-f.mp4",
-   "db": -2.5,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -157,24 +184,11 @@
    "nome": "La signora Bennet si inchina"
   },
   {
-   "car": 4214,
-   "car_fine": 4390,
-   "id": "D3",
-   "file": "rumori/sedia-120172-0.mp4",
-   "db": -14.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "La signora Bennet si sporge sulla sedia"
-  },
-  {
    "car": 5853,
    "car_fine": 6283,
    "id": "D4",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -5.9,
+   "db": -4.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -187,7 +201,7 @@
    "car_fine": 8391,
    "id": "D5",
    "file": "rumori/campanello_casa-586567-109-f.mp4",
-   "db": -1.5,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -200,7 +214,7 @@
    "car_fine": 10017,
    "id": "D6",
    "file": "rumori/carrozza_parte-250287-39-fuori-f.mp4",
-   "db": -5.0,
+   "db": -10.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -208,5 +222,6 @@
    "durata_min_s": 6.3,
    "nome": "La carrozza riparte"
   }
- ]
+ ],
+ "cinema": []
 }

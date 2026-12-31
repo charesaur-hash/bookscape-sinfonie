@@ -3,71 +3,91 @@
  "capitolo": 46,
  "titolo": "Volume terzo, capitolo XLVI",
  "caratteri": 17881,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2566,
+   "c1": 930,
    "titolo": "Due lettere insieme",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 2566,
-   "c1": 4684,
-   "titolo": "Non sono andati in Scozia",
+   "c0": 930,
+   "c1": 2823,
+   "titolo": "La prima lettera",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 4684,
+   "c0": 2823,
    "c1": 6722,
-   "titolo": "«Venite tutti»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "La seconda lettera",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 6722,
-   "c1": 8461,
-   "titolo": "«Dov’è, dov’è mio zio?»",
+   "c1": 7918,
+   "titolo": "La porta",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 8461,
+   "c0": 7918,
+   "c1": 9169,
+   "titolo": "Un tono di dolcezza",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9169,
    "c1": 10415,
-   "titolo": "«È perduta per sempre»",
+   "titolo": "Troppo tardi",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 10415,
-   "c1": 12307,
-   "titolo": "Avrebbe potuto amarlo",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "c1": 11407,
+   "titolo": "Su e giù per la stanza",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
-   "c0": 12307,
-   "c1": 13872,
-   "titolo": "Un solo, grave sguardo",
-   "umore": "morte",
-   "colore": "#66788F"
-  },
-  {
-   "c0": 13872,
-   "c1": 15285,
-   "titolo": "Una ragazza simile",
+   "c0": 11407,
+   "c1": 12604,
+   "titolo": "Un solo grave sguardo",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 12604,
+   "c1": 15285,
+   "titolo": "Uno sguardo indietro",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
    "c0": 15285,
+   "c1": 17102,
+   "titolo": "Gli zii",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 17102,
    "c1": 17881,
-   "titolo": "In un’ora",
+   "titolo": "La partenza",
    "umore": "tesa",
    "colore": "#5F6FAE"
   }
@@ -79,25 +99,7 @@
    "volume": [
     [
      0,
-     -18.0
-    ],
-    [
-     930,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A2",
-   "file": "rumori/L_viaggio-547971-10.mp4",
-   "volume": [
-    [
-     0,
-     -99
-    ],
-    [
-     17832,
-     -17.4
+     -16.4
     ]
    ]
   }
@@ -105,94 +107,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c46-M1-due-lettere-insieme",
-   "file": "anelli/c46-M1-due-lettere-insieme.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "anello": "c46-T1-duelettere-una-mattina",
+   "file": "anelli/c46-T1-duelettere-una-mattina.mp4",
+   "battuta_s": 2.727273,
+   "db": -14
   },
   {
    "car": 930,
-   "anello": "c46-M1-due-lettere-insieme",
-   "file": "anelli/c46-M1-due-lettere-insieme.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "anello": "c46-T2-duelettere-con-wickham",
+   "file": "anelli/c46-T2-duelettere-con-wickham.mp4",
+   "battuta_s": 2.608696,
+   "db": -9.5
   },
   {
    "car": 2566,
-   "anello": "c46-M2-non-in-scozia",
-   "file": "anelli/c46-M2-non-in-scozia.mp4",
-   "battuta_s": 3.333333,
+   "anello": "c46-T3-duelettere-le-tracce",
+   "file": "anelli/c46-T3-duelettere-le-tracce.mp4",
+   "battuta_s": 2.4,
+   "db": -8.8
+  },
+  {
+   "car": 4140,
+   "anello": "c46-T4-duelettere-senza-successo",
+   "file": "anelli/c46-T4-duelettere-senza-successo.mp4",
+   "battuta_s": 2.727273,
    "db": -11
   },
   {
-   "car": 4684,
-   "anello": "c46-M3-venite-tutti",
-   "file": "anelli/c46-M3-venite-tutti.mp4",
-   "battuta_s": 1.666667,
-   "db": -11
+   "car": 5884,
+   "anello": "c46-T5-duelettere-il-tuo-ritorno",
+   "file": "anelli/c46-T5-duelettere-il-tuo-ritorno.mp4",
+   "battuta_s": 2.5,
+   "db": -9.5
   },
   {
    "car": 6722,
-   "anello": "c46-M4-dov-e-mio-zio",
-   "file": "anelli/c46-M4-dov-e-mio-zio.mp4",
-   "battuta_s": 0.909091,
-   "db": -10
+   "anello": "c46-T6-duelettere-la-porta",
+   "file": "anelli/c46-T6-duelettere-la-porta.mp4",
+   "battuta_s": 2.068966,
+   "db": -5.6
   },
   {
-   "car": 7627,
-   "anello": "c46-M4-dov-e-mio-zio",
-   "file": "anelli/c46-M4-dov-e-mio-zio.mp4",
-   "battuta_s": 0.909091,
-   "db": -7
-  },
-  {
-   "car": 8461,
-   "anello": "c46-M5-e-perduta-per-sempre",
-   "file": "anelli/c46-M5-e-perduta-per-sempre.mp4",
-   "battuta_s": 2.0,
-   "db": -7
+   "car": 7918,
+   "anello": "c46-T7-duelettere-un-bicchiere-di-vino",
+   "file": "anelli/c46-T7-duelettere-un-bicchiere-di-vino.mp4",
+   "battuta_s": 3.333333,
+   "db": -16.3
   },
   {
    "car": 9169,
-   "anello": "c46-M5-e-perduta-per-sempre",
-   "file": "anelli/c46-M5-e-perduta-per-sempre.mp4",
-   "battuta_s": 2.0,
-   "db": -10
+   "anello": "c46-T8-duelettere-troppo-tardi",
+   "file": "anelli/c46-T8-duelettere-troppo-tardi.mp4",
+   "battuta_s": 2.5,
+   "db": -7.6
   },
   {
    "car": 10415,
-   "anello": "c46-M6-avrebbe-potuto-amarlo",
-   "file": "anelli/c46-M6-avrebbe-potuto-amarlo.mp4",
-   "battuta_s": 1.818182,
-   "db": -7
+   "anello": "c46-T9-duelettere-su-e-giu",
+   "file": "anelli/c46-T9-duelettere-su-e-giu.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.4
   },
   {
-   "car": 11614,
-   "anello": "c46-M6-avrebbe-potuto-amarlo",
-   "file": "anelli/c46-M6-avrebbe-potuto-amarlo.mp4",
-   "battuta_s": 1.818182,
-   "db": -10
+   "car": 11407,
+   "anello": "c46-T10-duelettere-un-grave-sguardo",
+   "file": "anelli/c46-T10-duelettere-un-grave-sguardo.mp4",
+   "battuta_s": 3.333333,
+   "db": -16
   },
   {
-   "car": 12307,
-   "anello": "c46-M7-un-solo-grave-sguardo",
-   "file": "anelli/c46-M7-un-solo-grave-sguardo.mp4",
-   "battuta_s": 2.0,
-   "db": -7
+   "car": 12604,
+   "anello": "c46-T11-duelettere-con-rimpianto",
+   "file": "anelli/c46-T11-duelettere-con-rimpianto.mp4",
+   "battuta_s": 3.0,
+   "db": -8.2
   },
   {
-   "car": 13872,
-   "anello": "c46-M8-una-ragazza-simile",
-   "file": "anelli/c46-M8-una-ragazza-simile.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "car": 13989,
+   "anello": "c46-T12-duelettere-fin-troppo-naturale",
+   "file": "anelli/c46-T12-duelettere-fin-troppo-naturale.mp4",
+   "battuta_s": 3.0,
+   "db": -11
   },
   {
    "car": 15285,
-   "anello": "c46-M9-in-un-ora",
-   "file": "anelli/c46-M9-in-un-ora.mp4",
-   "battuta_s": 2.981609,
-   "db": -8,
+   "anello": "c46-T13-duelettere-un-solo-spirito",
+   "file": "anelli/c46-T13-duelettere-un-solo-spirito.mp4",
+   "battuta_s": 2.307692,
+   "db": -7.8
+  },
+  {
+   "car": 16613,
+   "anello": "c46-T14-duelettere-sulla-strada",
+   "file": "anelli/c46-T14-duelettere-sulla-strada.mp4",
+   "battuta_s": 2.307692,
+   "db": -8.8,
    "ripeti": false
   }
  ],
@@ -202,7 +211,7 @@
    "car_fine": 929,
    "id": "D1",
    "file": "rumori/lettera_apre-234886-213-k3.mp4",
-   "db": -5.1,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -215,7 +224,7 @@
    "car_fine": 2822,
    "id": "D2",
    "file": "rumori/lettera_apre-698199-20-k3.mp4",
-   "db": -6.2,
+   "db": -8.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -224,24 +233,11 @@
    "nome": "Apre l’altra"
   },
   {
-   "car": 6769,
-   "car_fine": 7356,
-   "id": "D3",
-   "file": "rumori/sedia-145708-0-k3.mp4",
-   "db": -11.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.47,
-   "durata_min_s": 1.03,
-   "nome": "La sedia, all’improvviso"
-  },
-  {
    "car": 6927,
    "car_fine": 7356,
    "id": "D4",
    "file": "rumori/porta_apre-814857-38-k3.mp4",
-   "db": -16.8,
+   "db": -10.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,24 +246,11 @@
    "nome": "La porta si apre"
   },
   {
-   "car": 7918,
-   "car_fine": 8285,
-   "id": "D5",
-   "file": "rumori/porta_chiude-850566-5-k3.mp4",
-   "db": -10.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
-   "nome": "Il domestico esce"
-  },
-  {
    "car": 8461,
    "car_fine": 9130,
    "id": "D6",
    "file": "rumori/singhiozzo-127005-53.mp4",
-   "db": -15.3,
+   "db": -28.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -280,7 +263,7 @@
    "car_fine": 11129,
    "id": "D7",
    "file": "rumori/passi_legno-489049-131.mp4",
-   "db": -2.3,
+   "db": -14.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -293,7 +276,7 @@
    "car_fine": 12603,
    "id": "D8",
    "file": "rumori/porta_chiude-402464-62-k3.mp4",
-   "db": -3.4,
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -306,7 +289,7 @@
    "car_fine": 16810,
    "id": "D9",
    "file": "rumori/passi_corsa_casa-444833-233-k3.mp4",
-   "db": -1.0,
+   "db": -3.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -319,7 +302,7 @@
    "car_fine": 17880,
    "id": "D10",
    "file": "rumori/penna-oca-1-breve.mp4",
-   "db": -10.2,
+   "db": -13.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -332,7 +315,7 @@
    "car_fine": 17880,
    "id": "D11",
    "file": "rumori/carrozza_parte-333680-61.mp4",
-   "db": -6.9,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -340,5 +323,6 @@
    "durata_min_s": 6.3,
    "nome": "Si parte"
   }
- ]
+ ],
+ "cinema": []
 }

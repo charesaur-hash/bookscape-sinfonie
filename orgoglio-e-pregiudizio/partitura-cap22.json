@@ -3,57 +3,70 @@
  "capitolo": 22,
  "titolo": "Volume primo, capitolo XXII",
  "caratteri": 10606,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1799,
-   "titolo": "La bontà di Charlotte",
+   "c1": 660,
+   "titolo": "A pranzo dai Lucas",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1799,
+   "c0": 660,
+   "c1": 2533,
+   "titolo": "Un piano",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2533,
    "c1": 3508,
-   "titolo": "Il più felice degli uomini",
+   "titolo": "Il consenso",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 3508,
    "c1": 5209,
-   "titolo": "Un riparo dal bisogno",
+   "titolo": "Le riflessioni di Charlotte",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 5209,
-   "c1": 7085,
-   "titolo": "Un ritorno così rapido",
+   "c1": 7663,
+   "titolo": "I congedi",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 7085,
-   "c1": 8250,
-   "titolo": "Un compagno molto piacevole",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 8250,
-   "c1": 9602,
-   "titolo": "Fidanzata con il signor Collins!",
+   "c0": 7663,
+   "c1": 8582,
+   "titolo": "Un colloquio privato",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 8582,
+   "c1": 9602,
+   "titolo": "Una casa confortevole",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
    "c0": 9602,
    "c1": 10606,
-   "titolo": "Che quadro umiliante",
+   "titolo": "A riflettere",
    "umore": "triste",
    "colore": "#7E9AB8"
   }
@@ -65,7 +78,11 @@
    "volume": [
     [
      0,
-     -24.1
+     -27.2
+    ],
+    [
+     948,
+     -27.2
     ],
     [
      978,
@@ -82,8 +99,16 @@
      -99
     ],
     [
+     948,
+     -99
+    ],
+    [
      978,
-     -18.2
+     -19.4
+    ],
+    [
+     2503,
+     -19.4
     ],
     [
      2533,
@@ -100,8 +125,16 @@
      -99
     ],
     [
+     2503,
+     -99
+    ],
+    [
      2533,
-     -19.8
+     -17.4
+    ],
+    [
+     5179,
+     -17.4
     ],
     [
      5209,
@@ -118,8 +151,16 @@
      -99
     ],
     [
+     5179,
+     -99
+    ],
+    [
      5209,
-     -0.8
+     -10.2
+    ],
+    [
+     7690,
+     -10.2
     ],
     [
      7720,
@@ -136,8 +177,12 @@
      -99
     ],
     [
+     7690,
+     -99
+    ],
+    [
      7720,
-     -20.2
+     -16.1
     ]
    ]
   }
@@ -145,66 +190,80 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c22-M1-la-bonta-di-charlotte",
-   "file": "anelli/c22-M1-la-bonta-di-charlotte.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c22-T1-basso-ti-sono-grata",
+   "file": "anelli/c22-T1-basso-ti-sono-grata.mp4",
+   "battuta_s": 2.926829,
+   "db": -16
+  },
+  {
+   "car": 660,
+   "anello": "c22-T2-basso-per-caso",
+   "file": "anelli/c22-T2-basso-per-caso.mp4",
+   "battuta_s": 2.926829,
+   "db": -11
   },
   {
    "car": 1799,
-   "anello": "c22-M2-il-piu-felice-degli-uomini",
-   "file": "anelli/c22-M2-il-piu-felice-degli-uomini.mp4",
-   "battuta_s": 1.111111,
-   "db": -9
+   "anello": "c22-T3-basso-stabilito",
+   "file": "anelli/c22-T3-basso-stabilito.mp4",
+   "battuta_s": 2.926829,
+   "db": -12.5
+  },
+  {
+   "car": 2533,
+   "anello": "c22-T4-basso-giustamente-felicissima",
+   "file": "anelli/c22-T4-basso-giustamente-felicissima.mp4",
+   "battuta_s": 2.926829,
+   "db": -8.2
   },
   {
    "car": 3508,
-   "anello": "c22-M3-un-riparo-dal-bisogno",
-   "file": "anelli/c22-M3-un-riparo-dal-bisogno.mp4",
-   "battuta_s": 2.5,
-   "db": -9
+   "anello": "c22-T5-basso-a-ventisette-anni",
+   "file": "anelli/c22-T5-basso-a-ventisette-anni.mp4",
+   "battuta_s": 2.926829,
+   "db": -12.5
+  },
+  {
+   "car": 4424,
+   "anello": "c22-T6-basso-di-non-lasciar-trapelare",
+   "file": "anelli/c22-T6-basso-di-non-lasciar-trapelare.mp4",
+   "battuta_s": 2.926829,
+   "db": -14
   },
   {
    "car": 5209,
-   "anello": "c22-M4-un-ritorno-cosi-rapido",
-   "file": "anelli/c22-M4-un-ritorno-cosi-rapido.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "anello": "c22-T7-basso-troppo-prudente",
+   "file": "anelli/c22-T7-basso-troppo-prudente.mp4",
+   "battuta_s": 2.926829,
+   "db": -10.2
   },
   {
-   "car": 5577,
-   "anello": "c22-M4-un-ritorno-cosi-rapido",
-   "file": "anelli/c22-M4-un-ritorno-cosi-rapido.mp4",
-   "battuta_s": 1.956522,
-   "db": -12
+   "car": 6873,
+   "anello": "c22-T8-basso-una-solidita",
+   "file": "anelli/c22-T8-basso-una-solidita.mp4",
+   "battuta_s": 2.926829,
+   "db": -12.5
   },
   {
-   "car": 7085,
-   "anello": "c22-M5-un-compagno-piacevole",
-   "file": "anelli/c22-M5-un-compagno-piacevole.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "car": 7663,
+   "anello": "c22-T9-basso-un-colloquio-privato",
+   "file": "anelli/c22-T9-basso-un-colloquio-privato.mp4",
+   "battuta_s": 2.926829,
+   "db": -7.6
   },
   {
-   "car": 8250,
-   "anello": "c22-M6-fidanzata-con-il-signor-collins",
-   "file": "anelli/c22-M6-fidanzata-con-il-signor-collins.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
-  },
-  {
-   "car": 8995,
-   "anello": "c22-M6-fidanzata-con-il-signor-collins",
-   "file": "anelli/c22-M6-fidanzata-con-il-signor-collins.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 8582,
+   "anello": "c22-T10-basso-non-sono-romantica",
+   "file": "anelli/c22-T10-basso-non-sono-romantica.mp4",
+   "battuta_s": 2.926829,
+   "db": -12.5
   },
   {
    "car": 9602,
-   "anello": "c22-M7-che-quadro-umiliante",
-   "file": "anelli/c22-M7-che-quadro-umiliante.mp4",
-   "battuta_s": 1.966667,
-   "db": -9,
+   "anello": "c22-T11-basso-male-assortito",
+   "file": "anelli/c22-T11-basso-male-assortito.mp4",
+   "battuta_s": 2.926829,
+   "db": -9.5,
    "ripeti": false
   }
  ],
@@ -214,7 +273,7 @@
    "car_fine": 286,
    "id": "D1",
    "file": "rumori/posate-798366-3-f.mp4",
-   "db": -9.2,
+   "db": -18.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -227,7 +286,7 @@
    "car_fine": 1798,
    "id": "D2",
    "file": "rumori/passi_ghiaia-565717-243-f.mp4",
-   "db": -2.0,
+   "db": -6.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -240,7 +299,7 @@
    "car_fine": 2532,
    "id": "D3",
    "file": "rumori/porta_apre-814857-38-f.mp4",
-   "db": -14.9,
+   "db": -18.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -249,37 +308,11 @@
    "nome": "Entrano in casa"
   },
   {
-   "car": 2841,
-   "car_fine": 5208,
-   "id": "D4",
-   "file": "rumori/sedia-120175-0.mp4",
-   "db": -8.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.98,
-   "durata_min_s": 1.39,
-   "nome": "Lady Lucas si siede a fare i conti"
-  },
-  {
-   "car": 4255,
-   "car_fine": 5208,
-   "id": "D5",
-   "file": "rumori/legno_scricchiola-590156-0-f.mp4",
-   "db": -10.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.01,
-   "durata_min_s": 2.11,
-   "nome": "La casa, in silenzio"
-  },
-  {
    "car": 5771,
    "car_fine": 5886,
    "id": "D6",
    "file": "rumori/tazza-460242-18-f.mp4",
-   "db": -6.8,
+   "db": -5.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -288,24 +321,11 @@
    "nome": "Una tazza posata di colpo"
   },
   {
-   "car": 6519,
-   "car_fine": 6593,
-   "id": "D7",
-   "file": "rumori/fuoco_stoffa-717579-410-f.mp4",
-   "db": -6.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.01,
-   "durata_min_s": 3.51,
-   "nome": "Il fuoco nel camino"
-  },
-  {
    "car": 7109,
    "car_fine": 7849,
    "id": "D8",
    "file": "rumori/scale-209477-55-f.mp4",
-   "db": -0.1,
+   "db": -5.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -314,24 +334,11 @@
    "nome": "Le signore salgono"
   },
   {
-   "car": 8400,
-   "car_fine": 8581,
-   "id": "D9",
-   "file": "rumori/sedia-120173-0.mp4",
-   "db": -11.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.66,
-   "durata_min_s": 1.86,
-   "nome": "Charlotte si muove sulla sedia"
-  },
-  {
    "car": 9720,
    "car_fine": 10605,
    "id": "D10",
    "file": "rumori/porta_chiude-850566-5-f.mp4",
-   "db": -12.6,
+   "db": -14.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -339,5 +346,6 @@
    "durata_min_s": 0.64,
    "nome": "Charlotte se ne va"
   }
- ]
+ ],
+ "cinema": []
 }

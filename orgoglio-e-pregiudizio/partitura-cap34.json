@@ -3,64 +3,77 @@
  "capitolo": 34,
  "titolo": "Volume secondo, capitolo XXXIV",
  "caratteri": 12472,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1400,
    "titolo": "Le lettere di Jane",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 1400,
    "c1": 2241,
-   "titolo": "Il campanello",
+   "titolo": "Una visita di sera",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 2241,
-   "c1": 4073,
-   "titolo": "«Ho lottato invano»",
+   "c1": 2778,
+   "titolo": "Ho lottato invano",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
+   "c0": 2778,
+   "c1": 4073,
+   "titolo": "L’orgoglio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 4073,
    "c1": 5420,
-   "titolo": "Una gratitudine impossibile",
+   "titolo": "La risposta",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 5420,
-   "c1": 7361,
-   "titolo": "La felicità di una sorella",
+   "c1": 8512,
+   "titolo": "Le accuse",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 7361,
-   "c1": 9592,
-   "titolo": "«Le sue sventure!»",
-   "umore": "tempesta",
-   "colore": "#4A6491"
-  },
-  {
-   "c0": 9592,
-   "c1": 11088,
-   "titolo": "L’ultimo uomo al mondo",
+   "c0": 8512,
+   "c1": 10815,
+   "titolo": "A passi rapidi",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 11088,
+   "c0": 10815,
+   "c1": 11357,
+   "titolo": "La porta",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 11357,
    "c1": 12472,
-   "titolo": "Era quasi incredibile",
+   "titolo": "Il tumulto",
    "umore": "triste",
    "colore": "#7E9AB8"
   }
@@ -72,7 +85,11 @@
    "volume": [
     [
      0,
-     -2.8
+     -7.7
+    ],
+    [
+     11058,
+     -7.7
     ],
     [
      11088,
@@ -89,8 +106,12 @@
      -99
     ],
     [
+     11058,
+     -99
+    ],
+    [
      11088,
-     -20.6
+     -18.0
     ]
    ]
   }
@@ -98,73 +119,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c34-M1-le-lettere-di-jane",
-   "file": "anelli/c34-M1-le-lettere-di-jane.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "anello": "c34-T1-invano-in-ogni-riga",
+   "file": "anelli/c34-T1-invano-in-ogni-riga.mp4",
+   "battuta_s": 3.0,
+   "db": -12.5
   },
   {
    "car": 1400,
-   "anello": "c34-M2-il-campanello",
-   "file": "anelli/c34-M2-il-campanello.mp4",
-   "battuta_s": 1.666667,
-   "db": -10
+   "anello": "c34-T2-invano-parecchi-minuti",
+   "file": "anelli/c34-T2-invano-parecchi-minuti.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.0
   },
   {
    "car": 2241,
-   "anello": "c34-M3-ho-lottato-invano",
-   "file": "anelli/c34-M3-ho-lottato-invano.mp4",
-   "battuta_s": 1.428572,
-   "db": -8
+   "anello": "c34-T3-invano-ho-lottato-invano",
+   "file": "anelli/c34-T3-invano-ho-lottato-invano.mp4",
+   "battuta_s": 3.333333,
+   "db": -7
+  },
+  {
+   "car": 2778,
+   "anello": "c34-T4-invano-non-piu-eloquente",
+   "file": "anelli/c34-T4-invano-non-piu-eloquente.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.2
   },
   {
    "car": 4073,
-   "anello": "c34-M4-una-gratitudine-impossibile",
-   "file": "anelli/c34-M4-una-gratitudine-impossibile.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
-  },
-  {
-   "car": 4729,
-   "anello": "c34-M4-una-gratitudine-impossibile",
-   "file": "anelli/c34-M4-una-gratitudine-impossibile.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
-  },
-  {
-   "car": 5420,
-   "anello": "c34-M5-la-felicita-di-una-sorella",
-   "file": "anelli/c34-M5-la-felicita-di-una-sorella.mp4",
-   "battuta_s": 1.2,
-   "db": -12
-  },
-  {
-   "car": 6686,
-   "anello": "c34-M5-la-felicita-di-una-sorella",
-   "file": "anelli/c34-M5-la-felicita-di-una-sorella.mp4",
-   "battuta_s": 1.2,
-   "db": -9
-  },
-  {
-   "car": 7361,
-   "anello": "c34-M6-le-sue-sventure",
-   "file": "anelli/c34-M6-le-sue-sventure.mp4",
-   "battuta_s": 1.071428,
+   "anello": "c34-T5-invano-non-posso",
+   "file": "anelli/c34-T5-invano-non-posso.mp4",
+   "battuta_s": 3.0,
    "db": -11
   },
   {
-   "car": 9592,
-   "anello": "c34-M7-l-ultimo-uomo-al-mondo",
-   "file": "anelli/c34-M7-l-ultimo-uomo-al-mondo.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 4729,
+   "anello": "c34-T6-invano-una-calma-forzata",
+   "file": "anelli/c34-T6-invano-una-calma-forzata.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.2
   },
   {
-   "car": 11088,
-   "anello": "c34-M8-era-quasi-incredibile",
-   "file": "anelli/c34-M8-era-quasi-incredibile.mp4",
-   "battuta_s": 2.196825,
-   "db": -9,
+   "car": 5420,
+   "anello": "c34-T7-invano-contro-la-vostra-volonta",
+   "file": "anelli/c34-T7-invano-contro-la-vostra-volonta.mp4",
+   "battuta_s": 2.5,
+   "db": -7
+  },
+  {
+   "car": 6238,
+   "anello": "c34-T8-invano-non-potete-negare",
+   "file": "anelli/c34-T8-invano-non-potete-negare.mp4",
+   "battuta_s": 2.4,
+   "db": -6.5
+  },
+  {
+   "car": 7361,
+   "anello": "c34-T9-invano-le-sue-sventure",
+   "file": "anelli/c34-T9-invano-le-sue-sventure.mp4",
+   "battuta_s": 2.4,
+   "db": -7
+  },
+  {
+   "car": 8512,
+   "anello": "c34-T10-invano-la-vostra-opinione-di-me",
+   "file": "anelli/c34-T10-invano-la-vostra-opinione-di-me.mp4",
+   "battuta_s": 2.4,
+   "db": -5.3
+  },
+  {
+   "car": 9722,
+   "anello": "c34-T11-invano-in-nessun-modo",
+   "file": "anelli/c34-T11-invano-in-nessun-modo.mp4",
+   "battuta_s": 2.857143,
+   "db": -8.8
+  },
+  {
+   "car": 10815,
+   "anello": "c34-T12-invano-avete-detto-abbastanza",
+   "file": "anelli/c34-T12-invano-avete-detto-abbastanza.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.5
+  },
+  {
+   "car": 11357,
+   "anello": "c34-T13-invano-quasi-incredibile",
+   "file": "anelli/c34-T13-invano-quasi-incredibile.mp4",
+   "battuta_s": 3.0,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -174,7 +216,7 @@
    "car_fine": 1143,
    "id": "D1",
    "file": "rumori/foglio-484953-7.mp4",
-   "db": 0,
+   "db": -2.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -183,24 +225,11 @@
    "nome": "Le lettere di Jane"
   },
   {
-   "car": 718,
-   "car_fine": 1143,
-   "id": "D2",
-   "file": "rumori/foglio-450043-100.mp4",
-   "db": -5.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Un’altra lettera"
-  },
-  {
    "car": 1431,
    "car_fine": 2240,
    "id": "D3",
    "file": "rumori/campanello_casa-438229-103-f.mp4",
-   "db": -20.6,
+   "db": -23.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -213,7 +242,7 @@
    "car_fine": 2240,
    "id": "D4",
    "file": "rumori/porta_apre-814857-38.mp4",
-   "db": -17.6,
+   "db": -21.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -226,7 +255,7 @@
    "car_fine": 2240,
    "id": "D5",
    "file": "rumori/passi_legno-855026-26-f.mp4",
-   "db": -4.0,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -239,39 +268,13 @@
    "car_fine": 5218,
    "id": "D6",
    "file": "rumori/attizza-803260-130.mp4",
-   "db": -5.1,
+   "db": -11.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
    "durata_min_s": 2.45,
    "nome": "Il fuoco sotto la mensola"
-  },
-  {
-   "car": 6686,
-   "car_fine": 6887,
-   "id": "D7",
-   "file": "rumori/abito-253746-94.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.4,
-   "durata_min_s": 1.68,
-   "nome": "Elizabeth si ferma"
-  },
-  {
-   "car": 8538,
-   "car_fine": 9591,
-   "id": "D8",
-   "file": "rumori/passi_legno-398780-11.mp4",
-   "db": -2.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Attraversa la stanza"
   },
   {
    "car": 9979,
@@ -291,7 +294,7 @@
    "car_fine": 12262,
    "id": "D10",
    "file": "rumori/porta_chiude-850566-5.mp4",
-   "db": -13.0,
+   "db": -20.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -304,7 +307,7 @@
    "car_fine": 12262,
    "id": "D11",
    "file": "rumori/singhiozzo-376294-307-f.mp4",
-   "db": -24.9,
+   "db": -26.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -317,7 +320,7 @@
    "car_fine": 12471,
    "id": "D12",
    "file": "rumori/carrozza_arriva-438190-381-fuori.mp4",
-   "db": -7.7,
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -325,5 +328,6 @@
    "durata_min_s": 6.3,
    "nome": "Torna la carrozza"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,31 +3,44 @@
  "capitolo": 12,
  "titolo": "Volume primo, capitolo XII",
  "caratteri": 4141,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1539,
-   "titolo": "La carrozza prima di martedì",
+   "c1": 1801,
+   "titolo": "Due lettere",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1539,
+   "c0": 1801,
+   "c1": 2599,
+   "titolo": "L’ultimo sabato",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 2599,
    "c1": 3091,
-   "titolo": "Dieci parole in tutto il sabato",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "La domenica",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 3091,
    "c1": 4141,
-   "titolo": "Di nuovo a Longbourn",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Di nuovo a casa",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -37,7 +50,11 @@
    "volume": [
     [
      0,
-     -0.7
+     -14.0
+    ],
+    [
+     2569,
+     -14.0
     ],
     [
      2599,
@@ -54,8 +71,12 @@
      -99
     ],
     [
+     3061,
+     -99
+    ],
+    [
      3091,
-     -19.3
+     -15.1
     ]
    ]
   }
@@ -63,24 +84,45 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c12-M1-la-carrozza-non-ce",
-   "file": "anelli/c12-M1-la-carrozza-non-ce.mp4",
-   "battuta_s": 1.730769,
-   "db": -9
+   "anello": "c12-T1-ritorno-due-lettere",
+   "file": "anelli/c12-T1-ritorno-due-lettere.mp4",
+   "battuta_s": 2.045455,
+   "db": -14
   },
   {
-   "car": 1539,
-   "anello": "c12-M2-dieci-parole",
-   "file": "anelli/c12-M2-dieci-parole.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 1185,
+   "anello": "c12-T2-ritorno-ferma",
+   "file": "anelli/c12-T2-ritorno-ferma.mp4",
+   "battuta_s": 2.045455,
+   "db": -14
+  },
+  {
+   "car": 1801,
+   "anello": "c12-T3-ritorno-dieci-parole",
+   "file": "anelli/c12-T3-ritorno-dieci-parole.mp4",
+   "battuta_s": 2.045455,
+   "db": -16
+  },
+  {
+   "car": 2599,
+   "anello": "c12-T4-ritorno-la-separazione",
+   "file": "anelli/c12-T4-ritorno-la-separazione.mp4",
+   "battuta_s": 2.045455,
+   "db": -11
   },
   {
    "car": 3091,
-   "anello": "c12-M3-di-nuovo-a-casa",
-   "file": "anelli/c12-M3-di-nuovo-a-casa.mp4",
-   "battuta_s": 1.344872,
-   "db": -9,
+   "anello": "c12-T5-ritorno-a-casa",
+   "file": "anelli/c12-T5-ritorno-a-casa.mp4",
+   "battuta_s": 2.045455,
+   "db": -7
+  },
+  {
+   "car": 3627,
+   "anello": "c12-T6-ritorno-da-mercoledi",
+   "file": "anelli/c12-T6-ritorno-da-mercoledi.mp4",
+   "battuta_s": 2.045455,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -90,7 +132,7 @@
    "car_fine": 1184,
    "id": "D1",
    "file": "rumori/penna-513472-20-f.mp4",
-   "db": -11.1,
+   "db": -16.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -103,7 +145,7 @@
    "car_fine": 2598,
    "id": "D2",
    "file": "rumori/album-391350-3-f.mp4",
-   "db": -0.5,
+   "db": -9.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -116,7 +158,7 @@
    "car_fine": 3132,
    "id": "D3",
    "file": "rumori/carrozza_parte-250286-185-f.mp4",
-   "db": -8.5,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -124,5 +166,6 @@
    "durata_min_s": 6.3,
    "nome": "La carrozza lascia Netherfield"
   }
- ]
+ ],
+ "cinema": []
 }

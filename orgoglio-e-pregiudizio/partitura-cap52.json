@@ -3,73 +3,65 @@
  "capitolo": 52,
  "titolo": "Volume terzo, capitolo LII",
  "caratteri": 16734,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1030,
-   "titolo": "La risposta della zia",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Una panchina nel boschetto",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 1030,
-   "c1": 2286,
-   "titolo": "«È venuto il signor Darcy»",
+   "c1": 3430,
+   "titolo": "La lettera della zia",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 2286,
-   "c1": 4193,
-   "titolo": "In cerca di loro, per Londra",
+   "c0": 3430,
+   "c1": 6129,
+   "titolo": "A Londra",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 4193,
-   "c1": 5270,
-   "titolo": "Ridotto alla ragione",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 5270,
-   "c1": 7090,
-   "titolo": "Il visitatore ostinato",
+   "c0": 6129,
+   "c1": 9364,
+   "titolo": "L’ostinazione",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 7090,
-   "c1": 9168,
-   "titolo": "Un altro interesse",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 9168,
+   "c0": 9364,
    "c1": 10272,
-   "titolo": "«Quanto mi piace»",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Quanto mi piace",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 10272,
    "c1": 13054,
-   "titolo": "Lo aveva fatto per lei",
+   "titolo": "Il piacere e il dolore",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 13054,
    "c1": 16734,
-   "titolo": "La mano tesa",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Una passeggiata interrotta",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -83,7 +75,11 @@
     ],
     [
      60,
-     -22.5
+     -19.8
+    ],
+    [
+     16525,
+     -19.8
     ],
     [
      16555,
@@ -95,73 +91,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c52-M1-la-risposta-della-zia",
-   "file": "anelli/c52-M1-la-risposta-della-zia.mp4",
-   "battuta_s": 1.304348,
-   "db": -8
-  },
-  {
-   "car": 336,
-   "anello": "c52-M1-la-risposta-della-zia",
-   "file": "anelli/c52-M1-la-risposta-della-zia.mp4",
-   "battuta_s": 1.304348,
+   "anello": "c52-T1-zia-mia-cara-nipote",
+   "file": "anelli/c52-T1-zia-mia-cara-nipote.mp4",
+   "battuta_s": 1.875,
    "db": -11
   },
   {
    "car": 1030,
-   "anello": "c52-M2-e-venuto-il-signor-darcy",
-   "file": "anelli/c52-M2-e-venuto-il-signor-darcy.mp4",
-   "battuta_s": 1.578947,
+   "anello": "c52-T2-zia-e-venuto-il-signor-darcy",
+   "file": "anelli/c52-T2-zia-e-venuto-il-signor-darcy.mp4",
+   "battuta_s": 2.25,
    "db": -11
   },
   {
    "car": 2286,
-   "anello": "c52-M3-a-caccia-per-londra",
-   "file": "anelli/c52-M3-a-caccia-per-londra.mp4",
-   "battuta_s": 1.034483,
-   "db": -11
+   "anello": "c52-T3-zia-edward-street",
+   "file": "anelli/c52-T3-zia-edward-street.mp4",
+   "battuta_s": 1.956522,
+   "db": -10.2
   },
   {
-   "car": 4193,
-   "anello": "c52-M4-ridotto-alla-ragione",
-   "file": "anelli/c52-M4-ridotto-alla-ragione.mp4",
-   "battuta_s": 3.461538,
-   "db": -12
+   "car": 3430,
+   "anello": "c52-T4-zia-alla-ragione",
+   "file": "anelli/c52-T4-zia-alla-ragione.mp4",
+   "battuta_s": 2.045455,
+   "db": -9.5
   },
   {
    "car": 5270,
-   "anello": "c52-M5-il-visitatore-ostinato",
-   "file": "anelli/c52-M5-il-visitatore-ostinato.mp4",
-   "battuta_s": 1.25,
-   "db": -11
+   "anello": "c52-T5-zia-un-signore-per-affari",
+   "file": "anelli/c52-T5-zia-un-signore-per-affari.mp4",
+   "battuta_s": 2.25,
+   "db": -15.4
+  },
+  {
+   "car": 6129,
+   "anello": "c52-T6-zia-l-ostinazione",
+   "file": "anelli/c52-T6-zia-l-ostinazione.mp4",
+   "battuta_s": 1.875,
+   "db": -9.9
   },
   {
    "car": 7090,
-   "anello": "c52-M6-un-altro-interesse",
-   "file": "anelli/c52-M6-un-altro-interesse.mp4",
-   "battuta_s": 1.5,
-   "db": -11
+   "anello": "c52-T7-zia-mille-e-altre-mille",
+   "file": "anelli/c52-T7-zia-mille-e-altre-mille.mp4",
+   "battuta_s": 2.25,
+   "db": -14.6
   },
   {
-   "car": 9168,
-   "anello": "c52-M7-quanto-mi-piace",
-   "file": "anelli/c52-M7-quanto-mi-piace.mp4",
-   "battuta_s": 1.730769,
+   "car": 8233,
+   "anello": "c52-T8-zia-quanto-mi-piace",
+   "file": "anelli/c52-T8-zia-quanto-mi-piace.mp4",
+   "battuta_s": 2.045455,
    "db": -11
   },
   {
    "car": 10272,
-   "anello": "c52-M8-lo-aveva-fatto-per-lei",
-   "file": "anelli/c52-M8-lo-aveva-fatto-per-lei.mp4",
-   "battuta_s": 1.73913,
-   "db": -7
+   "anello": "c52-T9-zia-per-lei",
+   "file": "anelli/c52-T9-zia-per-lei.mp4",
+   "battuta_s": 2.25,
+   "db": -7.6
+  },
+  {
+   "car": 11689,
+   "anello": "c52-T10-zia-orgogliosa-di-lui",
+   "file": "anelli/c52-T10-zia-orgogliosa-di-lui.mp4",
+   "battuta_s": 2.25,
+   "db": -6.8
   },
   {
    "car": 13054,
-   "anello": "c52-M9-la-mano-tesa",
-   "file": "anelli/c52-M9-la-mano-tesa.mp4",
-   "battuta_s": 1.362593,
-   "db": -12,
+   "anello": "c52-T11-zia-mia-cara-sorella",
+   "file": "anelli/c52-T11-zia-mia-cara-sorella.mp4",
+   "battuta_s": 2.045455,
+   "db": -14
+  },
+  {
+   "car": 14320,
+   "anello": "c52-T12-zia-sermoni",
+   "file": "anelli/c52-T12-zia-sermoni.mp4",
+   "battuta_s": 1.875,
+   "db": -9.9
+  },
+  {
+   "car": 16290,
+   "anello": "c52-T13-zia-fratello-e-sorella",
+   "file": "anelli/c52-T13-zia-fratello-e-sorella.mp4",
+   "battuta_s": 2.142857,
+   "db": -11.8,
    "ripeti": false
   }
  ],
@@ -171,7 +188,7 @@
    "car_fine": 335,
    "id": "D1",
    "file": "rumori/passi_corsa-558471-60.mp4",
-   "db": -1.9,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -184,7 +201,7 @@
    "car_fine": 335,
    "id": "D2",
    "file": "rumori/lettera_apre-830195-51.mp4",
-   "db": -7.8,
+   "db": -11.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -197,7 +214,7 @@
    "car_fine": 7089,
    "id": "D3",
    "file": "rumori/foglio-450043-100-k3.mp4",
-   "db": -7.9,
+   "db": -9.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -210,7 +227,7 @@
    "car_fine": 10236,
    "id": "D4",
    "file": "rumori/pettirosso-784986-70-lontano.mp4",
-   "db": -15.0,
+   "db": -11.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -223,7 +240,7 @@
    "car_fine": 13053,
    "id": "D5",
    "file": "rumori/foglio-450043-100-k3.mp4",
-   "db": -4.2,
+   "db": -8.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -236,7 +253,7 @@
    "car_fine": 13219,
    "id": "D6",
    "file": "rumori/passi_ghiaia-565718-4-arriva.mp4",
-   "db": -4.6,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -249,7 +266,7 @@
    "car_fine": 16482,
    "id": "D7",
    "file": "rumori/passi_ghiaia-565717-243-k3.mp4",
-   "db": -4.8,
+   "db": -5.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -262,7 +279,7 @@
    "car_fine": 16733,
    "id": "D8",
    "file": "rumori/porta_chiude-874905-274-k3.mp4",
-   "db": -11.8,
+   "db": -17.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -270,5 +287,6 @@
    "durata_min_s": 0.47,
    "nome": "Rientrano"
   }
- ]
+ ],
+ "cinema": []
 }

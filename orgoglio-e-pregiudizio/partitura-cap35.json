@@ -3,73 +3,79 @@
  "capitolo": 35,
  "titolo": "Volume secondo, capitolo XXXV",
  "caratteri": 17539,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2229,
-   "titolo": "Al cancello del parco",
+   "c1": 1020,
+   "titolo": "Il viottolo",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
-   "c0": 2229,
+   "c0": 1020,
+   "c1": 1827,
+   "titolo": "Al cancello",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1827,
    "c1": 4251,
-   "titolo": "«Non allarmatevi, signora»",
+   "titolo": "La lettera",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 4251,
    "c1": 6213,
-   "titolo": "Quella sera a Netherfield",
+   "titolo": "Un ballo a Netherfield",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
    "c0": 6213,
-   "c1": 7840,
-   "titolo": "Perdonatemi: mi addolora offendervi",
+   "c1": 9844,
+   "titolo": "Altre cause",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 7840,
-   "c1": 9844,
-   "titolo": "Forse era indegno di me",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
    "c0": 9844,
-   "c1": 11568,
+   "c1": 14211,
    "titolo": "Il figlioccio di mio padre",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 11568,
-   "c1": 14211,
-   "titolo": "Tremila sterline",
+   "c0": 14211,
+   "c1": 15407,
+   "titolo": "Una circostanza che vorrei dimenticare",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 15407,
+   "c1": 16158,
+   "titolo": "Un giorno o due prima",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 14211,
-   "c1": 16158,
-   "titolo": "Georgiana",
-   "umore": "paura",
-   "colore": "#4F72A8"
-  },
-  {
    "c0": 16158,
    "c1": 17539,
-   "titolo": "«Che Dio vi benedica»",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "Un racconto fedele",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -79,7 +85,7 @@
    "volume": [
     [
      0,
-     -24.4
+     -23.0
     ]
    ]
   }
@@ -87,66 +93,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c35-M1-al-cancello-del-parco",
-   "file": "anelli/c35-M1-al-cancello-del-parco.mp4",
-   "battuta_s": 4.736842,
-   "db": -9
+   "anello": "c35-T1-lettera-verde-agli-alberi",
+   "file": "anelli/c35-T1-lettera-verde-agli-alberi.mp4",
+   "battuta_s": 2.25,
+   "db": -15.0
   },
   {
-   "car": 2229,
-   "anello": "c35-M2-non-allarmatevi-signora",
-   "file": "anelli/c35-M2-non-allarmatevi-signora.mp4",
-   "battuta_s": 1.818182,
-   "db": -12
+   "car": 1020,
+   "anello": "c35-T2-lettera-mi-farete-l-onore",
+   "file": "anelli/c35-T2-lettera-mi-farete-l-onore.mp4",
+   "battuta_s": 2.25,
+   "db": -11
+  },
+  {
+   "car": 1827,
+   "anello": "c35-T3-lettera-non-allarmatevi",
+   "file": "anelli/c35-T3-lettera-non-allarmatevi.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.5
+  },
+  {
+   "car": 2944,
+   "anello": "c35-T4-lettera-due-accuse",
+   "file": "anelli/c35-T4-lettera-due-accuse.mp4",
+   "battuta_s": 2.25,
+   "db": -9.5
   },
   {
    "car": 4251,
-   "anello": "c35-M3-quella-sera-a-netherfield",
-   "file": "anelli/c35-M3-quella-sera-a-netherfield.mp4",
+   "anello": "c35-T5-lettera-a-quel-ballo",
+   "file": "anelli/c35-T5-lettera-a-quel-ballo.mp4",
    "battuta_s": 2.142857,
-   "db": -12
+   "db": -11
+  },
+  {
+   "car": 5053,
+   "anello": "c35-T6-lettera-osservai-anche",
+   "file": "anelli/c35-T6-lettera-osservai-anche.mp4",
+   "battuta_s": 2.368421,
+   "db": -15.2
   },
   {
    "car": 6213,
-   "anello": "c35-M4-perdonatemi",
-   "file": "anelli/c35-M4-perdonatemi.mp4",
-   "battuta_s": 1.73913,
-   "db": -12
+   "anello": "c35-T7-lettera-perdonatemi",
+   "file": "anelli/c35-T7-lettera-perdonatemi.mp4",
+   "battuta_s": 2.25,
+   "db": -9.5
   },
   {
    "car": 7840,
-   "anello": "c35-M5-indegno-di-me",
-   "file": "anelli/c35-M5-indegno-di-me.mp4",
-   "battuta_s": 1.904762,
-   "db": -12
+   "anello": "c35-T8-lettera-con-fervore",
+   "file": "anelli/c35-T8-lettera-con-fervore.mp4",
+   "battuta_s": 2.142857,
+   "db": -10.2
+  },
+  {
+   "car": 8981,
+   "anello": "c35-T9-lettera-indegno-di-me",
+   "file": "anelli/c35-T9-lettera-indegno-di-me.mp4",
+   "battuta_s": 2.5,
+   "db": -12.5
   },
   {
    "car": 9844,
-   "anello": "c35-M6-il-figlioccio-di-mio-padre",
-   "file": "anelli/c35-M6-il-figlioccio-di-mio-padre.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c35-T10-lettera-il-suo-figlioccio",
+   "file": "anelli/c35-T10-lettera-il-suo-figlioccio.mp4",
+   "battuta_s": 2.25,
+   "db": -11
   },
   {
-   "car": 11568,
-   "anello": "c35-M7-tremila-sterline",
-   "file": "anelli/c35-M7-tremila-sterline.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "car": 10925,
+   "anello": "c35-T11-lettera-vantaggio-pecuniario",
+   "file": "anelli/c35-T11-lettera-vantaggio-pecuniario.mp4",
+   "battuta_s": 2.25,
+   "db": -10.2
+  },
+  {
+   "car": 12879,
+   "anello": "c35-T12-lettera-questa-supplica",
+   "file": "anelli/c35-T12-lettera-questa-supplica.mp4",
+   "battuta_s": 2.045455,
+   "db": -8.2
   },
   {
    "car": 14211,
-   "anello": "c35-M8-georgiana",
-   "file": "anelli/c35-M8-georgiana.mp4",
+   "anello": "c35-T13-lettera-quindici-anni",
+   "file": "anelli/c35-T13-lettera-quindici-anni.mp4",
    "battuta_s": 2.5,
-   "db": -12
+   "db": -16.3
+  },
+  {
+   "car": 15407,
+   "anello": "c35-T14-lettera-li-raggiunsi",
+   "file": "anelli/c35-T14-lettera-li-raggiunsi.mp4",
+   "battuta_s": 1.875,
+   "db": -6.5
   },
   {
    "car": 16158,
-   "anello": "c35-M9-dio-vi-benedica",
-   "file": "anelli/c35-M9-dio-vi-benedica.mp4",
-   "battuta_s": 1.769231,
-   "db": -12,
+   "anello": "c35-T15-lettera-un-racconto-fedele",
+   "file": "anelli/c35-T15-lettera-un-racconto-fedele.mp4",
+   "battuta_s": 2.368421,
+   "db": -11,
    "ripeti": false
   }
  ],
@@ -156,7 +204,7 @@
    "car_fine": 708,
    "id": "D1",
    "file": "rumori/passi_viottolo-524857-370.mp4",
-   "db": 0,
+   "db": -17.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -165,24 +213,11 @@
    "nome": "Il viottolo"
   },
   {
-   "car": 1063,
-   "car_fine": 1826,
-   "id": "D2",
-   "file": "rumori/ramo-367076-52-lontano-f.mp4",
-   "db": -2.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Qualcuno nel boschetto"
-  },
-  {
    "car": 1762,
    "car_fine": 1826,
    "id": "D3",
    "file": "rumori/passi_erba-176538-41-parte-f.mp4",
-   "db": -8.8,
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -195,7 +230,7 @@
    "car_fine": 2228,
    "id": "D4",
    "file": "rumori/lettera_apre-698199-20.mp4",
-   "db": -4.7,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -204,24 +239,11 @@
    "nome": "La busta si apre"
   },
   {
-   "car": 2945,
-   "car_fine": 4250,
-   "id": "D5",
-   "file": "rumori/merlo-811988-426-lontano.mp4",
-   "db": -22.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Un merlo nella siepe"
-  },
-  {
    "car": 5054,
    "car_fine": 6212,
    "id": "D6",
    "file": "rumori/foglio-131572-54.mp4",
-   "db": -2.1,
+   "db": -2.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -230,24 +252,11 @@
    "nome": "Volta il foglio"
   },
   {
-   "car": 6214,
-   "car_fine": 7839,
-   "id": "D7",
-   "file": "rumori/passi_viottolo-750797-81-lontano.mp4",
-   "db": -6.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Legge camminando"
-  },
-  {
    "car": 7841,
    "car_fine": 8980,
    "id": "D8",
    "file": "rumori/foglio-131572-54.mp4",
-   "db": -2.2,
+   "db": -8.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -260,7 +269,7 @@
    "car_fine": 10924,
    "id": "D9",
    "file": "rumori/cuculo-776138-1-lontano.mp4",
-   "db": -20.9,
+   "db": -18.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -282,24 +291,11 @@
    "nome": "Il secondo foglio"
   },
   {
-   "car": 13211,
-   "car_fine": 14210,
-   "id": "D11",
-   "file": "rumori/passi_viottolo-534478-75-lontano.mp4",
-   "db": -8.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Ancora qualche passo"
-  },
-  {
    "car": 14510,
    "car_fine": 15406,
    "id": "D12",
    "file": "rumori/foglio-484953-7.mp4",
-   "db": -1.9,
+   "db": -8.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -312,7 +308,7 @@
    "car_fine": 16672,
    "id": "D13",
    "file": "rumori/merlo-652961-214-lontano.mp4",
-   "db": -22.7,
+   "db": -18.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -333,5 +329,6 @@
    "durata_min_s": 1.54,
    "nome": "L’ultima riga"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,66 +3,65 @@
  "capitolo": 10,
  "titolo": "Volume primo, capitolo X",
  "caratteri": 13102,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2272,
-   "titolo": "Una lettera alla sorella",
+   "c1": 2382,
+   "titolo": "Una lettera",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 2272,
-   "c1": 4342,
+   "c0": 2382,
+   "c1": 5547,
    "titolo": "Macchie d’inchiostro",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 4342,
-   "c1": 6127,
+   "c0": 5547,
+   "c1": 8289,
    "titolo": "Cedere a un amico",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6127,
-   "c1": 7820,
-   "titolo": "Darcy, la domenica sera",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 7820,
+   "c0": 8289,
    "c1": 9391,
-   "titolo": "Gli occhi fissi su di lei",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "Un po’ di musica",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 9391,
-   "c1": 10773,
-   "titolo": "Ballare un reel",
+   "c1": 10187,
+   "titolo": "Se osate",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 10773,
-   "c1": 11986,
-   "titolo": "I ritratti degli zii",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "c0": 10187,
+   "c1": 10773,
+   "titolo": "Un certo pericolo",
+   "umore": "amore",
+   "colore": "#C97B84"
   },
   {
-   "c0": 11986,
+   "c0": 10773,
    "c1": 13102,
-   "titolo": "Il pittoresco sarebbe rovinato",
-   "umore": "natura",
-   "colore": "#8FAE8A"
+   "titolo": "Fra i cespugli",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
@@ -72,7 +71,11 @@
    "volume": [
     [
      0,
-     -3.2
+     -10.4
+    ],
+    [
+     10743,
+     -10.4
     ],
     [
      10773,
@@ -89,8 +92,12 @@
      -99
     ],
     [
+     10901,
+     -99
+    ],
+    [
      10931,
-     -16.4
+     -15.1
     ]
    ]
   }
@@ -98,80 +105,87 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c10-M1-la-lettera-alla-sorella",
-   "file": "anelli/c10-M1-la-lettera-alla-sorella.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c10-T1-penna-una-lettera",
+   "file": "anelli/c10-T1-penna-una-lettera.mp4",
+   "battuta_s": 3.333333,
+   "db": -16
   },
   {
    "car": 1007,
-   "anello": "c10-M1-la-lettera-alla-sorella",
-   "file": "anelli/c10-M1-la-lettera-alla-sorella.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "anello": "c10-T2-penna-come-fate-a-scrivere-diritto",
+   "file": "anelli/c10-T2-penna-come-fate-a-scrivere-diritto.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
   },
   {
-   "car": 2272,
-   "anello": "c10-M2-macchie-e-parole",
-   "file": "anelli/c10-M2-macchie-e-parole.mp4",
-   "battuta_s": 1.551724,
-   "db": -12
+   "car": 2382,
+   "anello": "c10-T3-penna-macchie",
+   "file": "anelli/c10-T3-penna-macchie.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.8
   },
   {
-   "car": 4342,
-   "anello": "c10-M3-cedere-a-un-amico",
-   "file": "anelli/c10-M3-cedere-a-un-amico.mp4",
-   "battuta_s": 1.2,
-   "db": -12
+   "car": 4008,
+   "anello": "c10-T4-penna-se-un-amico-vi-dicesse",
+   "file": "anelli/c10-T4-penna-se-un-amico-vi-dicesse.mp4",
+   "battuta_s": 3.333333,
+   "db": -11
   },
   {
-   "car": 6127,
-   "anello": "c10-M4-la-domenica-sera",
-   "file": "anelli/c10-M4-la-domenica-sera.mp4",
-   "battuta_s": 1.111111,
-   "db": -12
+   "car": 5547,
+   "anello": "c10-T5-penna-cedere-a-un-amico",
+   "file": "anelli/c10-T5-penna-cedere-a-un-amico.mp4",
+   "battuta_s": 3.333333,
+   "db": -9.5
   },
   {
-   "car": 7820,
-   "anello": "c10-M5-occhi-fissi",
-   "file": "anelli/c10-M5-occhi-fissi.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 6820,
+   "anello": "c10-T6-penna-la-domenica-sera",
+   "file": "anelli/c10-T6-penna-la-domenica-sera.mp4",
+   "battuta_s": 3.333333,
+   "db": -11
   },
   {
    "car": 8289,
-   "anello": "c10-M5-occhi-fissi",
-   "file": "anelli/c10-M5-occhi-fissi.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c10-T7-penna-canzoni-italiane",
+   "file": "anelli/c10-T7-penna-canzoni-italiane.mp4",
+   "battuta_s": 3.333333,
+   "db": -14
   },
   {
    "car": 9391,
-   "anello": "c10-M6-un-reel",
-   "file": "anelli/c10-M6-un-reel.mp4",
-   "battuta_s": 1.071428,
-   "db": -12
+   "anello": "c10-T8-penna-se-osate",
+   "file": "anelli/c10-T8-penna-se-osate.mp4",
+   "battuta_s": 1.666667,
+   "db": -7
   },
   {
    "car": 10187,
-   "anello": "c10-M6-un-reel",
-   "file": "anelli/c10-M6-un-reel.mp4",
-   "battuta_s": 1.071428,
-   "db": -9
+   "anello": "c10-T9-penna-un-certo-pericolo",
+   "file": "anelli/c10-T9-penna-un-certo-pericolo.mp4",
+   "battuta_s": 3.333333,
+   "db": -9.5
   },
   {
    "car": 10773,
-   "anello": "c10-M7-i-ritratti-degli-zii",
-   "file": "anelli/c10-M7-i-ritratti-degli-zii.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c10-T10-penna-fra-i-cespugli",
+   "file": "anelli/c10-T10-penna-fra-i-cespugli.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.5
   },
   {
    "car": 11986,
-   "anello": "c10-M8-il-pittoresco",
-   "file": "anelli/c10-M8-il-pittoresco.mp4",
-   "battuta_s": 1.093138,
-   "db": -12,
+   "anello": "c10-T11-penna-un-sentiero-per-tre",
+   "file": "anelli/c10-T11-penna-un-sentiero-per-tre.mp4",
+   "battuta_s": 3.333333,
+   "db": -11
+  },
+  {
+   "car": 12694,
+   "anello": "c10-T12-penna-il-pittoresco",
+   "file": "anelli/c10-T12-penna-il-pittoresco.mp4",
+   "battuta_s": 1.666667,
+   "db": -8.2,
    "ripeti": false
   }
  ],
@@ -181,7 +195,7 @@
    "car_fine": 579,
    "id": "D1",
    "file": "rumori/penna-oca-1.mp4",
-   "db": -13.1,
+   "db": -21.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -190,24 +204,11 @@
    "nome": "Darcy scrive"
   },
   {
-   "car": 511,
-   "car_fine": 579,
-   "id": "D2",
-   "file": "rumori/carta_posa-863249-25.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Una carta sul tavolo"
-  },
-  {
    "car": 1685,
    "car_fine": 1741,
    "id": "D3",
    "file": "rumori/penna-513472-20-f.mp4",
-   "db": -15.0,
+   "db": -14.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -216,37 +217,11 @@
    "nome": "Darcy continua a scrivere"
   },
   {
-   "car": 4036,
-   "car_fine": 4341,
-   "id": "D4",
-   "file": "rumori/sedia-120171-0.mp4",
-   "db": -12.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Bingley si volta sulla sedia"
-  },
-  {
-   "car": 5947,
-   "car_fine": 6034,
-   "id": "D5",
-   "file": "rumori/carta_posa-196541-252.mp4",
-   "db": -7.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
-   "nome": "Il picchetto va avanti"
-  },
-  {
    "car": 8329,
    "car_fine": 8355,
    "id": "D6",
    "file": "rumori/foglio-484953-7-f.mp4",
-   "db": 0,
+   "db": -4.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -259,7 +234,7 @@
    "car_fine": 8675,
    "id": "D7",
    "file": "rumori/piano_coperchio-721755-26-f.mp4",
-   "db": -7.5,
+   "db": -18.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -268,24 +243,11 @@
    "nome": "Si apre il pianoforte"
   },
   {
-   "car": 9530,
-   "car_fine": 9566,
-   "id": "D8",
-   "file": "rumori/abito-253746-94-f.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
-   "nome": "Darcy si avvicina"
-  },
-  {
    "car": 10946,
    "car_fine": 11425,
    "id": "D9",
    "file": "rumori/passi_ghiaia-625684-101-f.mp4",
-   "db": -1.1,
+   "db": -7.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -298,7 +260,7 @@
    "car_fine": 13101,
    "id": "D10",
    "file": "rumori/passi_corsa-558471-60-f.mp4",
-   "db": -5.8,
+   "db": -9.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -306,5 +268,6 @@
    "durata_min_s": 2.46,
    "nome": "Elizabeth corre via"
   }
- ]
+ ],
+ "cinema": []
 }
