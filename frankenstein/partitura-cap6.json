@@ -3,87 +3,156 @@
  "capitolo": 6,
  "titolo": "Lettera IV",
  "caratteri": 15575,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 968,
-   "titolo": "Chiusi nei ghiacci",
+   "c1": 222,
+   "titolo": "Un fatto strano",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 222,
+   "c1": 588,
+   "titolo": "Nella nebbia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 588,
+   "c1": 968,
+   "titolo": "Pianure di ghiaccio",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
    "c0": 968,
    "c1": 1680,
-   "titolo": "Una forma lontana",
+   "titolo": "Una figura lontana",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 1680,
+   "c1": 2016,
+   "titolo": "Il ghiaccio si rompe",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 2016,
    "c1": 3209,
-   "titolo": "Un uomo sul ghiaccio",
-   "umore": "mare",
-   "colore": "#5E9BB5"
-  },
-  {
-   "c0": 3209,
-   "c1": 4704,
-   "titolo": "Vicino alla stufa",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 4704,
-   "c1": 6266,
-   "titolo": "«Uno che è fuggito da me»",
+   "titolo": "Un uomo su una slitta",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 6266,
-   "c1": 7674,
+   "c0": 3209,
+   "c1": 3957,
+   "titolo": "A bordo",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3957,
+   "c1": 5107,
+   "titolo": "Due giorni di silenzio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5107,
+   "c1": 5446,
+   "titolo": "Una risposta cupa",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5446,
+   "c1": 5964,
+   "titolo": "Riguardo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 5964,
+   "c1": 6697,
+   "titolo": "La guardia sul ponte",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 6697,
+   "c1": 8457,
    "titolo": "Come un fratello",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 7674,
-   "c1": 9123,
-   "titolo": "Il prezzo della conoscenza",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c0": 8457,
+   "c1": 8917,
+   "titolo": "L’ardore di Walton",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
-   "c0": 9123,
-   "c1": 10491,
-   "titolo": "La coppa",
+   "c0": 8917,
+   "c1": 9673,
+   "titolo": "Un piccolo prezzo",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 10491,
-   "c1": 12464,
-   "titolo": "«Un tempo ho avuto un amico»",
+   "c0": 9673,
+   "c1": 9930,
+   "titolo": "Molte ore di riposo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 9930,
+   "c1": 11183,
+   "titolo": "Creature a metà",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 12464,
-   "c1": 14141,
-   "titolo": "«Preparatevi a sentire»",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c0": 11183,
+   "c1": 11711,
+   "titolo": "Le stelle e il mare",
+   "umore": "mare",
+   "colore": "#5E9BB5"
   },
   {
-   "c0": 14141,
-   "c1": 15575,
-   "titolo": "La nave e il relitto",
+   "c0": 11711,
+   "c1": 12480,
+   "titolo": "Un divino vagabondo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 12480,
+   "c1": 14541,
+   "titolo": "Una decisione",
    "umore": "malinconica",
    "colore": "#9F8BBF"
+  },
+  {
+   "c0": 14541,
+   "c1": 15575,
+   "titolo": "Ogni sera, le sue parole",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
@@ -93,10 +162,22 @@
    "volume": [
     [
      0,
-     -24.7
+     -99
     ],
     [
-     1680,
+     192,
+     -99
+    ],
+    [
+     222,
+     -28.5
+    ],
+    [
+     1986,
+     -28.5
+    ],
+    [
+     2016,
      -99
     ]
    ]
@@ -110,8 +191,102 @@
      -99
     ],
     [
-     1680,
-     -25.3
+     1986,
+     -99
+    ],
+    [
+     2016,
+     -33.8
+    ],
+    [
+     3558,
+     -33.8
+    ],
+    [
+     3588,
+     -99
+    ],
+    [
+     5934,
+     -99
+    ],
+    [
+     5964,
+     -33.8
+    ],
+    [
+     7660,
+     -33.8
+    ],
+    [
+     7690,
+     -99
+    ],
+    [
+     11153,
+     -99
+    ],
+    [
+     11183,
+     -33.8
+    ],
+    [
+     12434,
+     -33.8
+    ],
+    [
+     12464,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     3558,
+     -99
+    ],
+    [
+     3588,
+     -17.5
+    ],
+    [
+     5077,
+     -17.5
+    ],
+    [
+     5107,
+     -99
+    ],
+    [
+     9643,
+     -99
+    ],
+    [
+     9673,
+     -17.5
+    ],
+    [
+     11153,
+     -17.5
+    ],
+    [
+     11183,
+     -99
+    ],
+    [
+     14511,
+     -99
+    ],
+    [
+     14541,
+     -17.5
     ]
    ]
   }
@@ -119,95 +294,213 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c6-M1-chiusi-nei-ghiacci",
-   "file": "anelli/c6-M1-chiusi-nei-ghiacci.mp4",
-   "battuta_s": 3.103448,
-   "db": -9
+   "anello": "c6-T1-un-fatto-strano",
+   "file": "anelli/c6-T1-un-fatto-strano.mp4",
+   "battuta_s": 3.0,
+   "db": -16.3
+  },
+  {
+   "car": 222,
+   "anello": "c6-T2-nella-nebbia",
+   "file": "anelli/c6-T2-nella-nebbia.mp4",
+   "battuta_s": 4.137931,
+   "db": -16.3
+  },
+  {
+   "car": 588,
+   "anello": "c6-T3-senza-fine",
+   "file": "anelli/c6-T3-senza-fine.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.0
   },
   {
    "car": 968,
-   "anello": "c6-M2-una-forma-lontana",
-   "file": "anelli/c6-M2-una-forma-lontana.mp4",
-   "battuta_s": 3.0,
-   "db": -9
+   "anello": "c6-T4-una-figura",
+   "file": "anelli/c6-T4-una-figura.mp4",
+   "battuta_s": 2.068966,
+   "db": -8.7
+  },
+  {
+   "car": 1327,
+   "anello": "c6-T5-uno-stupore",
+   "file": "anelli/c6-T5-uno-stupore.mp4",
+   "battuta_s": 3.478261,
+   "db": -15.0
   },
   {
    "car": 1680,
-   "anello": "c6-M3-un-uomo-sul-ghiaccio",
-   "file": "anelli/c6-M3-un-uomo-sul-ghiaccio.mp4",
-   "battuta_s": 2.608696,
-   "db": -9
+   "anello": "c6-T6-il-ghiaccio-si-rompe",
+   "file": "anelli/c6-T6-il-ghiaccio-si-rompe.mp4",
+   "battuta_s": 3.0,
+   "db": -9.5
+  },
+  {
+   "car": 2016,
+   "anello": "c6-T7-sul-ponte",
+   "file": "anelli/c6-T7-sul-ponte.mp4",
+   "battuta_s": 2.857143,
+   "db": -14.0
+  },
+  {
+   "car": 2709,
+   "anello": "c6-T8-una-domanda-gentile",
+   "file": "anelli/c6-T8-una-domanda-gentile.mp4",
+   "battuta_s": 4.0,
+   "db": -16.3
   },
   {
    "car": 3209,
-   "anello": "c6-M4-vicino-alla-stufa",
-   "file": "anelli/c6-M4-vicino-alla-stufa.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c6-T9-a-bordo",
+   "file": "anelli/c6-T9-a-bordo.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.6
+  },
+  {
+   "car": 3957,
+   "anello": "c6-T10-due-giorni",
+   "file": "anelli/c6-T10-due-giorni.mp4",
+   "battuta_s": 4.285714,
+   "db": -17.2
   },
   {
    "car": 4704,
-   "anello": "c6-M5-fuggito-da-me",
-   "file": "anelli/c6-M5-fuggito-da-me.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c6-T11-mille-domande",
+   "file": "anelli/c6-T11-mille-domande.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.0
   },
   {
-   "car": 6266,
-   "anello": "c6-M6-come-un-fratello",
-   "file": "anelli/c6-M6-come-un-fratello.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "car": 5107,
+   "anello": "c6-T12-uno-che-e-fuggito",
+   "file": "anelli/c6-T12-uno-che-e-fuggito.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.2
   },
   {
-   "car": 7674,
-   "anello": "c6-M7-il-prezzo-della-conoscenza",
-   "file": "anelli/c6-M7-il-prezzo-della-conoscenza.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "car": 5446,
+   "anello": "c6-T13-riguardoso",
+   "file": "anelli/c6-T13-riguardoso.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.3
   },
   {
-   "car": 9123,
-   "anello": "c6-M8-la-coppa",
-   "file": "anelli/c6-M8-la-coppa.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "car": 5964,
+   "anello": "c6-T14-la-guardia",
+   "file": "anelli/c6-T14-la-guardia.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.1
   },
   {
-   "car": 10491,
-   "anello": "c6-M9-un-tempo",
-   "file": "anelli/c6-M9-un-tempo.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 6697,
+   "anello": "c6-T15-come-un-fratello",
+   "file": "anelli/c6-T15-come-un-fratello.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.5
   },
   {
-   "car": 11022,
-   "anello": "c6-M9-un-tempo",
-   "file": "anelli/c6-M9-un-tempo.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 7340,
+   "anello": "c6-T16-ho-trovato-un-uomo",
+   "file": "anelli/c6-T16-ho-trovato-un-uomo.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.5
   },
   {
-   "car": 12464,
-   "anello": "c6-M10-preparatevi",
-   "file": "anelli/c6-M10-preparatevi.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "car": 7690,
+   "anello": "c6-T17-una-mente-colta",
+   "file": "anelli/c6-T17-una-mente-colta.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.5
   },
   {
-   "car": 14141,
-   "anello": "c6-M11-la-tempesta-e-il-relitto",
-   "file": "anelli/c6-M11-la-tempesta-e-il-relitto.mp4",
-   "battuta_s": 1.837179,
-   "db": -12,
-   "ripeti": false
+   "car": 8457,
+   "anello": "c6-T18-lardore",
+   "file": "anelli/c6-T18-lardore.mp4",
+   "battuta_s": 2.727273,
+   "db": -9.5
+  },
+  {
+   "car": 8917,
+   "anello": "c6-T19-un-piccolo-prezzo",
+   "file": "anelli/c6-T19-un-piccolo-prezzo.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.1
+  },
+  {
+   "car": 9392,
+   "anello": "c6-T20-la-coppa",
+   "file": "anelli/c6-T20-la-coppa.mp4",
+   "battuta_s": 3.0,
+   "db": -6.8
+  },
+  {
+   "car": 9673,
+   "anello": "c6-T21-molte-ore",
+   "file": "anelli/c6-T21-molte-ore.mp4",
+   "battuta_s": 4.615385,
+   "db": -17.6
+  },
+  {
+   "car": 9930,
+   "anello": "c6-T22-a-meta",
+   "file": "anelli/c6-T22-a-meta.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.0
+  },
+  {
+   "car": 10755,
+   "anello": "c6-T30-un-tempo",
+   "file": "anelli/c6-T30-un-tempo.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.6
+  },
+  {
+   "car": 11183,
+   "anello": "c6-T23-le-stelle-e-il-mare",
+   "file": "anelli/c6-T23-le-stelle-e-il-mare.mp4",
+   "battuta_s": 4.137931,
+   "db": -14.0
+  },
+  {
+   "car": 11711,
+   "anello": "c6-T24-un-divino-vagabondo",
+   "file": "anelli/c6-T24-un-divino-vagabondo.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 12480,
+   "anello": "c6-T25-ha-deciso",
+   "file": "anelli/c6-T25-ha-deciso.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.6
+  },
+  {
+   "car": 13327,
+   "anello": "c6-T26-regioni-misteriose",
+   "file": "anelli/c6-T26-regioni-misteriose.mp4",
+   "battuta_s": 4.0,
+   "db": -15.5
+  },
+  {
+   "car": 13746,
+   "anello": "c6-T27-ascoltate",
+   "file": "anelli/c6-T27-ascoltate.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.1
   },
   {
    "car": 14541,
-   "anello": "c6-M11-la-tempesta-e-il-relitto",
-   "file": "anelli/c6-M11-la-tempesta-e-il-relitto.mp4",
-   "battuta_s": 1.837179,
-   "db": -9,
+   "anello": "c6-T28-ogni-sera",
+   "file": "anelli/c6-T28-ogni-sera.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.0
+  },
+  {
+   "car": 15118,
+   "anello": "c6-T29-la-porta",
+   "file": "anelli/c6-T29-la-porta.mp4",
+   "battuta_s": 3.809524,
+   "db": -12.6,
    "ripeti": false
   }
  ],
@@ -217,12 +510,12 @@
    "car_fine": 587,
    "id": "D1",
    "file": "rumori/ghiaccio_crac-1.mp4",
-   "db": -1.2,
+   "db": -9.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Il ghiaccio contro lo scafo"
   },
   {
@@ -230,12 +523,12 @@
    "car_fine": 1326,
    "id": "D2",
    "file": "rumori/cani_slitta-1.mp4",
-   "db": -13.1,
+   "db": -20.6,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "I cani di una slitta, lontani"
   },
   {
@@ -243,12 +536,12 @@
    "car_fine": 2015,
    "id": "D3",
    "file": "rumori/ghiaccio_rombo-1-lontano.mp4",
-   "db": -11.1,
+   "db": -19.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Il mare di fondo rompe il ghiaccio"
   },
   {
@@ -256,12 +549,12 @@
    "car_fine": 2015,
    "id": "D4",
    "file": "rumori/ghiaccio_spacca-3.mp4",
-   "db": 0,
+   "db": -7.1,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Il ghiaccio si spacca"
   },
   {
@@ -269,103 +562,51 @@
    "car_fine": 2708,
    "id": "D5",
    "file": "rumori/passi_legno-1.mp4",
-   "db": -3.2,
+   "db": -10.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Sul ponte, all’alba"
-  },
-  {
-   "car": 3772,
-   "car_fine": 3956,
-   "id": "D6",
-   "file": "rumori/abito-6.mp4",
-   "db": -13.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Le coperte"
   },
   {
    "car": 3883,
    "car_fine": 3956,
    "id": "D7",
    "file": "rumori/cucchiaino-2.mp4",
-   "db": -4.6,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Un po’ di minestra"
-  },
-  {
-   "car": 5007,
-   "car_fine": 5106,
-   "id": "D8",
-   "file": "rumori/legno_scricchiola-3.mp4",
-   "db": -12.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
-   "nome": "La cabina scricchiola"
-  },
-  {
-   "car": 6347,
-   "car_fine": 6696,
-   "id": "D9",
-   "file": "rumori/passi_legno-3-parte.mp4",
-   "db": -6.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Va verso il ponte"
   },
   {
    "car": 7581,
    "car_fine": 7673,
    "id": "D10",
    "file": "rumori/penna_oca-1.mp4",
-   "db": -3.2,
+   "db": -12.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Il diario"
-  },
-  {
-   "car": 8142,
-   "car_fine": 9672,
-   "id": "D11",
-   "file": "rumori/vele-1.mp4",
-   "db": -7.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Una vela, sul ponte"
   },
   {
    "car": 9346,
    "car_fine": 9672,
    "id": "D12",
    "file": "rumori/singhiozzo-2-lontano.mp4",
-   "db": -17.8,
+   "db": -18.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "Piange tra le dita"
   },
   {
@@ -373,12 +614,12 @@
    "car_fine": 11182,
    "id": "D13",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -12.3,
+   "db": -22.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_min_s": 0.91,
    "nome": "La porta della cabina"
   },
   {
@@ -386,39 +627,27 @@
    "car_fine": 11710,
    "id": "D14",
    "file": "rumori/onda_barca-2.mp4",
-   "db": -14.1,
+   "db": -21.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "L’acqua contro la nave"
-  },
-  {
-   "car": 13256,
-   "car_fine": 13745,
-   "id": "D15",
-   "file": "rumori/sedia-5.mp4",
-   "db": -12.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Si siede ad ascoltare"
   },
   {
    "car": 14697,
    "car_fine": 15574,
    "id": "D16",
    "file": "rumori/foglio-4.mp4",
-   "db": -8.2,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "La carta è pronta"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,87 +3,164 @@
  "capitolo": 24,
  "titolo": "Capitolo XVIII",
  "caratteri": 16727,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1653,
-   "titolo": "Solo in una barchetta",
+   "c1": 786,
+   "titolo": "Rimandare",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 786,
+   "c1": 1653,
+   "titolo": "Sul lago, da solo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
    "c0": 1653,
-   "c1": 4302,
-   "titolo": "Una domanda del padre",
+   "c1": 2988,
+   "titolo": "Il padre lo prende in disparte",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 2988,
+   "c1": 4302,
+   "titolo": "La promessa di nozze",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
    "c0": 4302,
    "c1": 6364,
-   "titolo": "Un peso al collo",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Un peso appeso al collo",
+   "umore": "paura",
+   "colore": "#4F72A8"
   },
   {
    "c0": 6364,
    "c1": 8329,
-   "titolo": "Un anno al massimo",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 8329,
-   "c1": 10218,
-   "titolo": "Un addio senza parole",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 10218,
-   "c1": 12092,
-   "titolo": "«Questo è vivere»",
+   "titolo": "Una richiesta",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
+   "c0": 8329,
+   "c1": 9156,
+   "titolo": "Mi avrebbe seguito",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9156,
+   "c1": 9723,
+   "titolo": "Un addio silenzioso",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 9723,
+   "c1": 10218,
+   "titolo": "La carrozza",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10218,
+   "c1": 11172,
+   "titolo": "Strasburgo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 11172,
+   "c1": 12092,
+   "titolo": "Il Reno",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
    "c0": 12092,
-   "c1": 14095,
+   "c1": 12476,
    "titolo": "La vendemmia",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
+   "c0": 12476,
+   "c1": 14095,
+   "titolo": "Le parole di Clerval",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
    "c0": 14095,
-   "c1": 15796,
-   "titolo": "Un piccolo tributo",
+   "c1": 15101,
+   "titolo": "Amico amato",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
+   "c0": 15101,
+   "c1": 15796,
+   "titolo": "E dove esiste adesso?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 15796,
-   "c1": 16727,
-   "titolo": "Le scogliere bianche",
+   "c1": 16154,
+   "titolo": "Verso il mare",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 16154,
+   "c1": 16579,
+   "titolo": "Le bianche scogliere",
    "umore": "mare",
    "colore": "#5E9BB5"
+  },
+  {
+   "c0": 16579,
+   "c1": 16727,
+   "titolo": "I campanili di Londra",
+   "umore": "serena",
+   "colore": "#C9A15B"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_barchetta-1.mp4",
+   "file": "rumori/L_lago-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     1355,
-     -12.7
+     1231,
+     -99
+    ],
+    [
+     1261,
+     -26.6
+    ],
+    [
+     1623,
+     -26.6
     ],
     [
      1653,
@@ -100,11 +177,35 @@
      -99
     ],
     [
+     9693,
+     -99
+    ],
+    [
      9723,
-     -18.1
+     -28.3
+    ],
+    [
+     10188,
+     -28.3
     ],
     [
      10218,
+     -99
+    ],
+    [
+     15766,
+     -99
+    ],
+    [
+     15796,
+     -28.3
+    ],
+    [
+     15964,
+     -28.3
+    ],
+    [
+     15994,
      -99
     ]
    ]
@@ -118,8 +219,16 @@
      -99
     ],
     [
+     11142,
+     -99
+    ],
+    [
      11172,
-     -16.6
+     -17.1
+    ],
+    [
+     14065,
+     -17.1
     ],
     [
      14095,
@@ -136,8 +245,54 @@
      -99
     ],
     [
+     15964,
+     -99
+    ],
+    [
      15994,
-     -23.6
+     -31.2
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2220,
+     -99
+    ],
+    [
+     2250,
+     -16.3
+    ],
+    [
+     4272,
+     -16.3
+    ],
+    [
+     4302,
+     -99
+    ],
+    [
+     5054,
+     -99
+    ],
+    [
+     5084,
+     -16.3
+    ],
+    [
+     9126,
+     -16.3
+    ],
+    [
+     9156,
+     -99
     ]
    ]
   }
@@ -145,224 +300,238 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c24-M1-solo-in-una-barchetta",
-   "file": "anelli/c24-M1-solo-in-una-barchetta.mp4",
-   "battuta_s": 2.857143,
-   "db": -9
+   "anello": "c24-T1-giorni-e-settimane",
+   "file": "anelli/c24-T1-giorni-e-settimane.mp4",
+   "battuta_s": 3.478261,
+   "db": -16.8
+  },
+  {
+   "car": 786,
+   "anello": "c24-T2-una-barchetta",
+   "file": "anelli/c24-T2-una-barchetta.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.5
   },
   {
    "car": 1653,
-   "anello": "c24-M2-una-domanda-del-padre",
-   "file": "anelli/c24-M2-una-domanda-del-padre.mp4",
-   "battuta_s": 1.538461,
-   "db": -12
+   "anello": "c24-T3-in-disparte",
+   "file": "anelli/c24-T3-in-disparte.mp4",
+   "battuta_s": 3.636364,
+   "db": -16
+  },
+  {
+   "car": 2250,
+   "anello": "c24-T4-la-prima-infanzia",
+   "file": "anelli/c24-T4-la-prima-infanzia.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.5
+  },
+  {
+   "car": 2988,
+   "anello": "c24-T5-teneramente",
+   "file": "anelli/c24-T5-teneramente.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.4
+  },
+  {
+   "car": 3281,
+   "anello": "c24-T6-una-data",
+   "file": "anelli/c24-T6-una-data.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
   },
   {
    "car": 4302,
-   "anello": "c24-M3-un-peso-al-collo",
-   "file": "anelli/c24-M3-un-peso-al-collo.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c24-T7-un-peso",
+   "file": "anelli/c24-T7-un-peso.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.0
+  },
+  {
+   "car": 5084,
+   "anello": "c24-T8-mille-incidenti",
+   "file": "anelli/c24-T8-mille-incidenti.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.4
   },
   {
    "car": 6364,
-   "anello": "c24-M4-un-anno-al-massimo",
-   "file": "anelli/c24-M4-un-anno-al-massimo.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c24-T9-la-risposta",
+   "file": "anelli/c24-T9-la-risposta.mp4",
+   "battuta_s": 2.727273,
+   "db": -14.5
+  },
+  {
+   "car": 7002,
+   "anello": "c24-T10-un-compagno",
+   "file": "anelli/c24-T10-un-compagno.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.4
+  },
+  {
+   "car": 7835,
+   "anello": "c24-T11-una-ricompensa",
+   "file": "anelli/c24-T11-una-ricompensa.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.0
   },
   {
    "car": 8329,
-   "anello": "c24-M5-un-addio-senza-parole",
-   "file": "anelli/c24-M5-un-addio-senza-parole.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c24-T12-un-passo-dietro",
+   "file": "anelli/c24-T12-un-passo-dietro.mp4",
+   "battuta_s": 2.5,
+   "db": -9.9
+  },
+  {
+   "car": 9156,
+   "anello": "c24-T13-un-addio-silenzioso",
+   "file": "anelli/c24-T13-un-addio-silenzioso.mp4",
+   "battuta_s": 4.0,
+   "db": -17.2
+  },
+  {
+   "car": 9723,
+   "anello": "c24-T14-la-carrozza",
+   "file": "anelli/c24-T14-la-carrozza.mp4",
+   "battuta_s": 2.142857,
+   "db": -12.4
   },
   {
    "car": 10218,
-   "anello": "c24-M6-questo-e-vivere",
-   "file": "anelli/c24-M6-questo-e-vivere.mp4",
-   "battuta_s": 2.465753,
-   "db": -9
+   "anello": "c24-T15-questo-e-vivere",
+   "file": "anelli/c24-T15-questo-e-vivere.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.9
+  },
+  {
+   "car": 11172,
+   "anello": "c24-T16-il-reno",
+   "file": "anelli/c24-T16-il-reno.mp4",
+   "battuta_s": 2.5,
+   "db": -11.3
   },
   {
    "car": 12092,
-   "anello": "c24-M7-la-vendemmia",
-   "file": "anelli/c24-M7-la-vendemmia.mp4",
-   "battuta_s": 2.4,
-   "db": -9
+   "anello": "c24-T17-la-vendemmia",
+   "file": "anelli/c24-T17-la-vendemmia.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.4
+  },
+  {
+   "car": 12476,
+   "anello": "c24-T18-piu-di-tutte",
+   "file": "anelli/c24-T18-piu-di-tutte.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.0
   },
   {
    "car": 14095,
-   "anello": "c24-M8-un-tributo",
-   "file": "anelli/c24-M8-un-tributo.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c24-T19-amico-amato",
+   "file": "anelli/c24-T19-amico-amato.mp4",
+   "battuta_s": 4.0,
+   "db": -14.5
+  },
+  {
+   "car": 14732,
+   "anello": "c24-T20-i-versi",
+   "file": "anelli/c24-T20-i-versi.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.8
+  },
+  {
+   "car": 15101,
+   "anello": "c24-T21-dove-esiste",
+   "file": "anelli/c24-T21-dove-esiste.mp4",
+   "battuta_s": 3.809524,
+   "db": -12.9
   },
   {
    "car": 15796,
-   "anello": "c24-M9-le-scogliere-bianche",
-   "file": "anelli/c24-M9-le-scogliere-bianche.mp4",
-   "battuta_s": 3.488889,
-   "db": -9,
+   "anello": "c24-T22-i-cavalli-di-posta",
+   "file": "anelli/c24-T22-i-cavalli-di-posta.mp4",
+   "battuta_s": 2.4,
+   "db": -14.5
+  },
+  {
+   "car": 16154,
+   "anello": "c24-T23-le-scogliere",
+   "file": "anelli/c24-T23-le-scogliere.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.9
+  },
+  {
+   "car": 16579,
+   "anello": "c24-T24-i-campanili",
+   "file": "anelli/c24-T24-i-campanili.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.4,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 281,
-   "car_fine": 1652,
-   "id": "D1",
-   "file": "rumori/sedia-3.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Si alza, si risiede"
-  },
-  {
    "car": 1398,
    "car_fine": 1652,
    "id": "D2",
    "file": "rumori/onda_barca-1.mp4",
-   "db": -13.1,
+   "db": -20.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Le onde contro la barca"
-  },
-  {
-   "car": 2190,
-   "car_fine": 2249,
-   "id": "D3",
-   "file": "rumori/passi_legno-1-lontano.mp4",
-   "db": -9.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Il padre si avvicina"
-  },
-  {
-   "car": 4084,
-   "car_fine": 4301,
-   "id": "D4",
-   "file": "rumori/sedia-2.mp4",
-   "db": -21.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.49,
-   "durata_min_s": 1.04,
-   "nome": "Si china verso di lui"
   },
   {
    "car": 5084,
    "car_fine": 6363,
    "id": "D5",
    "file": "rumori/legno_scricchiola-3.mp4",
-   "db": -12.1,
+   "db": -13.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
+   "durata_min_s": 2.41,
    "nome": "La casa, di notte"
-  },
-  {
-   "car": 6420,
-   "car_fine": 7001,
-   "id": "D6",
-   "file": "rumori/foglio-4.mp4",
-   "db": -6.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Una carta geografica"
-  },
-  {
-   "car": 8036,
-   "car_fine": 8328,
-   "id": "D7",
-   "file": "rumori/sedia-4.mp4",
-   "db": -9.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.96,
-   "durata_min_s": 1.37,
-   "nome": "Un movimento"
   },
   {
    "car": 9683,
    "car_fine": 9726,
    "id": "D8",
    "file": "rumori/singhiozzo-3-lontano.mp4",
-   "db": -21.8,
+   "db": -30.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Lacrime"
+   "durata_min_s": 3.99,
+   "nome": "Un addio"
   },
   {
    "car": 9723,
    "car_fine": 10217,
    "id": "D9",
    "file": "rumori/carrozza_parte-2.mp4",
-   "db": -7.5,
+   "db": -14.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "La carrozza parte"
-  },
-  {
-   "car": 11172,
-   "car_fine": 12091,
-   "id": "D10",
-   "file": "rumori/remi-1-lontano.mp4",
-   "db": -4.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "In barca sul Reno"
-  },
-  {
-   "car": 12130,
-   "car_fine": 14094,
-   "id": "D11",
-   "file": "rumori/risate-2-lontano.mp4",
-   "db": -15.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Voci dalle vigne"
   },
   {
    "car": 13623,
    "car_fine": 14094,
    "id": "D12",
    "file": "rumori/passeri-1-lontano.mp4",
-   "db": -15.0,
+   "db": -18.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Uccelli, sulla riva"
   },
   {
@@ -370,12 +539,12 @@
    "car_fine": 14754,
    "id": "D13",
    "file": "rumori/foglio-2.mp4",
-   "db": 0,
+   "db": -7.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_min_s": 2.2,
    "nome": "Una poesia"
   },
   {
@@ -383,12 +552,12 @@
    "car_fine": 15993,
    "id": "D14",
    "file": "rumori/cavallo_trotto-2-lontano.mp4",
-   "db": -6.2,
+   "db": -12.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.99,
-   "durata_min_s": 4.19,
+   "durata_min_s": 5.99,
    "nome": "I cavalli di posta"
   },
   {
@@ -396,13 +565,14 @@
    "car_fine": 16726,
    "id": "D15",
    "file": "rumori/campane_festa-1-lontano.mp4",
-   "db": -14.2,
+   "db": -19.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 11.99,
-   "durata_min_s": 8.39,
+   "durata_min_s": 11.99,
    "nome": "Le campane di Londra"
   }
- ]
+ ],
+ "cinema": []
 }

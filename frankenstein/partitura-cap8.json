@@ -3,73 +3,121 @@
  "capitolo": 8,
  "titolo": "Capitolo II",
  "caratteri": 13174,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1577,
-   "titolo": "L’armonia",
+   "c1": 830,
+   "titolo": "Due bambini",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1577,
+   "c0": 830,
+   "c1": 1206,
+   "titolo": "Un segreto da indovinare",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 1206,
+   "c1": 2385,
+   "titolo": "La casa sul lago",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 2385,
    "c1": 2861,
-   "titolo": "Henry",
+   "titolo": "I giorni felici",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
    "c0": 2861,
+   "c1": 3533,
+   "titolo": "I segreti del cielo e della terra",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 3533,
    "c1": 4751,
-   "titolo": "Tre modi di guardare il mondo",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "titolo": "Una lampada nella casa",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 4751,
-   "c1": 7117,
-   "titolo": "La fonte del torrente",
+   "c1": 5475,
+   "titolo": "Un fiume di montagna",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 5475,
+   "c1": 6311,
+   "titolo": "Un volume alla locanda",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 6311,
+   "c1": 7117,
+   "titolo": "Un’occhiata frettolosa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 7117,
    "c1": 8562,
-   "titolo": "Conchiglie sulla riva",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "titolo": "Tutti i libri",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 8562,
    "c1": 10179,
-   "titolo": "L’elisir",
+   "titolo": "I maestri di mille anni fa",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 10179,
-   "c1": 11039,
-   "titolo": "La quercia",
+   "c1": 10811,
+   "titolo": "Il temporale",
    "umore": "tempesta",
    "colore": "#4A6491"
   },
   {
-   "c0": 11039,
+   "c0": 10811,
    "c1": 12285,
-   "titolo": "Un’altra scienza",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Nastri di legno",
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
    "c0": 12285,
-   "c1": 13174,
-   "titolo": "L’angelo custode",
+   "c1": 13000,
+   "titolo": "Una serenità insolita",
    "umore": "calma",
    "colore": "#7DA67A"
+  },
+  {
+   "c0": 13000,
+   "c1": 13174,
+   "titolo": "Uno sforzo",
+   "umore": "morte",
+   "colore": "#66788F"
   }
  ],
  "letti": [
@@ -79,10 +127,22 @@
    "volume": [
     [
      0,
-     -22.4
+     -99
     ],
     [
-     2385,
+     1176,
+     -99
+    ],
+    [
+     1206,
+     -23.3
+    ],
+    [
+     4721,
+     -23.3
+    ],
+    [
+     4751,
      -99
     ]
    ]
@@ -96,11 +156,45 @@
      -99
     ],
     [
+     5646,
+     -99
+    ],
+    [
      5676,
-     -17.4
+     -21.5
+    ],
+    [
+     6281,
+     -21.5
     ],
     [
      6311,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_orologio-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     7087,
+     -99
+    ],
+    [
+     7117,
+     -15.7
+    ],
+    [
+     10149,
+     -15.7
+    ],
+    [
+     10179,
      -99
     ]
    ]
@@ -114,8 +208,16 @@
      -99
     ],
     [
+     10149,
+     -99
+    ],
+    [
      10179,
-     -11.6
+     -11.5
+    ],
+    [
+     10781,
+     -11.5
     ],
     [
      10811,
@@ -132,8 +234,20 @@
      -99
     ],
     [
-     12285,
-     -21.4
+     10781,
+     -99
+    ],
+    [
+     10811,
+     -29.1
+    ],
+    [
+     12970,
+     -29.1
+    ],
+    [
+     13000,
+     -99
     ]
    ]
   }
@@ -141,211 +255,162 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c8-M1-l-armonia",
-   "file": "anelli/c8-M1-l-armonia.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c8-T1-due-anime",
+   "file": "anelli/c8-T1-due-anime.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.3
   },
   {
-   "car": 1577,
-   "anello": "c8-M2-henry",
-   "file": "anelli/c8-M2-henry.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "car": 830,
+   "anello": "c8-T2-la-curiosita",
+   "file": "anelli/c8-T2-la-curiosita.mp4",
+   "battuta_s": 3.333333,
+   "db": -16.6
+  },
+  {
+   "car": 1206,
+   "anello": "c8-T3-henry",
+   "file": "anelli/c8-T3-henry.mp4",
+   "battuta_s": 3.0,
+   "db": -12.6
+  },
+  {
+   "car": 2385,
+   "anello": "c8-T4-in-tre",
+   "file": "anelli/c8-T4-in-tre.mp4",
+   "battuta_s": 3.157895,
+   "db": -10.8
   },
   {
    "car": 2861,
-   "anello": "c8-M3-tre-sguardi",
-   "file": "anelli/c8-M3-tre-sguardi.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c8-T5-impetuoso",
+   "file": "anelli/c8-T5-impetuoso.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.6
+  },
+  {
+   "car": 3533,
+   "anello": "c8-T6-la-lampada",
+   "file": "anelli/c8-T6-la-lampada.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.6
   },
   {
    "car": 4751,
-   "anello": "c8-M4-la-fonte-del-torrente",
-   "file": "anelli/c8-M4-la-fonte-del-torrente.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c8-T7-il-fiume",
+   "file": "anelli/c8-T7-il-fiume.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.3
+  },
+  {
+   "car": 5475,
+   "anello": "c8-T8-la-locanda",
+   "file": "anelli/c8-T8-la-locanda.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.3
+  },
+  {
+   "car": 6311,
+   "anello": "c8-T9-unocchiata",
+   "file": "anelli/c8-T9-unocchiata.mp4",
+   "battuta_s": 3.333333,
+   "db": -17.5
   },
   {
    "car": 7117,
-   "anello": "c8-M5-conchiglie",
-   "file": "anelli/c8-M5-conchiglie.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c8-T10-tutte-le-opere",
+   "file": "anelli/c8-T10-tutte-le-opere.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.6
   },
   {
    "car": 8562,
-   "anello": "c8-M6-l-elisir",
-   "file": "anelli/c8-M6-l-elisir.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c8-T11-i-maestri",
+   "file": "anelli/c8-T11-i-maestri.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.3
   },
   {
    "car": 10179,
-   "anello": "c8-M7-la-quercia",
-   "file": "anelli/c8-M7-la-quercia.mp4",
-   "battuta_s": 1.153846,
-   "db": -9
+   "anello": "c8-T12-la-quercia",
+   "file": "anelli/c8-T12-la-quercia.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.5
   },
   {
-   "car": 11039,
-   "anello": "c8-M8-un-altra-scienza",
-   "file": "anelli/c8-M8-un-altra-scienza.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "car": 10811,
+   "anello": "c8-T13-il-ceppo",
+   "file": "anelli/c8-T13-il-ceppo.mp4",
+   "battuta_s": 3.333333,
+   "db": -17.5
   },
   {
    "car": 12285,
-   "anello": "c8-M9-l-angelo-custode",
-   "file": "anelli/c8-M9-l-angelo-custode.mp4",
-   "battuta_s": 1.644445,
-   "db": -9,
+   "anello": "c8-T14-la-serenita",
+   "file": "anelli/c8-T14-la-serenita.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.6
+  },
+  {
+   "car": 13000,
+   "anello": "c8-T15-inutile",
+   "file": "anelli/c8-T15-inutile.mp4",
+   "battuta_s": 4.0,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 706,
-   "car_fine": 1205,
-   "id": "D1",
-   "file": "rumori/passeri-1-lontano.mp4",
-   "db": -15.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Uccelli, d’estate"
-  },
-  {
    "car": 2106,
    "car_fine": 2384,
    "id": "D2",
    "file": "rumori/spade-1-lontano.mp4",
-   "db": -7.3,
+   "db": -16.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "Spade per gioco"
-  },
-  {
-   "car": 3104,
-   "car_fine": 3532,
-   "id": "D3",
-   "file": "rumori/foglio-4.mp4",
-   "db": -5.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Un libro sfogliato"
-  },
-  {
-   "car": 3900,
-   "car_fine": 4750,
-   "id": "D4",
-   "file": "rumori/cerino-1.mp4",
-   "db": -4.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La lampada"
   },
   {
    "car": 5887,
    "car_fine": 6310,
    "id": "D5",
    "file": "rumori/foglio-2.mp4",
-   "db": -0.5,
+   "db": -5.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_min_s": 2.2,
    "nome": "Il libro di Agrippa"
-  },
-  {
-   "car": 6082,
-   "car_fine": 6310,
-   "id": "D6",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Corre dal padre"
   },
   {
    "car": 7260,
    "car_fine": 7947,
    "id": "D7",
    "file": "rumori/foglio-3.mp4",
-   "db": 0,
+   "db": -5.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
+   "durata_min_s": 1.07,
    "nome": "Pagine, di notte"
-  },
-  {
-   "car": 7694,
-   "car_fine": 7947,
-   "id": "D8",
-   "file": "rumori/onda_barca-1-lontano.mp4",
-   "db": -15.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il grande oceano"
-  },
-  {
-   "car": 9076,
-   "car_fine": 9488,
-   "id": "D9",
-   "file": "rumori/penna_oca-5.mp4",
-   "db": -2.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Appunti"
-  },
-  {
-   "car": 9678,
-   "car_fine": 10178,
-   "id": "D10",
-   "file": "rumori/fuoco_legna-2.mp4",
-   "db": -3.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Un piccolo fuoco"
   },
   {
    "car": 10370,
    "car_fine": 11038,
    "id": "D11",
    "file": "rumori/tuono-5-lontano.mp4",
-   "db": -2.9,
+   "db": -10.5,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
+   "durata_min_s": 8.0,
    "nome": "Il tuono"
   },
   {
@@ -353,39 +418,14 @@
    "car_fine": 11038,
    "id": "D12",
    "file": "rumori/tuono-1.mp4",
-   "db": -4.0,
+   "db": -12.5,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 7.98,
-   "durata_min_s": 5.59,
+   "durata_min_s": 7.98,
    "nome": "Il fulmine sulla quercia"
-  },
-  {
-   "car": 10811,
-   "car_fine": 11038,
-   "id": "D13",
-   "file": "rumori/passi_erba-1.mp4",
-   "db": -8.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Nell’erba, la mattina dopo"
-  },
-  {
-   "car": 12123,
-   "car_fine": 12284,
-   "id": "D14",
-   "file": "rumori/penna_oca-1.mp4",
-   "db": -4.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "I numeri"
   }
- ]
+ ],
+ "cinema": []
 }

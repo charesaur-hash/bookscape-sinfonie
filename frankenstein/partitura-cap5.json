@@ -3,24 +3,51 @@
  "capitolo": 5,
  "titolo": "Lettera III",
  "caratteri": 1732,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1287,
-   "titolo": "Molto avanti nel viaggio",
+   "c1": 427,
+   "titolo": "Le vele piene",
    "umore": "mare",
    "colore": "#5E9BB5"
   },
   {
+   "c0": 427,
+   "c1": 1132,
+   "titolo": "Il ghiaccio, accanto",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 1132,
+   "c1": 1287,
+   "titolo": "Una promessa",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
    "c0": 1287,
+   "c1": 1611,
+   "titolo": "Le stelle",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 1611,
    "c1": 1732,
-   "titolo": "Le stelle testimoni",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "Una firma in fretta",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -30,7 +57,7 @@
    "volume": [
     [
      0,
-     -21.4
+     -29.2
     ]
    ]
   }
@@ -38,72 +65,75 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c5-M1-molto-avanti",
-   "file": "anelli/c5-M1-molto-avanti.mp4",
-   "battuta_s": 2.307692,
-   "db": -9
+   "anello": "c5-T1-le-vele",
+   "file": "anelli/c5-T1-le-vele.mp4",
+   "battuta_s": 2.4,
+   "db": -13.3
+  },
+  {
+   "car": 427,
+   "anello": "c5-T2-i-lastroni",
+   "file": "anelli/c5-T2-i-lastroni.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.3
+  },
+  {
+   "car": 858,
+   "anello": "c5-T3-niente-di-peggio",
+   "file": "anelli/c5-T3-niente-di-peggio.mp4",
+   "battuta_s": 2.5,
+   "db": -15.0
+  },
+  {
+   "car": 1132,
+   "anello": "c5-T4-calmo-e-prudente",
+   "file": "anelli/c5-T4-calmo-e-prudente.mp4",
+   "battuta_s": 3.478261,
+   "db": -16.4
   },
   {
    "car": 1287,
-   "anello": "c5-M2-le-stelle-testimoni",
-   "file": "anelli/c5-M2-le-stelle-testimoni.mp4",
-   "battuta_s": 2.96,
-   "db": -9,
+   "anello": "c5-T5-le-stelle",
+   "file": "anelli/c5-T5-le-stelle.mp4",
+   "battuta_s": 2.222222,
+   "db": -10.8
+  },
+  {
+   "car": 1611,
+   "anello": "c5-T6-devo-finire",
+   "file": "anelli/c5-T6-devo-finire.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.3,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 68,
-   "car_fine": 857,
-   "id": "D1",
-   "file": "rumori/vele-1.mp4",
-   "db": -7.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Le vele piene"
-  },
-  {
    "car": 429,
    "car_fine": 857,
    "id": "D2",
-   "file": "rumori/ghiaccio_crac-2-lontano.mp4",
-   "db": -5.1,
+   "file": "rumori/ghiaccio_rombo-1-lontano.mp4",
+   "db": -23.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Un lastrone di ghiaccio, accanto"
-  },
-  {
-   "car": 956,
-   "car_fine": 1131,
-   "id": "D3",
-   "file": "rumori/legno_scricchiola-1.mp4",
-   "db": -12.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.54,
-   "durata_min_s": 1.78,
-   "nome": "Lo scafo che scricchiola"
+   "durata_max_s": 7.0,
+   "durata_min_s": 7.0,
+   "nome": "Un lastrone di ghiaccio, lontano"
   },
   {
    "car": 1670,
    "car_fine": 1725,
    "id": "D4",
    "file": "rumori/foglio-4.mp4",
-   "db": -6.2,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "Chiude la lettera"
   }
- ]
+ ],
+ "cinema": []
 }

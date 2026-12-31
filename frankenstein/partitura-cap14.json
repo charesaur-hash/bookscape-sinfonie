@@ -3,80 +3,149 @@
  "capitolo": 14,
  "titolo": "Capitolo VIII",
  "caratteri": 18246,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1981,
+   "c1": 1069,
    "titolo": "Le undici",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 1981,
-   "c1": 3488,
-   "titolo": "I testimoni",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c0": 1069,
+   "c1": 1981,
+   "titolo": "Justine",
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
-   "c0": 3488,
+   "c0": 1981,
+   "c1": 3181,
+   "titolo": "I testimoni",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 3181,
+   "c1": 3860,
+   "titolo": "La sua voce",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3860,
+   "c1": 5047,
+   "titolo": "Una notte in un fienile",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 5047,
    "c1": 6039,
-   "titolo": "Parole semplici",
+   "titolo": "Il ritratto",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 6039,
    "c1": 7942,
-   "titolo": "Qualcuno si alza",
+   "titolo": "Elizabeth chiede di parlare",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 7942,
    "c1": 8961,
-   "titolo": "Il mormorio",
+   "titolo": "Il mormorio dell’aula",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 8961,
+   "c1": 9830,
+   "titolo": "Il voto",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9830,
    "c1": 11074,
-   "titolo": "Le palline nere",
-   "umore": "morte",
-   "colore": "#66788F"
+   "titolo": "La notizia",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 11074,
-   "c1": 13340,
-   "titolo": "Sulla paglia",
+   "c1": 12142,
+   "titolo": "La cella",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 13340,
-   "c1": 14952,
-   "titolo": "«Tu non morirai!»",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "c0": 12142,
+   "c1": 12873,
+   "titolo": "Il confessore",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   },
   {
-   "c0": 14952,
+   "c0": 12873,
+   "c1": 13771,
+   "titolo": "Una speranza",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
+   "c0": 13771,
+   "c1": 14190,
+   "titolo": "Senza più paura",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 14190,
+   "c1": 15295,
+   "titolo": "Un angolo buio",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 15295,
    "c1": 16459,
-   "titolo": "Dolce signora",
+   "titolo": "Mia unica amica",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 16459,
-   "c1": 18246,
+   "c1": 17015,
    "titolo": "L’indomani",
    "umore": "morte",
    "colore": "#66788F"
+  },
+  {
+   "c0": 17015,
+   "c1": 18004,
+   "titolo": "Il lamento",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 18004,
+   "c1": 18246,
+   "titolo": "Il dolore di chi resta",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   }
  ],
  "letti": [
@@ -86,25 +155,89 @@
    "volume": [
     [
      0,
-     -26.1
+     -99
     ],
     [
-     8961,
+     1039,
+     -99
+    ],
+    [
+     1069,
+     -31.0
+    ],
+    [
+     8713,
+     -31.0
+    ],
+    [
+     8743,
      -99
     ]
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_prigione-1.mp4",
+   "id": "A3",
+   "file": "rumori/L_orologio-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     9800,
+     -99
+    ],
+    [
+     9830,
+     -18.8
+    ],
+    [
+     11044,
+     -18.8
+    ],
+    [
      11074,
-     -13.8
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     16985,
+     -99
+    ],
+    [
+     17015,
+     -13.3
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_grotta-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     11044,
+     -99
+    ],
+    [
+     11074,
+     -28.1
+    ],
+    [
+     16429,
+     -28.1
     ],
     [
      16459,
@@ -116,122 +249,136 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c14-M1-una-parodia",
-   "file": "anelli/c14-M1-una-parodia.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c14-T1-fino-alle-undici",
+   "file": "anelli/c14-T1-fino-alle-undici.mp4",
+   "battuta_s": 3.478261,
+   "db": -14.3
+  },
+  {
+   "car": 1069,
+   "anello": "c14-T2-vestita-a-lutto",
+   "file": "anelli/c14-T2-vestita-a-lutto.mp4",
+   "battuta_s": 4.0,
+   "db": -16.6
   },
   {
    "car": 1981,
-   "anello": "c14-M2-i-testimoni",
-   "file": "anelli/c14-M2-i-testimoni.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c14-T3-i-testimoni",
+   "file": "anelli/c14-T3-i-testimoni.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.5
   },
   {
-   "car": 3488,
-   "anello": "c14-M3-parole-semplici",
-   "file": "anelli/c14-M3-parole-semplici.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 3181,
+   "anello": "c14-T4-dio-sa",
+   "file": "anelli/c14-T4-dio-sa.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.0
   },
   {
    "car": 3860,
-   "anello": "c14-M3-parole-semplici",
-   "file": "anelli/c14-M3-parole-semplici.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c14-T5-una-notte-insonne",
+   "file": "anelli/c14-T5-una-notte-insonne.mp4",
+   "battuta_s": 3.333333,
+   "db": -16
   },
   {
    "car": 5047,
-   "anello": "c14-M3-parole-semplici",
-   "file": "anelli/c14-M3-parole-semplici.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c14-T6-non-so-spiegare",
+   "file": "anelli/c14-T6-non-so-spiegare.mp4",
+   "battuta_s": 4.0,
+   "db": -16.3
   },
   {
    "car": 6039,
-   "anello": "c14-M4-qualcuno-si-alza",
-   "file": "anelli/c14-M4-qualcuno-si-alza.mp4",
-   "battuta_s": 1.5,
-   "db": -9
-  },
-  {
-   "car": 6468,
-   "anello": "c14-M4-qualcuno-si-alza",
-   "file": "anelli/c14-M4-qualcuno-si-alza.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "anello": "c14-T7-elizabeth-parla",
+   "file": "anelli/c14-T7-elizabeth-parla.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.8
   },
   {
    "car": 7942,
-   "anello": "c14-M5-il-mormorio",
-   "file": "anelli/c14-M5-il-mormorio.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c14-T8-il-mormorio",
+   "file": "anelli/c14-T8-il-mormorio.mp4",
+   "battuta_s": 3.0,
+   "db": -7.8
   },
   {
    "car": 8961,
-   "anello": "c14-M6-le-palline-nere",
-   "file": "anelli/c14-M6-le-palline-nere.mp4",
-   "battuta_s": 1.764706,
-   "db": -9
+   "anello": "c14-T9-le-palline",
+   "file": "anelli/c14-T9-le-palline.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.0
+  },
+  {
+   "car": 9830,
+   "anello": "c14-T10-i-suoi-occhi-miti",
+   "file": "anelli/c14-T10-i-suoi-occhi-miti.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.7
   },
   {
    "car": 11074,
-   "anello": "c14-M7-sulla-paglia",
-   "file": "anelli/c14-M7-sulla-paglia.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c14-T11-nella-cella",
+   "file": "anelli/c14-T11-nella-cella.mp4",
+   "battuta_s": 4.0,
+   "db": -13.8
   },
   {
-   "car": 11380,
-   "anello": "c14-M7-sulla-paglia",
-   "file": "anelli/c14-M7-sulla-paglia.mp4",
-   "battuta_s": 1.714285,
-   "db": -12
+   "car": 12142,
+   "anello": "c14-T12-il-confessore",
+   "file": "anelli/c14-T12-il-confessore.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
   },
   {
    "car": 12873,
-   "anello": "c14-M7-sulla-paglia",
-   "file": "anelli/c14-M7-sulla-paglia.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
-  },
-  {
-   "car": 13340,
-   "anello": "c14-M8-tu-non-morirai",
-   "file": "anelli/c14-M8-tu-non-morirai.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c14-T13-in-cielo",
+   "file": "anelli/c14-T13-in-cielo.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.3
   },
   {
    "car": 13771,
-   "anello": "c14-M8-tu-non-morirai",
-   "file": "anelli/c14-M8-tu-non-morirai.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c14-T14-non-ho-piu-paura",
+   "file": "anelli/c14-T14-non-ho-piu-paura.mp4",
+   "battuta_s": 4.0,
+   "db": -12.6
   },
   {
-   "car": 14952,
-   "anello": "c14-M9-l-ultimo-saluto",
-   "file": "anelli/c14-M9-l-ultimo-saluto.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "car": 14190,
+   "anello": "c14-T15-un-angolo",
+   "file": "anelli/c14-T15-un-angolo.mp4",
+   "battuta_s": 3.636364,
+   "db": -11.9
   },
   {
    "car": 15295,
-   "anello": "c14-M9-l-ultimo-saluto",
-   "file": "anelli/c14-M9-l-ultimo-saluto.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c14-T16-mia-unica-amica",
+   "file": "anelli/c14-T16-mia-unica-amica.mp4",
+   "battuta_s": 2.5,
+   "db": -10.8
   },
   {
    "car": 16459,
-   "anello": "c14-M10-l-indomani",
-   "file": "anelli/c14-M10-l-indomani.mp4",
-   "battuta_s": 2.289744,
-   "db": -9,
+   "anello": "c14-T17-un-passo-in-tre",
+   "file": "anelli/c14-T17-un-passo-in-tre.mp4",
+   "battuta_s": 2.5,
+   "db": -17.8
+  },
+  {
+   "car": 17015,
+   "anello": "c14-T18-piangete",
+   "file": "anelli/c14-T18-piangete.mp4",
+   "battuta_s": 3.809524,
+   "db": -6.3
+  },
+  {
+   "car": 18004,
+   "anello": "c14-T19-due-tombe",
+   "file": "anelli/c14-T19-due-tombe.mp4",
+   "battuta_s": 2.727273,
+   "db": -15.3,
    "ripeti": false
   }
  ],
@@ -241,7 +388,7 @@
    "car_fine": 1068,
    "id": "D1",
    "file": "rumori/orologio_batte-9-lontano.mp4",
-   "db": -18.5,
+   "db": -23.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
@@ -250,120 +397,42 @@
    "nome": "Le undici"
   },
   {
-   "car": 1269,
-   "car_fine": 1980,
-   "id": "D2",
-   "file": "rumori/folla_mormora-3-lontano.mp4",
-   "db": -17.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "La gente la guarda"
-  },
-  {
-   "car": 2066,
-   "car_fine": 3180,
-   "id": "D3",
-   "file": "rumori/sedia-1.mp4",
-   "db": -11.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.39,
-   "durata_min_s": 1.67,
-   "nome": "Un testimone si alza"
-  },
-  {
    "car": 3126,
    "car_fine": 3204,
    "id": "D4",
    "file": "rumori/folla_mormora-2.mp4",
-   "db": -11.7,
+   "db": -15.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Un mormorio nell’aula"
-  },
-  {
-   "car": 4051,
-   "car_fine": 5046,
-   "id": "D5",
-   "file": "rumori/passi_pietra-3-lontano.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "La strada, quella notte"
-  },
-  {
-   "car": 4246,
-   "car_fine": 5046,
-   "id": "D6",
-   "file": "rumori/porta_ferro-3-lontano.mp4",
-   "db": -4.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.0,
-   "durata_min_s": 0.7,
-   "nome": "Le porte della città"
-  },
-  {
-   "car": 6426,
-   "car_fine": 6467,
-   "id": "D7",
-   "file": "rumori/abito-6.mp4",
-   "db": -11.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Elizabeth si alza"
   },
   {
    "car": 7942,
    "car_fine": 8960,
    "id": "D8",
    "file": "rumori/folla_mormora-3.mp4",
-   "db": -15.2,
+   "db": -15.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Un altro mormorio"
-  },
-  {
-   "car": 8743,
-   "car_fine": 8960,
-   "id": "D9",
-   "file": "rumori/passi_corsa-1-parte.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Corre fuori"
   },
   {
    "car": 8998,
    "car_fine": 9254,
    "id": "D10",
    "file": "rumori/passi_pietra-2.mp4",
-   "db": -1.2,
+   "db": -12.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Passi, di mattina"
   },
   {
@@ -371,12 +440,12 @@
    "car_fine": 10108,
    "id": "D11",
    "file": "rumori/porta_chiude-3.mp4",
-   "db": -12.4,
+   "db": -21.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_min_s": 0.91,
    "nome": "A casa"
   },
   {
@@ -384,91 +453,27 @@
    "car_fine": 11379,
    "id": "D12",
    "file": "rumori/porta_ferro-2.mp4",
-   "db": 0,
+   "db": -11.3,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
+   "durata_min_s": 0.62,
    "nome": "La porta della cella"
-  },
-  {
-   "car": 11706,
-   "car_fine": 11750,
-   "id": "D13",
-   "file": "rumori/singhiozzo-2.mp4",
-   "db": -15.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Justine piange"
-  },
-  {
-   "car": 12873,
-   "car_fine": 13339,
-   "id": "D14",
-   "file": "rumori/catene-1-lontano.mp4",
-   "db": -7.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Le catene ai polsi"
-  },
-  {
-   "car": 13771,
-   "car_fine": 14189,
-   "id": "D15",
-   "file": "rumori/catene-2-lontano.mp4",
-   "db": -5.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Un movimento, nelle catene"
-  },
-  {
-   "car": 14636,
-   "car_fine": 14758,
-   "id": "D16",
-   "file": "rumori/abito-2.mp4",
-   "db": -4.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Si avvicina"
-  },
-  {
-   "car": 16147,
-   "car_fine": 16458,
-   "id": "D17",
-   "file": "rumori/singhiozzo-3-lontano.mp4",
-   "db": -25.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Un abbraccio"
   },
   {
    "car": 16459,
    "car_fine": 17014,
    "id": "D18",
    "file": "rumori/campana-2-lontano.mp4",
-   "db": -18.1,
+   "db": -27.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una campana"
   }
- ]
+ ],
+ "cinema": []
 }

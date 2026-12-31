@@ -3,45 +3,107 @@
  "capitolo": 3,
  "titolo": "Lettera I",
  "caratteri": 7052,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1534,
-   "titolo": "La brezza del nord",
+   "c1": 350,
+   "titolo": "Una lettera da Pietroburgo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 350,
+   "c1": 769,
+   "titolo": "Una brezza dal nord",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
-   "c0": 1534,
-   "c1": 2964,
-   "titolo": "Il paese della luce eterna",
+   "c0": 769,
+   "c1": 1595,
+   "titolo": "Il paese della luce",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 2964,
-   "c1": 4238,
-   "titolo": "La biblioteca dello zio Thomas",
+   "c0": 1595,
+   "c1": 1976,
+   "titolo": "L’ago della bussola",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 1976,
+   "c1": 2662,
+   "titolo": "Come un bambino in barca",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2662,
+   "c1": 3030,
+   "titolo": "Un punto fermo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 3030,
+   "c1": 3694,
+   "titolo": "I libri dello zio Thomas",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
+   "c0": 3694,
+   "c1": 4238,
+   "titolo": "Un anno da poeta",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 4238,
-   "c1": 5748,
+   "c1": 5150,
    "titolo": "Le baleniere",
    "umore": "mare",
    "colore": "#5E9BB5"
   },
   {
+   "c0": 5150,
+   "c1": 5748,
+   "titolo": "Una voce che risponda",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 5748,
-   "c1": 7052,
-   "titolo": "«E quando tornerò?»",
+   "c1": 6309,
+   "titolo": "La slitta",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 6309,
+   "c1": 6825,
+   "titolo": "Quando tornerò?",
    "umore": "nostalgica",
    "colore": "#A98AA6"
+  },
+  {
+   "c0": 6825,
+   "c1": 7052,
+   "titolo": "Addio, Margaret",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
@@ -51,7 +113,107 @@
    "volume": [
     [
      0,
-     -0.9
+     -19.0
+    ],
+    [
+     320,
+     -19.0
+    ],
+    [
+     350,
+     -99
+    ],
+    [
+     2632,
+     -99
+    ],
+    [
+     2662,
+     -19.0
+    ],
+    [
+     4208,
+     -19.0
+    ],
+    [
+     4238,
+     -99
+    ],
+    [
+     6279,
+     -99
+    ],
+    [
+     6309,
+     -19.0
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     739,
+     -99
+    ],
+    [
+     769,
+     -30.5
+    ],
+    [
+     2632,
+     -30.5
+    ],
+    [
+     2662,
+     -99
+    ],
+    [
+     4208,
+     -99
+    ],
+    [
+     4238,
+     -30.5
+    ],
+    [
+     5120,
+     -30.5
+    ],
+    [
+     5150,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     320,
+     -99
+    ],
+    [
+     350,
+     -29.4
+    ],
+    [
+     739,
+     -29.4
+    ],
+    [
+     769,
+     -99
     ]
    ]
   }
@@ -59,38 +221,94 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c3-M1-la-brezza-del-nord",
-   "file": "anelli/c3-M1-la-brezza-del-nord.mp4",
+   "anello": "c3-T1-sto-bene",
+   "file": "anelli/c3-T1-sto-bene.mp4",
+   "battuta_s": 3.157895,
+   "db": -16.6
+  },
+  {
+   "car": 350,
+   "anello": "c3-T2-una-brezza",
+   "file": "anelli/c3-T2-una-brezza.mp4",
    "battuta_s": 2.727273,
-   "db": -9
+   "db": -14.8
   },
   {
-   "car": 1534,
-   "anello": "c3-M2-la-luce-eterna",
-   "file": "anelli/c3-M2-la-luce-eterna.mp4",
+   "car": 769,
+   "anello": "c3-T3-luce-eterna",
+   "file": "anelli/c3-T3-luce-eterna.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.3
+  },
+  {
+   "car": 1595,
+   "anello": "c3-T4-lago",
+   "file": "anelli/c3-T4-lago.mp4",
    "battuta_s": 2.857143,
-   "db": -9
+   "db": -14.3
   },
   {
-   "car": 2964,
-   "anello": "c3-M3-la-biblioteca-dello-zio",
-   "file": "anelli/c3-M3-la-biblioteca-dello-zio.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "car": 1976,
+   "anello": "c3-T5-una-barchetta",
+   "file": "anelli/c3-T5-una-barchetta.mp4",
+   "battuta_s": 2.5,
+   "db": -12.2
+  },
+  {
+   "car": 2662,
+   "anello": "c3-T6-un-punto-fermo",
+   "file": "anelli/c3-T6-un-punto-fermo.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.2
+  },
+  {
+   "car": 3030,
+   "anello": "c3-T7-i-libri-dello-zio",
+   "file": "anelli/c3-T7-i-libri-dello-zio.mp4",
+   "battuta_s": 3.0,
+   "db": -15.2
+  },
+  {
+   "car": 3694,
+   "anello": "c3-T8-un-anno-da-poeta",
+   "file": "anelli/c3-T8-un-anno-da-poeta.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.8
   },
   {
    "car": 4238,
-   "anello": "c3-M4-le-baleniere",
-   "file": "anelli/c3-M4-le-baleniere.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c3-T9-le-baleniere",
+   "file": "anelli/c3-T9-le-baleniere.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.2
+  },
+  {
+   "car": 5150,
+   "anello": "c3-T10-una-voce",
+   "file": "anelli/c3-T10-una-voce.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.7
   },
   {
    "car": 5748,
-   "anello": "c3-M5-quando-tornero",
-   "file": "anelli/c3-M5-quando-tornero.mp4",
-   "battuta_s": 2.554902,
-   "db": -9,
+   "anello": "c3-T11-la-slitta",
+   "file": "anelli/c3-T11-la-slitta.mp4",
+   "battuta_s": 2.068966,
+   "db": -10.6
+  },
+  {
+   "car": 6309,
+   "anello": "c3-T12-quando-tornero",
+   "file": "anelli/c3-T12-quando-tornero.mp4",
+   "battuta_s": 4.0,
+   "db": -16.6
+  },
+  {
+   "car": 6825,
+   "anello": "c3-T13-addio-margaret",
+   "file": "anelli/c3-T13-addio-margaret.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.6,
    "ripeti": false
   }
  ],
@@ -100,64 +318,51 @@
    "car_fine": 349,
    "id": "D1",
    "file": "rumori/penna_oca-5.mp4",
-   "db": -2.0,
+   "db": -15.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "La penna corre sul foglio"
   },
   {
-   "car": 385,
-   "car_fine": 2661,
+   "car": 400,
+   "car_fine": 560,
    "id": "D2",
    "file": "rumori/passi_neve-3.mp4",
-   "db": -5.0,
+   "db": -15.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "I suoi passi sulla neve, a Pietroburgo"
+   "durata_min_s": 5.0,
+   "nome": "I suoi passi sulla neve"
   },
   {
    "car": 3220,
    "car_fine": 3693,
    "id": "D3",
    "file": "rumori/foglio-4.mp4",
-   "db": -6.0,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "Le pagine dei libri di viaggi"
-  },
-  {
-   "car": 4435,
-   "car_fine": 5149,
-   "id": "D4",
-   "file": "rumori/vele-1-lontano.mp4",
-   "db": -10.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Le vele di una baleniera"
   },
   {
    "car": 5808,
    "car_fine": 6308,
    "id": "D5",
    "file": "rumori/slitta_neve-4.mp4",
-   "db": -2.6,
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
+   "durata_min_s": 6.0,
    "nome": "I sonagli di una slitta"
   },
   {
@@ -165,13 +370,14 @@
    "car_fine": 7045,
    "id": "D6",
    "file": "rumori/lettera_apre-2.mp4",
-   "db": -4.5,
+   "db": -16.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Piega la lettera"
   }
- ]
+ ],
+ "cinema": []
 }

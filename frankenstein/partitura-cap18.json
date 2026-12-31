@@ -3,50 +3,91 @@
  "capitolo": 18,
  "titolo": "Capitolo XII",
  "caratteri": 12010,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 528,
+   "titolo": "Sulla paglia",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 528,
+   "c1": 1198,
+   "titolo": "La vita nella casetta",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1198,
    "c1": 2119,
-   "titolo": "La mia paglia",
+   "titolo": "Perché piangono?",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2119,
+   "c1": 2998,
+   "titolo": "La povertà",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 2119,
+   "c0": 2998,
    "c1": 3718,
-   "titolo": "La legna, di notte",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "titolo": "La legna nella notte",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 3718,
    "c1": 5126,
-   "titolo": "Una scienza divina",
+   "titolo": "Le prime parole",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
    "c0": 5126,
+   "c1": 6296,
+   "titolo": "L’inverno con loro",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6296,
    "c1": 7095,
-   "titolo": "Il fiore bianco",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "Un piccolo fiore bianco",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 7095,
+   "c1": 7979,
+   "titolo": "I segni sulla carta",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 7979,
    "c1": 8492,
-   "titolo": "Nella pozza",
+   "titolo": "Una pozza trasparente",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 8492,
    "c1": 10012,
-   "titolo": "La terra nera",
+   "titolo": "Il sole più caldo",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
@@ -60,37 +101,39 @@
   {
    "c0": 11343,
    "c1": 12010,
-   "titolo": "Felice, felice terra",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "La primavera",
+   "umore": "estate",
+   "colore": "#C48B3F"
   }
  ],
  "letti": [
   {
-   "id": "A1",
-   "file": "rumori/L_vento_interno-1.mp4",
-   "volume": [
-    [
-     0,
-     -29.7
-    ],
-    [
-     2119,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A2",
+   "id": "A6",
    "file": "rumori/L_bosco_notte-1.mp4",
    "volume": [
     [
      0,
+     -32.7
+    ],
+    [
+     498,
+     -32.7
+    ],
+    [
+     528,
      -99
     ],
     [
-     3180,
-     -30.2
+     2968,
+     -99
+    ],
+    [
+     2998,
+     -32.7
+    ],
+    [
+     3312,
+     -32.7
     ],
     [
      3342,
@@ -107,8 +150,16 @@
      -99
     ],
     [
+     5096,
+     -99
+    ],
+    [
      5126,
-     -27.6
+     -32.1
+    ],
+    [
+     7065,
+     -32.1
     ],
     [
      7095,
@@ -125,8 +176,32 @@
      -99
     ],
     [
+     498,
+     -99
+    ],
+    [
+     528,
+     -24.5
+    ],
+    [
+     2968,
+     -24.5
+    ],
+    [
+     2998,
+     -99
+    ],
+    [
+     8462,
+     -99
+    ],
+    [
      8492,
-     -21.9
+     -24.5
+    ],
+    [
+     9982,
+     -24.5
     ],
     [
      10012,
@@ -143,8 +218,12 @@
      -99
     ],
     [
+     11313,
+     -99
+    ],
+    [
      11343,
-     -21.4
+     -18.1
     ]
    ]
   }
@@ -152,244 +231,170 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c18-M1-sulla-mia-paglia",
-   "file": "anelli/c18-M1-sulla-mia-paglia.mp4",
-   "battuta_s": 3.409091,
-   "db": -12
+   "anello": "c18-T1-sulla-paglia",
+   "file": "anelli/c18-T1-sulla-paglia.mp4",
+   "battuta_s": 2.727273,
+   "db": -17.8
+  },
+  {
+   "car": 528,
+   "anello": "c18-T2-una-giornata-uguale",
+   "file": "anelli/c18-T2-una-giornata-uguale.mp4",
+   "battuta_s": 1.956522,
+   "db": -14.3
+  },
+  {
+   "car": 1198,
+   "anello": "c18-T3-le-lacrime",
+   "file": "anelli/c18-T3-le-lacrime.mp4",
+   "battuta_s": 2.608696,
+   "db": -16
   },
   {
    "car": 2119,
-   "anello": "c18-M2-la-legna-nella-notte",
-   "file": "anelli/c18-M2-la-legna-nella-notte.mp4",
-   "battuta_s": 3.125,
-   "db": -12
+   "anello": "c18-T4-il-pane",
+   "file": "anelli/c18-T4-il-pane.mp4",
+   "battuta_s": 2.368421,
+   "db": -17.5
+  },
+  {
+   "car": 2998,
+   "anello": "c18-T5-la-catasta",
+   "file": "anelli/c18-T5-la-catasta.mp4",
+   "battuta_s": 2.5,
+   "db": -12.6
   },
   {
    "car": 3718,
-   "anello": "c18-M3-una-scienza-divina",
-   "file": "anelli/c18-M3-una-scienza-divina.mp4",
-   "battuta_s": 3.26087,
-   "db": -12
+   "anello": "c18-T6-quattro-parole",
+   "file": "anelli/c18-T6-quattro-parole.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.6
   },
   {
    "car": 5126,
-   "anello": "c18-M4-il-fiore-bianco",
-   "file": "anelli/c18-M4-il-fiore-bianco.mp4",
-   "battuta_s": 3.333333,
-   "db": -12
+   "anello": "c18-T7-linverno",
+   "file": "anelli/c18-T7-linverno.mp4",
+   "battuta_s": 2.5,
+   "db": -15.0
+  },
+  {
+   "car": 6296,
+   "anello": "c18-T8-un-fiore-bianco",
+   "file": "anelli/c18-T8-un-fiore-bianco.mp4",
+   "battuta_s": 2.25,
+   "db": -14.3
   },
   {
    "car": 7095,
-   "anello": "c18-M5-nella-pozza",
-   "file": "anelli/c18-M5-nella-pozza.mp4",
-   "battuta_s": 3.571429,
-   "db": -12
+   "anello": "c18-T9-i-segni-sulla-carta",
+   "file": "anelli/c18-T9-i-segni-sulla-carta.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.6
+  },
+  {
+   "car": 7979,
+   "anello": "c18-T10-una-pozza",
+   "file": "anelli/c18-T10-una-pozza.mp4",
+   "battuta_s": 4.0,
+   "db": -10.8
   },
   {
    "car": 8492,
-   "anello": "c18-M6-la-terra-nera",
-   "file": "anelli/c18-M6-la-terra-nera.mp4",
-   "battuta_s": 3.0,
-   "db": -12
+   "anello": "c18-T11-il-sentiero",
+   "file": "anelli/c18-T11-il-sentiero.mp4",
+   "battuta_s": 1.875,
+   "db": -13.6
   },
   {
    "car": 10012,
-   "anello": "c18-M7-mille-quadri",
-   "file": "anelli/c18-M7-mille-quadri.mp4",
-   "battuta_s": 3.409091,
-   "db": -12
+   "anello": "c18-T12-mille-quadri",
+   "file": "anelli/c18-T12-mille-quadri.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.6
   },
   {
    "car": 11343,
-   "anello": "c18-M8-felice-terra",
-   "file": "anelli/c18-M8-felice-terra.mp4",
-   "battuta_s": 2.466667,
-   "db": -12,
+   "anello": "c18-T13-felice-terra",
+   "file": "anelli/c18-T13-felice-terra.mp4",
+   "battuta_s": 2.857143,
+   "db": -9.4
+  },
+  {
+   "car": 11792,
+   "anello": "c18-T14-i-raggi-di-speranza",
+   "file": "anelli/c18-T14-i-raggi-di-speranza.mp4",
+   "battuta_s": 3.0,
+   "db": -10.8,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 1,
-   "car_fine": 527,
-   "id": "D1",
-   "file": "rumori/abito-6.mp4",
-   "db": -15.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Si gira sulla paglia"
-  },
-  {
-   "car": 1279,
-   "car_fine": 2118,
-   "id": "D2",
-   "file": "rumori/singhiozzo-2-lontano.mp4",
-   "db": -19.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Piangono, di là"
-  },
-  {
    "car": 2367,
    "car_fine": 2693,
    "id": "D3",
    "file": "rumori/mucca-2-fuori.mp4",
-   "db": -22.8,
+   "db": -27.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_min_s": 4.0,
    "nome": "L’unica mucca"
-  },
-  {
-   "car": 3263,
-   "car_fine": 3341,
-   "id": "D4",
-   "file": "rumori/legna_spacca-3.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "Spacca la legna, di notte"
   },
   {
    "car": 3401,
    "car_fine": 3717,
    "id": "D5",
    "file": "rumori/legna_cade-1.mp4",
-   "db": -9.8,
+   "db": -16.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "La catasta"
-  },
-  {
-   "car": 4587,
-   "car_fine": 5125,
-   "id": "D6",
-   "file": "rumori/fuoco_legna-4-fuori.mp4",
-   "db": -12.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Fuoco"
-  },
-  {
-   "car": 5127,
-   "car_fine": 6295,
-   "id": "D7",
-   "file": "rumori/passi_neve-3-lontano.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi nella neve"
-  },
-  {
-   "car": 6605,
-   "car_fine": 7094,
-   "id": "D8",
-   "file": "rumori/scavo-2-lontano.mp4",
-   "db": -6.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.99,
-   "durata_min_s": 4.19,
-   "nome": "Spala il sentiero"
-  },
-  {
-   "car": 7259,
-   "car_fine": 7978,
-   "id": "D9",
-   "file": "rumori/foglio-2-fuori.mp4",
-   "db": -11.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "I segni sulla carta"
   },
   {
    "car": 8125,
    "car_fine": 8491,
    "id": "D10",
-   "file": "rumori/goccia-1.mp4",
-   "db": -9.2,
+   "file": "rumori/goccia-1-morbida.mp4",
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.99,
-   "durata_min_s": 4.19,
+   "durata_min_s": 5.99,
    "nome": "Una goccia nella pozza"
-  },
-  {
-   "car": 9087,
-   "car_fine": 9263,
-   "id": "D11",
-   "file": "rumori/pioggia_vetri-1-fuori.mp4",
-   "db": -19.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.99,
-   "durata_min_s": 4.19,
-   "nome": "Piove"
   },
   {
    "car": 9539,
    "car_fine": 10011,
    "id": "D12",
    "file": "rumori/civetta-2-lontano.mp4",
-   "db": -20.9,
+   "db": -25.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "Una civetta"
-  },
-  {
-   "car": 10442,
-   "car_fine": 10824,
-   "id": "D13",
-   "file": "rumori/passi_legno-1-fuori.mp4",
-   "db": -9.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Passi, di là dalla parete"
   },
   {
    "car": 11598,
    "car_fine": 12009,
    "id": "D14",
    "file": "rumori/tordo-3.mp4",
-   "db": -14.9,
+   "db": -16.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Il tordo, più allegro"
   }
- ]
+ ],
+ "cinema": []
 }

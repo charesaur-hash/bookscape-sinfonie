@@ -3,87 +3,121 @@
  "capitolo": 21,
  "titolo": "Capitolo XV",
  "caratteri": 17728,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1271,
-   "titolo": "La valigia di cuoio",
+   "c1": 992,
+   "titolo": "Una valigia nel bosco",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 1271,
-   "c1": 3072,
-   "titolo": "Un libro che fa piangere",
+   "c0": 992,
+   "c1": 2398,
+   "titolo": "Un libro triste",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 3072,
-   "c1": 4644,
-   "titolo": "Gli eroi antichi",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 4644,
-   "c1": 5670,
-   "titolo": "Come Adamo",
+   "c0": 2398,
+   "c1": 3072,
+   "titolo": "Chi ero?",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 3072,
+   "c1": 4644,
+   "titolo": "Pensieri alti",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 4644,
+   "c1": 5670,
+   "titolo": "Il Paradiso perduto",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 5670,
    "c1": 7094,
-   "titolo": "Il diario",
+   "titolo": "Le carte nella tasca",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
    "c0": 7094,
+   "c1": 8732,
+   "titolo": "La felicità degli altri",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 8732,
    "c1": 9359,
-   "titolo": "Nessuna Eva",
+   "titolo": "Sognare un paradiso",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
    "c0": 9359,
    "c1": 11492,
-   "titolo": "Un ciclo di stagioni",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "Il giro delle stagioni",
+   "umore": "natura",
+   "colore": "#8FAE8A"
   },
   {
    "c0": 11492,
-   "c1": 12774,
-   "titolo": "L’ora della prova",
+   "c1": 12113,
+   "titolo": "Il vecchio resta solo",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
+   "c0": 12113,
+   "c1": 12774,
+   "titolo": "L’ora della prova",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
    "c0": 12774,
    "c1": 15150,
-   "titolo": "«Sono un viaggiatore»",
+   "titolo": "Entrate",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
    "c0": 15150,
    "c1": 16389,
-   "titolo": "La prima voce gentile",
+   "titolo": "La voce della gentilezza",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
    "c0": 16389,
+   "c1": 16942,
+   "titolo": "Il momento della decisione",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 16942,
    "c1": 17728,
-   "titolo": "«Ora è il momento!»",
-   "umore": "pericolo",
-   "colore": "#3E8580"
+   "titolo": "La porta",
+   "umore": "tempesta",
+   "colore": "#4A6491"
   }
  ],
  "letti": [
@@ -96,29 +130,77 @@
      -99
     ],
     [
-     606,
-     -29.6
+     576,
+     -99
     ],
     [
-     1271,
+     606,
+     -28.5
+    ],
+    [
+     3042,
+     -28.5
+    ],
+    [
+     3072,
+     -99
+    ],
+    [
+     5640,
+     -99
+    ],
+    [
+     5670,
+     -28.5
+    ],
+    [
+     7064,
+     -28.5
+    ],
+    [
+     7094,
      -99
     ]
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_vento_interno-2.mp4",
+   "id": "A5",
+   "file": "rumori/L_campagna-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     7094,
-     -26.2
+     3042,
+     -99
     ],
     [
-     9359,
+     3072,
+     -26.9
+    ],
+    [
+     5640,
+     -26.9
+    ],
+    [
+     5670,
+     -99
+    ],
+    [
+     7064,
+     -99
+    ],
+    [
+     7094,
+     -26.9
+    ],
+    [
+     8702,
+     -26.9
+    ],
+    [
+     8732,
      -99
     ]
    ]
@@ -132,11 +214,19 @@
      -99
     ],
     [
-     9359,
-     -22.7
+     9329,
+     -99
     ],
     [
-     10703,
+     9359,
+     -31.1
+    ],
+    [
+     11462,
+     -31.1
+    ],
+    [
+     11492,
      -99
     ]
    ]
@@ -150,8 +240,20 @@
      -99
     ],
     [
+     12744,
+     -99
+    ],
+    [
      12774,
-     -4.9
+     -16.1
+    ],
+    [
+     16912,
+     -16.1
+    ],
+    [
+     16942,
+     -99
     ]
    ]
   }
@@ -159,186 +261,156 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c21-M1-la-valigia-di-cuoio",
-   "file": "anelli/c21-M1-la-valigia-di-cuoio.mp4",
-   "battuta_s": 3.191489,
-   "db": -12
+   "anello": "c21-T1-nel-bosco-una-valigia",
+   "file": "anelli/c21-T1-nel-bosco-una-valigia.mp4",
+   "battuta_s": 2.25,
+   "db": -16.6
   },
   {
-   "car": 1271,
-   "anello": "c21-M2-werther",
-   "file": "anelli/c21-M2-werther.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "car": 992,
+   "anello": "c21-T2-werther",
+   "file": "anelli/c21-T2-werther.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.5
+  },
+  {
+   "car": 2398,
+   "anello": "c21-T3-chi-ero",
+   "file": "anelli/c21-T3-chi-ero.mp4",
+   "battuta_s": 3.809524,
+   "db": -12.8
   },
   {
    "car": 3072,
-   "anello": "c21-M3-gli-eroi-antichi",
-   "file": "anelli/c21-M3-gli-eroi-antichi.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c21-T4-plutarco",
+   "file": "anelli/c21-T4-plutarco.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.1
   },
   {
    "car": 4644,
-   "anello": "c21-M4-come-adamo",
-   "file": "anelli/c21-M4-come-adamo.mp4",
-   "battuta_s": 3.658537,
-   "db": -12
+   "anello": "c21-T5-un-corale",
+   "file": "anelli/c21-T5-un-corale.mp4",
+   "battuta_s": 4.137931,
+   "db": -10.8
   },
   {
    "car": 5670,
-   "anello": "c21-M5-il-diario",
-   "file": "anelli/c21-M5-il-diario.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c21-T6-un-diario",
+   "file": "anelli/c21-T6-un-diario.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.9
   },
   {
    "car": 7094,
-   "anello": "c21-M6-nessuna-eva",
-   "file": "anelli/c21-M6-nessuna-eva.mp4",
-   "battuta_s": 3.409091,
-   "db": -12
+   "anello": "c21-T7-la-mia-ombra",
+   "file": "anelli/c21-T7-la-mia-ombra.mp4",
+   "battuta_s": 2.25,
+   "db": -15.0
+  },
+  {
+   "car": 8732,
+   "anello": "c21-T8-i-campi-del-paradiso",
+   "file": "anelli/c21-T8-i-campi-del-paradiso.mp4",
+   "battuta_s": 4.0,
+   "db": -15.8
   },
   {
    "car": 9359,
-   "anello": "c21-M7-l-autunno",
-   "file": "anelli/c21-M7-l-autunno.mp4",
-   "battuta_s": 3.26087,
-   "db": -12
+   "anello": "c21-T9-un-ciclo-intero",
+   "file": "anelli/c21-T9-un-ciclo-intero.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.3
   },
   {
    "car": 11492,
-   "anello": "c21-M8-l-ora-della-prova",
-   "file": "anelli/c21-M8-l-ora-della-prova.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "anello": "c21-T10-piu-dolci-e-piu-tristi",
+   "file": "anelli/c21-T10-piu-dolci-e-piu-tristi.mp4",
+   "battuta_s": 2.608696,
+   "db": -14.5
+  },
+  {
+   "car": 12113,
+   "anello": "c21-T11-davanti-alla-porta",
+   "file": "anelli/c21-T11-davanti-alla-porta.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.2
   },
   {
    "car": 12774,
-   "anello": "c21-M9-un-viandante",
-   "file": "anelli/c21-M9-un-viandante.mp4",
-   "battuta_s": 3.571429,
-   "db": -12
+   "anello": "c21-T12-entrate",
+   "file": "anelli/c21-T12-entrate.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.5
   },
   {
    "car": 15150,
-   "anello": "c21-M10-la-prima-voce-gentile",
-   "file": "anelli/c21-M10-la-prima-voce-gentile.mp4",
-   "battuta_s": 3.75,
-   "db": -12
+   "anello": "c21-T13-siete-sincero",
+   "file": "anelli/c21-T13-siete-sincero.mp4",
+   "battuta_s": 3.636364,
+   "db": -11.3
   },
   {
    "car": 16389,
-   "anello": "c21-M11-ora-e-il-momento",
-   "file": "anelli/c21-M11-ora-e-il-momento.mp4",
-   "battuta_s": 3.430769,
-   "db": -12,
+   "anello": "c21-T14-la-prova",
+   "file": "anelli/c21-T14-la-prova.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.6
+  },
+  {
+   "car": 16942,
+   "anello": "c21-T15-la-porta-si-apre",
+   "file": "anelli/c21-T15-la-porta-si-apre.mp4",
+   "battuta_s": 2.727273,
+   "db": -6.1
+  },
+  {
+   "car": 17437,
+   "anello": "c21-T16-un-passo-indietro",
+   "file": "anelli/c21-T16-un-passo-indietro.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.3,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 734,
-   "car_fine": 1270,
-   "id": "D1",
-   "file": "rumori/baule-4.mp4",
-   "db": -13.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "La valigia si apre"
-  },
-  {
-   "car": 1324,
-   "car_fine": 2397,
-   "id": "D2",
-   "file": "rumori/foglio-4.mp4",
-   "db": -8.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Gira le pagine"
-  },
-  {
-   "car": 2933,
-   "car_fine": 3071,
-   "id": "D3",
-   "file": "rumori/respiro_malato-2-lontano.mp4",
-   "db": -18.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Un respiro"
-  },
-  {
    "car": 3073,
    "car_fine": 4643,
    "id": "D4",
    "file": "rumori/foglio-2.mp4",
-   "db": -2.7,
+   "db": -4.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_min_s": 2.2,
    "nome": "Il secondo libro"
-  },
-  {
-   "car": 4645,
-   "car_fine": 5669,
-   "id": "D5",
-   "file": "rumori/foglio-3.mp4",
-   "db": -2.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "Il terzo libro"
   },
   {
    "car": 5770,
    "car_fine": 7093,
    "id": "D6",
    "file": "rumori/lettera_apre-3.mp4",
-   "db": -9.8,
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Le carte nella tasca"
-  },
-  {
-   "car": 6631,
-   "car_fine": 7093,
-   "id": "D7",
-   "file": "rumori/tavolo_colpo-4-lontano.mp4",
-   "db": -13.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
-   "nome": "Un colpo sul legno"
   },
   {
    "car": 8052,
    "car_fine": 8731,
    "id": "D8",
    "file": "rumori/risate-2-lontano.mp4",
-   "db": -19.5,
+   "db": -23.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Ridono, di là"
   },
   {
@@ -346,12 +418,12 @@
    "car_fine": 8731,
    "id": "D9",
    "file": "rumori/goccia-2.mp4",
-   "db": -8.1,
+   "db": -10.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.85,
-   "durata_min_s": 4.09,
+   "durata_min_s": 5.85,
    "nome": "L’acqua"
   },
   {
@@ -359,143 +431,40 @@
    "car_fine": 10702,
    "id": "D10",
    "file": "rumori/ramo-1-lontano.mp4",
-   "db": -2.8,
+   "db": -6.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.77,
-   "durata_min_s": 0.54,
+   "durata_min_s": 0.77,
    "nome": "Le foglie"
-  },
-  {
-   "car": 10478,
-   "car_fine": 10702,
-   "id": "D11",
-   "file": "rumori/passi_legno-1-fuori.mp4",
-   "db": -9.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Qualcuno alla porta"
-  },
-  {
-   "car": 11622,
-   "car_fine": 12112,
-   "id": "D12",
-   "file": "rumori/porta_chiude-2-fuori.mp4",
-   "db": -11.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.55,
-   "durata_min_s": 0.39,
-   "nome": "Escono tutti"
-  },
-  {
-   "car": 12543,
-   "car_fine": 12726,
-   "id": "D13",
-   "file": "rumori/pietra_muove-2.mp4",
-   "db": -14.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Toglie le assi"
   },
   {
    "car": 12728,
    "car_fine": 12773,
    "id": "D14",
    "file": "rumori/bussa-4.mp4",
-   "db": -5.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
-   "nome": "Bussa"
-  },
-  {
-   "car": 13268,
-   "car_fine": 13433,
-   "id": "D15",
-   "file": "rumori/sedia-1.mp4",
-   "db": -15.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.39,
-   "durata_min_s": 1.67,
-   "nome": "Si siede"
-  },
-  {
-   "car": 13800,
-   "car_fine": 14067,
-   "id": "D16",
-   "file": "rumori/fuoco_legna-3-lontano.mp4",
-   "db": -4.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il fuoco"
-  },
-  {
-   "car": 15151,
-   "car_fine": 15540,
-   "id": "D17",
-   "file": "rumori/sedia-3.mp4",
    "db": -12.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Il vecchio si volta"
-  },
-  {
-   "car": 16641,
-   "car_fine": 16941,
-   "id": "D18",
-   "file": "rumori/singhiozzo-5-lontano.mp4",
-   "db": -25.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Singhiozza"
+   "durata_max_s": 0.62,
+   "durata_min_s": 0.62,
+   "nome": "Bussa"
   },
   {
    "car": 17006,
    "car_fine": 17727,
    "id": "D19",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -6.2,
+   "db": -9.4,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
+   "durata_min_s": 0.87,
    "nome": "La porta"
-  },
-  {
-   "car": 17396,
-   "car_fine": 17727,
-   "id": "D20",
-   "file": "rumori/colpo_sordo-1.mp4",
-   "db": -3.8,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 1.19,
-   "durata_min_s": 0.83,
-   "nome": "Il bastone"
   }
- ]
+ ],
+ "cinema": []
 }

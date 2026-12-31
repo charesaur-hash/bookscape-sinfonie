@@ -3,73 +3,129 @@
  "capitolo": 20,
  "titolo": "Capitolo XIV",
  "caratteri": 10506,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
+   "c1": 830,
+   "titolo": "La storia dei De Lacey",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 830,
    "c1": 1387,
-   "titolo": "Una famiglia di Parigi",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Un mercante in prigione",
+   "umore": "pericolo",
+   "colore": "#3E8580"
   },
   {
    "c0": 1387,
-   "c1": 2844,
-   "titolo": "Una finestra con le sbarre",
+   "c1": 2472,
+   "titolo": "Il voto di Felix",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 2844,
-   "c1": 4749,
-   "titolo": "Le lettere di Safie",
+   "c0": 2472,
+   "c1": 3691,
+   "titolo": "Promesse e lettere",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
+   "c0": 3691,
+   "c1": 4749,
+   "titolo": "La madre di Safie",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
    "c0": 4749,
-   "c1": 6502,
-   "titolo": "Verso il mare",
+   "c1": 5393,
+   "titolo": "Una notte di fuga",
+   "umore": "tempesta",
+   "colore": "#4A6491"
+  },
+  {
+   "c0": 5393,
+   "c1": 5865,
+   "titolo": "Livorno",
    "umore": "mare",
    "colore": "#5E9BB5"
   },
   {
+   "c0": 5865,
+   "c1": 6502,
+   "titolo": "I piani del mercante",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
    "c0": 6502,
-   "c1": 8467,
-   "titolo": "L’esilio",
+   "c1": 7540,
+   "titolo": "Le notizie da Parigi",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 7540,
+   "c1": 8467,
+   "titolo": "Un misero rifugio",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 8467,
+   "c1": 9353,
+   "titolo": "Un ordine",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 9353,
    "c1": 9957,
-   "titolo": "Safie decide",
+   "titolo": "Una decisione",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 9957,
    "c1": 10506,
-   "titolo": "Sola",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "titolo": "L’ultima parte del viaggio",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     244,
+     -99
+    ],
+    [
      274,
-     -17.4
+     -27.2
+    ],
+    [
+     1357,
+     -27.2
     ],
     [
      1387,
@@ -78,16 +134,24 @@
    ]
   },
   {
-   "id": "A2",
-   "file": "rumori/L_prigione-1.mp4",
+   "id": "A5",
+   "file": "rumori/L_bosco_notte-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     1680,
-     -16.8
+     1879,
+     -99
+    ],
+    [
+     1909,
+     -28.8
+    ],
+    [
+     2442,
+     -28.8
     ],
     [
      2472,
@@ -104,11 +168,35 @@
      -99
     ],
     [
-     5394,
-     -23.2
+     5363,
+     -99
+    ],
+    [
+     5393,
+     -26.0
+    ],
+    [
+     6472,
+     -26.0
     ],
     [
      6502,
+     -99
+    ],
+    [
+     8809,
+     -99
+    ],
+    [
+     8839,
+     -26.0
+    ],
+    [
+     9323,
+     -26.0
+    ],
+    [
+     9353,
      -99
     ]
    ]
@@ -122,11 +210,71 @@
      -99
     ],
     [
+     7510,
+     -99
+    ],
+    [
      7540,
-     -21.8
+     -27.4
+    ],
+    [
+     8437,
+     -27.4
     ],
     [
      8467,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2442,
+     -99
+    ],
+    [
+     2472,
+     -14.3
+    ],
+    [
+     4719,
+     -14.3
+    ],
+    [
+     4749,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4719,
+     -99
+    ],
+    [
+     4749,
+     -22.4
+    ],
+    [
+     5363,
+     -22.4
+    ],
+    [
+     5393,
      -99
     ]
    ]
@@ -135,52 +283,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c20-M1-una-famiglia-di-parigi",
-   "file": "anelli/c20-M1-una-famiglia-di-parigi.mp4",
-   "battuta_s": 2.0,
-   "db": -12
+   "anello": "c20-T1-una-storia",
+   "file": "anelli/c20-T1-una-storia.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 830,
+   "anello": "c20-T2-il-mercante",
+   "file": "anelli/c20-T2-il-mercante.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.4
   },
   {
    "car": 1387,
-   "anello": "c20-M2-le-sbarre",
-   "file": "anelli/c20-M2-le-sbarre.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c20-T3-allinferriata",
+   "file": "anelli/c20-T3-allinferriata.mp4",
+   "battuta_s": 3.157895,
+   "db": -12.2
   },
   {
-   "car": 2844,
-   "anello": "c20-M3-le-lettere-di-safie",
-   "file": "anelli/c20-M3-le-lettere-di-safie.mp4",
-   "battuta_s": 2.857143,
-   "db": -12
+   "car": 2472,
+   "anello": "c20-T4-le-lettere",
+   "file": "anelli/c20-T4-le-lettere.mp4",
+   "battuta_s": 3.0,
+   "db": -13.6
+  },
+  {
+   "car": 3691,
+   "anello": "c20-T5-una-madre-libera",
+   "file": "anelli/c20-T5-una-madre-libera.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.1
   },
   {
    "car": 4749,
-   "anello": "c20-M4-verso-il-mare",
-   "file": "anelli/c20-M4-verso-il-mare.mp4",
-   "battuta_s": 2.608696,
-   "db": -12
+   "anello": "c20-T6-la-fuga",
+   "file": "anelli/c20-T6-la-fuga.mp4",
+   "battuta_s": 1.904762,
+   "db": -7.1
+  },
+  {
+   "car": 5393,
+   "anello": "c20-T7-livorno",
+   "file": "anelli/c20-T7-livorno.mp4",
+   "battuta_s": 3.0,
+   "db": -12.2
+  },
+  {
+   "car": 5865,
+   "anello": "c20-T8-altri-piani",
+   "file": "anelli/c20-T8-altri-piani.mp4",
+   "battuta_s": 3.0,
+   "db": -15.0
   },
   {
    "car": 6502,
-   "anello": "c20-M5-l-esilio",
-   "file": "anelli/c20-M5-l-esilio.mp4",
-   "battuta_s": 2.25,
-   "db": -12
+   "anello": "c20-T9-la-notizia",
+   "file": "anelli/c20-T9-la-notizia.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.9
+  },
+  {
+   "car": 7540,
+   "anello": "c20-T10-il-rifugio",
+   "file": "anelli/c20-T10-il-rifugio.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.3
   },
   {
    "car": 8467,
-   "anello": "c20-M6-safie-decide",
-   "file": "anelli/c20-M6-safie-decide.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "anello": "c20-T11-un-ordine",
+   "file": "anelli/c20-T11-un-ordine.mp4",
+   "battuta_s": 2.727273,
+   "db": -10.4
+  },
+  {
+   "car": 9353,
+   "anello": "c20-T12-safie-decide",
+   "file": "anelli/c20-T12-safie-decide.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.9
   },
   {
    "car": 9957,
-   "anello": "c20-M7-sola",
-   "file": "anelli/c20-M7-sola.mp4",
-   "battuta_s": 3.653333,
-   "db": -12,
+   "anello": "c20-T13-venti-leghe",
+   "file": "anelli/c20-T13-venti-leghe.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.3
+  },
+  {
+   "car": 10291,
+   "anello": "c20-T14-la-porta",
+   "file": "anelli/c20-T14-la-porta.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.8,
    "ripeti": false
   }
  ],
@@ -190,90 +387,38 @@
    "car_fine": 1386,
    "id": "D1",
    "file": "rumori/porta_ferro-1-lontano.mp4",
-   "db": -10.5,
+   "db": -10.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.92,
-   "durata_min_s": 2.04,
+   "durata_min_s": 2.92,
    "nome": "La prigione"
-  },
-  {
-   "car": 1216,
-   "car_fine": 1386,
-   "id": "D2",
-   "file": "rumori/folla_mormora-2-lontano.mp4",
-   "db": -22.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "La città mormora"
-  },
-  {
-   "car": 1825,
-   "car_fine": 2471,
-   "id": "D3",
-   "file": "rumori/catene-1-lontano.mp4",
-   "db": -11.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Catene, dietro la finestra"
-  },
-  {
-   "car": 2979,
-   "car_fine": 3331,
-   "id": "D4",
-   "file": "rumori/penna_oca-1.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Lei scrive"
   },
   {
    "car": 3470,
    "car_fine": 3690,
    "id": "D5",
    "file": "rumori/lettera_apre-1.mp4",
-   "db": -7.7,
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Le lettere, conservate"
-  },
-  {
-   "car": 4823,
-   "car_fine": 5175,
-   "id": "D6",
-   "file": "rumori/passi_pietra-2-lontano.mp4",
-   "db": -6.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Passi, di notte"
   },
   {
    "car": 5204,
    "car_fine": 5392,
    "id": "D7",
    "file": "rumori/carrozza_passa-4.mp4",
-   "db": -12.4,
+   "db": -12.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una carrozza, veloce"
   },
   {
@@ -281,91 +426,40 @@
    "car_fine": 5864,
    "id": "D8",
    "file": "rumori/gabbiani-1-lontano.mp4",
-   "db": -18.3,
+   "db": -22.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Gabbiani, a Livorno"
-  },
-  {
-   "car": 6681,
-   "car_fine": 7353,
-   "id": "D9",
-   "file": "rumori/porta_ferro-2.mp4",
-   "db": -2.6,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
-   "nome": "Un’altra cella"
-  },
-  {
-   "car": 7944,
-   "car_fine": 8033,
-   "id": "D10",
-   "file": "rumori/monete-1.mp4",
-   "db": -9.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.22,
-   "durata_min_s": 0.85,
-   "nome": "Poche monete"
   },
   {
    "car": 8775,
    "car_fine": 8838,
    "id": "D11",
    "file": "rumori/porta_sbatte-1.mp4",
-   "db": -4.6,
+   "db": -14.6,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 0.68,
-   "durata_min_s": 0.48,
+   "durata_min_s": 0.68,
    "nome": "Una porta"
-  },
-  {
-   "car": 9067,
-   "car_fine": 9352,
-   "id": "D12",
-   "file": "rumori/vele-1-lontano.mp4",
-   "db": -13.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Una nave pronta"
-  },
-  {
-   "car": 9751,
-   "car_fine": 9956,
-   "id": "D13",
-   "file": "rumori/monete_conta-1.mp4",
-   "db": -5.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.48,
-   "durata_min_s": 3.14,
-   "nome": "Quello che porta con sé"
   },
   {
    "car": 9932,
    "car_fine": 10033,
    "id": "D14",
    "file": "rumori/carrozza_parte-1.mp4",
-   "db": -12.8,
+   "db": -18.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Parte"
   }
- ]
+ ],
+ "cinema": []
 }

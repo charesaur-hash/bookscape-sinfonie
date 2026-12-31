@@ -3,48 +3,103 @@
  "capitolo": 25,
  "titolo": "Capitolo XIX",
  "caratteri": 15068,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1304,
+   "c1": 995,
    "titolo": "Londra",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 995,
+   "c1": 1304,
+   "titolo": "Una barriera",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 1304,
+   "c1": 2195,
+   "titolo": "Clerval e il suo progetto",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 2195,
    "c1": 2610,
-   "titolo": "Una goccia alla volta",
+   "titolo": "Una goccia",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 2610,
-   "c1": 5063,
-   "titolo": "Querce e torri",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "c1": 3683,
+   "titolo": "Un invito in Scozia",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
-   "c0": 5063,
-   "c1": 6555,
-   "titolo": "Un albero fulminato",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 6555,
-   "c1": 8353,
-   "titolo": "Montagne più piccole",
+   "c0": 3683,
+   "c1": 3931,
+   "titolo": "La foresta di Windsor",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
+   "c0": 3931,
+   "c1": 5063,
+   "titolo": "Oxford",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 5063,
+   "c1": 5788,
+   "titolo": "Un albero fulminato",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 5788,
+   "c1": 6555,
+   "titolo": "Il campo del patriota",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 6555,
+   "c1": 7211,
+   "titolo": "Le colline di Matlock",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 7211,
+   "c1": 8353,
+   "titolo": "I laghi del nord",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 8353,
+   "c1": 9175,
+   "titolo": "Le lettere che tardano",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 9175,
    "c1": 9668,
    "titolo": "Come la sua ombra",
    "umore": "paura",
@@ -52,31 +107,52 @@
   },
   {
    "c0": 9668,
+   "c1": 10215,
+   "titolo": "Edimburgo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 10215,
    "c1": 11254,
-   "titolo": "Il giro della Scozia",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "Due strade",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 11254,
-   "c1": 12879,
-   "titolo": "Poco più di uno scoglio",
+   "c1": 12147,
+   "titolo": "Un’isola nelle Orcadi",
    "umore": "mare",
    "colore": "#5E9BB5"
   },
   {
+   "c0": 12147,
+   "c1": 12879,
+   "titolo": "Tre misere capanne",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
    "c0": 12879,
+   "c1": 13500,
+   "titolo": "La spiaggia sassosa",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 13500,
    "c1": 14217,
-   "titolo": "Le onde ai piedi",
+   "titolo": "A sangue freddo",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 14217,
    "c1": 15068,
-   "titolo": "Gli occhi a terra",
-   "umore": "paura",
-   "colore": "#4F72A8"
+   "titolo": "Gli occhi fissi a terra",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
@@ -86,10 +162,46 @@
    "volume": [
     [
      0,
-     -22.1
+     -29.1
     ],
     [
-     1304,
+     463,
+     -29.1
+    ],
+    [
+     493,
+     -99
+    ],
+    [
+     888,
+     -99
+    ],
+    [
+     918,
+     -29.1
+    ],
+    [
+     2580,
+     -29.1
+    ],
+    [
+     2610,
+     -99
+    ],
+    [
+     9638,
+     -99
+    ],
+    [
+     9668,
+     -29.1
+    ],
+    [
+     10185,
+     -29.1
+    ],
+    [
+     10215,
      -99
     ]
    ]
@@ -103,8 +215,16 @@
      -99
     ],
     [
+     3653,
+     -99
+    ],
+    [
      3683,
-     -20.1
+     -31.0
+    ],
+    [
+     3901,
+     -31.0
     ],
     [
      3931,
@@ -121,11 +241,61 @@
      -99
     ],
     [
-     4852,
-     -17.2
+     4751,
+     -99
+    ],
+    [
+     4781,
+     -21.3
+    ],
+    [
+     5033,
+     -21.3
     ],
     [
      5063,
+     -99
+    ],
+    [
+     10185,
+     -99
+    ],
+    [
+     10215,
+     -21.3
+    ],
+    [
+     11224,
+     -21.3
+    ],
+    [
+     11254,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "rumori/L_giardino-3.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5758,
+     -99
+    ],
+    [
+     5788,
+     -26.6
+    ],
+    [
+     6133,
+     -26.6
+    ],
+    [
+     6163,
      -99
     ]
    ]
@@ -139,11 +309,19 @@
      -99
     ],
     [
-     7211,
-     -23.6
+     7181,
+     -99
     ],
     [
-     8015,
+     7211,
+     -26.4
+    ],
+    [
+     8323,
+     -26.4
+    ],
+    [
+     8353,
      -99
     ]
    ]
@@ -157,8 +335,54 @@
      -99
     ],
     [
-     11254,
-     -26.6
+     11466,
+     -99
+    ],
+    [
+     11496,
+     -27.4
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     2580,
+     -99
+    ],
+    [
+     2610,
+     -14.3
+    ],
+    [
+     3653,
+     -14.3
+    ],
+    [
+     3683,
+     -99
+    ],
+    [
+     8323,
+     -99
+    ],
+    [
+     8353,
+     -14.3
+    ],
+    [
+     9638,
+     -14.3
+    ],
+    [
+     9668,
+     -99
     ]
    ]
   }
@@ -166,73 +390,192 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c25-M1-londra",
-   "file": "anelli/c25-M1-londra.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c25-T1-londra",
+   "file": "anelli/c25-T1-londra.mp4",
+   "battuta_s": 2.307692,
+   "db": -13.4
+  },
+  {
+   "car": 493,
+   "anello": "c25-T2-una-stanza-affollata",
+   "file": "anelli/c25-T2-una-stanza-affollata.mp4",
+   "battuta_s": 3.478261,
+   "db": -15.8
+  },
+  {
+   "car": 995,
+   "anello": "c25-T3-la-barriera",
+   "file": "anelli/c25-T3-la-barriera.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.2
   },
   {
    "car": 1304,
-   "anello": "c25-M2-una-goccia-alla-volta",
-   "file": "anelli/c25-M2-una-goccia-alla-volta.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c25-T4-verso-loriente",
+   "file": "anelli/c25-T4-verso-loriente.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.6
+  },
+  {
+   "car": 2195,
+   "anello": "c25-T5-una-goccia",
+   "file": "anelli/c25-T5-una-goccia.mp4",
+   "battuta_s": 4.285714,
+   "db": -17.1
   },
   {
    "car": 2610,
-   "anello": "c25-M3-querce-e-torri",
-   "file": "anelli/c25-M3-querce-e-torri.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c25-T6-una-lettera-dal-nord",
+   "file": "anelli/c25-T6-una-lettera-dal-nord.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 3139,
+   "anello": "c25-T7-i-bauli",
+   "file": "anelli/c25-T7-i-bauli.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.8
+  },
+  {
+   "car": 3683,
+   "anello": "c25-T8-le-querce",
+   "file": "anelli/c25-T8-le-querce.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.6
+  },
+  {
+   "car": 3931,
+   "anello": "c25-T9-i-tempi-antichi",
+   "file": "anelli/c25-T9-i-tempi-antichi.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.5
   },
   {
    "car": 5063,
-   "anello": "c25-M4-un-albero-fulminato",
-   "file": "anelli/c25-M4-un-albero-fulminato.mp4",
-   "battuta_s": 1.764706,
-   "db": -9
+   "anello": "c25-T10-una-felicita-tranquilla",
+   "file": "anelli/c25-T10-una-felicita-tranquilla.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.8
+  },
+  {
+   "car": 5525,
+   "anello": "c25-T11-un-albero-fulminato",
+   "file": "anelli/c25-T11-un-albero-fulminato.mp4",
+   "battuta_s": 3.0,
+   "db": -9.7
+  },
+  {
+   "car": 5788,
+   "anello": "c25-T12-un-campo",
+   "file": "anelli/c25-T12-un-campo.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.3
+  },
+  {
+   "car": 6163,
+   "anello": "c25-T13-per-un-istante",
+   "file": "anelli/c25-T13-per-un-istante.mp4",
+   "battuta_s": 2.608696,
+   "db": -8.7
   },
   {
    "car": 6555,
-   "anello": "c25-M5-montagne-piu-piccole",
-   "file": "anelli/c25-M5-montagne-piu-piccole.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c25-T14-in-scala-minore",
+   "file": "anelli/c25-T14-in-scala-minore.mp4",
+   "battuta_s": 3.0,
+   "db": -14.5
+  },
+  {
+   "car": 7211,
+   "anello": "c25-T15-i-laghi",
+   "file": "anelli/c25-T15-i-laghi.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.5
+  },
+  {
+   "car": 8015,
+   "anello": "c25-T16-il-viaggiatore",
+   "file": "anelli/c25-T16-il-viaggiatore.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.3
   },
   {
    "car": 8353,
-   "anello": "c25-M6-come-la-sua-ombra",
-   "file": "anelli/c25-M6-come-la-sua-ombra.mp4",
-   "battuta_s": 3.488372,
-   "db": -9
+   "anello": "c25-T17-le-lettere",
+   "file": "anelli/c25-T17-le-lettere.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.1
+  },
+  {
+   "car": 9175,
+   "anello": "c25-T18-la-sua-ombra",
+   "file": "anelli/c25-T18-la-sua-ombra.mp4",
+   "battuta_s": 2.727273,
+   "db": -10.1
   },
   {
    "car": 9668,
-   "anello": "c25-M7-il-giro-della-scozia",
-   "file": "anelli/c25-M7-il-giro-della-scozia.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c25-T19-edimburgo",
+   "file": "anelli/c25-T19-edimburgo.mp4",
+   "battuta_s": 2.5,
+   "db": -13.4
+  },
+  {
+   "car": 10215,
+   "anello": "c25-T20-lungo-il-tay",
+   "file": "anelli/c25-T20-lungo-il-tay.mp4",
+   "battuta_s": 3.478261,
+   "db": -14.8
+  },
+  {
+   "car": 10898,
+   "anello": "c25-T21-un-po-a-casa",
+   "file": "anelli/c25-T21-un-po-a-casa.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.8
   },
   {
    "car": 11254,
-   "anello": "c25-M8-uno-scoglio",
-   "file": "anelli/c25-M8-uno-scoglio.mp4",
-   "battuta_s": 3.103448,
-   "db": -9
+   "anello": "c25-T22-uno-scoglio",
+   "file": "anelli/c25-T22-uno-scoglio.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.2
+  },
+  {
+   "car": 12147,
+   "anello": "c25-T23-tre-capanne",
+   "file": "anelli/c25-T23-tre-capanne.mp4",
+   "battuta_s": 4.444444,
+   "db": -17.6
   },
   {
    "car": 12879,
-   "anello": "c25-M9-le-onde-ai-piedi",
-   "file": "anelli/c25-M9-le-onde-ai-piedi.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c25-T24-la-spiaggia-sassosa",
+   "file": "anelli/c25-T24-la-spiaggia-sassosa.mp4",
+   "battuta_s": 3.214286,
+   "db": -12.1
+  },
+  {
+   "car": 13500,
+   "anello": "c25-T25-a-sangue-freddo",
+   "file": "anelli/c25-T25-a-sangue-freddo.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.6
   },
   {
    "car": 14217,
-   "anello": "c25-M10-occhi-a-terra",
-   "file": "anelli/c25-M10-occhi-a-terra.mp4",
-   "battuta_s": 3.148148,
-   "db": -9,
+   "anello": "c25-T26-gli-occhi-a-terra",
+   "file": "anelli/c25-T26-gli-occhi-a-terra.mp4",
+   "battuta_s": 4.0,
+   "db": -16.6
+  },
+  {
+   "car": 14784,
+   "anello": "c25-T27-quasi-finito",
+   "file": "anelli/c25-T27-quasi-finito.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.4,
    "ripeti": false
   }
  ],
@@ -242,38 +585,25 @@
    "car_fine": 492,
    "id": "D1",
    "file": "rumori/carrozza_passa-2-fuori.mp4",
-   "db": -12.2,
+   "db": -17.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Londra"
-  },
-  {
-   "car": 357,
-   "car_fine": 492,
-   "id": "D2",
-   "file": "rumori/foglio-4.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Lettere di presentazione"
   },
   {
    "car": 2389,
    "car_fine": 2609,
    "id": "D3",
    "file": "rumori/goccia-2.mp4",
-   "db": -2.6,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.85,
-   "durata_min_s": 4.09,
+   "durata_min_s": 5.85,
    "nome": "Una goccia"
   },
   {
@@ -281,12 +611,12 @@
    "car_fine": 3138,
    "id": "D4",
    "file": "rumori/lettera_apre-4.mp4",
-   "db": -7.8,
+   "db": -13.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Un invito"
   },
   {
@@ -294,12 +624,12 @@
    "car_fine": 3930,
    "id": "D5",
    "file": "rumori/ramo-1-lontano.mp4",
-   "db": 0,
+   "db": -7.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.77,
-   "durata_min_s": 0.54,
+   "durata_min_s": 0.77,
    "nome": "Cervi nella foresta"
   },
   {
@@ -307,12 +637,12 @@
    "car_fine": 5062,
    "id": "D6",
    "file": "rumori/campana-3-lontano.mp4",
-   "db": -15.0,
+   "db": -24.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una campana di Oxford"
   },
   {
@@ -320,103 +650,38 @@
    "car_fine": 5787,
    "id": "D7",
    "file": "rumori/legno_spezza-4-lontano.mp4",
-   "db": -10.6,
+   "db": -13.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
+   "durata_min_s": 0.79,
    "nome": "Un ramo secco"
-  },
-  {
-   "car": 6082,
-   "car_fine": 6554,
-   "id": "D8",
-   "file": "rumori/passi_erba-4.mp4",
-   "db": -2.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Nell’erba"
-  },
-  {
-   "car": 6895,
-   "car_fine": 7210,
-   "id": "D9",
-   "file": "rumori/goccia-2.mp4",
-   "db": -4.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.85,
-   "durata_min_s": 4.09,
-   "nome": "La grotta"
-  },
-  {
-   "car": 7452,
-   "car_fine": 8014,
-   "id": "D10",
-   "file": "rumori/onda_barca-2-lontano.mp4",
-   "db": -14.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "La riva di un lago"
   },
   {
    "car": 9041,
    "car_fine": 9667,
    "id": "D11",
    "file": "rumori/lettera_apre-4.mp4",
-   "db": -8.6,
+   "db": -12.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Finalmente una lettera"
-  },
-  {
-   "car": 9949,
-   "car_fine": 10214,
-   "id": "D12",
-   "file": "rumori/fischio_vento-1-lontano.mp4",
-   "db": -14.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Vento sul castello"
-  },
-  {
-   "car": 10898,
-   "car_fine": 11253,
-   "id": "D13",
-   "file": "rumori/sedia-6.mp4",
-   "db": -9.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.45,
-   "durata_min_s": 1.01,
-   "nome": "L’amico si alza"
   },
   {
    "car": 11732,
    "car_fine": 12146,
    "id": "D14",
    "file": "rumori/onda_scoglio-1.mp4",
-   "db": -7.6,
+   "db": -12.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Le onde contro lo scoglio"
   },
   {
@@ -424,12 +689,12 @@
    "car_fine": 12878,
    "id": "D15",
    "file": "rumori/martello-1.mp4",
-   "db": -10.9,
+   "db": -19.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "Ripara la porta"
   },
   {
@@ -437,12 +702,12 @@
    "car_fine": 13499,
    "id": "D16",
    "file": "rumori/passi_ghiaia-2.mp4",
-   "db": -3.5,
+   "db": -7.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Sui sassi della riva"
   },
   {
@@ -450,26 +715,14 @@
    "car_fine": 14216,
    "id": "D17",
    "file": "rumori/fiala-1.mp4",
-   "db": -5.1,
+   "db": -9.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.64,
    "nome": "I vetri"
-  },
-  {
-   "car": 14531,
-   "car_fine": 14783,
-   "id": "D18",
-   "file": "rumori/legno_scricchiola-4.mp4",
-   "db": -12.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Un rumore, forse niente"
   }
- ]
+ ],
+ "cinema": []
 }

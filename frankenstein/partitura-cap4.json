@@ -3,45 +3,107 @@
  "capitolo": 4,
  "titolo": "Lettera II",
  "caratteri": 7453,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2106,
+   "c1": 364,
+   "titolo": "Arcangelo, nella neve",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 364,
+   "c1": 1125,
    "titolo": "Non ho un amico",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 1125,
+   "c1": 1484,
+   "titolo": "Libero per i prati",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 1484,
+   "c1": 2106,
+   "titolo": "Sogni più vasti",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 2106,
-   "c1": 3611,
-   "titolo": "Gente di mare",
+   "c1": 2834,
+   "titolo": "Petti rudi",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
-   "c0": 3611,
-   "c1": 5218,
-   "titolo": "La fattoria donata",
+   "c0": 2834,
+   "c1": 3729,
+   "titolo": "Un uomo mite",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 3729,
+   "c1": 4240,
+   "titolo": "La signora russa",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 4240,
+   "c1": 4684,
+   "titolo": "Una fattoria",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
+   "c0": 4684,
+   "c1": 5218,
+   "titolo": "Muto",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 5218,
-   "c1": 6914,
+   "c1": 5878,
+   "titolo": "La primavera promette bene",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 5878,
+   "c1": 6291,
    "titolo": "La terra della nebbia e della neve",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 6291,
+   "c1": 6914,
+   "titolo": "L’amore per il meraviglioso",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 6914,
    "c1": 7453,
    "titolo": "Pensieri più cari",
-   "umore": "tenera",
-   "colore": "#D08A6E"
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   }
  ],
  "letti": [
@@ -51,7 +113,81 @@
    "volume": [
     [
      0,
-     -0.9
+     -18.9
+    ],
+    [
+     1095,
+     -18.9
+    ],
+    [
+     1125,
+     -99
+    ],
+    [
+     2804,
+     -99
+    ],
+    [
+     2834,
+     -18.9
+    ],
+    [
+     3699,
+     -18.9
+    ],
+    [
+     3729,
+     -99
+    ],
+    [
+     4654,
+     -99
+    ],
+    [
+     4684,
+     -18.9
+    ],
+    [
+     5188,
+     -18.9
+    ],
+    [
+     5218,
+     -99
+    ],
+    [
+     6884,
+     -99
+    ],
+    [
+     6914,
+     -18.9
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "rumori/L_mare_aperto-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5848,
+     -99
+    ],
+    [
+     5878,
+     -31.7
+    ],
+    [
+     6884,
+     -31.7
+    ],
+    [
+     6914,
+     -99
     ]
    ]
   }
@@ -59,38 +195,101 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c4-M1-non-ho-un-amico",
-   "file": "anelli/c4-M1-non-ho-un-amico.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c4-T1-il-gelo",
+   "file": "anelli/c4-T1-il-gelo.mp4",
+   "battuta_s": 4.444444,
+   "db": -17.6
+  },
+  {
+   "car": 364,
+   "anello": "c4-T2-non-ho-un-amico",
+   "file": "anelli/c4-T2-non-ho-un-amico.mp4",
+   "battuta_s": 4.0,
+   "db": -15.7
+  },
+  {
+   "car": 746,
+   "anello": "c4-T3-occhi-che-rispondano",
+   "file": "anelli/c4-T3-occhi-che-rispondano.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.8
+  },
+  {
+   "car": 1125,
+   "anello": "c4-T4-per-i-prati",
+   "file": "anelli/c4-T4-per-i-prati.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.6
+  },
+  {
+   "car": 1484,
+   "anello": "c4-T5-sogni-piu-vasti",
+   "file": "anelli/c4-T5-sogni-piu-vasti.mp4",
+   "battuta_s": 3.478261,
+   "db": -16.1
   },
   {
    "car": 2106,
-   "anello": "c4-M2-gente-di-mare",
-   "file": "anelli/c4-M2-gente-di-mare.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c4-T6-petti-rudi",
+   "file": "anelli/c4-T6-petti-rudi.mp4",
+   "battuta_s": 2.5,
+   "db": -12.1
   },
   {
-   "car": 3611,
-   "anello": "c4-M3-la-fattoria-donata",
-   "file": "anelli/c4-M3-la-fattoria-donata.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "car": 2834,
+   "anello": "c4-T7-il-capitano",
+   "file": "anelli/c4-T7-il-capitano.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.7
+  },
+  {
+   "car": 3729,
+   "anello": "c4-T8-un-valzer",
+   "file": "anelli/c4-T8-un-valzer.mp4",
+   "battuta_s": 1.8,
+   "db": -14.1
+  },
+  {
+   "car": 4240,
+   "anello": "c4-T9-una-fattoria",
+   "file": "anelli/c4-T9-una-fattoria.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.2
+  },
+  {
+   "car": 4684,
+   "anello": "c4-T10-muto",
+   "file": "anelli/c4-T10-muto.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.6
   },
   {
    "car": 5218,
-   "anello": "c4-M4-la-terra-della-nebbia",
-   "file": "anelli/c4-M4-la-terra-della-nebbia.mp4",
-   "battuta_s": 2.8125,
-   "db": -9
+   "anello": "c4-T11-fissi",
+   "file": "anelli/c4-T11-fissi.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.1
+  },
+  {
+   "car": 5878,
+   "anello": "c4-T12-nebbia-e-neve",
+   "file": "anelli/c4-T12-nebbia-e-neve.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.3
+  },
+  {
+   "car": 6291,
+   "anello": "c4-T13-il-meraviglioso",
+   "file": "anelli/c4-T13-il-meraviglioso.mp4",
+   "battuta_s": 2.857143,
+   "db": -11.2
   },
   {
    "car": 6914,
-   "anello": "c4-M5-pensieri-piu-cari",
-   "file": "anelli/c4-M5-pensieri-piu-cari.mp4",
-   "battuta_s": 1.793333,
-   "db": -9,
+   "anello": "c4-T14-pensieri-piu-cari",
+   "file": "anelli/c4-T14-pensieri-piu-cari.mp4",
+   "battuta_s": 4.137931,
+   "db": -16.6,
    "ripeti": false
   }
  ],
@@ -100,38 +299,25 @@
    "car_fine": 363,
    "id": "D1",
    "file": "rumori/penna_oca-3.mp4",
-   "db": -2.6,
+   "db": -19.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Scrive, ad Arcangelo"
-  },
-  {
-   "car": 2183,
-   "car_fine": 2833,
-   "id": "D2",
-   "file": "rumori/argano-1-lontano.mp4",
-   "db": -5.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Un argano, giù al porto"
   },
   {
    "car": 4023,
    "car_fine": 5217,
    "id": "D3",
    "file": "rumori/singhiozzo-3-lontano.mp4",
-   "db": -25.8,
+   "db": -30.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "La ragazza piange"
   },
   {
@@ -139,39 +325,27 @@
    "car_fine": 5217,
    "id": "D4",
    "file": "rumori/monete-1.mp4",
-   "db": -6.1,
+   "db": -13.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.22,
-   "durata_min_s": 0.85,
+   "durata_min_s": 1.22,
    "nome": "Il denaro donato"
-  },
-  {
-   "car": 5556,
-   "car_fine": 5877,
-   "id": "D5",
-   "file": "rumori/fischio_vento-1-fuori.mp4",
-   "db": -15.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il vento dell’inverno che finisce"
   },
   {
    "car": 7168,
    "car_fine": 7408,
    "id": "D6",
    "file": "rumori/foglio-4.mp4",
-   "db": -6.2,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "Il foglio, quasi finito"
   }
- ]
+ ],
+ "cinema": []
 }

@@ -3,59 +3,121 @@
  "capitolo": 23,
  "titolo": "Capitolo XVII",
  "caratteri": 10521,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2283,
-   "titolo": "La richiesta",
+   "c1": 447,
+   "titolo": "Una richiesta",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 447,
+   "c1": 979,
+   "titolo": "Il rifiuto",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 979,
+   "c1": 1812,
+   "titolo": "Ragionare",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 1812,
+   "c1": 2283,
+   "titolo": "La minaccia",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
    "c0": 2283,
    "c1": 3631,
-   "titolo": "«Rendimi felice»",
+   "titolo": "Rendimi felice",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 3631,
-   "c1": 4915,
-   "titolo": "Un letto di foglie",
+   "c1": 4413,
+   "titolo": "Un letto di foglie secche",
    "umore": "sogno",
    "colore": "#8F6FB3"
   },
   {
-   "c0": 4915,
+   "c0": 4413,
+   "c1": 5399,
+   "titolo": "Il dubbio",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 5399,
    "c1": 6689,
-   "titolo": "Lo compativo",
+   "titolo": "Compassione e orrore",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
    "c0": 6689,
-   "c1": 8237,
-   "titolo": "Per il sole e per l’azzurro del cielo",
+   "c1": 7473,
+   "titolo": "Una lunga pausa",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 7473,
+   "c1": 8002,
+   "titolo": "Il giuramento",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8002,
+   "c1": 8237,
+   "titolo": "Più veloce di un’aquila",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
    "c0": 8237,
-   "c1": 9587,
-   "titolo": "Stelle e nuvole",
+   "c1": 8707,
+   "titolo": "La discesa al tramonto",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 9587,
-   "c1": 10521,
-   "titolo": "Il peso di una montagna",
+   "c0": 8707,
+   "c1": 9072,
+   "titolo": "La fontana, sotto le stelle",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 9072,
+   "c1": 9587,
+   "titolo": "Le stelle e i venti",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 9587,
+   "c1": 10521,
+   "titolo": "Di nuovo a casa",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   }
  ],
  "letti": [
@@ -65,7 +127,43 @@
    "volume": [
     [
      0,
-     -4.2
+     -16.1
+    ],
+    [
+     2253,
+     -16.1
+    ],
+    [
+     2283,
+     -99
+    ],
+    [
+     3199,
+     -99
+    ],
+    [
+     3229,
+     -16.1
+    ],
+    [
+     5369,
+     -16.1
+    ],
+    [
+     5399,
+     -99
+    ],
+    [
+     6659,
+     -99
+    ],
+    [
+     6689,
+     -16.1
+    ],
+    [
+     7972,
+     -16.1
     ],
     [
      8002,
@@ -82,8 +180,42 @@
      -99
     ],
     [
-     8237,
-     -25.5
+     7972,
+     -99
+    ],
+    [
+     8002,
+     -28.8
+    ],
+    [
+     8677,
+     -28.8
+    ],
+    [
+     8707,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "rumori/L_bosco_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8677,
+     -99
+    ],
+    [
+     8707,
+     -28.0
+    ],
+    [
+     9557,
+     -28.0
     ],
     [
      9587,
@@ -95,173 +227,164 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c23-M1-la-richiesta",
-   "file": "anelli/c23-M1-la-richiesta.mp4",
-   "battuta_s": 3.26087,
-   "db": -12
+   "anello": "c23-T1-in-attesa",
+   "file": "anelli/c23-T1-in-attesa.mp4",
+   "battuta_s": 4.0,
+   "db": -16.3
+  },
+  {
+   "car": 447,
+   "anello": "c23-T2-mi-rifiuto",
+   "file": "anelli/c23-T2-mi-rifiuto.mp4",
+   "battuta_s": 2.307692,
+   "db": -10.8
+  },
+  {
+   "car": 979,
+   "anello": "c23-T3-ragionare",
+   "file": "anelli/c23-T3-ragionare.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.0
+  },
+  {
+   "car": 1812,
+   "anello": "c23-T4-se-non-posso",
+   "file": "anelli/c23-T4-se-non-posso.mp4",
+   "battuta_s": 3.0,
+   "db": -8.4
   },
   {
    "car": 2283,
-   "anello": "c23-M2-rendimi-felice",
-   "file": "anelli/c23-M2-rendimi-felice.mp4",
-   "battuta_s": 3.571429,
-   "db": -12
+   "anello": "c23-T5-rendimi-felice",
+   "file": "anelli/c23-T5-rendimi-felice.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.6
   },
   {
    "car": 3229,
-   "anello": "c23-M2-rendimi-felice",
-   "file": "anelli/c23-M2-rendimi-felice.mp4",
-   "battuta_s": 3.571429,
-   "db": -9
+   "anello": "c23-T6-la-stessa-frase",
+   "file": "anelli/c23-T6-la-stessa-frase.mp4",
+   "battuta_s": 4.0,
+   "db": -15.7
   },
   {
    "car": 3631,
-   "anello": "c23-M3-un-letto-di-foglie",
-   "file": "anelli/c23-M3-un-letto-di-foglie.mp4",
-   "battuta_s": 3.26087,
-   "db": -12
+   "anello": "c23-T7-foglie-secche",
+   "file": "anelli/c23-T7-foglie-secche.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.6
+  },
+  {
+   "car": 4413,
+   "anello": "c23-T8-tornerai",
+   "file": "anelli/c23-T8-tornerai.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.6
   },
   {
    "car": 4915,
-   "anello": "c23-M4-lo-compativo",
-   "file": "anelli/c23-M4-lo-compativo.mp4",
-   "battuta_s": 3.658537,
-   "db": -12
+   "anello": "c23-T9-per-la-terra",
+   "file": "anelli/c23-T9-per-la-terra.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.6
   },
   {
    "car": 5399,
-   "anello": "c23-M4-lo-compativo",
-   "file": "anelli/c23-M4-lo-compativo.mp4",
-   "battuta_s": 3.658537,
-   "db": -9
+   "anello": "c23-T10-compassione-e-orrore",
+   "file": "anelli/c23-T10-compassione-e-orrore.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.0
   },
   {
    "car": 5879,
-   "anello": "c23-M4-lo-compativo",
-   "file": "anelli/c23-M4-lo-compativo.mp4",
-   "battuta_s": 3.658537,
-   "db": -12
+   "anello": "c23-T11-chiedo-una-risposta",
+   "file": "anelli/c23-T11-chiedo-una-risposta.mp4",
+   "battuta_s": 3.0,
+   "db": -11.9
   },
   {
    "car": 6689,
-   "anello": "c23-M5-per-il-sole",
-   "file": "anelli/c23-M5-per-il-sole.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c23-T12-una-lunga-pausa",
+   "file": "anelli/c23-T12-una-lunga-pausa.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.6
   },
   {
    "car": 7473,
-   "anello": "c23-M5-per-il-sole",
-   "file": "anelli/c23-M5-per-il-sole.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c23-T13-il-giuramento",
+   "file": "anelli/c23-T13-il-giuramento.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.4
+  },
+  {
+   "car": 8002,
+   "anello": "c23-T14-piu-veloce",
+   "file": "anelli/c23-T14-piu-veloce.mp4",
+   "battuta_s": 1.818182,
+   "db": -9.4
   },
   {
    "car": 8237,
-   "anello": "c23-M6-stelle-e-nuvole",
-   "file": "anelli/c23-M6-stelle-e-nuvole.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c23-T15-la-discesa",
+   "file": "anelli/c23-T15-la-discesa.mp4",
+   "battuta_s": 4.0,
+   "db": -15.7
+  },
+  {
+   "car": 8707,
+   "anello": "c23-T16-la-fontana",
+   "file": "anelli/c23-T16-la-fontana.mp4",
+   "battuta_s": 4.444444,
+   "db": -16.9
+  },
+  {
+   "car": 9072,
+   "anello": "c23-T17-stelle-e-venti",
+   "file": "anelli/c23-T17-stelle-e-venti.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
   },
   {
    "car": 9587,
-   "anello": "c23-M7-il-compito-piu-odioso",
-   "file": "anelli/c23-M7-il-compito-piu-odioso.mp4",
-   "battuta_s": 1.727778,
-   "db": -9,
+   "anello": "c23-T18-sulla-soglia",
+   "file": "anelli/c23-T18-sulla-soglia.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.3
+  },
+  {
+   "car": 10222,
+   "anello": "c23-T19-il-compito",
+   "file": "anelli/c23-T19-il-compito.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.9,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 28,
-   "car_fine": 221,
-   "id": "D1",
-   "file": "rumori/fuoco_legna-2.mp4",
-   "db": -7.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il fuoco, tra loro"
-  },
-  {
    "car": 980,
    "car_fine": 2104,
    "id": "D2",
    "file": "rumori/tavolo_colpo-2-lontano.mp4",
-   "db": -14.4,
+   "db": -12.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.98,
-   "durata_min_s": 0.69,
+   "durata_min_s": 0.98,
    "nome": "Una mano sul legno"
-  },
-  {
-   "car": 2284,
-   "car_fine": 3228,
-   "id": "D3",
-   "file": "rumori/fuoco_legna-3.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il fuoco crepita"
-  },
-  {
-   "car": 3989,
-   "car_fine": 4412,
-   "id": "D4",
-   "file": "rumori/legno_scricchiola-2.mp4",
-   "db": -13.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "La capanna scricchiola"
-  },
-  {
-   "car": 5399,
-   "car_fine": 5878,
-   "id": "D5",
-   "file": "rumori/raffica-2-fuori.mp4",
-   "db": -10.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il vento contro la capanna"
-  },
-  {
-   "car": 6689,
-   "car_fine": 7472,
-   "id": "D6",
-   "file": "rumori/fuoco_legna-4.mp4",
-   "db": -0.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Un lungo silenzio, e il fuoco"
   },
   {
    "car": 8100,
    "car_fine": 8236,
    "id": "D7",
    "file": "rumori/passi_neve-2-parte.mp4",
-   "db": -11.1,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Scende sul ghiaccio"
   },
   {
@@ -269,39 +392,27 @@
    "car_fine": 9360,
    "id": "D8",
    "file": "rumori/sassi-2-lontano.mp4",
-   "db": -7.2,
+   "db": -15.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.45,
-   "durata_min_s": 0.32,
+   "durata_min_s": 0.45,
    "nome": "Sassi sul sentiero"
-  },
-  {
-   "car": 9480,
-   "car_fine": 9586,
-   "id": "D9",
-   "file": "rumori/fischio_vento-1.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Ogni raffica"
   },
   {
    "car": 9875,
    "car_fine": 10520,
    "id": "D10",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -8.0,
+   "db": -13.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
+   "durata_min_s": 0.87,
    "nome": "A casa"
   }
- ]
+ ],
+ "cinema": []
 }

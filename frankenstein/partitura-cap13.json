@@ -3,87 +3,135 @@
  "capitolo": 13,
  "titolo": "Capitolo VII",
  "caratteri": 20675,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 850,
-   "titolo": "Una lettera del padre",
+   "titolo": "La lettera del padre",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 850,
+   "c1": 1112,
+   "titolo": "Una filastrocca",
+   "umore": "morte",
+   "colore": "#66788F"
+  },
+  {
+   "c0": 1112,
+   "c1": 1726,
+   "titolo": "La sera a Plainpalais",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 1726,
    "c1": 2317,
-   "titolo": "Una sera a Plainpalais",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Con le torce",
+   "umore": "paura",
+   "colore": "#4F72A8"
   },
   {
    "c0": 2317,
-   "c1": 3977,
-   "titolo": "La miniatura",
+   "c1": 3153,
+   "titolo": "L’angoscia di Elizabeth",
    "umore": "triste",
    "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3153,
+   "c1": 3977,
+   "titolo": "Vieni, Victor",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
    "c0": 3977,
-   "c1": 5810,
-   "titolo": "Povero piccolo",
+   "c1": 5579,
+   "titolo": "Povero William",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 5810,
-   "c1": 7641,
-   "titolo": "Care montagne",
+   "c0": 5579,
+   "c1": 6589,
+   "titolo": "Il viaggio verso casa",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 6589,
+   "c1": 7641,
+   "titolo": "Il lago e le montagne",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
    "c0": 7641,
-   "c1": 8992,
-   "titolo": "La barca nel buio",
+   "c1": 8634,
+   "titolo": "Le porte chiuse",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 8992,
-   "c1": 10139,
-   "titolo": "La guerra nel cielo",
+   "c0": 8634,
+   "c1": 9874,
+   "titolo": "Il temporale",
    "umore": "tempesta",
    "colore": "#4A6491"
   },
   {
-   "c0": 10139,
+   "c0": 9874,
    "c1": 11334,
-   "titolo": "Una figura nel lampo",
+   "titolo": "Un lampo",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 11334,
+   "c1": 12469,
+   "titolo": "Tutta la notte all’aperto",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 12469,
    "c1": 13602,
-   "titolo": "Il mio stesso spirito",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Il mattino",
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
    "c0": 13602,
-   "c1": 15513,
-   "titolo": "Il ritratto della madre",
+   "c1": 15160,
+   "titolo": "Il ritratto sopra il caminetto",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 15513,
-   "c1": 17699,
-   "titolo": "«Justine Moritz!»",
+   "c0": 15160,
+   "c1": 16403,
+   "titolo": "Le parole di Ernest",
    "umore": "tesa",
    "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16403,
+   "c1": 17699,
+   "titolo": "Un nome",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 17699,
@@ -94,13 +142,38 @@
   },
   {
    "c0": 19070,
-   "c1": 20675,
-   "titolo": "La sua innocenza",
+   "c1": 20472,
+   "titolo": "Elizabeth",
    "umore": "amore",
    "colore": "#C97B84"
+  },
+  {
+   "c0": 20472,
+   "c1": 20675,
+   "titolo": "La giustizia delle leggi",
+   "umore": "calma",
+   "colore": "#7DA67A"
   }
  ],
  "letti": [
+  {
+   "id": "A6",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -17.3
+    ],
+    [
+     5549,
+     -17.3
+    ],
+    [
+     5579,
+     -99
+    ]
+   ]
+  },
   {
    "id": "A1",
    "file": "rumori/L_lago-2.mp4",
@@ -110,8 +183,16 @@
      -99
     ],
     [
+     6559,
+     -99
+    ],
+    [
      6589,
-     -24.1
+     -23.9
+    ],
+    [
+     7611,
+     -23.9
     ],
     [
      7641,
@@ -128,8 +209,16 @@
      -99
     ],
     [
+     8532,
+     -99
+    ],
+    [
      8562,
-     -5.7
+     -11.7
+    ],
+    [
+     8708,
+     -11.7
     ],
     [
      8738,
@@ -146,8 +235,16 @@
      -99
     ],
     [
+     8859,
+     -99
+    ],
+    [
      8889,
-     -15.4
+     -15.1
+    ],
+    [
+     11304,
+     -15.1
     ],
     [
      11334,
@@ -164,8 +261,16 @@
      -99
     ],
     [
+     11304,
+     -99
+    ],
+    [
      11334,
-     -18.4
+     -21.4
+    ],
+    [
+     12439,
+     -21.4
     ],
     [
      12469,
@@ -182,8 +287,38 @@
      -99
     ],
     [
+     13572,
+     -99
+    ],
+    [
      13602,
-     -22.0
+     -18.6
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_viaggio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     5549,
+     -99
+    ],
+    [
+     5579,
+     -28.3
+    ],
+    [
+     6559,
+     -28.3
+    ],
+    [
+     6589,
+     -99
     ]
    ]
   }
@@ -191,123 +326,143 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c13-M1-una-lettera-del-padre",
-   "file": "anelli/c13-M1-una-lettera-del-padre.mp4",
-   "battuta_s": 1.666667,
-   "db": -12
+   "anello": "c13-T1-la-mano-del-padre",
+   "file": "anelli/c13-T1-la-mano-del-padre.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.3
   },
   {
    "car": 850,
-   "anello": "c13-M2-una-sera-a-plainpalais",
-   "file": "anelli/c13-M2-una-sera-a-plainpalais.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "anello": "c13-T2-una-filastrocca",
+   "file": "anelli/c13-T2-una-filastrocca.mp4",
+   "battuta_s": 3.157895,
+   "db": -11.9
+  },
+  {
+   "car": 1112,
+   "anello": "c13-T3-plainpalais",
+   "file": "anelli/c13-T3-plainpalais.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.0
+  },
+  {
+   "car": 1726,
+   "anello": "c13-T4-con-le-torce",
+   "file": "anelli/c13-T4-con-le-torce.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.9
   },
   {
    "car": 2317,
-   "anello": "c13-M3-la-miniatura",
-   "file": "anelli/c13-M3-la-miniatura.mp4",
-   "battuta_s": 1.621622,
-   "db": -12
+   "anello": "c13-T5-il-ritratto",
+   "file": "anelli/c13-T5-il-ritratto.mp4",
+   "battuta_s": 3.478261,
+   "db": -11.2
+  },
+  {
+   "car": 3153,
+   "anello": "c13-T6-vieni-victor",
+   "file": "anelli/c13-T6-vieni-victor.mp4",
+   "battuta_s": 3.636364,
+   "db": -14.6
   },
   {
    "car": 3977,
-   "anello": "c13-M4-povero-piccolo",
-   "file": "anelli/c13-M4-povero-piccolo.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c13-T7-henry-prova",
+   "file": "anelli/c13-T7-henry-prova.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.6
   },
   {
-   "car": 5810,
-   "anello": "c13-M5-care-montagne",
-   "file": "anelli/c13-M5-care-montagne.mp4",
-   "battuta_s": 2.686567,
-   "db": -9
+   "car": 5579,
+   "anello": "c13-T8-il-calesse",
+   "file": "anelli/c13-T8-il-calesse.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.3
+  },
+  {
+   "car": 6589,
+   "anello": "c13-T9-mio-bel-lago",
+   "file": "anelli/c13-T9-mio-bel-lago.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.2
   },
   {
    "car": 7641,
-   "anello": "c13-M6-la-barca-nel-buio",
-   "file": "anelli/c13-M6-la-barca-nel-buio.mp4",
-   "battuta_s": 2.903226,
-   "db": -9
+   "anello": "c13-T10-le-porte-chiuse",
+   "file": "anelli/c13-T10-le-porte-chiuse.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.7
   },
   {
-   "car": 8992,
-   "anello": "c13-M7-la-guerra-nel-cielo",
-   "file": "anelli/c13-M7-la-guerra-nel-cielo.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "car": 8634,
+   "anello": "c13-T11-il-temporale",
+   "file": "anelli/c13-T11-il-temporale.mp4",
+   "battuta_s": 2.857143,
+   "db": -7.8
   },
   {
-   "car": 10139,
-   "anello": "c13-M8-una-figura-nel-lampo",
-   "file": "anelli/c13-M8-una-figura-nel-lampo.mp4",
-   "battuta_s": 2.777778,
-   "db": -9
+   "car": 9874,
+   "anello": "c13-T12-un-lampo",
+   "file": "anelli/c13-T12-un-lampo.mp4",
+   "battuta_s": 3.0,
+   "db": -6.5
   },
   {
    "car": 11334,
-   "anello": "c13-M9-il-mio-stesso-spirito",
-   "file": "anelli/c13-M9-il-mio-stesso-spirito.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c13-T13-la-pioggia-continua",
+   "file": "anelli/c13-T13-la-pioggia-continua.mp4",
+   "battuta_s": 4.0,
+   "db": -12.9
+  },
+  {
+   "car": 12469,
+   "anello": "c13-T14-tacere",
+   "file": "anelli/c13-T14-tacere.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.9
   },
   {
    "car": 13602,
-   "anello": "c13-M10-il-ritratto-della-madre",
-   "file": "anelli/c13-M10-il-ritratto-della-madre.mp4",
-   "battuta_s": 2.195122,
-   "db": -9
+   "anello": "c13-T15-sopra-il-caminetto",
+   "file": "anelli/c13-T15-sopra-il-caminetto.mp4",
+   "battuta_s": 3.478261,
+   "db": -15.3
   },
   {
-   "car": 15513,
-   "anello": "c13-M11-la-accusata",
-   "file": "anelli/c13-M11-la-accusata.mp4",
-   "battuta_s": 1.463415,
-   "db": -12
+   "car": 15160,
+   "anello": "c13-T16-ieri-notte",
+   "file": "anelli/c13-T16-ieri-notte.mp4",
+   "battuta_s": 3.0,
+   "db": -11.2
   },
   {
-   "car": 16821,
-   "anello": "c13-M11-la-accusata",
-   "file": "anelli/c13-M11-la-accusata.mp4",
-   "battuta_s": 1.463415,
-   "db": -9
+   "car": 16403,
+   "anello": "c13-T17-quel-nome",
+   "file": "anelli/c13-T17-quel-nome.mp4",
+   "battuta_s": 1.8,
+   "db": -12.9
   },
   {
    "car": 17699,
-   "anello": "c13-M12-il-saluto-del-padre",
-   "file": "anelli/c13-M12-il-saluto-del-padre.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
-  },
-  {
-   "car": 18072,
-   "anello": "c13-M12-il-saluto-del-padre",
-   "file": "anelli/c13-M12-il-saluto-del-padre.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
-  },
-  {
-   "car": 18461,
-   "anello": "c13-M12-il-saluto-del-padre",
-   "file": "anelli/c13-M12-il-saluto-del-padre.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c13-T18-il-saluto",
+   "file": "anelli/c13-T18-il-saluto.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.3
   },
   {
    "car": 19070,
-   "anello": "c13-M13-conto-sulla-sua-innocenza",
-   "file": "anelli/c13-M13-conto-sulla-sua-innocenza.mp4",
-   "battuta_s": 2.056411,
-   "db": -9,
-   "ripeti": false
+   "anello": "c13-T19-elizabeth",
+   "file": "anelli/c13-T19-elizabeth.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.2
   },
   {
-   "car": 20062,
-   "anello": "c13-M13-conto-sulla-sua-innocenza",
-   "file": "anelli/c13-M13-conto-sulla-sua-innocenza.mp4",
-   "battuta_s": 2.056411,
-   "db": -12,
+   "car": 20472,
+   "anello": "c13-T20-le-nostre-leggi",
+   "file": "anelli/c13-T20-le-nostre-leggi.mp4",
+   "battuta_s": 4.0,
+   "db": -16.3,
    "ripeti": false
   }
  ],
@@ -317,12 +472,12 @@
    "car_fine": 849,
    "id": "D1",
    "file": "rumori/lettera_apre-4.mp4",
-   "db": -12.2,
+   "db": -16.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "La lettera"
   },
   {
@@ -330,116 +485,51 @@
    "car_fine": 1725,
    "id": "D2",
    "file": "rumori/passi_corsa-2-parte.mp4",
-   "db": -9.9,
+   "db": -16.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Un bambino corre via"
-  },
-  {
-   "car": 1888,
-   "car_fine": 2316,
-   "id": "D3",
-   "file": "rumori/passi_erba-4.mp4",
-   "db": -4.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Cercano nell’erba"
-  },
-  {
-   "car": 2717,
-   "car_fine": 3152,
-   "id": "D4",
-   "file": "rumori/singhiozzo-5-lontano.mp4",
-   "db": -24.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Piange"
   },
   {
    "car": 4174,
    "car_fine": 4236,
    "id": "D5",
    "file": "rumori/foglio-4.mp4",
-   "db": -6.0,
+   "db": -11.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "La lettera sul tavolo"
-  },
-  {
-   "car": 4426,
-   "car_fine": 4594,
-   "id": "D6",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -3.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Su e giù"
   },
   {
    "car": 5751,
    "car_fine": 5852,
    "id": "D7",
    "file": "rumori/carrozza_parte-5.mp4",
-   "db": -3.9,
+   "db": -13.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Il calesse parte"
-  },
-  {
-   "car": 6650,
-   "car_fine": 6884,
-   "id": "D8",
-   "file": "rumori/onda_barca-1-lontano.mp4",
-   "db": -15.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il lago di Losanna"
-  },
-  {
-   "car": 8562,
-   "car_fine": 8991,
-   "id": "D9",
-   "file": "rumori/remi-4.mp4",
-   "db": -4.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Remi, nel buio"
   },
   {
    "car": 8738,
    "car_fine": 8991,
    "id": "D10",
    "file": "rumori/tuono-5-lontano.mp4",
-   "db": -3.1,
+   "db": -15.1,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 8.0,
-   "durata_min_s": 5.6,
+   "durata_min_s": 8.0,
    "nome": "Un tuono lontano"
   },
   {
@@ -447,130 +537,75 @@
    "car_fine": 9873,
    "id": "D11",
    "file": "rumori/tuono-2.mp4",
-   "db": -8.0,
+   "db": -13.8,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 7.98,
-   "durata_min_s": 5.59,
+   "durata_min_s": 7.98,
    "nome": "Il tuono sopra la testa"
-  },
-  {
-   "car": 9731,
-   "car_fine": 9873,
-   "id": "D12",
-   "file": "rumori/tuono-2-lontano.mp4",
-   "db": -7.5,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 7.98,
-   "durata_min_s": 5.59,
-   "nome": "L’eco dei monti"
-  },
-  {
-   "car": 11184,
-   "car_fine": 11333,
-   "id": "D13",
-   "file": "rumori/sassi-2-lontano.mp4",
-   "db": -8.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.45,
-   "durata_min_s": 0.32,
-   "nome": "Sassi che cadono"
-  },
-  {
-   "car": 12516,
-   "car_fine": 13601,
-   "id": "D14",
-   "file": "rumori/cancello-4-lontano.mp4",
-   "db": -12.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Le porte della città"
-  },
-  {
-   "car": 13727,
-   "car_fine": 13790,
-   "id": "D15",
-   "file": "rumori/porta_chiude-4.mp4",
-   "db": -7.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.18,
-   "durata_min_s": 1.53,
-   "nome": "La biblioteca"
   },
   {
    "car": 14551,
    "car_fine": 15159,
    "id": "D16",
    "file": "rumori/porta_apre-4.mp4",
-   "db": -5.9,
+   "db": -12.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
+   "durata_min_s": 0.87,
    "nome": "Il fratello"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 9874,
+   "car_fine": 10139,
+   "scena": "C1",
+   "titolo": "La figura nel temporale",
+   "file": "cinema/c13-funerale.mp4",
+   "db": -9.0,
+   "entra_s": 2.6,
+   "ripeti": true,
+   "ambiente_db": -6
   },
   {
-   "car": 15712,
-   "car_fine": 15961,
-   "id": "D17",
-   "file": "rumori/sedia-5.mp4",
-   "db": -14.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Si alza di scatto"
+   "car": 10139,
+   "car_fine": 10326,
+   "scena": "C1",
+   "titolo": "La figura nel temporale",
+   "file": "cinema/c13-figura.mp4",
+   "db": -12.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -4
   },
   {
-   "car": 17699,
-   "car_fine": 18071,
-   "id": "D18",
-   "file": "rumori/passi_legno-2-arriva.mp4",
-   "db": -0.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Entra il padre"
+   "car": 10326,
+   "car_fine": 10980,
+   "scena": "C1",
+   "titolo": "La figura nel temporale",
+   "file": "cinema/c13-lampo.mp4",
+   "db": -7.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
   },
   {
-   "car": 19070,
-   "car_fine": 20061,
-   "id": "D19",
-   "file": "rumori/abito-6.mp4",
-   "db": -11.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "Un vestito, sulla porta"
-  },
-  {
-   "car": 20440,
-   "car_fine": 20484,
-   "id": "D20",
-   "file": "rumori/singhiozzo-2-lontano.mp4",
-   "db": -13.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Elizabeth piange"
+   "car": 10980,
+   "car_fine": 11334,
+   "scena": "C1",
+   "titolo": "La figura nel temporale",
+   "file": "cinema/c13-rocce.mp4",
+   "db": -8.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -6
   }
  ]
 }

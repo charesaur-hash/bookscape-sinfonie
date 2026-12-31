@@ -3,66 +3,107 @@
  "capitolo": 1,
  "titolo": "Introduzione",
  "caratteri": 13118,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1632,
-   "titolo": "Una domanda che torna spesso",
+   "c1": 683,
+   "titolo": "Una donna al suo tavolo",
    "umore": "calma",
    "colore": "#7DA67A"
   },
   {
+   "c0": 683,
+   "c1": 1632,
+   "titolo": "Castelli in aria",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
+  },
+  {
    "c0": 1632,
-   "c1": 3609,
-   "titolo": "Il nido d’aquila",
+   "c1": 2736,
+   "titolo": "Le rive del Tay",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
+   "c0": 2736,
+   "c1": 3609,
+   "titolo": "Una vita più piena",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
    "c0": 3609,
+   "c1": 4115,
+   "titolo": "Un’estate sul lago",
+   "umore": "estate",
+   "colore": "#C48B3F"
+  },
+  {
+   "c0": 4115,
    "c1": 5437,
-   "titolo": "L’estate del 1816",
+   "titolo": "La pioggia e i fantasmi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
    "c0": 5437,
-   "c1": 7200,
-   "titolo": "«Una storia ciascuno»",
+   "c1": 6462,
+   "titolo": "Ciascuno una storia",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 6462,
+   "c1": 7959,
+   "titolo": "Una pagina bianca",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 7200,
+   "c0": 7959,
    "c1": 8878,
-   "titolo": "Sedere in silenzio ad ascoltare",
+   "titolo": "Le conversazioni della sera",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 8878,
+   "c1": 11200,
+   "titolo": "A occhi chiusi",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 8878,
-   "c1": 10433,
-   "titolo": "A occhi chiusi",
-   "umore": "paura",
-   "colore": "#4F72A8"
-  },
-  {
-   "c0": 10433,
+   "c0": 11200,
    "c1": 12081,
-   "titolo": "La luna sulle imposte",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
+   "titolo": "L’idea",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
    "c0": 12081,
-   "c1": 13118,
-   "titolo": "Figlia di giorni felici",
+   "c1": 12600,
+   "titolo": "Giorni felici",
    "umore": "nostalgica",
    "colore": "#A98AA6"
+  },
+  {
+   "c0": 12600,
+   "c1": 13118,
+   "titolo": "Una firma",
+   "umore": "calma",
+   "colore": "#7DA67A"
   }
  ],
  "letti": [
@@ -72,25 +113,61 @@
    "volume": [
     [
      0,
-     -20.9
+     -22.3
     ],
     [
-     1632,
+     653,
+     -22.3
+    ],
+    [
+     683,
      -99
+    ],
+    [
+     6432,
+     -99
+    ],
+    [
+     6462,
+     -22.3
+    ],
+    [
+     7170,
+     -22.3
+    ],
+    [
+     7200,
+     -99
+    ],
+    [
+     12570,
+     -99
+    ],
+    [
+     12600,
+     -22.3
     ]
    ]
   },
   {
    "id": "A2",
-   "file": "rumori/L_prato_vento-2.mp4",
+   "file": "rumori/L_campagna-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     1602,
+     -99
+    ],
+    [
      1632,
-     -19.9
+     -28.1
+    ],
+    [
+     2706,
+     -28.1
     ],
     [
      2736,
@@ -107,8 +184,16 @@
      -99
     ],
     [
+     3579,
+     -99
+    ],
+    [
      3609,
-     -23.8
+     -27.6
+    ],
+    [
+     4085,
+     -27.6
     ],
     [
      4115,
@@ -125,8 +210,16 @@
      -99
     ],
     [
+     4085,
+     -99
+    ],
+    [
      4115,
-     -17.0
+     -25.2
+    ],
+    [
+     5407,
+     -25.2
     ],
     [
      5437,
@@ -135,16 +228,54 @@
    ]
   },
   {
-   "id": "A5",
-   "file": "rumori/L_orologio-2.mp4",
+   "id": "A6",
+   "file": "rumori/L_camino-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     12081,
-     -21.6
+     7929,
+     -99
+    ],
+    [
+     7959,
+     -16.5
+    ],
+    [
+     8848,
+     -16.5
+    ],
+    [
+     8878,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "rumori/L_bosco_notte-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     8848,
+     -99
+    ],
+    [
+     8878,
+     -33.4
+    ],
+    [
+     11170,
+     -33.4
+    ],
+    [
+     11200,
+     -99
     ]
    ]
   }
@@ -152,66 +283,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c1-M1-una-domanda",
-   "file": "anelli/c1-M1-una-domanda.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c1-T1-una-mano-sola",
+   "file": "anelli/c1-T1-una-mano-sola.mp4",
+   "battuta_s": 2.368421,
+   "db": -17.2
+  },
+  {
+   "car": 683,
+   "anello": "c1-T2-castelli-in-aria",
+   "file": "anelli/c1-T2-castelli-in-aria.mp4",
+   "battuta_s": 2.142857,
+   "db": -16.6
   },
   {
    "car": 1632,
-   "anello": "c1-M2-il-nido-d-aquila",
-   "file": "anelli/c1-M2-il-nido-d-aquila.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c1-T3-sul-tay",
+   "file": "anelli/c1-T3-sul-tay.mp4",
+   "battuta_s": 2.608696,
+   "db": -16.8
+  },
+  {
+   "car": 2736,
+   "anello": "c1-T4-una-mente-piu-colta",
+   "file": "anelli/c1-T4-una-mente-piu-colta.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.4
   },
   {
    "car": 3609,
-   "anello": "c1-M3-l-estate-piovosa",
-   "file": "anelli/c1-M3-l-estate-piovosa.mp4",
-   "battuta_s": 2.8125,
-   "db": -9
+   "anello": "c1-T5-sul-lago",
+   "file": "anelli/c1-T5-sul-lago.mp4",
+   "battuta_s": 3.461538,
+   "db": -16
+  },
+  {
+   "car": 4115,
+   "anello": "c1-T6-libri-di-fantasmi",
+   "file": "anelli/c1-T6-libri-di-fantasmi.mp4",
+   "battuta_s": 2.045455,
+   "db": -16.8
   },
   {
    "car": 5437,
-   "anello": "c1-M4-una-storia-ciascuno",
-   "file": "anelli/c1-M4-una-storia-ciascuno.mp4",
-   "battuta_s": 1.363636,
-   "db": -12
+   "anello": "c1-T7-ciascuno-una-storia",
+   "file": "anelli/c1-T7-ciascuno-una-storia.mp4",
+   "battuta_s": 1.956522,
+   "db": -16.3
   },
   {
    "car": 6462,
-   "anello": "c1-M4-una-storia-ciascuno",
-   "file": "anelli/c1-M4-una-storia-ciascuno.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c1-T8-ogni-mattina",
+   "file": "anelli/c1-T8-ogni-mattina.mp4",
+   "battuta_s": 3.0,
+   "db": -17.4
   },
   {
    "car": 7200,
-   "anello": "c1-M5-il-principio-vitale",
-   "file": "anelli/c1-M5-il-principio-vitale.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c1-T9-i-materiali",
+   "file": "anelli/c1-T9-i-materiali.mp4",
+   "battuta_s": 2.25,
+   "db": -16.9
+  },
+  {
+   "car": 7959,
+   "anello": "c1-T10-la-sera",
+   "file": "anelli/c1-T10-la-sera.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.6
   },
   {
    "car": 8878,
-   "anello": "c1-M6-a-occhi-chiusi",
-   "file": "anelli/c1-M6-a-occhi-chiusi.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c1-T11-a-occhi-chiusi",
+   "file": "anelli/c1-T11-a-occhi-chiusi.mp4",
+   "battuta_s": 3.870968,
+   "db": -16.3
   },
   {
    "car": 10433,
-   "anello": "c1-M7-la-luna-sulle-imposte",
-   "file": "anelli/c1-M7-la-luna-sulle-imposte.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c1-T12-la-stanza",
+   "file": "anelli/c1-T12-la-stanza.mp4",
+   "battuta_s": 2.857143,
+   "db": -17.1
+  },
+  {
+   "car": 11200,
+   "anello": "c1-T13-lidea",
+   "file": "anelli/c1-T13-lidea.mp4",
+   "battuta_s": 2.045455,
+   "db": -16
   },
   {
    "car": 12081,
-   "anello": "c1-M8-figlia-di-giorni-felici",
-   "file": "anelli/c1-M8-figlia-di-giorni-felici.mp4",
-   "battuta_s": 1.918519,
-   "db": -9,
+   "anello": "c1-T14-una-riga",
+   "file": "anelli/c1-T14-una-riga.mp4",
+   "battuta_s": 2.608696,
+   "db": -16.8
+  },
+  {
+   "car": 12600,
+   "anello": "c1-T15-una-firma",
+   "file": "anelli/c1-T15-una-firma.mp4",
+   "battuta_s": 2.608696,
+   "db": -17.4,
    "ripeti": false
   }
  ],
@@ -221,12 +394,12 @@
    "car_fine": 1631,
    "id": "D1",
    "file": "rumori/penna_oca-1.mp4",
-   "db": -3.1,
+   "db": -16.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Scarabocchi di bambina"
   },
   {
@@ -234,12 +407,12 @@
    "car_fine": 2735,
    "id": "D2",
    "file": "rumori/ramo-1-lontano.mp4",
-   "db": 0,
+   "db": -10.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.77,
-   "durata_min_s": 0.54,
+   "durata_min_s": 0.77,
    "nome": "Un ramo, sotto gli alberi"
   },
   {
@@ -247,12 +420,12 @@
    "car_fine": 4114,
    "id": "D3",
    "file": "rumori/foglio-4.mp4",
-   "db": -6.0,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
+   "durata_min_s": 1.41,
    "nome": "Fogli di poesia"
   },
   {
@@ -260,38 +433,25 @@
    "car_fine": 5436,
    "id": "D4",
    "file": "rumori/pioggia_vetri-1.mp4",
-   "db": -12.1,
+   "db": -24.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.99,
-   "durata_min_s": 4.19,
+   "durata_min_s": 5.99,
    "nome": "La pioggia contro i vetri"
-  },
-  {
-   "car": 4226,
-   "car_fine": 5436,
-   "id": "D5",
-   "file": "rumori/foglio-3.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.07,
-   "durata_min_s": 0.75,
-   "nome": "Un libro di fantasmi"
   },
   {
    "car": 5550,
    "car_fine": 6461,
    "id": "D6",
    "file": "rumori/penna_oca-5.mp4",
-   "db": -4.6,
+   "db": -14.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Qualcuno scrive subito"
   },
   {
@@ -299,65 +459,27 @@
    "car_fine": 7199,
    "id": "D7",
    "file": "rumori/tazza-1.mp4",
-   "db": -3.1,
+   "db": -17.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 1.6,
-   "durata_min_s": 1.12,
+   "durata_min_s": 1.6,
    "nome": "La colazione"
-  },
-  {
-   "car": 8077,
-   "car_fine": 8877,
-   "id": "D8",
-   "file": "rumori/sedia-4.mp4",
-   "db": -10.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.96,
-   "durata_min_s": 1.37,
-   "nome": "Una sedia, nella sera"
-  },
-  {
-   "car": 8878,
-   "car_fine": 10432,
-   "id": "D9",
-   "file": "rumori/legno_scricchiola-4.mp4",
-   "db": -10.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "La casa di notte"
-  },
-  {
-   "car": 10433,
-   "car_fine": 11199,
-   "id": "D10",
-   "file": "rumori/letto_sposta-4.mp4",
-   "db": -12.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Si sveglia di colpo"
   },
   {
    "car": 11480,
    "car_fine": 11628,
    "id": "D11",
    "file": "rumori/penna_oca-1.mp4",
-   "db": -3.3,
+   "db": -20.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Le prime parole"
   }
- ]
+ ],
+ "cinema": []
 }

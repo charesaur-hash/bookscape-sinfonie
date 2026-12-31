@@ -3,24 +3,51 @@
  "capitolo": 12,
  "titolo": "Capitolo VI",
  "caratteri": 15786,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1946,
+   "c1": 1010,
    "titolo": "La lettera di Elizabeth",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 1946,
-   "c1": 4537,
-   "titolo": "Il lago non cambia mai",
+   "c0": 1010,
+   "c1": 1946,
+   "titolo": "Una casa allegra",
    "umore": "serena",
    "colore": "#C9A15B"
+  },
+  {
+   "c0": 1946,
+   "c1": 2443,
+   "titolo": "Il lago non cambia mai",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 2443,
+   "c1": 3617,
+   "titolo": "La storia di Justine",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 3617,
+   "c1": 4537,
+   "titolo": "Un’aria schietta e felice",
+   "umore": "festosa",
+   "colore": "#C8A23E"
   },
   {
    "c0": 4537,
@@ -31,24 +58,38 @@
   },
   {
    "c0": 6192,
-   "c1": 7659,
-   "titolo": "Due fossette per guancia",
+   "c1": 6582,
+   "titolo": "Il piccolo William",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 6582,
+   "c1": 7253,
+   "titolo": "Le notizie di Ginevra",
    "umore": "festosa",
    "colore": "#C8A23E"
   },
   {
-   "c0": 7659,
-   "c1": 9145,
-   "titolo": "Una stanza cambiata",
+   "c0": 7253,
+   "c1": 7972,
+   "titolo": "Una riga, una parola",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 7972,
+   "c1": 10091,
+   "titolo": "Le lodi dei professori",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 9145,
+   "c0": 10091,
    "c1": 11088,
-   "titolo": "Elogi",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "titolo": "Il signor Krempe",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 11088,
@@ -59,13 +100,27 @@
   },
   {
    "c0": 12552,
+   "c1": 13263,
+   "titolo": "L’inverno in mezzo",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 13263,
    "c1": 15022,
-   "titolo": "A piedi",
+   "titolo": "Due settimane a piedi",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
    "c0": 15022,
+   "c1": 15553,
+   "titolo": "I racconti di Henry",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 15553,
    "c1": 15786,
    "titolo": "Una domenica pomeriggio",
    "umore": "festosa",
@@ -73,6 +128,40 @@
   }
  ],
  "letti": [
+  {
+   "id": "A3",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -14.8
+    ],
+    [
+     1916,
+     -14.8
+    ],
+    [
+     1946,
+     -99
+    ],
+    [
+     7635,
+     -99
+    ],
+    [
+     7665,
+     -14.8
+    ],
+    [
+     12522,
+     -14.8
+    ],
+    [
+     12552,
+     -99
+    ]
+   ]
+  },
   {
    "id": "A1",
    "file": "rumori/L_giardino-1.mp4",
@@ -82,8 +171,16 @@
      -99
     ],
     [
+     1916,
+     -99
+    ],
+    [
      1946,
-     -23.4
+     -27.0
+    ],
+    [
+     7223,
+     -27.0
     ],
     [
      7253,
@@ -100,8 +197,12 @@
      -99
     ],
     [
+     13233,
+     -99
+    ],
+    [
      13263,
-     -18.5
+     -21.5
     ]
    ]
   }
@@ -109,73 +210,115 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c12-M1-la-lettera-di-elizabeth",
-   "file": "anelli/c12-M1-la-lettera-di-elizabeth.mp4",
-   "battuta_s": 1.538461,
-   "db": -12
+   "anello": "c12-T1-una-lettera",
+   "file": "anelli/c12-T1-una-lettera.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.6
+  },
+  {
+   "car": 1010,
+   "anello": "c12-T2-ernest",
+   "file": "anelli/c12-T2-ernest.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.4
   },
   {
    "car": 1946,
-   "anello": "c12-M2-il-lago-non-cambia",
-   "file": "anelli/c12-M2-il-lago-non-cambia.mp4",
-   "battuta_s": 1.428572,
-   "db": -12
+   "anello": "c12-T3-il-lago-azzurro",
+   "file": "anelli/c12-T3-il-lago-azzurro.mp4",
+   "battuta_s": 3.333333,
+   "db": -15.7
+  },
+  {
+   "car": 2443,
+   "anello": "c12-T4-justine",
+   "file": "anelli/c12-T4-justine.mp4",
+   "battuta_s": 1.730769,
+   "db": -13.8
+  },
+  {
+   "car": 3617,
+   "anello": "c12-T5-schietta-e-felice",
+   "file": "anelli/c12-T5-schietta-e-felice.mp4",
+   "battuta_s": 1.666667,
+   "db": -11.3
   },
   {
    "car": 4537,
-   "anello": "c12-M3-altre-prove",
-   "file": "anelli/c12-M3-altre-prove.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c12-T6-altre-prove",
+   "file": "anelli/c12-T6-altre-prove.mp4",
+   "battuta_s": 3.157895,
+   "db": -17.2
   },
   {
    "car": 6192,
-   "anello": "c12-M4-due-fossette",
-   "file": "anelli/c12-M4-due-fossette.mp4",
-   "battuta_s": 1.25,
-   "db": -12
+   "anello": "c12-T7-william",
+   "file": "anelli/c12-T7-william.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.3
   },
   {
-   "car": 7659,
-   "anello": "c12-M5-una-stanza-cambiata",
-   "file": "anelli/c12-M5-una-stanza-cambiata.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 6582,
+   "anello": "c12-T8-la-brava-gente",
+   "file": "anelli/c12-T8-la-brava-gente.mp4",
+   "battuta_s": 1.607143,
+   "db": -12.8
+  },
+  {
+   "car": 7253,
+   "anello": "c12-T9-una-riga",
+   "file": "anelli/c12-T9-una-riga.mp4",
+   "battuta_s": 3.157895,
+   "db": -15.2
   },
   {
    "car": 7972,
-   "anello": "c12-M5-una-stanza-cambiata",
-   "file": "anelli/c12-M5-una-stanza-cambiata.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c12-T10-le-lodi",
+   "file": "anelli/c12-T10-le-lodi.mp4",
+   "battuta_s": 3.333333,
+   "db": -9.9
   },
   {
-   "car": 9145,
-   "anello": "c12-M6-elogi",
-   "file": "anelli/c12-M6-elogi.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "car": 10091,
+   "anello": "c12-T11-accidenti",
+   "file": "anelli/c12-T11-accidenti.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.4
   },
   {
    "car": 11088,
-   "anello": "c12-M7-un-giardino-di-rose",
-   "file": "anelli/c12-M7-un-giardino-di-rose.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "anello": "c12-T12-un-giardino-di-rose",
+   "file": "anelli/c12-T12-un-giardino-di-rose.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.6
   },
   {
    "car": 12552,
-   "anello": "c12-M8-a-piedi",
-   "file": "anelli/c12-M8-a-piedi.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "anello": "c12-T13-la-neve",
+   "file": "anelli/c12-T13-la-neve.mp4",
+   "battuta_s": 3.478261,
+   "db": -17.6
+  },
+  {
+   "car": 13263,
+   "anello": "c12-T14-a-piedi",
+   "file": "anelli/c12-T14-a-piedi.mp4",
+   "battuta_s": 2.727273,
+   "db": -11.0
   },
   {
    "car": 15022,
-   "anello": "c12-M9-una-domenica",
-   "file": "anelli/c12-M9-una-domenica.mp4",
-   "battuta_s": 1.211111,
-   "db": -9,
+   "anello": "c12-T15-racconti-persiani",
+   "file": "anelli/c12-T15-racconti-persiani.mp4",
+   "battuta_s": 2.727273,
+   "db": -12.4
+  },
+  {
+   "car": 15553,
+   "anello": "c12-T16-i-contadini-ballano",
+   "file": "anelli/c12-T16-i-contadini-ballano.mp4",
+   "battuta_s": 1.2,
+   "db": -6.4,
    "ripeti": false
   }
  ],
@@ -185,90 +328,38 @@
    "car_fine": 77,
    "id": "D1",
    "file": "rumori/lettera_apre-1.mp4",
-   "db": -7.0,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Apre la lettera"
-  },
-  {
-   "car": 1811,
-   "car_fine": 1945,
-   "id": "D2",
-   "file": "rumori/remi-1-lontano.mp4",
-   "db": -6.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Ernest rema sul lago"
-  },
-  {
-   "car": 2473,
-   "car_fine": 3616,
-   "id": "D3",
-   "file": "rumori/passi_donna-1-lontano.mp4",
-   "db": -9.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Una ragazza entra in casa"
   },
   {
    "car": 3850,
    "car_fine": 4536,
    "id": "D4",
    "file": "rumori/risate-3-lontano.mp4",
-   "db": -19.0,
+   "db": -21.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Una risata"
-  },
-  {
-   "car": 5277,
-   "car_fine": 6191,
-   "id": "D5",
-   "file": "rumori/singhiozzo-2-lontano.mp4",
-   "db": -19.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Justine piange"
-  },
-  {
-   "car": 6270,
-   "car_fine": 6581,
-   "id": "D6",
-   "file": "rumori/bimbi_giocano-1-lontano.mp4",
-   "db": -20.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Bambini, in cortile"
   },
   {
    "car": 7734,
    "car_fine": 7971,
    "id": "D7",
    "file": "rumori/penna_oca-1.mp4",
-   "db": -7.8,
+   "db": -14.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Risponde"
   },
   {
@@ -276,104 +367,40 @@
    "car_fine": 10090,
    "id": "D8",
    "file": "rumori/fiala-1.mp4",
-   "db": -4.7,
+   "db": -9.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.64,
    "nome": "Un vetro che suona"
-  },
-  {
-   "car": 9369,
-   "car_fine": 10090,
-   "id": "D9",
-   "file": "rumori/sedia-2.mp4",
-   "db": -19.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.49,
-   "durata_min_s": 1.04,
-   "nome": "Si agita sulla sedia"
   },
   {
    "car": 10331,
    "car_fine": 10941,
    "id": "D10",
    "file": "rumori/tavolo_colpo-2.mp4",
-   "db": -6.4,
+   "db": -8.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.98,
-   "durata_min_s": 0.69,
+   "durata_min_s": 0.98,
    "nome": "Una mano sul tavolo"
-  },
-  {
-   "car": 12082,
-   "car_fine": 12551,
-   "id": "D11",
-   "file": "rumori/foglio-4.mp4",
-   "db": -5.9,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.41,
-   "durata_min_s": 0.99,
-   "nome": "Pagine d’Oriente"
-  },
-  {
-   "car": 12703,
-   "car_fine": 13262,
-   "id": "D12",
-   "file": "rumori/fischio_vento-1-fuori.mp4",
-   "db": -15.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "L’inverno"
-  },
-  {
-   "car": 13725,
-   "car_fine": 15021,
-   "id": "D13",
-   "file": "rumori/passi_erba-1.mp4",
-   "db": -7.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Passi nei campi"
   },
   {
    "car": 14744,
    "car_fine": 15021,
    "id": "D14",
    "file": "rumori/passeri-1.mp4",
-   "db": -11.7,
+   "db": -17.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Uccelli tra le siepi"
-  },
-  {
-   "car": 15606,
-   "car_fine": 15785,
-   "id": "D15",
-   "file": "rumori/mani_battute-1-lontano.mp4",
-   "db": -8.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Battono le mani e ballano"
   }
- ]
+ ],
+ "cinema": []
 }

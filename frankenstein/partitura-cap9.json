@@ -3,76 +3,138 @@
  "capitolo": 9,
  "titolo": "Capitolo III",
  "caratteri": 15662,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1210,
-   "titolo": "La scarlattina",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c1": 503,
+   "titolo": "Diciassette anni",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 1210,
-   "c1": 3178,
-   "titolo": "«Figli miei»",
+   "c0": 503,
+   "c1": 1311,
+   "titolo": "Al letto della malata",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 1311,
+   "c1": 1851,
+   "titolo": "Le mani unite",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 1851,
+   "c1": 2632,
+   "titolo": "La casa in silenzio",
    "umore": "morte",
    "colore": "#66788F"
   },
   {
-   "c0": 3178,
-   "c1": 5262,
-   "titolo": "Il sole dei suoi sorrisi",
+   "c0": 2632,
+   "c1": 3672,
+   "titolo": "Un dolore che tutti conoscono",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 3672,
+   "c1": 4110,
+   "titolo": "I sorrisi di Elizabeth",
    "umore": "nostalgica",
    "colore": "#A98AA6"
   },
   {
-   "c0": 5262,
-   "c1": 6652,
-   "titolo": "Vecchi volti familiari",
+   "c0": 4110,
+   "c1": 5262,
+   "titolo": "L’ultima sera",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
+   "c0": 5262,
+   "c1": 5957,
+   "titolo": "Solo, in carrozza",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 5957,
+   "c1": 6652,
+   "titolo": "La strada per Ingolstadt",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
    "c0": 6652,
    "c1": 8481,
-   "titolo": "Mille anni di muffa",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "titolo": "Il signor Krempe",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
   },
   {
    "c0": 8481,
    "c1": 10374,
-   "titolo": "Chimere",
+   "titolo": "Vecchi sogni di alchimisti",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 10374,
+   "c1": 11251,
+   "titolo": "Il signor Waldman",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 11251,
    "c1": 12037,
-   "titolo": "I tuoni del cielo",
-   "umore": "serena",
-   "colore": "#C9A15B"
+   "titolo": "I maestri moderni",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
    "c0": 12037,
    "c1": 12709,
-   "titolo": "Una sola idea",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "titolo": "Una corda dopo l’altra",
+   "umore": "tempesta",
+   "colore": "#4A6491"
   },
   {
    "c0": 12709,
+   "c1": 13135,
+   "titolo": "Una notte senza sonno",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 13135,
    "c1": 14588,
-   "titolo": "Il sonno dopo l’alba",
+   "titolo": "In casa del maestro",
    "umore": "calma",
    "colore": "#7DA67A"
   },
   {
    "c0": 14588,
+   "c1": 15593,
+   "titolo": "Un discepolo",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
+   "c0": 15593,
    "c1": 15662,
    "titolo": "Un giorno memorabile",
    "umore": "mistero",
@@ -86,10 +148,96 @@
    "volume": [
     [
      0,
-     -21.7
+     -99
     ],
     [
-     3178,
+     473,
+     -99
+    ],
+    [
+     503,
+     -16.3
+    ],
+    [
+     3642,
+     -16.3
+    ],
+    [
+     3672,
+     -99
+    ],
+    [
+     6622,
+     -99
+    ],
+    [
+     6652,
+     -16.3
+    ],
+    [
+     8451,
+     -16.3
+    ],
+    [
+     8481,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4080,
+     -99
+    ],
+    [
+     4110,
+     -16.5
+    ],
+    [
+     5232,
+     -16.5
+    ],
+    [
+     5262,
+     -99
+    ],
+    [
+     8451,
+     -99
+    ],
+    [
+     8481,
+     -16.5
+    ],
+    [
+     10388,
+     -16.5
+    ],
+    [
+     10418,
+     -99
+    ],
+    [
+     13105,
+     -99
+    ],
+    [
+     13135,
+     -16.5
+    ],
+    [
+     15262,
+     -16.5
+    ],
+    [
+     15292,
      -99
     ]
    ]
@@ -103,11 +251,45 @@
      -99
     ],
     [
+     5232,
+     -99
+    ],
+    [
      5262,
-     -19.0
+     -27.7
+    ],
+    [
+     6329,
+     -27.7
     ],
     [
      6359,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_strada-2.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     6329,
+     -99
+    ],
+    [
+     6359,
+     -25.9
+    ],
+    [
+     6622,
+     -25.9
+    ],
+    [
+     6652,
      -99
     ]
    ]
@@ -121,8 +303,16 @@
      -99
     ],
     [
+     10388,
+     -99
+    ],
+    [
      10418,
-     -26.5
+     -30.1
+    ],
+    [
+     12007,
+     -30.1
     ],
     [
      12037,
@@ -134,129 +324,144 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c9-M1-la-scarlattina",
-   "file": "anelli/c9-M1-la-scarlattina.mp4",
-   "battuta_s": 2.045455,
-   "db": -9
+   "anello": "c9-T1-diciassette-anni",
+   "file": "anelli/c9-T1-diciassette-anni.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.3
   },
   {
-   "car": 1210,
-   "anello": "c9-M2-figli-miei",
-   "file": "anelli/c9-M2-figli-miei.mp4",
-   "battuta_s": 2.5,
-   "db": -9
+   "car": 503,
+   "anello": "c9-T2-la-veglia",
+   "file": "anelli/c9-T2-la-veglia.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.3
   },
   {
-   "car": 3178,
-   "anello": "c9-M3-il-sole-dei-suoi-sorrisi",
-   "file": "anelli/c9-M3-il-sole-dei-suoi-sorrisi.mp4",
-   "battuta_s": 1.956522,
-   "db": -9
+   "car": 1311,
+   "anello": "c9-T3-le-due-mani",
+   "file": "anelli/c9-T3-le-due-mani.mp4",
+   "battuta_s": 3.809524,
+   "db": -10.4
+  },
+  {
+   "car": 1851,
+   "anello": "c9-T4-il-vuoto",
+   "file": "anelli/c9-T4-il-vuoto.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.8
+  },
+  {
+   "car": 2632,
+   "anello": "c9-T5-lamarezza",
+   "file": "anelli/c9-T5-lamarezza.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.6
+  },
+  {
+   "car": 3672,
+   "anello": "c9-T6-i-suoi-sorrisi",
+   "file": "anelli/c9-T6-i-suoi-sorrisi.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.3
+  },
+  {
+   "car": 4110,
+   "anello": "c9-T7-lultima-sera",
+   "file": "anelli/c9-T7-lultima-sera.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.6
   },
   {
    "car": 5262,
-   "anello": "c9-M4-la-vettura",
-   "file": "anelli/c9-M4-la-vettura.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c9-T8-la-carrozza",
+   "file": "anelli/c9-T8-la-carrozza.mp4",
+   "battuta_s": 3.0,
+   "db": -16
+  },
+  {
+   "car": 5957,
+   "anello": "c9-T9-il-campanile",
+   "file": "anelli/c9-T9-il-campanile.mp4",
+   "battuta_s": 3.0,
+   "db": -11.9
   },
   {
    "car": 6652,
-   "anello": "c9-M5-mille-anni-di-muffa",
-   "file": "anelli/c9-M5-mille-anni-di-muffa.mp4",
-   "battuta_s": 1.25,
-   "db": -9
+   "anello": "c9-T10-un-ometto",
+   "file": "anelli/c9-T10-un-ometto.mp4",
+   "battuta_s": 3.0,
+   "db": -13.3
   },
   {
    "car": 8481,
-   "anello": "c9-M6-chimere",
-   "file": "anelli/c9-M6-chimere.mp4",
-   "battuta_s": 1.538461,
-   "db": -9
+   "anello": "c9-T11-vecchie-chimere",
+   "file": "anelli/c9-T11-vecchie-chimere.mp4",
+   "battuta_s": 3.636364,
+   "db": -16.6
   },
   {
    "car": 10374,
-   "anello": "c9-M7-la-voce-di-waldman",
-   "file": "anelli/c9-M7-la-voce-di-waldman.mp4",
-   "battuta_s": 1.463415,
-   "db": -9
+   "anello": "c9-T12-la-voce-dolce",
+   "file": "anelli/c9-T12-la-voce-dolce.mp4",
+   "battuta_s": 3.478261,
+   "db": -14.3
   },
   {
    "car": 11251,
-   "anello": "c9-M7-la-voce-di-waldman",
-   "file": "anelli/c9-M7-la-voce-di-waldman.mp4",
-   "battuta_s": 1.463415,
-   "db": -12
+   "anello": "c9-T13-miracoli",
+   "file": "anelli/c9-T13-miracoli.mp4",
+   "battuta_s": 3.333333,
+   "db": -11.5
   },
   {
    "car": 12037,
-   "anello": "c9-M8-una-sola-idea",
-   "file": "anelli/c9-M8-una-sola-idea.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "anello": "c9-T14-una-corda-dopo-laltra",
+   "file": "anelli/c9-T14-una-corda-dopo-laltra.mp4",
+   "battuta_s": 3.0,
+   "db": -7.1
   },
   {
    "car": 12709,
-   "anello": "c9-M9-il-sonno-dopo-l-alba",
-   "file": "anelli/c9-M9-il-sonno-dopo-l-alba.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c9-T15-senza-dormire",
+   "file": "anelli/c9-T15-senza-dormire.mp4",
+   "battuta_s": 3.809524,
+   "db": -17.8
+  },
+  {
+   "car": 13135,
+   "anello": "c9-T16-in-casa-del-maestro",
+   "file": "anelli/c9-T16-in-casa-del-maestro.mp4",
+   "battuta_s": 3.478261,
+   "db": -15.0
   },
   {
    "car": 14588,
-   "anello": "c9-M10-un-giorno-memorabile",
-   "file": "anelli/c9-M10-un-giorno-memorabile.mp4",
-   "battuta_s": 1.987037,
-   "db": -12,
-   "ripeti": false
+   "anello": "c9-T17-un-discepolo",
+   "file": "anelli/c9-T17-un-discepolo.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.6
   },
   {
-   "car": 15292,
-   "anello": "c9-M10-un-giorno-memorabile",
-   "file": "anelli/c9-M10-un-giorno-memorabile.mp4",
-   "battuta_s": 1.987037,
-   "db": -9,
+   "car": 15593,
+   "anello": "c9-T18-memorabile",
+   "file": "anelli/c9-T18-memorabile.mp4",
+   "battuta_s": 4.0,
+   "db": -16,
    "ripeti": false
   }
  ],
  "eventi": [
   {
-   "car": 596,
-   "car_fine": 1850,
-   "id": "D1",
-   "file": "rumori/porta_chiude-4-lontano.mp4",
-   "db": -11.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.18,
-   "durata_min_s": 1.53,
-   "nome": "La porta della malata"
-  },
-  {
-   "car": 1077,
-   "car_fine": 1850,
-   "id": "D2",
-   "file": "rumori/respiro_malato-3-lontano.mp4",
-   "db": -12.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.35,
-   "durata_min_s": 3.04,
-   "nome": "Un respiro pesante"
-  },
-  {
    "car": 2089,
    "car_fine": 3177,
    "id": "D3",
    "file": "rumori/singhiozzo-3-lontano.mp4",
-   "db": -26.6,
+   "db": -33.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
+   "durata_min_s": 3.99,
    "nome": "Qualcuno piange"
   },
   {
@@ -264,38 +469,25 @@
    "car_fine": 3177,
    "id": "D4",
    "file": "rumori/campana-3-lontano.mp4",
-   "db": -15.7,
+   "db": -21.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una campana"
-  },
-  {
-   "car": 4951,
-   "car_fine": 5261,
-   "id": "D5",
-   "file": "rumori/cavallo_sbuffa-4.mp4",
-   "db": -6.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.79,
-   "durata_min_s": 1.25,
-   "nome": "I cavalli aspettano, all’alba"
   },
   {
    "car": 5262,
    "car_fine": 6358,
    "id": "D6",
    "file": "rumori/carrozza_parte-3.mp4",
-   "db": -6.1,
+   "db": -12.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "La carrozza parte"
   },
   {
@@ -303,117 +495,53 @@
    "car_fine": 6651,
    "id": "D7",
    "file": "rumori/campana-4-lontano.mp4",
-   "db": -18.9,
+   "db": -20.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Ingolstadt"
-  },
-  {
-   "car": 6713,
-   "car_fine": 7440,
-   "id": "D8",
-   "file": "rumori/bussa-4.mp4",
-   "db": -5.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
-   "nome": "Bussa a una porta"
-  },
-  {
-   "car": 8109,
-   "car_fine": 8480,
-   "id": "D9",
-   "file": "rumori/penna_oca-3.mp4",
-   "db": -3.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "L’elenco dei libri"
   },
   {
    "car": 8481,
    "car_fine": 9834,
    "id": "D10",
    "file": "rumori/passi_pietra-3.mp4",
-   "db": -5.4,
+   "db": -11.7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Verso casa"
-  },
-  {
-   "car": 10418,
-   "car_fine": 11250,
-   "id": "D11",
-   "file": "rumori/folla_mormora-4-lontano.mp4",
-   "db": -16.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "L’aula si riempie"
   },
   {
    "car": 11117,
    "car_fine": 11250,
    "id": "D12",
    "file": "rumori/fiala-1.mp4",
-   "db": -2.6,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.64,
    "nome": "Un esperimento"
-  },
-  {
-   "car": 12709,
-   "car_fine": 14587,
-   "id": "D13",
-   "file": "rumori/letto_sposta-3.mp4",
-   "db": -14.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "Non riesce a dormire"
-  },
-  {
-   "car": 13396,
-   "car_fine": 14587,
-   "id": "D14",
-   "file": "rumori/sedia-7.mp4",
-   "db": -11.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.85,
-   "durata_min_s": 1.29,
-   "nome": "Seduti a parlare"
   },
   {
    "car": 15292,
    "car_fine": 15592,
    "id": "D15",
    "file": "rumori/fiala-1.mp4",
-   "db": -4.5,
+   "db": -10.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.64,
    "nome": "Il laboratorio"
   }
- ]
+ ],
+ "cinema": []
 }

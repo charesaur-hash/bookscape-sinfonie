@@ -3,107 +3,292 @@
  "capitolo": 28,
  "titolo": "Capitolo XXII",
  "caratteri": 19945,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1636,
+   "c1": 951,
    "titolo": "Parigi",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 1636,
-   "c1": 4076,
-   "titolo": "Quello che non può dire",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 4076,
-   "c1": 6172,
-   "titolo": "Una spiegazione",
-   "umore": "amore",
-   "colore": "#C97B84"
-  },
-  {
-   "c0": 6172,
-   "c1": 7951,
-   "titolo": "La tua felicità",
+   "c0": 951,
+   "c1": 1636,
+   "titolo": "Il padre cerca di capire",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
+   "c0": 1636,
+   "c1": 2933,
+   "titolo": "Il silenzio",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 2933,
+   "c1": 3314,
+   "titolo": "«Non sono pazzo»",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 3314,
+   "c1": 4076,
+   "titolo": "Più calmo",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 4076,
+   "c1": 5535,
+   "titolo": "Una lettera di Elizabeth",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 5535,
+   "c1": 6172,
+   "titolo": "Compagni di giochi",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 6172,
+   "c1": 7951,
+   "titolo": "Una confessione",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
    "c0": 7951,
+   "c1": 9012,
+   "titolo": "La lettera ripiegata",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 9012,
+   "c1": 9413,
+   "titolo": "Un sogno di nascosto",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 9413,
    "c1": 10217,
-   "titolo": "Una mela già mangiata",
+   "titolo": "Un altro conto",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
    "c0": 10217,
-   "c1": 11518,
-   "titolo": "Il giorno dopo",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "c1": 11033,
+   "titolo": "La risposta",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 11518,
-   "c1": 13179,
-   "titolo": "Soltanto la sua voce",
+   "c0": 11033,
+   "c1": 11518,
+   "titolo": "Di nuovo a Ginevra",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 13179,
-   "c1": 15009,
-   "titolo": "Dieci giorni",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
+   "c0": 11518,
+   "c1": 11871,
+   "titolo": "La memoria",
+   "umore": "ira",
+   "colore": "#A8614F"
   },
   {
-   "c0": 15009,
-   "c1": 16356,
-   "titolo": "Visite di congratulazione",
-   "umore": "festosa",
-   "colore": "#C8A23E"
+   "c0": 11871,
+   "c1": 12392,
+   "titolo": "Una voce gentile",
+   "umore": "tenera",
+   "colore": "#D08A6E"
   },
   {
-   "c0": 16356,
-   "c1": 17829,
-   "titolo": "L’imbarco",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 17829,
-   "c1": 19036,
-   "titolo": "I sassolini sul fondo",
+   "c0": 12392,
+   "c1": 13179,
+   "titolo": "Un giorno da fissare",
    "umore": "amore",
    "colore": "#C97B84"
   },
   {
+   "c0": 13179,
+   "c1": 14363,
+   "titolo": "Quello che non dice",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 14363,
+   "c1": 15684,
+   "titolo": "I preparativi",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 15684,
+   "c1": 16356,
+   "titolo": "All’erta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 16356,
+   "c1": 16808,
+   "titolo": "Il giorno",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 16808,
+   "c1": 17140,
+   "titolo": "Le nozze",
+   "umore": "festosa",
+   "colore": "#C8A23E"
+  },
+  {
+   "c0": 17140,
+   "c1": 18772,
+   "titolo": "Sul lago",
+   "umore": "amore",
+   "colore": "#C97B84"
+  },
+  {
+   "c0": 18772,
+   "c1": 19036,
+   "titolo": "La luce sull’acqua",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
    "c0": 19036,
+   "c1": 19451,
+   "titolo": "Il campanile di Evian",
+   "umore": "natura",
+   "colore": "#8FAE8A"
+  },
+  {
+   "c0": 19451,
    "c1": 19945,
-   "titolo": "Evian",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
+   "titolo": "La brezza della sera",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
   }
  ],
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_strada-1.mp4",
+   "file": "rumori/L_strada-2.mp4",
    "volume": [
     [
      0,
-     -17.3
+     -30.5
     ],
     [
-     1636,
+     921,
+     -30.5
+    ],
+    [
+     951,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "rumori/L_orologio-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     4046,
+     -99
+    ],
+    [
+     4076,
+     -21.2
+    ],
+    [
+     7921,
+     -21.2
+    ],
+    [
+     7951,
+     -99
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "rumori/L_camino-1.mp4",
+   "volume": [
+    [
+     0,
+     -99
+    ],
+    [
+     921,
+     -99
+    ],
+    [
+     951,
+     -16.8
+    ],
+    [
+     4046,
+     -16.8
+    ],
+    [
+     4076,
+     -99
+    ],
+    [
+     8982,
+     -99
+    ],
+    [
+     9012,
+     -16.8
+    ],
+    [
+     11003,
+     -16.8
+    ],
+    [
+     11033,
+     -99
+    ],
+    [
+     11841,
+     -99
+    ],
+    [
+     11871,
+     -16.8
+    ],
+    [
+     14333,
+     -16.8
+    ],
+    [
+     14363,
      -99
     ]
    ]
@@ -117,26 +302,38 @@
      -99
     ],
     [
-     11033,
-     -20.4
+     14333,
+     -99
     ],
     [
-     12392,
+     14363,
+     -24.4
+    ],
+    [
+     16778,
+     -24.4
+    ],
+    [
+     16808,
      -99
     ]
    ]
   },
   {
    "id": "A3",
-   "file": "rumori/L_barchetta-1.mp4",
+   "file": "rumori/L_lago-1.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     16356,
-     -12.3
+     17110,
+     -99
+    ],
+    [
+     17140,
+     -23.5
     ]
    ]
   }
@@ -144,115 +341,248 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c28-M1-per-mano-mia",
-   "file": "anelli/c28-M1-per-mano-mia.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c28-T1-parigi",
+   "file": "anelli/c28-T1-parigi.mp4",
+   "battuta_s": 2.608696,
+   "db": -15.3
+  },
+  {
+   "car": 389,
+   "anello": "c28-T2-i-miei-simili",
+   "file": "anelli/c28-T2-i-miei-simili.mp4",
+   "battuta_s": 3.636364,
+   "db": -13.6
+  },
+  {
+   "car": 951,
+   "anello": "c28-T3-gli-argomenti-del-padre",
+   "file": "anelli/c28-T3-gli-argomenti-del-padre.mp4",
+   "battuta_s": 3.0,
+   "db": -15.8
   },
   {
    "car": 1258,
-   "anello": "c28-M1-per-mano-mia",
-   "file": "anelli/c28-M1-per-mano-mia.mp4",
-   "battuta_s": 1.621622,
-   "db": -12
+   "anello": "c28-T4-tre-nomi",
+   "file": "anelli/c28-T4-tre-nomi.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.8
   },
   {
    "car": 1636,
-   "anello": "c28-M2-quello-che-non-puo-dire",
-   "file": "anelli/c28-M2-quello-che-non-puo-dire.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c28-T5-una-nota-tenuta",
+   "file": "anelli/c28-T5-una-nota-tenuta.mp4",
+   "battuta_s": 4.0,
+   "db": -16.6
   },
   {
    "car": 2933,
-   "anello": "c28-M2-quello-che-non-puo-dire",
-   "file": "anelli/c28-M2-quello-che-non-puo-dire.mp4",
-   "battuta_s": 1.714285,
-   "db": -12
+   "anello": "c28-T6-non-sono-pazzo",
+   "file": "anelli/c28-T6-non-sono-pazzo.mp4",
+   "battuta_s": 2.727273,
+   "db": -10.1
   },
   {
    "car": 3314,
-   "anello": "c28-M2-quello-che-non-puo-dire",
-   "file": "anelli/c28-M2-quello-che-non-puo-dire.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c28-T7-piu-calmo",
+   "file": "anelli/c28-T7-piu-calmo.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.6
   },
   {
    "car": 4076,
-   "anello": "c28-M3-una-spiegazione",
-   "file": "anelli/c28-M3-una-spiegazione.mp4",
-   "battuta_s": 1.578947,
-   "db": -12
+   "anello": "c28-T8-una-lettera",
+   "file": "anelli/c28-T8-una-lettera.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.5
+  },
+  {
+   "car": 4730,
+   "anello": "c28-T9-una-spiegazione",
+   "file": "anelli/c28-T9-una-spiegazione.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.3
+  },
+  {
+   "car": 5535,
+   "anello": "c28-T10-compagni-di-giochi",
+   "file": "anelli/c28-T10-compagni-di-giochi.mp4",
+   "battuta_s": 2.4,
+   "db": -13.3
   },
   {
    "car": 6172,
-   "anello": "c28-M4-la-tua-felicita",
-   "file": "anelli/c28-M4-la-tua-felicita.mp4",
-   "battuta_s": 2.045455,
-   "db": -12
+   "anello": "c28-T11-ti-confesso",
+   "file": "anelli/c28-T11-ti-confesso.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.4
+  },
+  {
+   "car": 7145,
+   "anello": "c28-T12-sii-felice",
+   "file": "anelli/c28-T12-sii-felice.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.8
   },
   {
    "car": 7951,
-   "anello": "c28-M5-una-mela-gia-mangiata",
-   "file": "anelli/c28-M5-una-mela-gia-mangiata.mp4",
-   "battuta_s": 3.658537,
-   "db": -9
+   "anello": "c28-T13-quattro-note",
+   "file": "anelli/c28-T13-quattro-note.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.1
+  },
+  {
+   "car": 8354,
+   "anello": "c28-T14-cosi-sia",
+   "file": "anelli/c28-T14-cosi-sia.mp4",
+   "battuta_s": 2.4,
+   "db": -8.9
+  },
+  {
+   "car": 9012,
+   "anello": "c28-T15-di-nascosto",
+   "file": "anelli/c28-T15-di-nascosto.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.8
+  },
+  {
+   "car": 9413,
+   "anello": "c28-T16-un-altro-conto",
+   "file": "anelli/c28-T16-un-altro-conto.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.4
   },
   {
    "car": 10217,
-   "anello": "c28-M6-il-giorno-dopo",
-   "file": "anelli/c28-M6-il-giorno-dopo.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c28-T17-mia-amata",
+   "file": "anelli/c28-T17-mia-amata.mp4",
+   "battuta_s": 3.478261,
+   "db": -14.5
+  },
+  {
+   "car": 11033,
+   "anello": "c28-T18-si-rivedono",
+   "file": "anelli/c28-T18-si-rivedono.mp4",
+   "battuta_s": 3.809524,
+   "db": -13.6
   },
   {
    "car": 11518,
-   "anello": "c28-M7-soltanto-la-sua-voce",
-   "file": "anelli/c28-M7-soltanto-la-sua-voce.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c28-T19-la-follia",
+   "file": "anelli/c28-T19-la-follia.mp4",
+   "battuta_s": 2.307692,
+   "db": -9.7
   },
   {
-   "car": 12500,
-   "anello": "c28-M7-soltanto-la-sua-voce",
-   "file": "anelli/c28-M7-soltanto-la-sua-voce.mp4",
-   "battuta_s": 1.621622,
-   "db": -12
+   "car": 11871,
+   "anello": "c28-T20-una-voce-gentile",
+   "file": "anelli/c28-T20-una-voce-gentile.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.6
+  },
+  {
+   "car": 12392,
+   "anello": "c28-T21-si-fissi-il-giorno",
+   "file": "anelli/c28-T21-si-fissi-il-giorno.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.1
+  },
+  {
+   "car": 12718,
+   "anello": "c28-T22-una-cerchia-piccola",
+   "file": "anelli/c28-T22-una-cerchia-piccola.mp4",
+   "battuta_s": 3.478261,
+   "db": -12.8
   },
   {
    "car": 13179,
-   "anello": "c28-M8-dieci-giorni",
-   "file": "anelli/c28-M8-dieci-giorni.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
+   "anello": "c28-T23-invincibile",
+   "file": "anelli/c28-T23-invincibile.mp4",
+   "battuta_s": 3.333333,
+   "db": -12.8
+  },
+  {
+   "car": 13872,
+   "anello": "c28-T24-gran-dio",
+   "file": "anelli/c28-T24-gran-dio.mp4",
+   "battuta_s": 3.157895,
+   "db": -8.1
+  },
+  {
+   "car": 14363,
+   "anello": "c28-T25-unapparenza",
+   "file": "anelli/c28-T25-unapparenza.mp4",
+   "battuta_s": 1.666667,
+   "db": -14.1
   },
   {
    "car": 15009,
-   "anello": "c28-M9-visite-di-congratulazione",
-   "file": "anelli/c28-M9-visite-di-congratulazione.mp4",
-   "battuta_s": 1.730769,
-   "db": -9
+   "anello": "c28-T26-i-preparativi",
+   "file": "anelli/c28-T26-i-preparativi.mp4",
+   "battuta_s": 2.068966,
+   "db": -11.9
+  },
+  {
+   "car": 15684,
+   "anello": "c28-T27-allerta",
+   "file": "anelli/c28-T27-allerta.mp4",
+   "battuta_s": 2.608696,
+   "db": -13.3
   },
   {
    "car": 16356,
-   "anello": "c28-M10-l-imbarco",
-   "file": "anelli/c28-M10-l-imbarco.mp4",
-   "battuta_s": 2.8125,
-   "db": -9
+   "anello": "c28-T28-una-sposa",
+   "file": "anelli/c28-T28-una-sposa.mp4",
+   "battuta_s": 4.137931,
+   "db": -15.8
+  },
+  {
+   "car": 16808,
+   "anello": "c28-T29-la-cerimonia",
+   "file": "anelli/c28-T29-la-cerimonia.mp4",
+   "battuta_s": 2.5,
+   "db": -6.8
+  },
+  {
+   "car": 17140,
+   "anello": "c28-T30-il-lago",
+   "file": "anelli/c28-T30-il-lago.mp4",
+   "battuta_s": 3.333333,
+   "db": -10.1
   },
   {
    "car": 17829,
-   "anello": "c28-M11-i-sassolini-sul-fondo",
-   "file": "anelli/c28-M11-i-sassolini-sul-fondo.mp4",
-   "battuta_s": 3.050847,
-   "db": -12
+   "anello": "c28-T31-un-giorno-solo",
+   "file": "anelli/c28-T31-un-giorno-solo.mp4",
+   "battuta_s": 4.0,
+   "db": -15.0
+  },
+  {
+   "car": 18077,
+   "anello": "c28-T32-una-giornata-divina",
+   "file": "anelli/c28-T32-una-giornata-divina.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.4
+  },
+  {
+   "car": 18772,
+   "anello": "c28-T33-brilla-e-si-perde",
+   "file": "anelli/c28-T33-brilla-e-si-perde.mp4",
+   "battuta_s": 3.636364,
+   "db": -15.8
   },
   {
    "car": 19036,
-   "anello": "c28-M12-evian",
-   "file": "anelli/c28-M12-evian.mp4",
-   "battuta_s": 3.362963,
-   "db": -9,
+   "anello": "c28-T34-il-campanile",
+   "file": "anelli/c28-T34-il-campanile.mp4",
+   "battuta_s": 3.809524,
+   "db": -11.5
+  },
+  {
+   "car": 19451,
+   "anello": "c28-T35-la-brezza",
+   "file": "anelli/c28-T35-la-brezza.mp4",
+   "battuta_s": 4.285714,
+   "db": -15.3,
    "ripeti": false
   }
  ],
@@ -262,38 +592,25 @@
    "car_fine": 950,
    "id": "D1",
    "file": "rumori/carrozza_passa-4-lontano.mp4",
-   "db": -13.5,
+   "db": -21.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una strada di Parigi"
-  },
-  {
-   "car": 1285,
-   "car_fine": 1635,
-   "id": "D2",
-   "file": "rumori/sedia-2.mp4",
-   "db": -23.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.49,
-   "durata_min_s": 1.04,
-   "nome": "Si alza"
   },
   {
    "car": 2546,
    "car_fine": 2729,
    "id": "D3",
    "file": "rumori/passi_legno-1-lontano.mp4",
-   "db": -7.3,
+   "db": -15.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Passi, in un’altra stanza"
   },
   {
@@ -301,12 +618,12 @@
    "car_fine": 3313,
    "id": "D4",
    "file": "rumori/tavolo_colpo-2.mp4",
-   "db": -9.3,
+   "db": -14.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.98,
-   "durata_min_s": 0.69,
+   "durata_min_s": 0.98,
    "nome": "Un pugno sul tavolo"
   },
   {
@@ -314,12 +631,12 @@
    "car_fine": 4177,
    "id": "D5",
    "file": "rumori/lettera_apre-1.mp4",
-   "db": -7.1,
+   "db": -11.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Una lettera di Elizabeth"
   },
   {
@@ -327,38 +644,25 @@
    "car_fine": 5534,
    "id": "D6",
    "file": "rumori/penna_oca-5-lontano.mp4",
-   "db": -10.2,
+   "db": -15.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Lei scrive"
-  },
-  {
-   "car": 6629,
-   "car_fine": 7560,
-   "id": "D7",
-   "file": "rumori/foglio-1.mp4",
-   "db": -1.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Il foglio trema"
   },
   {
    "car": 7951,
    "car_fine": 9011,
    "id": "D8",
    "file": "rumori/foglio-2.mp4",
-   "db": 0,
+   "db": -3.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
+   "durata_min_s": 2.2,
    "nome": "Piega la lettera"
   },
   {
@@ -366,12 +670,12 @@
    "car_fine": 11032,
    "id": "D9",
    "file": "rumori/penna_oca-1.mp4",
-   "db": -3.8,
+   "db": -16.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Risponde"
   },
   {
@@ -379,103 +683,38 @@
    "car_fine": 11517,
    "id": "D10",
    "file": "rumori/carrozza_arriva-2.mp4",
-   "db": -6.3,
+   "db": -12.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "La carrozza arriva"
-  },
-  {
-   "car": 12075,
-   "car_fine": 12391,
-   "id": "D11",
-   "file": "rumori/singhiozzo-5-lontano.mp4",
-   "db": -21.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Piangono insieme"
-  },
-  {
-   "car": 12417,
-   "car_fine": 12499,
-   "id": "D12",
-   "file": "rumori/sedia-3.mp4",
-   "db": -9.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.65,
-   "durata_min_s": 1.85,
-   "nome": "Il padre si siede"
-  },
-  {
-   "car": 14522,
-   "car_fine": 15008,
-   "id": "D13",
-   "file": "rumori/legno_scricchiola-3.mp4",
-   "db": -10.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.41,
-   "durata_min_s": 1.69,
-   "nome": "La casa"
-  },
-  {
-   "car": 15047,
-   "car_fine": 15683,
-   "id": "D14",
-   "file": "rumori/brindisi-1-lontano.mp4",
-   "db": -12.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.55,
-   "durata_min_s": 0.39,
-   "nome": "Un brindisi"
   },
   {
    "car": 16808,
    "car_fine": 17139,
    "id": "D15",
    "file": "rumori/campane_festa-2-lontano.mp4",
-   "db": -18.8,
+   "db": -16.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 11.99,
-   "durata_min_s": 8.39,
+   "durata_min_s": 11.99,
    "nome": "Le campane"
-  },
-  {
-   "car": 17140,
-   "car_fine": 17828,
-   "id": "D16",
-   "file": "rumori/vele-1-lontano.mp4",
-   "db": -9.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "La vela"
   },
   {
    "car": 18622,
    "car_fine": 18771,
    "id": "D17",
    "file": "rumori/onda_barca-1.mp4",
-   "db": -15.1,
+   "db": -16.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "L’acqua sotto la barca"
   },
   {
@@ -483,13 +722,14 @@
    "car_fine": 19450,
    "id": "D18",
    "file": "rumori/campana-3-lontano.mp4",
-   "db": -14.7,
+   "db": -19.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Il campanile"
   }
- ]
+ ],
+ "cinema": []
 }

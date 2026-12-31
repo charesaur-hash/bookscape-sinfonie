@@ -3,17 +3,44 @@
  "capitolo": 26,
  "titolo": "Capitolo XX",
  "caratteri": 19809,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 2397,
-   "titolo": "La luna dal mare",
+   "c1": 438,
+   "titolo": "Il laboratorio, al chiaro di luna",
    "umore": "mistero",
    "colore": "#6A5FA8"
+  },
+  {
+   "c0": 438,
+   "c1": 838,
+   "titolo": "Tre anni prima",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 838,
+   "c1": 1972,
+   "titolo": "Una domanda che non aveva fatto",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 1972,
+   "c1": 2397,
+   "titolo": "Le età future",
+   "umore": "paura",
+   "colore": "#4F72A8"
   },
   {
    "c0": 2397,
@@ -24,78 +51,148 @@
   },
   {
    "c0": 3287,
-   "c1": 4760,
-   "titolo": "Il silenzio del mare",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
-  },
-  {
-   "c0": 4760,
-   "c1": 6015,
-   "titolo": "Creatore e padrone",
-   "umore": "ira",
-   "colore": "#A8614F"
-  },
-  {
-   "c0": 6015,
-   "c1": 7556,
-   "titolo": "Ogni bestia la sua compagna",
-   "umore": "pericolo",
-   "colore": "#3E8580"
-  },
-  {
-   "c0": 7556,
-   "c1": 8690,
-   "titolo": "Quelle parole",
-   "umore": "malinconica",
-   "colore": "#9F8BBF"
-  },
-  {
-   "c0": 8690,
-   "c1": 11121,
-   "titolo": "Lo spettro dell’isola",
+   "c1": 3593,
+   "titolo": "Una porta chiusa a chiave",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
+   "c0": 3593,
+   "c1": 4153,
+   "titolo": "Il mare sotto la luna",
+   "umore": "calma",
+   "colore": "#7DA67A"
+  },
+  {
+   "c0": 4153,
+   "c1": 4760,
+   "titolo": "Passi nel corridoio",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 4760,
+   "c1": 7159,
+   "titolo": "Lo scontro",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 7159,
+   "c1": 7365,
+   "titolo": "Una promessa",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 7365,
+   "c1": 7556,
+   "titolo": "Una barca come una freccia",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 7556,
+   "c1": 8349,
+   "titolo": "Su e giù per la stanza",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 8349,
+   "c1": 8690,
+   "titolo": "Le prime lacrime",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 8690,
+   "c1": 10134,
+   "titolo": "Lo scoglio e l’oceano",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
+  },
+  {
+   "c0": 10134,
+   "c1": 11121,
+   "titolo": "Lettere",
+   "umore": "serena",
+   "colore": "#C9A15B"
+  },
+  {
    "c0": 11121,
+   "c1": 12108,
+   "titolo": "La stanza chiusa",
+   "umore": "triste",
+   "colore": "#7E9AB8"
+  },
+  {
+   "c0": 12108,
    "c1": 12931,
-   "titolo": "Il cesto di pietre",
-   "umore": "morte",
-   "colore": "#66788F"
+   "titolo": "Un velo tolto dagli occhi",
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
    "c0": 12931,
-   "c1": 14064,
-   "titolo": "Una nuvola sulla luna",
+   "c1": 13690,
+   "titolo": "La vela nella notte",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
+   "c0": 13690,
+   "c1": 14064,
+   "titolo": "Il mormorio dell’acqua",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
    "c0": 14064,
-   "c1": 15602,
-   "titolo": "Una tomba d’acqua",
+   "c1": 14950,
+   "titolo": "Il vento forte",
    "umore": "tempesta",
    "colore": "#4A6491"
   },
   {
+   "c0": 14950,
+   "c1": 15602,
+   "titolo": "La sete",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
    "c0": 15602,
+   "c1": 16167,
+   "titolo": "Una linea di terra",
+   "umore": "mare",
+   "colore": "#5E9BB5"
+  },
+  {
+   "c0": 16167,
    "c1": 17104,
-   "titolo": "Terra",
+   "titolo": "Il porto",
    "umore": "serena",
    "colore": "#C9A15B"
   },
   {
    "c0": 17104,
-   "c1": 19038,
-   "titolo": "Un’accoglienza",
+   "c1": 18240,
+   "titolo": "Gente sul molo",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 19038,
+   "c0": 18240,
+   "c1": 19470,
+   "titolo": "La folla",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 19470,
    "c1": 19809,
-   "titolo": "«Devo fermarmi qui»",
+   "titolo": "Devo fermarmi qui",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   }
@@ -107,7 +204,43 @@
    "volume": [
     [
      0,
-     -24.3
+     -31.7
+    ],
+    [
+     2367,
+     -31.7
+    ],
+    [
+     2397,
+     -99
+    ],
+    [
+     3257,
+     -99
+    ],
+    [
+     3287,
+     -31.7
+    ],
+    [
+     10104,
+     -31.7
+    ],
+    [
+     10134,
+     -99
+    ],
+    [
+     11091,
+     -99
+    ],
+    [
+     11121,
+     -31.7
+    ],
+    [
+     12901,
+     -31.7
     ],
     [
      12931,
@@ -117,18 +250,42 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_barchetta-1.mp4",
+   "file": "rumori/L_mare_aperto-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
+     12901,
+     -99
+    ],
+    [
      12931,
-     -12.6
+     -27.9
+    ],
+    [
+     14034,
+     -27.9
     ],
     [
      14064,
+     -99
+    ],
+    [
+     15572,
+     -99
+    ],
+    [
+     15602,
+     -27.9
+    ],
+    [
+     17074,
+     -27.9
+    ],
+    [
+     17104,
      -99
     ]
    ]
@@ -142,29 +299,45 @@
      -99
     ],
     [
-     14064,
-     -23.8
+     14034,
+     -99
     ],
     [
-     17104,
+     14064,
+     -27.4
+    ],
+    [
+     15572,
+     -27.4
+    ],
+    [
+     15602,
      -99
     ]
    ]
   },
   {
    "id": "A4",
-   "file": "rumori/L_isola-1.mp4",
+   "file": "rumori/L_strada-2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     17104,
-     -24.2
+     17074,
+     -99
     ],
     [
-     19038,
+     17104,
+     -27.3
+    ],
+    [
+     19440,
+     -27.3
+    ],
+    [
+     19470,
      -99
     ]
    ]
@@ -173,94 +346,248 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c26-M1-la-luna-dal-mare",
-   "file": "anelli/c26-M1-la-luna-dal-mare.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c26-T1-due-note-per-volta",
+   "file": "anelli/c26-T1-due-note-per-volta.mp4",
+   "battuta_s": 4.0,
+   "db": -16.3
+  },
+  {
+   "car": 438,
+   "anello": "c26-T2-tre-anni-prima",
+   "file": "anelli/c26-T2-tre-anni-prima.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.0
+  },
+  {
+   "car": 838,
+   "anello": "c26-T3-ma-lei-no",
+   "file": "anelli/c26-T3-ma-lei-no.mp4",
+   "battuta_s": 3.0,
+   "db": -13.6
+  },
+  {
+   "car": 1537,
+   "anello": "c26-T4-generazioni",
+   "file": "anelli/c26-T4-generazioni.mp4",
+   "battuta_s": 2.608696,
+   "db": -11.5
+  },
+  {
+   "car": 1972,
+   "anello": "c26-T5-le-eta-future",
+   "file": "anelli/c26-T5-le-eta-future.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.6
   },
   {
    "car": 2397,
-   "anello": "c26-M2-alla-finestra",
-   "file": "anelli/c26-M2-alla-finestra.mp4",
-   "battuta_s": 3.0,
-   "db": -9
+   "anello": "c26-T34-dietro-il-vetro",
+   "file": "anelli/c26-T34-dietro-il-vetro.mp4",
+   "battuta_s": 3.809524,
+   "db": -12.9
+  },
+  {
+   "car": 2869,
+   "anello": "c26-T35-lo-strappo",
+   "file": "anelli/c26-T35-lo-strappo.mp4",
+   "battuta_s": 2.222222,
+   "db": -7.3
   },
   {
    "car": 3287,
-   "anello": "c26-M3-il-silenzio-del-mare",
-   "file": "anelli/c26-M3-il-silenzio-del-mare.mp4",
-   "battuta_s": 3.214286,
-   "db": -9
+   "anello": "c26-T6-una-chiave",
+   "file": "anelli/c26-T6-una-chiave.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.7
+  },
+  {
+   "car": 3593,
+   "anello": "c26-T7-la-luna-tranquilla",
+   "file": "anelli/c26-T7-la-luna-tranquilla.mp4",
+   "battuta_s": 4.615385,
+   "db": -17.2
+  },
+  {
+   "car": 4153,
+   "anello": "c26-T8-i-passi",
+   "file": "anelli/c26-T8-i-passi.mp4",
+   "battuta_s": 3.157895,
+   "db": -14.6
   },
   {
    "car": 4760,
-   "anello": "c26-M4-creatore-e-padrone",
-   "file": "anelli/c26-M4-creatore-e-padrone.mp4",
-   "battuta_s": 3.125,
-   "db": -12
+   "anello": "c26-T9-la-strada-fatta",
+   "file": "anelli/c26-T9-la-strada-fatta.mp4",
+   "battuta_s": 2.857143,
+   "db": -12.6
+  },
+  {
+   "car": 5207,
+   "anello": "c26-T10-schiavo",
+   "file": "anelli/c26-T10-schiavo.mp4",
+   "battuta_s": 2.5,
+   "db": -9.4
   },
   {
    "car": 6015,
-   "anello": "c26-M5-ogni-bestia-la-sua-compagna",
-   "file": "anelli/c26-M5-ogni-bestia-la-sua-compagna.mp4",
-   "battuta_s": 2.884615,
+   "anello": "c26-T11-ogni-bestia",
+   "file": "anelli/c26-T11-ogni-bestia.mp4",
+   "battuta_s": 3.478261,
+   "db": -10.4
+  },
+  {
+   "car": 6476,
+   "anello": "c26-T12-resta-la-vendetta",
+   "file": "anelli/c26-T12-resta-la-vendetta.mp4",
+   "battuta_s": 2.222222,
+   "db": -6.5
+  },
+  {
+   "car": 7159,
+   "anello": "c26-T13-quattro-note",
+   "file": "anelli/c26-T13-quattro-note.mp4",
+   "battuta_s": 4.285714,
+   "db": -15.3
+  },
+  {
+   "car": 7365,
+   "anello": "c26-T14-una-freccia",
+   "file": "anelli/c26-T14-una-freccia.mp4",
+   "battuta_s": 1.904762,
    "db": -9
   },
   {
    "car": 7556,
-   "anello": "c26-M6-quelle-parole",
-   "file": "anelli/c26-M6-quelle-parole.mp4",
-   "battuta_s": 1.621622,
-   "db": -9
+   "anello": "c26-T15-su-e-giu",
+   "file": "anelli/c26-T15-su-e-giu.mp4",
+   "battuta_s": 2.608696,
+   "db": -12.6
+  },
+  {
+   "car": 8349,
+   "anello": "c26-T16-le-prime-lacrime",
+   "file": "anelli/c26-T16-le-prime-lacrime.mp4",
+   "battuta_s": 4.0,
+   "db": -14.3
   },
   {
    "car": 8690,
-   "anello": "c26-M7-lo-spettro-dell-isola",
-   "file": "anelli/c26-M7-lo-spettro-dell-isola.mp4",
-   "battuta_s": 3.103448,
-   "db": -9
+   "anello": "c26-T17-lo-scoglio",
+   "file": "anelli/c26-T17-lo-scoglio.mp4",
+   "battuta_s": 3.809524,
+   "db": -15.0
+  },
+  {
+   "car": 9405,
+   "anello": "c26-T18-mezzogiorno",
+   "file": "anelli/c26-T18-mezzogiorno.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.3
+  },
+  {
+   "car": 10134,
+   "anello": "c26-T19-un-pacco",
+   "file": "anelli/c26-T19-un-pacco.mp4",
+   "battuta_s": 2.857143,
+   "db": -13.6
   },
   {
    "car": 11121,
-   "anello": "c26-M8-il-cesto-di-pietre",
-   "file": "anelli/c26-M8-il-cesto-di-pietre.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "anello": "c26-T20-sul-pavimento",
+   "file": "anelli/c26-T20-sul-pavimento.mp4",
+   "battuta_s": 4.137931,
+   "db": -15.0
+  },
+  {
+   "car": 12108,
+   "anello": "c26-T21-un-velo",
+   "file": "anelli/c26-T21-un-velo.mp4",
+   "battuta_s": 3.333333,
+   "db": -13.3
   },
   {
    "car": 12931,
-   "anello": "c26-M9-la-barca-nel-buio-2",
-   "file": "anelli/c26-M9-la-barca-nel-buio-2.mp4",
-   "battuta_s": 3.461538,
-   "db": -9
+   "anello": "c26-T22-il-cesto",
+   "file": "anelli/c26-T22-il-cesto.mp4",
+   "battuta_s": 3.333333,
+   "db": -14.6
+  },
+  {
+   "car": 13690,
+   "anello": "c26-T23-il-mormorio",
+   "file": "anelli/c26-T23-il-mormorio.mp4",
+   "battuta_s": 3.913043,
+   "db": -16.6
   },
   {
    "car": 14064,
-   "anello": "c26-M10-una-tomba-d-acqua",
-   "file": "anelli/c26-M10-una-tomba-d-acqua.mp4",
-   "battuta_s": 2.25,
-   "db": -9
+   "anello": "c26-T24-il-vento-forte",
+   "file": "anelli/c26-T24-il-vento-forte.mp4",
+   "battuta_s": 2.142857,
+   "db": -9.4
+  },
+  {
+   "car": 14950,
+   "anello": "c26-T25-la-sete",
+   "file": "anelli/c26-T25-la-sete.mp4",
+   "battuta_s": 3.0,
+   "db": -11.9
   },
   {
    "car": 15602,
-   "anello": "c26-M11-terra",
-   "file": "anelli/c26-M11-terra.mp4",
-   "battuta_s": 2.608696,
-   "db": -9
+   "anello": "c26-T26-unonda-pesante",
+   "file": "anelli/c26-T26-unonda-pesante.mp4",
+   "battuta_s": 4.285714,
+   "db": -15.0
+  },
+  {
+   "car": 15940,
+   "anello": "c26-T27-terra",
+   "file": "anelli/c26-T27-terra.mp4",
+   "battuta_s": 3.157895,
+   "db": -10.4
+  },
+  {
+   "car": 16167,
+   "anello": "c26-T28-un-campanile",
+   "file": "anelli/c26-T28-un-campanile.mp4",
+   "battuta_s": 2.5,
+   "db": -12.6
   },
   {
    "car": 17104,
-   "anello": "c26-M12-farabutti",
-   "file": "anelli/c26-M12-farabutti.mp4",
-   "battuta_s": 1.428572,
-   "db": -9
+   "anello": "c26-T29-bisbigli",
+   "file": "anelli/c26-T29-bisbigli.mp4",
+   "battuta_s": 2.857143,
+   "db": -15.0
   },
   {
-   "car": 19038,
-   "anello": "c26-M13-devo-fermarmi",
-   "file": "anelli/c26-M13-devo-fermarmi.mp4",
-   "battuta_s": 1.833333,
-   "db": -9,
+   "car": 17625,
+   "anello": "c26-T30-una-voce-rauca",
+   "file": "anelli/c26-T30-una-voce-rauca.mp4",
+   "battuta_s": 3.0,
+   "db": -12.9
+  },
+  {
+   "car": 18240,
+   "anello": "c26-T31-la-folla",
+   "file": "anelli/c26-T31-la-folla.mp4",
+   "battuta_s": 2.608696,
+   "db": -10.8
+  },
+  {
+   "car": 18752,
+   "anello": "c26-T32-in-silenzio",
+   "file": "anelli/c26-T32-in-silenzio.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.3
+  },
+  {
+   "car": 19470,
+   "anello": "c26-T33-devo-fermarmi",
+   "file": "anelli/c26-T33-devo-fermarmi.mp4",
+   "battuta_s": 4.285714,
+   "db": -16.3,
    "ripeti": false
   }
  ],
@@ -270,12 +597,12 @@
    "car_fine": 1536,
    "id": "D1",
    "file": "rumori/onda_scoglio-2-lontano.mp4",
-   "db": -14.6,
+   "db": -24.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Il mare, sotto la casa"
   },
   {
@@ -283,90 +610,38 @@
    "car_fine": 1536,
    "id": "D2",
    "file": "rumori/fiala-1-lontano.mp4",
-   "db": -7.1,
+   "db": -12.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.64,
-   "durata_min_s": 0.45,
+   "durata_min_s": 0.64,
    "nome": "Un vetro"
-  },
-  {
-   "car": 2397,
-   "car_fine": 2868,
-   "id": "D3",
-   "file": "rumori/legno_scricchiola-2.mp4",
-   "db": -12.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
-   "nome": "Il legno della finestra"
-  },
-  {
-   "car": 3077,
-   "car_fine": 3286,
-   "id": "D4",
-   "file": "rumori/legno_spezza-4.mp4",
-   "db": -2.7,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "Fa a pezzi il lavoro"
-  },
-  {
-   "car": 3308,
-   "car_fine": 3592,
-   "id": "D5",
-   "file": "rumori/chiavi-2.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.11,
-   "durata_min_s": 1.48,
-   "nome": "Chiude a chiave"
   },
   {
    "car": 4046,
    "car_fine": 4152,
    "id": "D6",
-   "file": "rumori/remi-3.mp4",
-   "db": -6.4,
+   "file": "rumori/remi-4.mp4",
+   "db": -10.0,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Un remo, vicino"
-  },
-  {
-   "car": 4171,
-   "car_fine": 4588,
-   "id": "D7",
-   "file": "rumori/porta_apre-2.mp4",
-   "db": -4.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.76,
-   "durata_min_s": 0.53,
-   "nome": "La porta cigola"
+   "durata_min_s": 7.0,
+   "nome": "Remi, vicino alla riva"
   },
   {
    "car": 4599,
    "car_fine": 4759,
    "id": "D8",
    "file": "rumori/passi_legno-2-arriva.mp4",
-   "db": 0,
+   "db": -11.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Passi nel corridoio"
   },
   {
@@ -374,64 +649,25 @@
    "car_fine": 5604,
    "id": "D9",
    "file": "rumori/tavolo_colpo-3.mp4",
-   "db": -4.9,
+   "db": -10.4,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.39,
-   "durata_min_s": 0.27,
+   "durata_min_s": 0.39,
    "nome": "Un colpo sul tavolo"
-  },
-  {
-   "car": 6963,
-   "car_fine": 7158,
-   "id": "D10",
-   "file": "rumori/raffica-1-fuori.mp4",
-   "db": -15.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "Il vento contro i muri"
-  },
-  {
-   "car": 7445,
-   "car_fine": 7555,
-   "id": "D11",
-   "file": "rumori/remi-2-parte.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "La barca se ne va"
-  },
-  {
-   "car": 7729,
-   "car_fine": 8689,
-   "id": "D12",
-   "file": "rumori/passi_legno-3.mp4",
-   "db": -4.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "Su e giù"
   },
   {
    "car": 8941,
    "car_fine": 9404,
    "id": "D13",
    "file": "rumori/passi_ghiaia-3.mp4",
-   "db": -5.4,
+   "db": -14.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Sulla riva"
   },
   {
@@ -439,12 +675,12 @@
    "car_fine": 10133,
    "id": "D14",
    "file": "rumori/gabbiani-1-lontano.mp4",
-   "db": -15.9,
+   "db": -25.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Gabbiani"
   },
   {
@@ -452,103 +688,51 @@
    "car_fine": 11120,
    "id": "D15",
    "file": "rumori/lettera_apre-3.mp4",
-   "db": -5.4,
+   "db": -10.9,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 2.99,
-   "durata_min_s": 2.09,
+   "durata_min_s": 2.99,
    "nome": "Lettere da casa"
-  },
-  {
-   "car": 11466,
-   "car_fine": 12107,
-   "id": "D16",
-   "file": "rumori/porta_apre-4.mp4",
-   "db": -6.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.87,
-   "durata_min_s": 0.61,
-   "nome": "La stanza chiusa"
-  },
-  {
-   "car": 11878,
-   "car_fine": 12107,
-   "id": "D17",
-   "file": "rumori/pietra_muove-2.mp4",
-   "db": -11.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Le pietre nel cesto"
   },
   {
    "car": 13463,
    "car_fine": 14063,
    "id": "D18",
    "file": "rumori/tuffo-2.mp4",
-   "db": -6.8,
+   "db": -21.7,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 1.95,
-   "durata_min_s": 1.36,
+   "durata_min_s": 1.95,
    "nome": "Il cesto affonda"
   },
   {
-   "car": 14192,
-   "car_fine": 15601,
-   "id": "D19",
-   "file": "rumori/vele-1.mp4",
-   "db": -7.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
-   "nome": "La vela, nel vento forte"
-  },
-  {
    "car": 14861,
-   "car_fine": 15601,
+   "car_fine": 15310,
    "id": "D20",
-   "file": "rumori/onda_barca-3.mp4",
-   "db": -5.2,
+   "file": "rumori/onda_barca-2.mp4",
+   "db": -13.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Le onde sulla barca"
-  },
-  {
-   "car": 16301,
-   "car_fine": 17103,
-   "id": "D21",
-   "file": "rumori/vele-2.mp4",
-   "db": -12.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.99,
-   "durata_min_s": 2.79,
-   "nome": "Un’altra vela"
+   "durata_min_s": 7.0,
+   "nome": "Le onde contro la barca"
   },
   {
    "car": 16654,
    "car_fine": 17103,
    "id": "D22",
    "file": "rumori/campana-4-lontano.mp4",
-   "db": -17.8,
+   "db": -22.8,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 8.98,
-   "durata_min_s": 6.29,
+   "durata_min_s": 8.98,
    "nome": "Una campana, a terra"
   },
   {
@@ -556,12 +740,12 @@
    "car_fine": 18751,
    "id": "D23",
    "file": "rumori/folla_mormora-3.mp4",
-   "db": -14.7,
+   "db": -16.2,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "La folla mormora"
   },
   {
@@ -569,13 +753,62 @@
    "car_fine": 19641,
    "id": "D24",
    "file": "rumori/passi_ghiaia-2-lontano.mp4",
-   "db": -9.7,
+   "db": -11.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 4.99,
-   "durata_min_s": 3.49,
+   "durata_min_s": 4.99,
    "nome": "Lo portano via"
+  }
+ ],
+ "cinema": [
+  {
+   "car": 2397,
+   "car_fine": 2777,
+   "scena": "C1",
+   "titolo": "Alla finestra",
+   "file": "cinema/c26-finestra.mp4",
+   "db": -9.0,
+   "entra_s": 2.6,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 2777,
+   "car_fine": 2957,
+   "scena": "C1",
+   "titolo": "Alla finestra",
+   "file": "cinema/c26-insieme.mp4",
+   "db": -10.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 2957,
+   "car_fine": 3121,
+   "scena": "C1",
+   "titolo": "Alla finestra",
+   "file": "cinema/c26-strappo.mp4",
+   "db": -7.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "ambiente_db": -6
+  },
+  {
+   "car": 3121,
+   "car_fine": 3287,
+   "scena": "C1",
+   "titolo": "Alla finestra",
+   "file": "cinema/c26-ululato.mp4",
+   "db": -7.0,
+   "entra_s": 0.5,
+   "ripeti": true,
+   "stacco_s": -1.15,
+   "tace_ambiente": false,
+   "esce_s": 1.2,
+   "ambiente_db": -6
   }
  ]
 }

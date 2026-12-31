@@ -3,31 +3,44 @@
  "capitolo": 16,
  "titolo": "Capitolo X",
  "caratteri": 13679,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
    "c1": 1509,
-   "titolo": "La sala delle udienze",
+   "titolo": "La sala di ghiaccio",
    "umore": "natura",
    "colore": "#8FAE8A"
   },
   {
    "c0": 1509,
-   "c1": 2797,
-   "titolo": "Pioggia sul sentiero",
+   "c1": 2664,
+   "titolo": "Pioggia sulla valle",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 2797,
+   "c0": 2664,
+   "c1": 4210,
+   "titolo": "La salita",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 4210,
    "c1": 4619,
-   "titolo": "I tornanti",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "titolo": "La mutevolezza",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
   },
   {
    "c0": 4619,
@@ -39,42 +52,63 @@
   {
    "c0": 5921,
    "c1": 6950,
-   "titolo": "Qualcuno sul ghiaccio",
+   "titolo": "Una figura sul ghiaccio",
    "umore": "paura",
    "colore": "#4F72A8"
   },
   {
    "c0": 6950,
-   "c1": 8381,
-   "titolo": "Due voci",
+   "c1": 7298,
+   "titolo": "L’incontro",
    "umore": "ira",
    "colore": "#A8614F"
   },
   {
-   "c0": 8381,
-   "c1": 9639,
-   "titolo": "Il tuo Adamo",
+   "c0": 7298,
+   "c1": 7950,
+   "titolo": "La sua voce",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 9639,
-   "c1": 11388,
-   "titolo": "Miserabilmente solo",
+   "c0": 7950,
+   "c1": 8381,
+   "titolo": "La rabbia",
+   "umore": "pericolo",
+   "colore": "#3E8580"
+  },
+  {
+   "c0": 8381,
+   "c1": 9455,
+   "titolo": "Una supplica",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 11388,
-   "c1": 12633,
-   "titolo": "Le mani sugli occhi",
+   "c0": 9455,
+   "c1": 10791,
+   "titolo": "Le grotte di ghiaccio",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
+   "c0": 10791,
+   "c1": 11865,
+   "titolo": "Ascolta la mia storia",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 11865,
+   "c1": 12633,
+   "titolo": "Le mani sugli occhi",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
    "c0": 12633,
    "c1": 13679,
-   "titolo": "La capanna",
+   "titolo": "Attraverso il ghiaccio",
    "umore": "mistero",
    "colore": "#6A5FA8"
   }
@@ -86,7 +120,11 @@
    "volume": [
     [
      0,
-     -18.8
+     -26.7
+    ],
+    [
+     1479,
+     -26.7
     ],
     [
      1509,
@@ -103,12 +141,28 @@
      -99
     ],
     [
+     1479,
+     -99
+    ],
+    [
      1509,
-     -11.7
+     -18.8
+    ],
+    [
+     4589,
+     -18.8
     ],
     [
      4619,
      -99
+    ],
+    [
+     13362,
+     -99
+    ],
+    [
+     13392,
+     -18.8
     ]
    ]
   },
@@ -121,26 +175,20 @@
      -99
     ],
     [
-     4619,
-     -28.8
+     4589,
+     -99
     ],
     [
-     12633,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A4",
-   "file": "rumori/L_pioggia_monte-2.mp4",
-   "volume": [
+     4619,
+     -26.8
+    ],
     [
-     0,
-     -99
+     13362,
+     -26.8
     ],
     [
      13392,
-     -14.0
+     -99
     ]
    ]
   }
@@ -148,73 +196,108 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c16-M1-la-sala-delle-udienze",
-   "file": "anelli/c16-M1-la-sala-delle-udienze.mp4",
-   "battuta_s": 2.857143,
-   "db": -9
+   "anello": "c16-T1-la-sala-di-ghiaccio",
+   "file": "anelli/c16-T1-la-sala-di-ghiaccio.mp4",
+   "battuta_s": 4.137931,
+   "db": -12.6
   },
   {
    "car": 1509,
-   "anello": "c16-M2-pioggia-sul-montanvert",
-   "file": "anelli/c16-M2-pioggia-sul-montanvert.mp4",
-   "battuta_s": 1.463415,
-   "db": -9
+   "anello": "c16-T2-la-pioggia",
+   "file": "anelli/c16-T2-la-pioggia.mp4",
+   "battuta_s": 3.636364,
+   "db": -16
   },
   {
-   "car": 2797,
-   "anello": "c16-M3-i-tornanti",
-   "file": "anelli/c16-M3-i-tornanti.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "car": 2664,
+   "anello": "c16-T3-i-tornanti",
+   "file": "anelli/c16-T3-i-tornanti.mp4",
+   "battuta_s": 3.0,
+   "db": -13.3
+  },
+  {
+   "car": 4210,
+   "anello": "c16-T4-i-versi",
+   "file": "anelli/c16-T4-i-versi.mp4",
+   "battuta_s": 3.809524,
+   "db": -16.3
   },
   {
    "car": 4619,
-   "anello": "c16-M4-il-mare-di-ghiaccio",
-   "file": "anelli/c16-M4-il-mare-di-ghiaccio.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c16-T5-il-mare-di-ghiaccio",
+   "file": "anelli/c16-T5-il-mare-di-ghiaccio.mp4",
+   "battuta_s": 3.809524,
+   "db": -10.4
   },
   {
    "car": 5921,
-   "anello": "c16-M5-qualcuno-sul-ghiaccio",
-   "file": "anelli/c16-M5-qualcuno-sul-ghiaccio.mp4",
-   "battuta_s": 2.586207,
-   "db": -9
+   "anello": "c16-T6-sopra-i-crepacci",
+   "file": "anelli/c16-T6-sopra-i-crepacci.mp4",
+   "battuta_s": 2.4,
+   "db": -7.5
   },
   {
    "car": 6950,
-   "anello": "c16-M6-due-voci",
-   "file": "anelli/c16-M6-due-voci.mp4",
-   "battuta_s": 1.304348,
-   "db": -12
+   "anello": "c16-T7-diavolo",
+   "file": "anelli/c16-T7-diavolo.mp4",
+   "battuta_s": 2.857143,
+   "db": -10.4
+  },
+  {
+   "car": 7298,
+   "anello": "c16-T8-una-voce",
+   "file": "anelli/c16-T8-una-voce.mp4",
+   "battuta_s": 4.137931,
+   "db": -14.0
+  },
+  {
+   "car": 7950,
+   "anello": "c16-T9-mi-evito",
+   "file": "anelli/c16-T9-mi-evito.mp4",
+   "battuta_s": 2.5,
+   "db": -8.4
   },
   {
    "car": 8381,
-   "anello": "c16-M7-il-tuo-adamo",
-   "file": "anelli/c16-M7-il-tuo-adamo.mp4",
-   "battuta_s": 3.26087,
-   "db": -12
+   "anello": "c16-T10-il-tuo-adamo",
+   "file": "anelli/c16-T10-il-tuo-adamo.mp4",
+   "battuta_s": 4.0,
+   "db": -13.3
   },
   {
-   "car": 9639,
-   "anello": "c16-M8-miserabilmente-solo",
-   "file": "anelli/c16-M8-miserabilmente-solo.mp4",
-   "battuta_s": 3.125,
-   "db": -12
+   "car": 9455,
+   "anello": "c16-T11-come-posso",
+   "file": "anelli/c16-T11-come-posso.mp4",
+   "battuta_s": 3.636364,
+   "db": -10.8
   },
   {
-   "car": 11388,
-   "anello": "c16-M9-le-mani-sugli-occhi",
-   "file": "anelli/c16-M9-le-mani-sugli-occhi.mp4",
-   "battuta_s": 1.5,
-   "db": -12
+   "car": 10791,
+   "anello": "c16-T12-ascoltami",
+   "file": "anelli/c16-T12-ascoltami.mp4",
+   "battuta_s": 3.636364,
+   "db": -12.6
+  },
+  {
+   "car": 11865,
+   "anello": "c16-T13-le-mani-sugli-occhi",
+   "file": "anelli/c16-T13-le-mani-sugli-occhi.mp4",
+   "battuta_s": 4.285714,
+   "db": -15.7
   },
   {
    "car": 12633,
-   "anello": "c16-M10-la-capanna",
-   "file": "anelli/c16-M10-la-capanna.mp4",
-   "battuta_s": 3.87037,
-   "db": -9,
+   "anello": "c16-T14-attraverso-il-ghiaccio",
+   "file": "anelli/c16-T14-attraverso-il-ghiaccio.mp4",
+   "battuta_s": 3.809524,
+   "db": -14.0
+  },
+  {
+   "car": 13532,
+   "anello": "c16-T15-accanto-al-fuoco",
+   "file": "anelli/c16-T15-accanto-al-fuoco.mp4",
+   "battuta_s": 4.137931,
+   "db": -16.3,
    "ripeti": false
   }
  ],
@@ -224,12 +307,12 @@
    "car_fine": 1508,
    "id": "D1",
    "file": "rumori/ghiaccio_boato-3.mp4",
-   "db": -12.5,
+   "db": -18.3,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
+   "durata_min_s": 7.0,
    "nome": "Un frammento cade dal ghiacciaio"
   },
   {
@@ -237,12 +320,12 @@
    "car_fine": 1508,
    "id": "D2",
    "file": "rumori/ghiaccio_spacca-4.mp4",
-   "db": -3.9,
+   "db": -12.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
+   "durata_min_s": 3.5,
    "nome": "Il ghiaccio si lacera"
   },
   {
@@ -250,12 +333,12 @@
    "car_fine": 2663,
    "id": "D3",
    "file": "rumori/tuono-4-lontano.mp4",
-   "db": -14.4,
+   "db": -27.9,
    "pan": 0,
    "priorita": 1,
    "spazio_db": -6,
    "durata_max_s": 7.98,
-   "durata_min_s": 5.59,
+   "durata_min_s": 7.98,
    "nome": "Un tuono, tra le nebbie"
   },
   {
@@ -263,130 +346,40 @@
    "car_fine": 4209,
    "id": "D4",
    "file": "rumori/sassi-2.mp4",
-   "db": 0,
+   "db": -3.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 0.45,
-   "durata_min_s": 0.32,
+   "durata_min_s": 0.45,
    "nome": "Sassi dall’alto"
-  },
-  {
-   "car": 4806,
-   "car_fine": 5920,
-   "id": "D5",
-   "file": "rumori/raffica-1-lontano.mp4",
-   "db": -13.3,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 6.0,
-   "durata_min_s": 4.2,
-   "nome": "La brezza apre la nebbia"
-  },
-  {
-   "car": 6032,
-   "car_fine": 6949,
-   "id": "D6",
-   "file": "rumori/passi_neve-1-arriva.mp4",
-   "db": -6.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Passi enormi sul ghiaccio"
-  },
-  {
-   "car": 8241,
-   "car_fine": 8350,
-   "id": "D7",
-   "file": "rumori/tonfo-4.mp4",
-   "db": -10.1,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.41,
-   "durata_min_s": 0.29,
-   "nome": "Si getta su di lui"
   },
   {
    "car": 9456,
    "car_fine": 9638,
    "id": "D8",
    "file": "rumori/passi_neve-2.mp4",
-   "db": -7.2,
+   "db": -6.6,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_min_s": 5.0,
    "nome": "Un passo sulla neve"
-  },
-  {
-   "car": 10038,
-   "car_fine": 11387,
-   "id": "D9",
-   "file": "rumori/fischio_vento-1-lontano.mp4",
-   "db": -18.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il vento sul ghiacciaio"
   },
   {
    "car": 11102,
    "car_fine": 11387,
    "id": "D10",
    "file": "rumori/ghiaccio_crac-1-lontano.mp4",
-   "db": -6.0,
+   "db": -5.1,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
+   "durata_min_s": 3.0,
    "nome": "Il ghiaccio, sotto"
-  },
-  {
-   "car": 11908,
-   "car_fine": 12632,
-   "id": "D11",
-   "file": "rumori/abito-1.mp4",
-   "db": -0.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.39,
-   "durata_min_s": 1.67,
-   "nome": "Una mano enorme"
-  },
-  {
-   "car": 12655,
-   "car_fine": 13678,
-   "id": "D12",
-   "file": "rumori/passi_neve-3.mp4",
-   "db": -7.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Uno davanti, uno dietro"
-  },
-  {
-   "car": 13578,
-   "car_fine": 13678,
-   "id": "D13",
-   "file": "rumori/fuoco_legna-2.mp4",
-   "db": -5.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 7.0,
-   "durata_min_s": 4.9,
-   "nome": "Il fuoco nella capanna"
   }
- ]
+ ],
+ "cinema": []
 }
