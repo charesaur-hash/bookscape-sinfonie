@@ -3,15 +3,28 @@
  "capitolo": 2,
  "titolo": "II",
  "caratteri": 40442,
- "versione": 20,
+ "versione": 21,
  "regole": {
-  "distanza_minima_s": 1.2
+  "distanza_minima_s": 1.2,
+  "cinema": {
+   "passaggio_s": 1.5,
+   "esce_s": 1.8,
+   "sinfonia_esce_s": 3.4,
+   "sinfonia_rientra_s": 0.5
+  }
  },
  "scene": [
   {
    "c0": 0,
-   "c1": 1739,
+   "c1": 967,
    "titolo": "Al crepuscolo",
+   "umore": "mistero",
+   "colore": "#6A5FA8"
+  },
+  {
+   "c0": 967,
+   "c1": 1739,
+   "titolo": "Il latte",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
@@ -26,46 +39,32 @@
    "c0": 3365,
    "c1": 4679,
    "titolo": "Sotto il divano",
-   "umore": "mistero",
-   "colore": "#6A5FA8"
+   "umore": "calma",
+   "colore": "#7DA67A"
   },
   {
    "c0": 4679,
-   "c1": 6199,
-   "titolo": "La prima mattina",
+   "c1": 8783,
+   "titolo": "Una scelta di cibi",
    "umore": "tenera",
    "colore": "#D08A6E"
   },
   {
-   "c0": 6199,
-   "c1": 7916,
-   "titolo": "Un’intera scelta di cibi",
-   "umore": "serena",
-   "colore": "#C9A15B"
-  },
-  {
-   "c0": 7916,
-   "c1": 9342,
-   "titolo": "Il coperchio di legno",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 9342,
-   "c1": 10866,
-   "titolo": "Sospiri e invocazioni ai santi",
+   "c0": 8783,
+   "c1": 10191,
+   "titolo": "Ogni giorno",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
-   "c0": 10866,
-   "c1": 12332,
-   "titolo": "La piccola cassaforte",
+   "c0": 10191,
+   "c1": 12850,
+   "titolo": "Dietro la porta",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 12332,
+   "c0": 12850,
    "c1": 13650,
    "titolo": "Erano stati bei tempi",
    "umore": "nostalgica",
@@ -74,147 +73,126 @@
   {
    "c0": 13650,
    "c1": 14368,
-   "titolo": "Il conservatorio",
-   "umore": "amore",
-   "colore": "#C97B84"
+   "titolo": "Un bel sogno",
+   "umore": "sogno",
+   "colore": "#8F6FB3"
   },
   {
    "c0": 14368,
-   "c1": 15995,
-   "titolo": "Dietro la porta",
-   "umore": "calma",
-   "colore": "#7DA67A"
-  },
-  {
-   "c0": 15995,
    "c1": 17392,
-   "titolo": "Chi doveva guadagnare?",
-   "umore": "triste",
-   "colore": "#7E9AB8"
+   "titolo": "I conti",
+   "umore": "malinconica",
+   "colore": "#9F8BBF"
   },
   {
    "c0": 17392,
    "c1": 18594,
-   "titolo": "Il cielo grigio e la terra grigia",
+   "titolo": "Alla finestra",
    "umore": "malinconica",
    "colore": "#9F8BBF"
   },
   {
    "c0": 18594,
-   "c1": 20319,
-   "titolo": "Come se stesse soffocando",
-   "umore": "triste",
-   "colore": "#7E9AB8"
-  },
-  {
-   "c0": 20319,
-   "c1": 21460,
-   "titolo": "Il lenzuolo",
+   "c1": 19678,
+   "titolo": "Ringraziarla",
    "umore": "tenera",
    "colore": "#D08A6E"
+  },
+  {
+   "c0": 19678,
+   "c1": 20759,
+   "titolo": "Una volta",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 20759,
+   "c1": 21460,
+   "titolo": "Il lenzuolo",
+   "umore": "triste",
+   "colore": "#7E9AB8"
   },
   {
    "c0": 21460,
    "c1": 22782,
-   "titolo": "«È il mio povero figlio!»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 22782,
-   "c1": 24046,
-   "titolo": "Appeso al soffitto",
-   "umore": "sogno",
-   "colore": "#8F6FB3"
-  },
-  {
-   "c0": 24046,
-   "c1": 25472,
-   "titolo": "«Vieni pure, non si vede»",
-   "umore": "tenera",
-   "colore": "#D08A6E"
-  },
-  {
-   "c0": 25472,
-   "c1": 26778,
-   "titolo": "La parete vuota",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 26778,
-   "c1": 27737,
-   "titolo": "La voce della madre lo ha scosso",
-   "umore": "nostalgica",
-   "colore": "#A98AA6"
-  },
-  {
-   "c0": 27737,
-   "c1": 28961,
-   "titolo": "La sorella è di un altro parere",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 28961,
-   "c1": 30079,
-   "titolo": "Il cassettone",
-   "umore": "tesa",
-   "colore": "#5F6FAE"
-  },
-  {
-   "c0": 30079,
-   "c1": 31234,
-   "titolo": "Tutto ciò che gli era caro",
+   "titolo": "Davanti alla stanza",
    "umore": "triste",
    "colore": "#7E9AB8"
   },
   {
-   "c0": 31234,
-   "c1": 32612,
-   "titolo": "La signora vestita di pelliccia",
-   "umore": "ira",
-   "colore": "#A8614F"
+   "c0": 22782,
+   "c1": 23718,
+   "titolo": "Il soffitto",
+   "umore": "serena",
+   "colore": "#C9A15B"
   },
   {
-   "c0": 32612,
-   "c1": 34312,
-   "titolo": "«Oh Dio, oh Dio!»",
-   "umore": "tempesta",
-   "colore": "#4A6491"
-  },
-  {
-   "c0": 34312,
-   "c1": 35548,
-   "titolo": "Era arrivato il padre",
+   "c0": 23718,
+   "c1": 26151,
+   "titolo": "I mobili",
    "umore": "tesa",
    "colore": "#5F6FAE"
   },
   {
-   "c0": 35548,
-   "c1": 37686,
-   "titolo": "Era ancora suo padre, quello?",
+   "c0": 26151,
+   "c1": 27737,
+   "titolo": "La voce della madre",
+   "umore": "tenera",
+   "colore": "#D08A6E"
+  },
+  {
+   "c0": 27737,
+   "c1": 30578,
+   "titolo": "Un altro parere",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 30578,
+   "c1": 31234,
+   "titolo": "La scrivania",
+   "umore": "nostalgica",
+   "colore": "#A98AA6"
+  },
+  {
+   "c0": 31234,
+   "c1": 32612,
+   "titolo": "Il quadro",
+   "umore": "paura",
+   "colore": "#4F72A8"
+  },
+  {
+   "c0": 32612,
+   "c1": 34312,
+   "titolo": "Il pugno alzato",
+   "umore": "ira",
+   "colore": "#A8614F"
+  },
+  {
+   "c0": 34312,
+   "c1": 35548,
+   "titolo": "Silenzio in casa",
    "umore": "mistero",
    "colore": "#6A5FA8"
   },
   {
-   "c0": 37686,
-   "c1": 38974,
+   "c0": 35548,
+   "c1": 37503,
+   "titolo": "L’uniforme",
+   "umore": "tesa",
+   "colore": "#5F6FAE"
+  },
+  {
+   "c0": 37503,
+   "c1": 39845,
    "titolo": "Il giro della stanza",
    "umore": "pericolo",
    "colore": "#3E8580"
   },
   {
-   "c0": 38974,
-   "c1": 39845,
-   "titolo": "Le mele",
-   "umore": "tempesta",
-   "colore": "#4A6491"
-  },
-  {
    "c0": 39845,
    "c1": 40442,
-   "titolo": "L’ultimo sguardo",
+   "titolo": "Con l’ultimo sguardo",
    "umore": "triste",
    "colore": "#7E9AB8"
   }
@@ -222,11 +200,15 @@
  "letti": [
   {
    "id": "A1",
-   "file": "rumori/L_notte_citta-1.mp4",
+   "file": "rumori/c2-A-vento-ai-vetri-k2.mp4",
    "volume": [
     [
      0,
-     -21.2
+     -19.5
+    ],
+    [
+     4649,
+     -19.5
     ],
     [
      4679,
@@ -236,87 +218,167 @@
   },
   {
    "id": "A2",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/c2-A-strada-dai-vetri.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     4679,
-     -17.8
+     4649,
+     -99
     ],
     [
-     10866,
+     4679,
+     -18.0
+    ],
+    [
+     17362,
+     -18.0
+    ],
+    [
+     17392,
+     -99
+    ],
+    [
+     18564,
+     -99
+    ],
+    [
+     18594,
+     -18.0
+    ],
+    [
+     18962,
+     -18.0
+    ],
+    [
+     18992,
+     -99
+    ],
+    [
+     19648,
+     -99
+    ],
+    [
+     19678,
+     -18.0
+    ],
+    [
+     22752,
+     -18.0
+    ],
+    [
+     22782,
+     -99
+    ],
+    [
+     23688,
+     -99
+    ],
+    [
+     23718,
+     -18.0
+    ],
+    [
+     34282,
+     -18.0
+    ],
+    [
+     34312,
+     -22.0
+    ],
+    [
+     35518,
+     -22.0
+    ],
+    [
+     35548,
+     -18.0
+    ],
+    [
+     39815,
+     -18.0
+    ],
+    [
+     39845,
      -99
     ]
    ]
   },
   {
    "id": "A3",
-   "file": "rumori/L_orologio-1.mp4",
+   "file": "rumori/c2-A-vento-ai-vetri-k2.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     10866,
-     -19.6
+     17362,
+     -99
     ],
     [
      17392,
+     -21.5
+    ],
+    [
+     18564,
+     -21.5
+    ],
+    [
+     18594,
      -99
+    ],
+    [
+     22752,
+     -99
+    ],
+    [
+     22782,
+     -19.0
+    ],
+    [
+     23688,
+     -19.0
+    ],
+    [
+     23718,
+     -99
+    ],
+    [
+     39815,
+     -99
+    ],
+    [
+     39845,
+     -19.0
     ]
    ]
   },
   {
    "id": "A4",
-   "file": "rumori/L_strada_fuori-1.mp4",
+   "file": "rumori/c2-A-strada-finestra-aperta.mp4",
    "volume": [
     [
      0,
      -99
     ],
     [
-     17392,
-     -17.2
-    ],
-    [
-     22782,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A5",
-   "file": "rumori/L_notte_citta-1.mp4",
-   "volume": [
-    [
-     0,
+     18962,
      -99
     ],
     [
-     22782,
-     -21.7
+     18992,
+     -15.5
     ],
     [
-     34312,
-     -99
-    ]
-   ]
-  },
-  {
-   "id": "A6",
-   "file": "rumori/L_orologio-1.mp4",
-   "volume": [
-    [
-     0,
-     -99
+     19648,
+     -15.5
     ],
     [
-     34312,
-     -19.7
+     19678,
+     -99
     ]
    ]
   }
@@ -324,645 +386,586 @@
  "musica": [
   {
    "car": 0,
-   "anello": "c2-M1-al-crepuscolo",
-   "file": "anelli/c2-M1-al-crepuscolo.mp4",
-   "battuta_s": 1.818182,
-   "db": -9
+   "anello": "c2-T1-al-crepuscolo",
+   "file": "anelli/c2-T1-al-crepuscolo.mp4",
+   "battuta_s": 3.157895,
+   "db": -15
+  },
+  {
+   "car": 967,
+   "anello": "c2-T2-il-latte",
+   "file": "anelli/c2-T2-il-latte.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
    "car": 1739,
-   "anello": "c2-M2-che-vita-tranquilla",
-   "file": "anelli/c2-M2-che-vita-tranquilla.mp4",
-   "battuta_s": 1.714285,
-   "db": -9
+   "anello": "c2-T3-che-vita-tranquilla",
+   "file": "anelli/c2-T3-che-vita-tranquilla.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
+  },
+  {
+   "car": 2686,
+   "anello": "c2-T4-uno-spiraglio",
+   "file": "anelli/c2-T4-uno-spiraglio.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
   },
   {
    "car": 3365,
-   "anello": "c2-M3-sotto-il-divano",
-   "file": "anelli/c2-M3-sotto-il-divano.mp4",
-   "battuta_s": 2.068966,
-   "db": -9
+   "anello": "c2-T5-sotto-il-divano",
+   "file": "anelli/c2-T5-sotto-il-divano.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.5
   },
   {
    "car": 4679,
-   "anello": "c2-M4-la-prima-mattina",
-   "file": "anelli/c2-M4-la-prima-mattina.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
-  },
-  {
-   "car": 6199,
-   "anello": "c2-M5-la-scelta-dei-cibi",
-   "file": "anelli/c2-M5-la-scelta-dei-cibi.mp4",
-   "battuta_s": 2.272727,
-   "db": -11
-  },
-  {
-   "car": 7916,
-   "anello": "c2-M6-il-secchio",
-   "file": "anelli/c2-M6-il-secchio.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
-  },
-  {
-   "car": 9342,
-   "anello": "c2-M7-sospiri-e-santi",
-   "file": "anelli/c2-M7-sospiri-e-santi.mp4",
+   "anello": "c2-T6-riapre-subito",
+   "file": "anelli/c2-T6-riapre-subito.mp4",
    "battuta_s": 2.368421,
-   "db": -9
+   "db": -12.2
   },
   {
-   "car": 10866,
-   "anello": "c2-M8-la-piccola-cassaforte",
-   "file": "anelli/c2-M8-la-piccola-cassaforte.mp4",
-   "battuta_s": 2.727273,
-   "db": -9
+   "car": 6108,
+   "anello": "c2-T7-una-scelta-di-cibi",
+   "file": "anelli/c2-T7-una-scelta-di-cibi.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
-   "car": 12332,
-   "anello": "c2-M9-bei-tempi",
-   "file": "anelli/c2-M9-bei-tempi.mp4",
-   "battuta_s": 1.304348,
-   "db": -9
+   "car": 7738,
+   "anello": "c2-T8-la-scopa",
+   "file": "anelli/c2-T8-la-scopa.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
+  },
+  {
+   "car": 8783,
+   "anello": "c2-T9-ogni-giorno",
+   "file": "anelli/c2-T9-ogni-giorno.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
+  },
+  {
+   "car": 10191,
+   "anello": "c2-T10-alla-porta",
+   "file": "anelli/c2-T10-alla-porta.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
+  },
+  {
+   "car": 11299,
+   "anello": "c2-T11-quasi-niente",
+   "file": "anelli/c2-T11-quasi-niente.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
+  },
+  {
+   "car": 11907,
+   "anello": "c2-T12-la-cassaforte",
+   "file": "anelli/c2-T12-la-cassaforte.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
+  },
+  {
+   "car": 12850,
+   "anello": "c2-T13-bei-tempi",
+   "file": "anelli/c2-T13-bei-tempi.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.8
   },
   {
    "car": 13650,
-   "anello": "c2-M10-il-conservatorio",
-   "file": "anelli/c2-M10-il-conservatorio.mp4",
-   "battuta_s": 2.25,
-   "db": -8
+   "anello": "c2-T14-un-bel-sogno-natale",
+   "file": "anelli/c2-T14-un-bel-sogno-natale.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.3
   },
   {
    "car": 14368,
-   "anello": "c2-M11-annuiva-dietro-la-porta",
-   "file": "anelli/c2-M11-annuiva-dietro-la-porta.mp4",
-   "battuta_s": 1.5,
-   "db": -9
+   "anello": "c2-T15-ad-ascoltare",
+   "file": "anelli/c2-T15-ad-ascoltare.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
   },
   {
-   "car": 15995,
-   "anello": "c2-M12-chi-doveva-guadagnare",
-   "file": "anelli/c2-M12-chi-doveva-guadagnare.mp4",
-   "battuta_s": 3.461538,
-   "db": -9
+   "car": 14974,
+   "anello": "c2-T16-i-conti",
+   "file": "anelli/c2-T16-i-conti.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
+  },
+  {
+   "car": 16644,
+   "anello": "c2-T17-chi-doveva-guadagnare",
+   "file": "anelli/c2-T17-chi-doveva-guadagnare.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
    "car": 17392,
-   "anello": "c2-M13-cielo-grigio-terra-grigia",
-   "file": "anelli/c2-M13-cielo-grigio-terra-grigia.mp4",
-   "battuta_s": 2.142857,
-   "db": -9
+   "anello": "c2-T18-alla-finestra",
+   "file": "anelli/c2-T18-alla-finestra.mp4",
+   "battuta_s": 2.368421,
+   "db": -16.5
   },
   {
    "car": 18594,
-   "anello": "c2-M14-la-finestra-spalancata",
-   "file": "anelli/c2-M14-la-finestra-spalancata.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "anello": "c2-T19-ringraziarla",
+   "file": "anelli/c2-T19-ringraziarla.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
-   "car": 20319,
-   "anello": "c2-M15-il-lenzuolo",
-   "file": "anelli/c2-M15-il-lenzuolo.mp4",
-   "battuta_s": 1.935484,
-   "db": -9
+   "car": 19678,
+   "anello": "c2-T20-una-volta",
+   "file": "anelli/c2-T20-una-volta.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
+  },
+  {
+   "car": 20759,
+   "anello": "c2-T21-il-lenzuolo",
+   "file": "anelli/c2-T21-il-lenzuolo.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
   },
   {
    "car": 21460,
-   "anello": "c2-M16-il-mio-povero-figlio",
-   "file": "anelli/c2-M16-il-mio-povero-figlio.mp4",
-   "battuta_s": 3.333333,
-   "db": -8
+   "anello": "c2-T22-davanti-alla-stanza",
+   "file": "anelli/c2-T22-davanti-alla-stanza.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
    "car": 22782,
-   "anello": "c2-M17-appeso-al-soffitto",
-   "file": "anelli/c2-M17-appeso-al-soffitto.mp4",
-   "battuta_s": 2.763158,
-   "db": -9
+   "anello": "c2-T23-il-soffitto",
+   "file": "anelli/c2-T23-il-soffitto.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
-   "car": 24046,
-   "anello": "c2-M18-vieni-pure-non-si-vede",
-   "file": "anelli/c2-M18-vieni-pure-non-si-vede.mp4",
-   "battuta_s": 3.214286,
-   "db": -9
+   "car": 23718,
+   "anello": "c2-T24-la-madre-entra",
+   "file": "anelli/c2-T24-la-madre-entra.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
-   "car": 25472,
-   "anello": "c2-M19-la-parete-vuota",
-   "file": "anelli/c2-M19-la-parete-vuota.mp4",
-   "battuta_s": 2.0,
-   "db": -9
+   "car": 25176,
+   "anello": "c2-T25-il-cassettone",
+   "file": "anelli/c2-T25-il-cassettone.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
+  },
+  {
+   "car": 26151,
+   "anello": "c2-T26-tutto-immutato",
+   "file": "anelli/c2-T26-tutto-immutato.mp4",
+   "battuta_s": 2.368421,
+   "db": -13.5
   },
   {
    "car": 26778,
-   "anello": "c2-M20-la-voce-della-madre",
-   "file": "anelli/c2-M20-la-voce-della-madre.mp4",
-   "battuta_s": 1.875,
-   "db": -8
+   "anello": "c2-T27-la-voce-della-madre",
+   "file": "anelli/c2-T27-la-voce-della-madre.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.8
   },
   {
    "car": 27737,
-   "anello": "c2-M21-un-altro-parere",
-   "file": "anelli/c2-M21-un-altro-parere.mp4",
-   "battuta_s": 1.428571,
-   "db": -9
+   "anello": "c2-T28-di-un-altro-parere",
+   "file": "anelli/c2-T28-di-un-altro-parere.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
    "car": 28961,
-   "anello": "c2-M22-il-cassettone",
-   "file": "anelli/c2-M22-il-cassettone.mp4",
-   "battuta_s": 1.363636,
-   "db": -9
+   "anello": "c2-T29-portano-fuori",
+   "file": "anelli/c2-T29-portano-fuori.mp4",
+   "battuta_s": 2.368421,
+   "db": -10.8
   },
   {
-   "car": 30079,
-   "anello": "c2-M23-tutto-cio-che-gli-era-caro",
-   "file": "anelli/c2-M23-tutto-cio-che-gli-era-caro.mp4",
-   "battuta_s": 1.875,
-   "db": -9
+   "car": 30578,
+   "anello": "c2-T30-la-scrivania",
+   "file": "anelli/c2-T30-la-scrivania.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.3
   },
   {
    "car": 31234,
-   "anello": "c2-M24-il-quadro-della-signora",
-   "file": "anelli/c2-M24-il-quadro-della-signora.mp4",
-   "battuta_s": 2.083333,
-   "db": -8
+   "anello": "c2-T31-il-quadro",
+   "file": "anelli/c2-T31-il-quadro.mp4",
+   "battuta_s": 2.368421,
+   "db": -7.8
   },
   {
    "car": 32612,
-   "anello": "c2-M25-oh-dio-oh-dio",
-   "file": "anelli/c2-M25-oh-dio-oh-dio.mp4",
-   "battuta_s": 2.307692,
-   "db": -9
+   "anello": "c2-T32-il-pugno-alzato",
+   "file": "anelli/c2-T32-il-pugno-alzato.mp4",
+   "battuta_s": 2.368421,
+   "db": -7.8
+  },
+  {
+   "car": 33118,
+   "anello": "c2-T33-le-boccette",
+   "file": "anelli/c2-T33-le-boccette.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.3
   },
   {
    "car": 34312,
-   "anello": "c2-M26-era-arrivato-il-padre",
-   "file": "anelli/c2-M26-era-arrivato-il-padre.mp4",
-   "battuta_s": 1.666667,
-   "db": -9
+   "anello": "c2-T34-silenzio-in-casa",
+   "file": "anelli/c2-T34-silenzio-in-casa.mp4",
+   "battuta_s": 2.368421,
+   "db": -15
+  },
+  {
+   "car": 34823,
+   "anello": "c2-T35-davanti-alla-porta",
+   "file": "anelli/c2-T35-davanti-alla-porta.mp4",
+   "battuta_s": 2.368421,
+   "db": -12.2
   },
   {
    "car": 35548,
-   "anello": "c2-M27-era-ancora-suo-padre",
-   "file": "anelli/c2-M27-era-ancora-suo-padre.mp4",
-   "battuta_s": 1.578947,
-   "db": -9
+   "anello": "c2-T36-in-vestaglia",
+   "file": "anelli/c2-T36-in-vestaglia.mp4",
+   "battuta_s": 3.157895,
+   "db": -13.5
   },
   {
-   "car": 37686,
-   "anello": "c2-M28-il-giro-della-stanza",
-   "file": "anelli/c2-M28-il-giro-della-stanza.mp4",
-   "battuta_s": 1.2,
-   "db": -9
+   "car": 36779,
+   "anello": "c2-T37-l-uniforme-blu",
+   "file": "anelli/c2-T37-l-uniforme-blu.mp4",
+   "battuta_s": 3.157895,
+   "db": -9.3
   },
   {
-   "car": 38974,
-   "anello": "c2-M29-le-mele",
-   "file": "anelli/c2-M29-le-mele.mp4",
-   "battuta_s": 1.0,
-   "db": -8
+   "car": 37503,
+   "anello": "c2-T38-il-giro-della-stanza",
+   "file": "anelli/c2-T38-il-giro-della-stanza.mp4",
+   "battuta_s": 2.368421,
+   "db": -9.3
+  },
+  {
+   "car": 39073,
+   "anello": "c2-T39-le-mele",
+   "file": "anelli/c2-T39-le-mele.mp4",
+   "battuta_s": 2.368421,
+   "db": -6.4
   },
   {
    "car": 39845,
-   "anello": "c2-M30-l-ultimo-sguardo",
-   "file": "anelli/c2-M30-l-ultimo-sguardo.mp4",
-   "battuta_s": 3.973333,
-   "db": -9,
+   "anello": "c2-T40-con-l-ultimo-sguardo",
+   "file": "anelli/c2-T40-con-l-ultimo-sguardo.mp4",
+   "battuta_s": 2.571429,
+   "db": -9.3,
    "ripeti": false
   }
  ],
  "eventi": [
   {
    "car": 285,
-   "car_fine": 966,
+   "car_fine": 346,
    "id": "D1",
    "file": "rumori/porta_chiude-3-lontano.mp4",
-   "db": -13.3,
+   "db": -18,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.91,
-   "durata_min_s": 0.64,
+   "durata_max_s": 0.9,
+   "durata_min_s": 0.9,
    "nome": "La porta dell’anticamera"
   },
   {
    "car": 346,
-   "car_fine": 966,
+   "car_fine": 700,
    "id": "D2",
-   "file": "rumori/tram_passa-1-lontano.mp4",
-   "db": -10.2,
+   "file": "rumori/c2-tram.mp4",
+   "db": -18,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 15.5,
-   "durata_min_s": 10.85,
-   "nome": "Il tram nella strada"
-  },
-  {
-   "car": 1085,
-   "car_fine": 1738,
-   "id": "D3",
-   "file": "rumori/ciotola-1.mp4",
-   "db": -7.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.36,
-   "durata_min_s": 0.25,
-   "nome": "La ciotola di latte"
+   "durata_max_s": 11,
+   "durata_min_s": 11,
+   "nome": "Il tram elettrico"
   },
   {
    "car": 2722,
-   "car_fine": 3364,
-   "id": "D4",
+   "car_fine": 2900,
+   "id": "D3",
    "file": "rumori/porta_apre-3.mp4",
-   "db": -15.2,
+   "db": -20.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 1.63,
-   "durata_min_s": 1.14,
+   "durata_max_s": 1.6,
+   "durata_min_s": 1.6,
    "nome": "Uno spiraglio"
   },
   {
    "car": 3566,
-   "car_fine": 4278,
-   "id": "D5",
+   "car_fine": 3900,
+   "id": "D4",
    "file": "rumori/punta_piedi-5.mp4",
-   "db": 0,
+   "db": -10,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
    "nome": "In punta di piedi"
   },
   {
    "car": 5104,
-   "car_fine": 8782,
-   "id": "D6",
+   "car_fine": 5145,
+   "id": "D5",
    "file": "rumori/porta_chiude-4.mp4",
-   "db": -6.9,
+   "db": -12.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.18,
-   "durata_min_s": 1.53,
+   "durata_max_s": 2.1,
+   "durata_min_s": 2.1,
    "nome": "La porta richiusa di colpo"
   },
   {
-   "car": 6272,
-   "car_fine": 8782,
-   "id": "D7",
-   "file": "rumori/giornale-2.mp4",
-   "db": -6.5,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 3.0,
-   "durata_min_s": 2.1,
-   "nome": "Il vecchio giornale"
-  },
-  {
-   "car": 6834,
-   "car_fine": 8782,
-   "id": "D8",
-   "file": "rumori/serratura-1.mp4",
-   "db": -1.5,
-   "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La chiave, da fuori"
-  },
-  {
-   "car": 8408,
-   "car_fine": 8782,
-   "id": "D9",
-   "file": "rumori/scopa-3.mp4",
-   "db": -14.0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "La scopa"
-  },
-  {
-   "car": 8571,
-   "car_fine": 8782,
-   "id": "D10",
-   "file": "rumori/secchio-1.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.32,
-   "durata_min_s": 0.92,
-   "nome": "Il secchio e il coperchio"
-  },
-  {
-   "car": 11077,
-   "car_fine": 11298,
-   "id": "D11",
-   "file": "rumori/singhiozzo-2-fuori.mp4",
-   "db": -16.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
-   "nome": "La domestica se ne va in lacrime"
-  },
-  {
-   "car": 12262,
-   "car_fine": 14367,
-   "id": "D12",
-   "file": "rumori/cassaforte-1-lontano.mp4",
-   "db": -13.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.5,
-   "durata_min_s": 1.75,
-   "nome": "La cassaforte del padre"
-  },
-  {
-   "car": 13145,
-   "car_fine": 14367,
-   "id": "D13",
-   "file": "rumori/monete-3.mp4",
-   "db": -5.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 1.29,
-   "durata_min_s": 0.9,
-   "nome": "Il denaro sul tavolo"
-  },
-  {
-   "car": 14590,
-   "car_fine": 14973,
-   "id": "D14",
-   "file": "rumori/bussa-3.mp4",
-   "db": 0,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.5,
-   "durata_min_s": 0.35,
-   "nome": "La testa contro la porta"
-  },
-  {
-   "car": 16688,
-   "car_fine": 17391,
-   "id": "D15",
-   "file": "rumori/respiro_malato-2-lontano.mp4",
-   "db": -15.6,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "L’affanno della madre"
-  },
-  {
-   "car": 17495,
-   "car_fine": 18593,
-   "id": "D16",
-   "file": "rumori/raschio-2.mp4",
-   "db": -2.7,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "Gratta la pelle del sofà"
-  },
-  {
-   "car": 17569,
-   "car_fine": 18593,
-   "id": "D17",
-   "file": "rumori/letto_sposta-4.mp4",
-   "db": -7.3,
+   "car": 7889,
+   "car_fine": 8100,
+   "id": "D6",
+   "file": "rumori/c1-chiave.mp4",
+   "db": -16.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
    "durata_max_s": 3.5,
-   "durata_min_s": 2.45,
-   "nome": "La poltrona verso la finestra"
+   "durata_min_s": 3.5,
+   "nome": "La chiave, da fuori"
   },
   {
-   "car": 19189,
-   "car_fine": 19677,
-   "id": "D18",
-   "file": "rumori/passi_corsa_casa-1.mp4",
-   "db": -1.5,
+   "car": 8408,
+   "car_fine": 8700,
+   "id": "D7",
+   "file": "rumori/c2-scopa.mp4",
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "La sorella corre alla finestra"
+   "durata_max_s": 5.5,
+   "durata_min_s": 5.5,
+   "nome": "La scopa"
+  },
+  {
+   "car": 12262,
+   "car_fine": 12500,
+   "id": "D8",
+   "file": "rumori/cassaforte-1-lontano.mp4",
+   "db": -17.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 2.5,
+   "durata_min_s": 2.5,
+   "nome": "La cassaforte del padre"
+  },
+  {
+   "car": 13145,
+   "car_fine": 13246,
+   "id": "D9",
+   "file": "rumori/monete-3.mp4",
+   "db": -8.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.3,
+   "durata_min_s": 1.3,
+   "nome": "Il denaro sul tavolo"
+  },
+  {
+   "car": 14592,
+   "car_fine": 14800,
+   "id": "D10",
+   "file": "rumori/bussa-3.mp4",
+   "db": -14.5,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 0.5,
+   "durata_min_s": 0.5,
+   "nome": "La testa contro la porta"
+  },
+  {
+   "car": 17495,
+   "car_fine": 17700,
+   "id": "D11",
+   "file": "rumori/c2-raschio.mp4",
+   "db": -14,
+   "pan": 0,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
+   "nome": "Gratta la pelle del sofà"
   },
   {
    "car": 19218,
-   "car_fine": 19677,
-   "id": "D19",
-   "file": "rumori/finestra-3.mp4",
-   "db": -9.7,
+   "car_fine": 19400,
+   "id": "D12",
+   "file": "rumori/c1-finestra.mp4",
+   "db": -18,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.77,
-   "durata_min_s": 0.54,
+   "durata_max_s": 1.8,
+   "durata_min_s": 1.8,
    "nome": "La finestra spalancata"
   },
   {
-   "car": 20155,
-   "car_fine": 21459,
-   "id": "D20",
+   "car": 20190,
+   "car_fine": 20300,
+   "id": "D13",
    "file": "rumori/porta_chiude-1.mp4",
-   "db": -8.9,
+   "db": -15,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.67,
-   "durata_min_s": 0.47,
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.7,
    "nome": "La porta richiusa"
   },
   {
-   "car": 20796,
-   "car_fine": 21459,
-   "id": "D21",
-   "file": "rumori/abito-3.mp4",
-   "db": -5.7,
+   "car": 20800,
+   "car_fine": 21000,
+   "id": "D14",
+   "file": "rumori/c1-coperta.mp4",
+   "db": -13,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.15,
-   "durata_min_s": 1.5,
+   "durata_max_s": 2.1,
+   "durata_min_s": 2.1,
    "nome": "Il lenzuolo"
   },
   {
    "car": 23535,
-   "car_fine": 26777,
-   "id": "D22",
-   "file": "rumori/tonfo-4.mp4",
-   "db": -5.3,
+   "car_fine": 23571,
+   "id": "D15",
+   "file": "rumori/c1-tonfo.mp4",
+   "db": -13,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.41,
-   "durata_min_s": 0.29,
+   "durata_max_s": 1.1,
+   "durata_min_s": 1.1,
    "nome": "Il tonfo dal soffitto"
   },
   {
    "car": 25216,
-   "car_fine": 26777,
-   "id": "D23",
-   "file": "rumori/mobile_pesante-1.mp4",
-   "db": -3.9,
+   "car_fine": 25472,
+   "id": "D16",
+   "file": "rumori/c2-mobile.mp4",
+   "db": -15,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
    "nome": "Il vecchio cassettone"
   },
   {
-   "car": 29118,
-   "car_fine": 30078,
-   "id": "D24",
-   "file": "rumori/mobile_pesante-2.mp4",
-   "db": -5.1,
+   "car": 29300,
+   "car_fine": 29506,
+   "id": "D17",
+   "file": "rumori/c2-mobile-2.mp4",
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_max_s": 4,
+   "durata_min_s": 4,
    "nome": "Il cassettone verso la porta"
   },
   {
    "car": 30269,
-   "car_fine": 31233,
-   "id": "D25",
-   "file": "rumori/mobile_pesante-1.mp4",
-   "db": -4.2,
+   "car_fine": 30578,
+   "id": "D18",
+   "file": "rumori/c2-mobile.mp4",
+   "db": -14,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
+   "durata_max_s": 3.2,
+   "durata_min_s": 3.2,
    "nome": "I mobili sul pavimento"
   },
   {
-   "car": 32874,
-   "car_fine": 34311,
-   "id": "D26",
-   "file": "rumori/caduta-3.mp4",
-   "db": -3.8,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 0.79,
-   "durata_min_s": 0.55,
-   "nome": "La madre cade sul divano"
-  },
-  {
    "car": 33584,
-   "car_fine": 34311,
-   "id": "D27",
+   "car_fine": 33700,
+   "id": "D19",
    "file": "rumori/vetro_rompe-3.mp4",
-   "db": -8.7,
+   "db": -15.5,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.71,
-   "durata_min_s": 0.5,
-   "nome": "La boccetta si rompe"
+   "durata_max_s": 0.7,
+   "durata_min_s": 0.7,
+   "nome": "La bottiglia si rompe"
   },
   {
    "car": 33816,
-   "car_fine": 34311,
-   "id": "D28",
-   "file": "rumori/porta_sbatte-2.mp4",
-   "db": -1.2,
+   "car_fine": 33847,
+   "id": "D20",
+   "file": "rumori/c2-porta-calcio.mp4",
+   "db": -14,
    "pan": 0,
-   "priorita": 1,
-   "spazio_db": -6,
-   "durata_max_s": 0.62,
-   "durata_min_s": 0.43,
+   "priorita": 2,
+   "spazio_db": -3,
+   "durata_max_s": 1.4,
+   "durata_min_s": 1.4,
    "nome": "La porta chiusa con un calcio"
   },
   {
    "car": 34414,
-   "car_fine": 35547,
-   "id": "D29",
-   "file": "rumori/campanello_casa-4-lontano.mp4",
-   "db": -15.0,
+   "car_fine": 34500,
+   "id": "D21",
+   "file": "rumori/c1-campanello.mp4",
+   "db": -15,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 2.0,
-   "durata_min_s": 1.4,
-   "nome": "Il campanello"
-  },
-  {
-   "car": 37979,
-   "car_fine": 40441,
-   "id": "D30",
-   "file": "rumori/passi_legno-1.mp4",
-   "db": -2.2,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 5.0,
-   "durata_min_s": 3.5,
-   "nome": "I passi pesanti del padre"
+   "durata_max_s": 2.7,
+   "durata_min_s": 2.7,
+   "nome": "Suonano alla porta"
   },
   {
    "car": 39028,
-   "car_fine": 40441,
-   "id": "D31",
-   "file": "rumori/mela-1.mp4",
-   "db": -7.1,
+   "car_fine": 39240,
+   "id": "D22",
+   "file": "rumori/c2-mela.mp4",
+   "db": -7,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 0.66,
-   "durata_min_s": 0.46,
-   "nome": "La prima mela"
+   "durata_max_s": 2.1,
+   "durata_min_s": 2.1,
+   "nome": "Una mela"
   },
   {
-   "car": 39380,
-   "car_fine": 40441,
-   "id": "D32",
-   "file": "rumori/ruzzola-1.mp4",
-   "db": -3.9,
+   "car": 39420,
+   "car_fine": 39700,
+   "id": "D23",
+   "file": "rumori/c2-mele-k2.mp4",
+   "db": -11,
    "pan": 0,
    "priorita": 2,
    "spazio_db": -3,
-   "durata_max_s": 4.0,
-   "durata_min_s": 2.8,
+   "durata_max_s": 5,
+   "durata_min_s": 5,
    "nome": "Le mele rotolano"
-  },
-  {
-   "car": 40145,
-   "car_fine": 40441,
-   "id": "D33",
-   "file": "rumori/abito-2.mp4",
-   "db": -3.4,
-   "pan": 0,
-   "priorita": 2,
-   "spazio_db": -3,
-   "durata_max_s": 2.2,
-   "durata_min_s": 1.54,
-   "nome": "Le sottogonne"
   }
- ]
+ ],
+ "cinema": []
 }
